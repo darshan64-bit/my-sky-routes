@@ -130,14 +130,15 @@ def listed():
 
 
 def merge_airports(ours, theirs):
-    """The airports of both sources, and the new code of those that the standing data has under an old one.
+    """The airports of both sources, and which code took the place of an old one in the standing data: old -> new.
 
     OurAirports has the better places and names, the standing data the better cities: Paris, not Roissy-en-France.
     """
     merged, renamed, by_iata = dict(theirs), {}, {airport[0]: code for code, airport in ours.items() if airport[0]}
     for code, airport in theirs.items():
-        now = by_iata.get(airport[0])
-        if code not in ours and now and math.dist(*[[float(x) for x in a[1:3]] for a in (airport, ours[now])]) < 0.3:
+        # The airport got a new code, or it gave its three letters to a new airport nearby. 0.6 degrees are about 60 km.
+        now = by_iata.get(airport[0]) if code not in ours or not ours[code][0] else None
+        if now and math.dist(*[[float(x) for x in a[1:3]] for a in (airport, ours[now])]) < 0.6:
             renamed[code] = now
     for code, airport in ours.items():
         city = theirs[code][4] if code in theirs else ""

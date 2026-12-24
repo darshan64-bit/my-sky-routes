@@ -18,12 +18,18 @@ CDG\tLFPG\tL\t49.012798\t2.55\tCharles de Gaulle International Airport\tParis (R
 FRA\tEDDF\tL\t50.033333\t8.570556\tFrankfurt Airport\tFrankfurt am Main\tDE\t364\t1
 TAS\tUZTT\tL\t41.257861\t69.281194\tTashkent Airport\tTashkent\tUZ\t1417\t1
 \tXX-0001\tS\t95\t0\tNowhere\t\tXX\t0\t0
+\tZZOL\tM\t10\t10\tOld Field\tTown\tZZ\t0\t0
+TWN\tZZNE\tL\t10.3\t10.3\tNew Airport\tTown\tZZ\t0\t1
+\tZZFA\tM\t10\t10\tFar Field\tFar\tZZ\t0\t0
+FAR\tZZGO\tL\t12\t10\tFar Airport\tFar\tZZ\t0\t1
 """
 STANDING_AIRPORTS = """\
 Code,Name,ICAO,IATA,Location,CountryISO2,Latitude,Longitude,AltitudeFeet
 LFPG,Paris Charles de Gaulle Airport,LFPG,CDG,Paris,FR,49.0,2.5,392
 EDDF,Frankfurt-am-Main Airport,EDDF,FRA,Frankfurt-am-Main,DE,50.0,8.5,364
 UTTT,Tashkent Airport,UTTT,TAS,Tashkent,UZ,41.25,69.28,1417
+ZZOL,Town Airport,ZZOL,TWN,Town,ZZ,10,10,0
+ZZFA,Far Airport,ZZFA,FAR,Far,ZZ,10,10,0
 ZZZA,"Old, but ""good"" Airport",ZZZA,,"Somewhere,",GB,10,20,0
 """
 AIRLINES = """\
@@ -143,6 +149,15 @@ class Update(unittest.TestCase):
         self.flown("a", "ABC1,EGLL,UZTT,1,2026-01-07,10:00")
         self.run_update("a")
         self.assertEqual(self.flights(), ["ABC1\tEGLL\tUZTT\t1\t2026-01-07\t1"])
+
+    def test_an_airport_that_moved(self):
+        self.listed("ABC1,ABC,1,ABC,EGLL-ZZOL", "ABC2,ABC,2,ABC,EGLL-ZZFA")
+        self.flown("a", "ABC3,EGLL,ZZOL,1,2026-01-07,10:00")
+        self.run_update("a")
+        self.assertEqual(self.flights(), [
+            "ABC1\tEGLL\tZZNE\t0\t\t1",               # the new airport has the three letters of the old one
+            "ABC2\tEGLL\tZZFA\t0\t\t1",               # the other one is too far away
+            "ABC3\tEGLL\tZZOL\t1\t2026-01-07\t0"])     # really seen there
 
     def test_nonsense_is_left_out(self):
         self.flown("a", "ABC1,EGLL,KJFK,1,2026-01-07,10:00", "ABC2,EGLL,KJFK,8,2026-01-07,", "ABC3,EGLL,KJFK,,2026-01-07,",
