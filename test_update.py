@@ -206,7 +206,7 @@ class Update(unittest.TestCase):
 
     def test_only_changed_files_are_written(self):
         self.flown("a", "ABC1,EGLL,KJFK,1,2026-01-07,10:00")
-        self.run_update("a")
+        self.assertEqual(self.run_update("a"), "Until 2026-01-07: 1 legs of 1 airlines, 1 of them seen in the air\n")
         gone, same = self.list / "routes/OLD.tsv", self.list / "routes/ABC.tsv"
         gone.write_text(same.read_text().split(update.FLIGHT_HEADER)[0] + update.FLIGHT_HEADER + "\n")
         when = same.stat().st_mtime_ns

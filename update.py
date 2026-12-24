@@ -251,7 +251,8 @@ def main():
     for code, (iata, name) in sorted(airlines.items()):
         names.setdefault(code[0] + ".tsv", [AIRLINE_HEADER]).append(f"{code}\t{iata}\t{name}")
     write(folder / "airlines", {name: "\n".join(lines) + "\n" for name, lines in names.items()})
-    print(f"Until {today}: {total:,} legs of {len(files):,} airlines, {len(known):,} of them seen in the air")
+    seen = sum(leg in known for legs in flights.values() for leg in legs)
+    print(f"Until {today}: {total:,} legs of {len(files):,} airlines, {seen:,} of them seen in the air")
 
 
 if __name__ == "__main__":
