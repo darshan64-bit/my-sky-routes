@@ -2,6 +2,11 @@
 
 Which airline flight goes where, found by the flight number that each aircraft sends by radio.
 
+**[Open the list](https://github.com/darshan64-bit/my-sky-routes/tree/data/routes)**
+
+The list is in the branch `data`, not in the folders above. It changes every day, and that branch only keeps the newest
+version, so the repository stays small.
+
 The list is made for small computers like a Raspberry Pi. There is one small file for each airline, so a program
 only fetches the few kilobytes it needs and does not have to save anything.
 
