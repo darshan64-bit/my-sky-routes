@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+MHPR	XPL	14.3824	-87.6212	HN	Palmerola	Palmerola International Airport
+MMQT	QRO	20.6188	-100.1864	MX	Querétaro	Querétaro Intercontinental Airport
+
+flight	from	to	days	last	listed
+EVE803	LEBL	MHPR	0		1
+EVE805	LEMD	MHPR	0		1
+EVE816	MMQT	LEMD	0		1

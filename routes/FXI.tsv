@@ -1,0 +1,38 @@
+airport	iata	latitude	longitude	country	city	name
+BGJN	JAV	69.2432	-51.0571	GL	Ilulissat	Ilulissat Airport
+BGKK	KUS	65.5736	-37.1236	GL	Kulusuk	Kulusuk Airport
+BIAR	AEY	65.6566	-18.0720	IS	Akureyri	Akureyri International Airport
+BIEG	EGS	65.2833	-14.4014	IS	Egilsstaðir	Egilsstaðir Airport
+BIIS	IFJ	66.0581	-23.1353	IS	Ísafjörður	Ísafjörður Airport
+BIKF	KEF	63.9850	-22.6056	IS	Reykjavík	Keflavik International Airport
+BIRK	RKV	64.1287	-21.9376	IS	Reykjavik	Reykjavík Domestic Airport
+EGAC	BHD	54.6181	-5.8725	GB	Belfast	George Best Belfast City Airport
+EGPD	ABZ	57.2019	-2.1978	GB	Aberdeen	Aberdeen International Airport
+NZAA	AKL	-37.0120	174.7863	NZ	Auckland	Auckland International Airport
+NZCH	CHC	-43.4890	172.5321	NZ	Christchurch	Christchurch International Airport
+
+flight	from	to	days	last	listed
+FXI112	BIRK	BIAR	0		1
+FXI120	BIRK	BIAR	0		1
+FXI121	BIAR	BIRK	0		1
+FXI126	BIRK	BIAR	0		1
+FXI127	BIAR	BIRK	0		1
+FXI152	BIRK	BIAR	0		1
+FXI153	BIAR	BIRK	0		1
+FXI16	BIRK	BIIS	0		1
+FXI166	BIRK	BIAR	0		1
+FXI167	BIAR	BIRK	0		1
+FXI231	BIRK	BGKK	0		1
+FXI26	BIRK	BIIS	0		1
+FXI326	BIRK	BIEG	0		1
+FXI327	BIEG	BIRK	0		1
+FXI330	BIRK	BIEG	0		1
+FXI331	BIEG	BIRK	0		1
+FXI356	BIRK	BIEG	0		1
+FXI357	BIEG	BIRK	0		1
+FXI439	BIRK	BGJN	0		1
+FXI517	NZAA	NZCH	0		1
+FXI5502	BIKF	EGPD	0		1
+FXI5503	EGPD	BIKF	0		1
+FXI5510	BIKF	EGAC	0		1
+FXI5511	EGAC	BIKF	0		1

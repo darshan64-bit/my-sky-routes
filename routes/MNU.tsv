@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+KACK	ACK	41.2531	-70.0602	US	Nantucket	Nantucket Memorial Airport
+KEWR	EWR	40.6894	-74.1705	US	Newark	Newark Liberty International Airport
+KHPN	HPN	41.0670	-73.7076	US	White Plains	Westchester County Airport
+KPWM	PWM	43.6462	-70.3093	US	Portland	Portland International Jetport
+KSRQ	SRQ	27.3946	-82.5544	US	Sarasota/Bradenton	Sarasota Bradenton International Airport
+KVRB	VRB	27.6556	-80.4179	US	Vero Beach	Vero Beach Regional Airport
+
+flight	from	to	days	last	listed
+MNU30	KVRB	KEWR	0		1
+MNU31	KEWR	KVRB	0		1
+MNU44	KHPN	KPWM	0		1
+MNU44	KSRQ	KHPN	0		1
+MNU50	KHPN	KACK	0		1

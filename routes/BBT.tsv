@@ -1,0 +1,35 @@
+airport	iata	latitude	longitude	country	city	name
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+EKBI	BLL	55.7403	9.1570	DK	Billund	Billund Airport
+ESSA	ARN	59.6485	17.9288	SE	Stockholm	Stockholm-Arlanda Airport
+GMMN	CMN	33.3675	-7.5900	MA	Casablanca	Mohammed V International Airport
+LEZG	ZAZ	41.6662	-1.0415	ES	Zaragoza	Zaragoza Airport
+LFOK	XCR	48.7733	4.2061	FR	Châlons/Vatry	Chalons Vatry airport
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+LJLJ	LJU	46.2237	14.4576	SI	Ljubljana	Ljubljana Jože Pučnik Airport
+LPPR	OPO	41.2481	-8.6814	PT	Porto	Francisco de Sá Carneiro Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+
+flight	from	to	days	last	listed
+BBT1111	LTBA	LTFM	1	2026-12-13	0
+BBT1112	LTFM	LTBA	1	2026-12-13	0
+BBT112	LTFM	OMSJ	0		1
+BBT113	OMSJ	LTFM	0		1
+BBT151	LTFM	LJLJ	1	2026-12-03	0
+BBT152	LJLJ	LTFM	1	2026-12-03	0
+BBT201	LTFM	LPPR	1	2026-12-01	0
+BBT202	LPPR	LTFM	1	2026-12-02	0
+BBT304	LTFM	LFOK	1	2026-11-25	0
+BBT334	GMMN	EDDV	0		1
+BBT502	LROP	LTFM	1	2026-10-31	0
+BBT6015	EKBI	LTFM	0		1
+BBT6021	LTFM	ESSA	0		1
+BBT611	LTFM	LROP	1	2026-11-13	0
+BBT6125	LTFM	LHBP	0		1
+BBT724	LROP	LTFM	0		1
+BBT9001	LTBA	LTFM	1	2026-11-14	0
+BBT9001	LTFM	LTBA	1	2026-12-07	0
+BBT921	LTFM	LEZG	0		1

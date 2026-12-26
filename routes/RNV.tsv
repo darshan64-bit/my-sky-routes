@@ -1,0 +1,72 @@
+airport	iata	latitude	longitude	country	city	name
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+EDDT	TXL	52.5597	13.2877	DE	Berlin	Berlin-Tegel International Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+LATI	TIA	41.4147	19.7206	AL	Tirana	Tirana International Airport Mother Teresa
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LFLL	LYS	45.7260	5.0901	FR	Lyon	Lyon Saint-Exupéry Airport
+LFML	MRS	43.4381	5.2125	FR	Marseille	Marseille Provence Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+LSZH	ZRH	47.4581	8.5481	CH	Zürich	Zürich Airport
+LWSK	SKP	41.9581	21.6226	MK	Skopje	Skopje International Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+UKBB	KBP	50.3450	30.8947	UA	Kiev	Boryspil International Airport
+ULAA	ARH	64.6003	40.7167	RU	Archangelsk	Talagi Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+UWWW	KUF	53.5049	50.1643	RU	Samara	Kurumoch International Airport
+
+flight	from	to	days	last	listed
+RNV101	UDYZ	LFPG	0		1
+RNV102	LFPG	UDYZ	0		1
+RNV105	UDYZ	LGAV	0		1
+RNV106	LGAV	UDYZ	0		1
+RNV111	UDYZ	LFML	0		1
+RNV112	LFML	UDYZ	0		1
+RNV115	UDYZ	EDDT	0		1
+RNV116	EDDT	UDYZ	0		1
+RNV117	UDYZ	LSZH	0		1
+RNV118	LSZH	UDYZ	0		1
+RNV119	UDYZ	LEBL	0		1
+RNV120	LEBL	UDYZ	0		1
+RNV121	UDYZ	LIRF	0		1
+RNV122	LIRF	UDYZ	0		1
+RNV125	UDYZ	LFLL	0		1
+RNV126	LFLL	UDYZ	0		1
+RNV151	UDYZ	EHAM	0		1
+RNV152	EHAM	UDYZ	0		1
+RNV302	OIIE	UDYZ	0		1
+RNV303	UDYZ	OMDB	0		1
+RNV507	UUEE	UDYZ	0		1
+RNV508	UDYZ	UUEE	0		1
+RNV509	UUDD	UDYZ	0		1
+RNV510	UDYZ	UUDD	0		1
+RNV5102	LFPG	UDYZ	0		1
+RNV5107	UDYZ	EGKK	0		1
+RNV511	UUWW	UDYZ	0		1
+RNV512	UDYZ	UUWW	0		1
+RNV515	UUDD	UDYZ	0		1
+RNV516	UDYZ	UUDD	0		1
+RNV517	UUWW	UDYZ	0		1
+RNV518	UDYZ	UUWW	0		1
+RNV519	UUWW	UDYZ	0		1
+RNV520	UDYZ	UUWW	0		1
+RNV521	UUWW	UDYZ	0		1
+RNV522	UDYZ	UUWW	0		1
+RNV555	LATI	EGSS	0		1
+RNV558	LWSK	EDDL	0		1
+RNV855	UDYZ	UKBB	0		1
+RNV856	UKBB	UDYZ	0		1
+RNV887	UDYZ	ULLI	0		1
+RNV888	ULLI	UDYZ	0		1
+RNV971	UDYZ	UWWW	0		1
+RNV983	UUEE	ULAA	0		1
+RNV984	ULAA	UUEE	0		1

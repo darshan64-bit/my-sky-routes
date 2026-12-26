@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+LBBG	BOJ	42.5699	27.5152	BG	Burgas	Burgas Airport
+UBBB	GYD	40.4728	50.0509	AZ	Baku	Heydar Aliyev International Airport
+
+flight	from	to	days	last	listed
+TZS700	UBBB	LBBG	0		1
+TZS701	LBBG	UBBB	0		1

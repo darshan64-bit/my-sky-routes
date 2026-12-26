@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+UCFO	OSS	40.6090	72.7933	KG	Osh	Osh International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+ZBAA	PEK	40.0773	116.5967	CN	Beijing	Beijing Capital International Airport
+
+flight	from	to	days	last	listed
+ALD1899	UCFO	UUEE	0		1
+ALD720	HECA	ZBAA	0		1
+ALD721	ZBAA	HECA	0		1
+ALD840	HEGN	ZBAA	0		1

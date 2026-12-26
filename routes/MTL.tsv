@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+LWSK	SKP	41.9581	21.6226	MK	Skopje	Skopje International Airport
+
+flight	from	to	days	last	listed
+MTL9236	LBSF	LWSK	0		1

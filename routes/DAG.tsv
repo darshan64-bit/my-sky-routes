@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+KATL	ATL	33.6367	-84.4281	US	Atlanta	Hartsfield Jackson Atlanta International Airport
+KEUL		43.6419	-116.6360	US	Caldwell	Caldwell Industrial Airport
+KSDL	SCF	33.6229	-111.9110	US	Scottsdale	Scottsdale Airport
+KVDI	VDI	32.1927	-82.3712	US	Vidalia	Vidalia Regional Airport
+
+flight	from	to	days	last	listed
+DAG0KS	KEUL	KSDL	0		1
+DAG59CA	KATL	KVDI	0		1
+DAG59CA	KVDI	KATL	0		1

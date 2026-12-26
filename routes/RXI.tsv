@@ -1,0 +1,27 @@
+airport	iata	latitude	longitude	country	city	name
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+OERK	RUH	24.9576	46.6988	SA	Riyadh	King Khalid International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+VABB	BOM	19.0887	72.8679	IN	Mumbai	Chhatrapati Shivaji Maharaj International Airport
+VGHS	DAC	23.8433	90.3978	BD	Dhaka	Hazrat Shahjalal International Airport
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+
+flight	from	to	days	last	listed
+RXI243	OERK	OMDB	0		1
+RXI244	OMDB	OERK	0		1
+RXI27	OERK	OEJN	0		1
+RXI28	OEJN	OERK	0		1
+RXI319	OERK	HECA	0		1
+RXI320	HECA	OERK	0		1
+RXI331	OERK	HECA	0		1
+RXI332	HECA	OERK	0		1
+RXI401	OERK	EGLL	0		1
+RXI402	EGLL	OERK	0		1
+RXI417	OERK	EGCC	0		1
+RXI418	EGCC	OERK	0		1
+RXI698	VABB	OERK	0		1
+RXI763	OERK	VGHS	0		1
+RXI864	WMKK	OERK	0		1

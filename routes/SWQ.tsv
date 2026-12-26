@@ -1,0 +1,157 @@
+airport	iata	latitude	longitude	country	city	name
+BIKF	KEF	63.9850	-22.6056	IS	Reykjavík	Keflavik International Airport
+KACT	ACT	31.6113	-97.2305	US	Waco	Waco Regional Airport
+KAEX	AEX	31.3258	-92.5467	US	Alexandria	Alexandria International Airport
+KAUS	AUS	30.1975	-97.6620	US	Austin	Austin Bergstrom International Airport
+KBDL	BDL	41.9386	-72.6880	US	Hartford	Bradley International Airport
+KBFI	BFI	47.5270	-122.2999	US	Seattle	King County International Airport - Boeing Field
+KBNA	BNA	36.1245	-86.6782	US	Nashville	Nashville International Airport
+KBRO	BRO	25.9072	-97.4252	US	Brownsville	Brownsville South Padre Island International Airport
+KBWI	BWI	39.1754	-76.6683	US	Baltimore	Baltimore/Washington International Thurgood Marshall Airport
+KCVG	CVG	39.0488	-84.6678	US	Cincinnati	Cincinnati Northern Kentucky International Airport
+KDEN	DEN	39.8600	-104.6738	US	Denver	Denver International Airport
+KDTW	DTW	42.2138	-83.3538	US	Detroit	Detroit Metropolitan Wayne County Airport
+KELP	ELP	31.8099	-106.3756	US	El Paso	El Paso International Airport
+KGSO	GSO	36.0994	-79.9373	US	Greensboro	Piedmont Triad International Airport
+KHRL	HRL	26.2285	-97.6544	US	Harlingen	Valley International Airport
+KIWA	AZA	33.3078	-111.6550	US	Phoenix	Mesa Gateway Airport
+KLAN	LAN	42.7776	-84.5857	US	Lansing	Capital Region International Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+KLRD	LRD	27.5438	-99.4616	US	Laredo	Laredo International Airport
+KMCI	MCI	39.3017	-94.7139	US	Kansas City	Kansas City International Airport
+KMCO	MCO	28.4294	-81.3090	US	Orlando	Orlando International Airport
+KMEM	MEM	35.0438	-89.9763	US	Memphis	Frederick W. Smith International Airport
+KMFE	MFE	26.1761	-98.2380	US	Mc Allen	McAllen Miller International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+KMKC	MKC	39.1232	-94.5928	US	Kansas City	Charles B. Wheeler Downtown Airport
+KMKE	MKE	42.9472	-87.8966	US	Milwaukee	General Mitchell International Airport
+KMSP	MSP	44.8801	-93.2217	US	Minneapolis	Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field
+KOKC	OKC	35.3934	-97.5982	US	Oklahoma City	OKC Will Rogers World Airport
+KONT	ONT	34.0560	-117.6010	US	Ontario	Ontario International Airport
+KPHL	PHL	39.8719	-75.2411	US	Philadelphia	Philadelphia International Airport
+KPHX	PHX	33.4353	-112.0059	US	Phoenix	Phoenix Sky Harbor International Airport
+KRIC	RIC	37.5052	-77.3197	US	Richmond	Richmond International Airport
+KRNO	RNO	39.4991	-119.7680	US	Reno	Reno Tahoe International Airport
+KROC	ROC	43.1189	-77.6724	US	Rochester	Frederick Douglass Greater Rochester International Airport
+KSAN	SAN	32.7336	-117.1900	US	San Diego	San Diego International Airport
+KSAT	SAT	29.5337	-98.4698	US	San Antonio	San Antonio International Airport
+KSLC	SLC	40.7889	-111.9799	US	Salt Lake City	Salt Lake City International Airport
+KTPA	TPA	27.9755	-82.5332	US	Tampa	Tampa International Airport
+KTUS	TUS	32.1150	-110.9381	US	Tucson	Tucson International Airport
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+MDSD	SDQ	18.4297	-69.6689	DO	Santo Domingo	Las Américas International Airport
+MGGT	GUA	14.5829	-90.5275	GT	Guatemala City	La Aurora International Airport
+MHLM	SAP	15.4526	-87.9236	HN	La Mesa	Ramón Villeda Morales International Airport
+MMGL	GDL	20.5233	-103.3101	MX	Guadalajara	Guadalajara International Airport
+MMSD	SJD	23.1519	-109.7207	MX	San José del Cabo	Los Cabos International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+MMVA	VSA	17.9943	-92.8182	MX	Villahermosa	Carlos Rovirosa Pérez International Airport
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+MSLP	SAL	13.4445	-89.0558	SV	Santa Clara	El Salvador International Airport Saint Óscar Arnulfo Romero y Galdámez
+MUCM	CMW	21.4199	-77.8480	CU	Camaguey	Ignacio Agramonte International Airport
+MUHA	HAV	22.9892	-82.4091	CU	Havana	José Martí International Airport
+MUSC	SNU	22.4922	-79.9431	CU	Santa Clara	Abel Santamaria International Airport
+SEGU	GYE	-2.1574	-79.8836	EC	Guayaquil	José Joaquín de Olmedo International Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+TJSJ	SJU	18.4394	-66.0018	PR	San Juan	Luis Munoz Marin International Airport
+UUBI	IWA	56.9394	40.9408	RU	Ivanovo	Ivanovo South Airport
+
+flight	from	to	days	last	listed
+SWQ117	KAUS	KCVG	0		1
+SWQ117	KSAT	KAUS	0		1
+SWQ118	KMKE	KCVG	0		1
+SWQ1185	KMSP	KCVG	0		1
+SWQ1197	KSLC	KCVG	0		1
+SWQ1212	MPTO	MGGT	0		1
+SWQ129	KELP	KCVG	0		1
+SWQ157	KBWI	KCVG	0		1
+SWQ1585	KCVG	KMSP	0		1
+SWQ165	KMCO	KCVG	0		1
+SWQ1814	KPHX	KLAX	0		1
+SWQ1814	KRNO	KPHX	0		1
+SWQ185	KMSP	KCVG	0		1
+SWQ187	KPHL	KCVG	0		1
+SWQ1914	KLAX	KPHX	0		1
+SWQ1914	KPHX	KRNO	0		1
+SWQ194	KDEN	KCVG	0		1
+SWQ197	KSLC	KCVG	0		1
+SWQ198	KSAN	KCVG	0		1
+SWQ1995	KMIA	MDSD	0		1
+SWQ1996	MDSD	KMIA	0		1
+SWQ202	MDPC	KMIA	0		1
+SWQ2041	KMEM	KCVG	0		1
+SWQ2042	KCVG	KMEM	0		1
+SWQ2043	KMEM	KCVG	0		1
+SWQ2211	KMIA	MUSC	0		1
+SWQ260	KMIA	MUSC	0		1
+SWQ271	MUCM	KMIA	0		1
+SWQ294	KTPA	MUSC	0		1
+SWQ3139	KMIA	MUHA	0		1
+SWQ3482	KAEX	MHLM	0		1
+SWQ3483	MHLM	KAEX	0		1
+SWQ3504	KIWA	MGGT	0		1
+SWQ3514	KPHX	MGGT	0		1
+SWQ3515	MGGT	KPHX	0		1
+SWQ3523	KSAN	MMGL	0		1
+SWQ3531	KELP	SEGU	0		1
+SWQ3533	SEGU	KPHX	0		1
+SWQ3540	MSLP	MPTO	0		1
+SWQ3565	KMCI	KBRO	0		1
+SWQ3591	MGGT	KPHX	0		1
+SWQ3599	SEGU	UUBI	0		1
+SWQ3603	MHLM	KSAT	0		1
+SWQ3684	KSAT	MHLM	0		1
+SWQ3685	MHLM	KSAT	0		1
+SWQ3710	KHRL	MHLM	0		1
+SWQ3720	SEGU	KHRL	0		1
+SWQ391	KGSO	KONT	0		1
+SWQ3945	SEGU	MHLM	0		1
+SWQ3952	KAEX	SKBO	0		1
+SWQ3952	KHRL	KAEX	0		1
+SWQ3953	SKBO	KHRL	0		1
+SWQ400	KMIA	TJSJ	0		1
+SWQ404	KMIA	MDSD	0		1
+SWQ411	KRIC	KCVG	0		1
+SWQ430	KBDL	KROC	0		1
+SWQ430	KROC	KCVG	0		1
+SWQ440	KBNA	KCVG	0		1
+SWQ443	KMFE	MMVA	0		1
+SWQ444	MMVA	KMFE	0		1
+SWQ502	KMIA	MUHA	0		1
+SWQ503	MUHA	KMIA	0		1
+SWQ504	KMIA	MUHA	0		1
+SWQ505	MUHA	KMIA	0		1
+SWQ507	KMKE	MMSD	0		1
+SWQ513	MUSC	KMIA	0		1
+SWQ517	KCVG	KSAT	0		1
+SWQ518	KCVG	KMKE	0		1
+SWQ529	KTUS	KMFE	0		1
+SWQ530	KLRD	KTUS	0		1
+SWQ531	KTUS	KMFE	0		1
+SWQ540	KLAN	MMUN	0		1
+SWQ557	KCVG	KBWI	0		1
+SWQ565	KCVG	KMCO	0		1
+SWQ574	KCVG	KMEM	0		1
+SWQ585	KCVG	KMSP	0		1
+SWQ587	KCVG	KPHL	0		1
+SWQ592	KCVG	KDTW	0		1
+SWQ597	KCVG	KSLC	0		1
+SWQ598	KCVG	KLRD	0		1
+SWQ598	KLRD	KSAN	0		1
+SWQ701	KMIA	MUHA	0		1
+SWQ702	MUHA	KMIA	0		1
+SWQ710	KONT	KGSO	0		1
+SWQ711	KGSO	KOKC	0		1
+SWQ711	KOKC	KONT	0		1
+SWQ7720	KACT	KMKC	0		1
+SWQ811	KCVG	KRIC	0		1
+SWQ830	KCVG	KROC	0		1
+SWQ830	KROC	KBDL	0		1
+SWQ840	KCVG	KBNA	0		1
+SWQ900	KMIA	MPTO	0		1
+SWQ900	MPTO	MGGT	0		1
+SWQ9005	LKPR	BIKF	0		1
+SWQ9527	KBFI	KSAT	0		1
+SWQ9538	KBRO	KMEM	0		1
+SWQ981	KMIA	KCVG	0		1

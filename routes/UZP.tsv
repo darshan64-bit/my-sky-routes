@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+OEMA	MED	24.5534	39.7051	SA	Medina	Prince Mohammad Bin Abdulaziz Airport
+UZFN	NMA	40.9846	71.5578	UZ	Namangan	Namangan International Airport
+UZSS	SKD	39.7018	66.9815	UZ	Samarkand	Samarkand International Airport
+UZTT	TAS	41.2579	69.2812	UZ	Tashkent	Tashkent International Airport
+
+flight	from	to	days	last	listed
+UZP5361	UZTT	OEMA	0		1
+UZP5362	OEMA	UZTT	0		1
+UZP5363	UZTT	OEMA	0		1
+UZP5364	OEMA	UZTT	0		1
+UZP5365	UZTT	OEMA	0		1
+UZP5366	OEMA	UZTT	0		1
+UZP5371	UZSS	OEMA	0		1
+UZP5372	OEMA	UZFN	0		1

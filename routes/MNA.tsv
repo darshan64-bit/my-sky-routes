@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+KAPA	APA	39.5701	-104.8490	US	Denver	Centennial Airport
+KBKE	BKE	44.8373	-117.8090	US	Baker City	Baker City Municipal Airport
+KTUL	TUL	36.1971	-95.8862	US	Tulsa	Tulsa International Airport
+NZAA	AKL	-37.0120	174.7863	NZ	Auckland	Auckland International Airport
+NZWN	WLG	-41.3268	174.8069	NZ	Wellington	Wellington International Airport
+
+flight	from	to	days	last	listed
+MNA418	NZWN	NZAA	0		1
+MNA483	KAPA	KTUL	1	2026-12-23	0
+MNA483	KBKE	KAPA	1	2026-12-19	0

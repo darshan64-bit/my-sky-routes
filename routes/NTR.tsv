@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+NTAA	PPT	-17.5535	-149.6069	PF	Papeete	Fa'a'ā International Airport
+NTTB	BOB	-16.4444	-151.7510	PF	Motu Mute	Bora Bora Airport
+NTTR	RFP	-16.7229	-151.4660	PF	Uturoa	Raiatea Airport
+
+flight	from	to	days	last	listed
+NTR144	NTAA	NTTR	0		1
+NTR165	NTTB	NTAA	0		1

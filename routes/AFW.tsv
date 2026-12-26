@@ -1,0 +1,29 @@
+airport	iata	latitude	longitude	country	city	name
+DFFD	OUA	12.3532	-1.5124	BF	Ouagadougou	Ouagadougou Thomas Sankara International Airport
+DGAA	ACC	5.6052	-0.1668	GH	Accra	Kotoka International Airport
+DGLE	TML	9.5539	-0.8661	GH	Tamale	Yakubu Tali International Airport
+DGSI	KMS	6.7146	-1.5908	GH	Kumasi	Prempeh I International Airport
+DGTK	TKD	4.8961	-1.7748	GH	Sekondi-Takoradi	Takoradi Airport
+DNAA	ABV	9.0068	7.2632	NG	Abuja	Nnamdi Azikiwe International Airport
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+
+flight	from	to	days	last	listed
+AFW100	DGAA	DGSI	0		1
+AFW104	DGAA	DGSI	0		1
+AFW105	DGSI	DGAA	0		1
+AFW120	DGAA	DGSI	0		1
+AFW132	DGAA	DGTK	0		1
+AFW135	DGTK	DGAA	0		1
+AFW160	DGAA	DGLE	0		1
+AFW166	DGAA	DGLE	0		1
+AFW168	DGAA	DGLE	0		1
+AFW172	DGAA	DGLE	0		1
+AFW180	DGAA	DGLE	0		1
+AFW208	DGAA	DNMM	0		1
+AFW211	DNMM	DGAA	0		1
+AFW214	DGAA	DNMM	0		1
+AFW222	DGAA	DNMM	0		1
+AFW254	DGAA	DNAA	0		1
+AFW255	DNAA	DGAA	0		1
+AFW402	DGAA	DFFD	0		1
+AFW403	DFFD	DGAA	0		1

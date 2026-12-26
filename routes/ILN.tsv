@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EHEH	EIN	51.4501	5.3745	NL	Eindhoven	Eindhoven Airport
+
+flight	from	to	days	last	listed
+ILN826	EBLG	EHEH	0		1

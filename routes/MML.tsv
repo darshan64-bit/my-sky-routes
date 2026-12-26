@@ -1,0 +1,45 @@
+airport	iata	latitude	longitude	country	city	name
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+UAAA	ALA	43.3543	77.0428	KZ	Almaty	Almaty International Airport
+UCFM	BSZ	43.0613	74.4776	KG	Bishkek	Manas International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+VVCR	CXR	11.9982	109.2190	VN	Nha Trang	Cam Ranh International Airport / Cam Ranh Air Base
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+VVPQ	PQC	10.1698	103.9935	VN	Duong Dong	Phú Quốc International Airport
+ZBAD	PKX	39.5013	116.4140	CN	Beijing	Beijing Daxing International Airport
+ZBDS	DSN	39.4935	109.8599	CN	Ordos	Ordos Ejin Horo International Airport
+ZBTJ	TSN	39.1244	117.3460	CN	Tianjin	Tianjin Binhai International Airport
+ZGGG	CAN	23.3924	113.2990	CN	Guangzhou	Guangzhou Baiyun International Airport
+ZGSZ	SZX	22.6395	113.8033	CN	Shenzhen	Shenzhen Bao'an International Airport
+ZJSY	SYX	18.3029	109.4120	CN	Sanya	Sanya Phoenix International Airport
+ZMCK	UBN	47.6469	106.8198	MN	Ulaanbaatar	Ulaanbaatar Chinggis Khaan International Airport
+ZMUB	ULN	47.8431	106.7670	MN	Ulan Bator	Buyant-Ukhaa International Airport
+
+flight	from	to	days	last	listed
+MML201	ZMUB	LFPG	0		1
+MML202	LFPG	ZMUB	0		1
+MML411	ZMCK	UAAA	0		1
+MML412	UAAA	ZMCK	0		1
+MML421	ZMCK	UCFM	0		1
+MML422	UCFM	ZMCK	0		1
+MML481	UCFM	OMSJ	0		1
+MML481	ZMCK	UCFM	0		1
+MML482	OMSJ	UCFM	0		1
+MML482	UCFM	ZMCK	0		1
+MML682	VVPQ	ZMCK	0		1
+MML683	ZMCK	VVPQ	0		1
+MML684	VVNB	ZMCK	0		1
+MML685	ZMCK	VVCR	0		1
+MML801	ZMCK	ZBAD	0		1
+MML802	ZBAD	ZMCK	0		1
+MML805	ZMCK	ZBTJ	0		1
+MML806	ZBTJ	ZMCK	0		1
+MML815	ZMCK	ZJSY	0		1
+MML816	ZJSY	ZMCK	0		1
+MML866	ZGGG	ZMCK	0		1
+MML867	ZMCK	ZGSZ	0		1
+MML868	ZGSZ	ZMCK	0		1
+MML885	ZMUB	VHHH	0		1
+MML895	ZMCK	ZBDS	0		1
+MML896	ZBDS	ZMCK	0		1

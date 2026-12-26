@@ -1,0 +1,55 @@
+airport	iata	latitude	longitude	country	city	name
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OIAW	AWZ	31.3364	48.7638	IR	Ahwaz	Qasem Soleimani International Airport
+OIBB	BUZ	28.9448	50.8346	IR	Bushehr	Bushehr Airport
+OIBK	KIH	26.5254	53.9805	IR	Kish Island	Kish International Airport
+OIBP	PGU	27.3796	52.7377	IR	Assaluyeh	Persian Gulf International Airport
+OIFM	IFN	32.7551	51.8839	IR	Isfahan	Isfahan Shahid Beheshti International Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OIII	THR	35.6892	51.3144	IR	Tehran	Mehrabad International Airport
+OIKB	BND	27.2183	56.3778	IR	Bandar Abbas	Bandar Abbas International Airport
+OIKQ	GSM	26.7546	55.9024	IR	Dayrestan	Qeshm International Airport
+OIMM	MHD	36.2348	59.6429	IR	Mashhad	Mashhad International Airport
+OINZ	SRY	36.6444	53.1888	IR	Sari	Sari Dasht-e Naz International Airport
+OISS	SYZ	29.5392	52.5898	IR	Shiraz	Shiraz Shahid Dastghaib International Airport
+OIZC	ZBR	25.4432	60.3822	IR	Chabahar	Chabahar Konarak International Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+OOMS	MCT	23.6002	58.2853	OM	Muscat	Muscat International Airport
+
+flight	from	to	days	last	listed
+VRH5807	OIBK	OINZ	0		1
+VRH5813	OIKQ	OINZ	0		1
+VRH5814	OIII	OIKB	0		1
+VRH5815	OIKB	OIII	0		1
+VRH5817	OIKB	OIII	0		1
+VRH5820	OIII	OIBK	0		1
+VRH5821	OIBK	OIII	0		1
+VRH5823	OIBK	OIII	0		1
+VRH5827	OIKB	OINZ	0		1
+VRH5830	OIFM	OIBK	0		1
+VRH5831	OIBK	OIFM	0		1
+VRH5836	OIII	OISS	0		1
+VRH5837	OISS	OIII	0		1
+VRH5840	OIII	OIKQ	0		1
+VRH5841	OIMM	OIII	0		1
+VRH5842	OIII	OIKQ	0		1
+VRH5843	OIKQ	OIII	0		1
+VRH5846	OIBK	OIMM	0		1
+VRH5847	OIMM	OIBK	0		1
+VRH5852	OIII	OIAW	0		1
+VRH5853	OIAW	OIII	0		1
+VRH5854	OIMM	OIFM	0		1
+VRH5855	OIFM	OIMM	0		1
+VRH5856	OIII	OIMM	0		1
+VRH5857	OIMM	OIII	0		1
+VRH5858	OIII	OIZC	0		1
+VRH5859	OIZC	OIII	0		1
+VRH5872	OIII	OIBB	0		1
+VRH5873	OIBB	OIII	0		1
+VRH5908	OINZ	OIBP	0		1
+VRH5918	OIII	OIBP	0		1
+VRH5919	OIBP	OIII	0		1
+VRH6810	OIIE	OOMS	0		1
+VRH6811	OOMS	OIIE	0		1
+VRH6839	OMDW	OINZ	0		1
+VRH6846	OIIE	LTFM	0		1

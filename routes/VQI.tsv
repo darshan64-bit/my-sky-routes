@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+VRMD	DRV	5.1561	73.1302	MV	Dharavandhoo	Dharavandhoo Airport
+VRMM	MLE	4.1918	73.5291	MV	Malé	Velana International Airport
+VRMV	VAM	3.4718	72.8326	MV	Maamigili	Villa International Airport Maamigili
+
+flight	from	to	days	last	listed
+VQI350	VRMM	VRMD	0		1
+VQI351	VRMD	VRMM	0		1
+VQI606	VRMM	VRMV	0		1
+VQI609	VRMV	VRMM	0		1
+VQI610	VRMM	VRMV	0		1

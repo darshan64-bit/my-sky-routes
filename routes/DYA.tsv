@@ -1,0 +1,26 @@
+airport	iata	latitude	longitude	country	city	name
+KFLL	FLL	26.0726	-80.1527	US	Fort Lauderdale	Fort Lauderdale Hollywood International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+PTRO	ROR	7.3670	134.5441	PW	Babelthuap Island	Roman Tmetuchl International Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+SVVA	VLN	10.1497	-67.9284	VE	Valencia	Arturo Michelena International Airport
+SYCJ	GEO	6.4985	-58.2541	GY	Georgetown	Cheddi Jagan International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+
+flight	from	to	days	last	listed
+DYA401	KJFK	SYCJ	0		1
+DYA402	SYCJ	KJFK	0		1
+DYA405	KFLL	SVMI	0		1
+DYA406	SVMI	KFLL	0		1
+DYA411	KJFK	SVMI	0		1
+DYA442	MMUN	KLAX	0		1
+DYA801	KMIA	SVMI	0		1
+DYA802	SVVA	KMIA	0		1
+DYA803	KMIA	SVVA	0		1
+DYA808	SKBO	KMIA	0		1
+DYA8117	PTRO	VHHH	0		1
+DYA8118	VHHH	PTRO	0		1

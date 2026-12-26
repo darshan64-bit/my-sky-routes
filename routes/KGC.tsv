@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+RJBB	KIX	34.4273	135.2440	JP	Osaka	Kansai International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+
+flight	from	to	days	last	listed
+KGC120	RJAA	RJBB	0		1
+KGC68	VHHH	RJBB	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+PTRO	ROR	7.3670	134.5441	PW	Babelthuap Island	Roman Tmetuchl International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+
+flight	from	to	days	last	listed
+TLV6158	VHHH	PTRO	0		1

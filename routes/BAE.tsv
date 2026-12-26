@@ -1,0 +1,24 @@
+airport	iata	latitude	longitude	country	city	name
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EGLF	FAB	51.2758	-0.7763	GB	Farnborough	Farnborough Airport
+EGNO	WRT	53.7451	-2.8831	GB	Warton	Warton Aerodrome
+EGQS	LMO	57.7052	-3.3392	GB	Lossiemouth	RAF Lossiemouth
+EGXC	QCY	53.0930	-0.1660	GB	Coningsby	RAF Coningsby
+LCRA	AKT	34.5904	32.9879	CY	Akrotiri	RAF Akrotiri
+OETF	TIF	21.4847	40.5441	SA	Taif	Taif International Airport
+
+flight	from	to	days	last	listed
+BAE101	EGNO	LCRA	0		1
+BAE101	LCRA	OETF	0		1
+BAE102	LCRA	EGNO	0		1
+BAE102	OETF	LCRA	0		1
+BAE31	EGNO	EGXC	0		1
+BAE32	EGXC	EGQS	0		1
+BAE33	EGQS	EGXC	0		1
+BAE34	EGXC	EGNO	0		1
+BAE35	EGXC	EGQS	0		1
+BAE41	EGNO	EGLF	0		1
+BAE42	EGLF	EGNO	0		1
+BAE43	EGNO	EGLF	0		1
+BAE44	EGLF	EGNO	0		1
+BAE52	EDDM	EGNO	0		1

@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+VIDP	DEL	28.5556	77.0952	IN	New Delhi	Indira Gandhi International Airport
+VOBL	BLR	13.1979	77.7063	IN	Bengaluru	Kempegowda International Airport Bengaluru
+
+flight	from	to	days	last	listed
+AGB101	VIDP	VOBL	0		1
+AGB116	VOBL	VIDP	0		1
+AGB118	VOBL	VIDP	0		1

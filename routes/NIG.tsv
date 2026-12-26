@@ -1,0 +1,28 @@
+airport	iata	latitude	longitude	country	city	name
+DNAA	ABV	9.0068	7.2632	NG	Abuja	Nnamdi Azikiwe International Airport
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+DNPO	PHC	5.0155	6.9496	NG	Port Harcourt	Port Harcourt International Airport
+DNSO	SKO	12.9157	5.2075	NG	Sokoto	Sadiq Abubakar III International Airport
+DNYO	YOL	9.2576	12.4304	NG	Yola	Yola Airport
+LOWS	SZG	47.7933	13.0043	AT	Salzburg	Salzburg Airport
+RPSP	TAG	9.5730	123.7701	PH	Panglao	Bohol-Panglao International Airport
+RPVM	CEB	10.3093	123.9797	PH	Lapu-Lapu City	Mactan Cebu International Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+
+flight	from	to	days	last	listed
+NIG110	DNYO	DNAA	0		1
+NIG111	DNAA	DNYO	0		1
+NIG117	DNMM	DNAA	0		1
+NIG119	DNMM	DNAA	0		1
+NIG123	DNMM	DNAA	0		1
+NIG124	DNAA	DNMM	0		1
+NIG127	DNMM	DNAA	0		1
+NIG129	DNMM	DNAA	0		1
+NIG130	DNAA	DNMM	0		1
+NIG201	ULLI	LOWS	0		1
+NIG2011	ULLI	LOWS	0		1
+NIG2022	RPVM	RPSP	0		1
+NIG2023	RPSP	RPVM	0		1
+NIG212	DNSO	DNAA	0		1
+NIG311	DNMM	DNPO	0		1
+NIG381	DNAA	DNPO	0		1

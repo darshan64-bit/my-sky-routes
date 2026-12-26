@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+KBOS	BOS	42.3620	-71.0079	US	Boston	Boston Logan International Airport
+KDCA	DCA	38.8521	-77.0377	US	Washington	Ronald Reagan Washington National Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KLGA	LGA	40.7772	-73.8726	US	New York	LaGuardia Airport
+KMCI	MCI	39.3017	-94.7139	US	Kansas City	Kansas City International Airport
+KMCO	MCO	28.4294	-81.3090	US	Orlando	Orlando International Airport
+KMSP	MSP	44.8801	-93.2217	US	Minneapolis	Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field
+KRDU	RDU	35.8787	-78.7873	US	Raleigh/Durham	Raleigh-Durham International Airport
+
+flight	from	to	days	last	listed
+COM2950	KBOS	KRDU	0		1
+COM2993	KDCA	KMCO	0		1
+COM3042	KJFK	KMSP	0		1
+COM3065	KLGA	KMCI	0		1

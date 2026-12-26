@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EGPD	ABZ	57.2019	-2.1978	GB	Aberdeen	Aberdeen International Airport
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+
+flight	from	to	days	last	listed
+SKT4BZ	EIDW	EGPD	0		1

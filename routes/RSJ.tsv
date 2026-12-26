@@ -1,0 +1,18 @@
+airport	iata	latitude	longitude	country	city	name
+OMAD	AZI	24.4271	54.4599	AE	Abu Dhabi	Al Bateen Executive Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+OOMS	MCT	23.6002	58.2853	OM	Muscat	Muscat International Airport
+OTBD	DIA	25.2594	51.5655	QA	Doha	Doha International Airport
+UAAA	ALA	43.3543	77.0428	KZ	Almaty	Almaty International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+VRMM	MLE	4.1918	73.5291	MV	Malé	Velana International Airport
+
+flight	from	to	days	last	listed
+RSJ9610	VRMM	OMDW	1	2026-12-20	0
+RSJ9616	OMDB	UUWW	0		1
+RSJ9626	OOMS	OTBD	1	2026-11-29	0
+RSJ9626	OTBD	OOMS	1	2026-11-29	0
+RSJ9632	UAAA	OMAD	1	2026-11-20	0
+RSJ9700	OMDW	OOMS	1	2026-10-27	0
+RSJ9700	OOMS	OMDW	1	2026-10-27	0

@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EPKT	KTW	50.4760	19.0807	PL	Katowice	Katowice Wojciech Korfanty International Airport
+LGKR	CFU	39.6014	19.9122	GR	Kerkyra Island	Corfu Ioannis Kapodistrias International Airport
+LGSR	JTR	36.4000	25.4786	GR	Santorini Island	Santorini International Airport
+
+flight	from	to	days	last	listed
+ESL474	LGSR	EGKK	0		1
+ESL8377	EPKT	LGKR	0		1

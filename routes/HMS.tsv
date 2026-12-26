@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+UNNT	OVB	55.0198	82.6187	RU	Novosibirsk	Novosibirsk Tolmachevo Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+
+flight	from	to	days	last	listed
+HMS529	UNNT	UUDD	0		1

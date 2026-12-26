@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+HTDA	DAR	-6.8735	39.2073	TZ	Dar es Salaam	Julius Nyerere International Airport
+
+flight	from	to	days	last	listed
+FTZ201	HTDA	FAOR	0		1
+FTZ202	FAOR	HTDA	0		1

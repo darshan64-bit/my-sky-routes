@@ -1,0 +1,48 @@
+airport	iata	latitude	longitude	country	city	name
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+EPGD	GDN	54.3776	18.4662	PL	Gdańsk	Gdańsk Lech Wałęsa Airport
+EPKT	KTW	50.4760	19.0807	PL	Katowice	Katowice Wojciech Korfanty International Airport
+LFLL	LYS	45.7260	5.0901	FR	Lyon	Lyon Saint-Exupéry Airport
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LIME	BGY	45.6694	9.7089	IT	Bergamo	Il Caravaggio International Airport
+LIPE	BLQ	44.5354	11.2887	IT	Bologna	Bologna Guglielmo Marconi Airport
+LIPO	VBS	45.4289	10.3306	IT	Brescia	Brescia Gabriele d'Annunzio Airport
+LKMT	OSR	49.6963	18.1111	CZ	Ostrava	Leoš Janáček Airport Ostrava
+LOWL	LNZ	48.2354	14.1881	AT	Linz	Linz-Hörsching Airport
+LRCL	CLJ	46.7860	23.6857	RO	Cluj-Napoca	Avram Iancu Cluj International Airport
+LZIB	BTS	48.1702	17.2127	SK	Bratislava	M. R. Štefánik Airport
+
+flight	from	to	days	last	listed
+GCL1180	EDDP	LFLL	0		1
+GCL1181	LFLL	EDDP	0		1
+GCL132	EDDP	LIMC	0		1
+GCL139	LIMC	EDDP	0		1
+GCL175	EKCH	EDDP	0		1
+GCL176	EDDP	EKCH	0		1
+GCL196	EDDP	EDDK	0		1
+GCL3849	EFHK	EKCH	0		1
+GCL4027	LOWL	EDDP	0		1
+GCL408	LIMC	EDDK	0		1
+GCL409	EDDK	LIMC	0		1
+GCL4385	LHBP	LIMC	0		1
+GCL4386	LIMC	LHBP	0		1
+GCL5103	EDDP	EPGD	0		1
+GCL5334	EDDP	LZIB	0		1
+GCL5335	LZIB	EDDP	0		1
+GCL5571	LKMT	EDDP	0		1
+GCL5572	EDDP	LKMT	0		1
+GCL5867	LRCL	LHBP	0		1
+GCL5914	EDDP	EPKT	0		1
+GCL5916	EDDP	EPKT	0		1
+GCL5917	EPKT	EDDP	0		1
+GCL5919	EPKT	EDDP	0		1
+GCL7491	LIPE	EDDP	0		1
+GCL7509	LIPO	EDDP	0		1
+GCL7510	EDDP	LIPO	0		1
+GCL7513	LIPO	EDDK	0		1
+GCL7929	LIME	EDDP	0		1
+GCL7931	LIME	EDDP	0		1

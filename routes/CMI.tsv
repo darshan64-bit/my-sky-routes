@@ -1,0 +1,182 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EDDH	HAM	53.6304	9.9882	DE	Hamburg	Hamburg Helmut Schmidt Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EDDT	TXL	52.5597	13.2877	DE	Berlin	Berlin-Tegel International Airport
+EDDW	BRE	53.0468	8.7893	DE	Bremen	Bremen Airport
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+ENBO	BOO	67.2692	14.3653	NO	Bodø	Bodø Airport
+ENGM	OSL	60.1939	11.1004	NO	Oslo	Oslo-Gardermoen International Airport
+EPKK	KRK	50.0777	19.7848	PL	Kraków	Kraków John Paul II International Airport
+GCRR	ACE	28.9455	-13.6052	ES	Lanzarote Island	César Manrique-Lanzarote Airport
+GCTS	TFS	28.0445	-16.5725	ES	Tenerife Island	Tenerife Sur Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+LBBG	BOJ	42.5699	27.5152	BG	Burgas	Burgas Airport
+LBPD	PDV	42.0678	24.8508	BG	Plovdiv	Plovdiv International Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LEBB	BIO	43.3011	-2.9106	ES	Bilbao	Bilbao Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LEVC	VLC	39.4892	-0.4810	ES	Valencia	Valencia Airport
+LEZG	ZAZ	41.6662	-1.0415	ES	Zaragoza	Zaragoza Airport
+LFBO	TLS	43.6291	1.3638	FR	Toulouse	Toulouse-Blagnac Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LGKF	EFL	38.1201	20.5005	GR	Kefallinia Island	Kefallinia Airport
+LGKO	KGS	36.7945	27.0911	GR	Kos Island	Kos International Airport "Ippokratis"
+LGKR	CFU	39.6014	19.9122	GR	Kerkyra Island	Corfu Ioannis Kapodistrias International Airport
+LGPZ	PVK	38.9255	20.7653	GR	Preveza/Lefkada	Aktion National Airport
+LGRP	RHO	36.4054	28.0862	GR	Rodes Island	Rhodes International Airport "Diagoras"
+LGTS	SKG	40.5193	22.9700	GR	Thessaloniki	Thessaloniki Macedonia International Airport
+LICC	CTA	37.4668	15.0664	IT	Catania	Catania-Fontanarossa Airport
+LICJ	PMO	38.1760	13.0910	IT	Palermo	Falcone–Borsellino Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LIPE	BLQ	44.5354	11.2887	IT	Bologna	Bologna Guglielmo Marconi Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+LIRN	NAP	40.8860	14.2908	IT	Napoli	Naples International Airport
+LKKV	KLV	50.2030	12.9150	CZ	Karlovy Vary	Karlovy Vary Airport
+LKMT	OSR	49.6963	18.1111	CZ	Ostrava	Leoš Janáček Airport Ostrava
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+LKTB	BRQ	49.1513	16.6940	CZ	Brno	Brno-Tuřany Airport
+LKVO	VOD	50.2166	14.3958	CZ	Vodochoky	Vodochody Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LOWK	KLU	46.6425	14.3377	AT	Klagenfurt am Wörthersee	Klagenfurt Airport
+LOWS	SZG	47.7933	13.0043	AT	Salzburg	Salzburg Airport
+LSGG	GVA	46.2381	6.1090	CH	Geneva	Geneva International Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+LTFJ	SAW	40.8986	29.3092	TR	Istanbul	Istanbul Sabiha Gökçen International Airport
+LYBE	BEG	44.8184	20.3091	RS	Belgrad	Belgrade Nikola Tesla Airport
+LYPG	TGD	42.3594	19.2519	ME	Podgorica	Podgorica Airport / Podgorica Golubovci Airbase
+LZIB	BTS	48.1702	17.2127	SK	Bratislava	M. R. Štefánik Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+PGUM	GUM	13.4850	144.7973	GU	Hagåtña, Guam International Airport	Antonio B. Won Pat International Airport
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+UKBB	KBP	50.3450	30.8947	UA	Kiev	Boryspil International Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+USHH	HMA	61.0285	69.0861	RU	Khanty-Mansiysk	Khanty Mansiysk Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+ZUUU	CTU	30.5583	103.9460	CN	Chengdu	Chengdu Shuangliu International Airport
+
+flight	from	to	days	last	listed
+CMI1887	ULLI	LKKV	0		1
+CMI1893	UUEE	LKPR	0		1
+CMI1895	UUEE	LKPR	0		1
+CMI1897	UUEE	LKPR	0		1
+CMI1903	UUEE	LKPR	0		1
+CMI2	LKPR	LFPG	0		1
+CMI271	HECA	LKPR	0		1
+CMI286	LKPR	LGRP	0		1
+CMI287	LLBG	LKPR	0		1
+CMI29	UUEE	LKPR	0		1
+CMI297	OLBA	LKPR	0		1
+CMI3	LFPG	LKPR	0		1
+CMI4	LKPR	LFPG	0		1
+CMI405	LCLK	LKPR	0		1
+CMI407	LCLK	LKPR	0		1
+CMI421	LGAV	LKPR	0		1
+CMI481	EFHK	LKPR	0		1
+CMI5	LIRF	LKPR	0		1
+CMI509	EKCH	LKPR	0		1
+CMI6061	HEGN	LKPR	0		1
+CMI6063	HEGN	LKPR	0		1
+CMI6169	LLBG	LKPR	0		1
+CMI6171	LLBG	LKPR	0		1
+CMI618	LKPR	EHAM	0		1
+CMI619	EHAM	LKPR	0		1
+CMI6207	LZIB	LKPR	0		1
+CMI622	LKPR	EHAM	0		1
+CMI623	EHAM	LKPR	0		1
+CMI6277	LTAI	LKPR	0		1
+CMI6279	LTAI	LKTB	0		1
+CMI63	LKPR	EBBR	0		1
+CMI6329	LTFJ	LKPR	0		1
+CMI633	EBBR	LKPR	0		1
+CMI6403	LGKR	EIDW	0		1
+CMI6415	LGPZ	LKPR	0		1
+CMI6425	LGKF	LKPR	0		1
+CMI6431	LGAV	LKPR	0		1
+CMI6475	LGKO	LKPR	0		1
+CMI6483	LGKR	LKPR	0		1
+CMI6485	LGTS	LKPR	0		1
+CMI6487	LGKR	LKPR	0		1
+CMI650	LKPR	EGLL	0		1
+CMI6501	LGRP	LKPR	0		1
+CMI6505	LGRP	LKMT	0		1
+CMI651	EGLL	LKPR	0		1
+CMI6525	LGTS	LKPR	0		1
+CMI6526	LKPR	LGAV	0		1
+CMI6568	LKKV	LGAV	0		1
+CMI6657	LKMT	LKPR	0		1
+CMI6695	LEBB	LKPR	0		1
+CMI6725	LEVC	LKPR	0		1
+CMI6734	LKPR	LEMD	0		1
+CMI6761	LEPA	EIDW	0		1
+CMI6795	LEZG	LKPR	0		1
+CMI6811	GCTS	EDDM	0		1
+CMI6859	GCRR	LKPR	0		1
+CMI688	LIRF	LKPR	0		1
+CMI689	LEBL	LKPR	0		1
+CMI691	LEBL	LKPR	0		1
+CMI7	LKPR	EDDL	0		1
+CMI700	LKPR	LEMD	0		1
+CMI7001	ENGM	LKPR	0		1
+CMI701	LEMD	LKPR	0		1
+CMI7037	ENGM	LKPR	0		1
+CMI704	LKPR	LEMD	0		1
+CMI705	LEMD	LKPR	0		1
+CMI7051	ENBO	LKPR	0		1
+CMI7071	ENGM	LKPR	0		1
+CMI7102	LYBE	EGGW	0		1
+CMI7110	LKPR	EIDW	0		1
+CMI7111	EIDW	LKPR	0		1
+CMI7270	LKPR	LFPG	0		1
+CMI7271	LFPG	LKPR	0		1
+CMI7272	EIDW	LFBO	0		1
+CMI7273	LFBO	EIDW	0		1
+CMI7291	LIRN	LKPR	0		1
+CMI7297	LFBO	EIDW	0		1
+CMI7330	LKPR	EDDW	0		1
+CMI7332	EGKK	EDDH	0		1
+CMI7414	EDDT	LIPE	0		1
+CMI7431	LICC	LKPR	0		1
+CMI7445	LICJ	LKPR	0		1
+CMI7451	LIRF	LKPR	0		1
+CMI7460	LKPR	LIMC	0		1
+CMI7533	LIRN	LKPR	0		1
+CMI758	LKPR	LFPG	0		1
+CMI759	LFPG	LKPR	0		1
+CMI7601	LSGG	LKPR	0		1
+CMI761	LFPG	LKPR	0		1
+CMI7627	LSGG	EIDW	0		1
+CMI766	LKPR	LFPG	0		1
+CMI7660	EIDW	LOWS	0		1
+CMI767	LFPG	LKPR	0		1
+CMI7678	EIDW	LOWS	0		1
+CMI7679	LOWS	EIDW	0		1
+CMI7687	LOWK	LKPR	0		1
+CMI773	EPKK	LKPR	0		1
+CMI8272	EKCH	ZUUU	0		1
+CMI8315	LYPG	LKPR	0		1
+CMI8511	LBBG	LKPR	0		1
+CMI8525	LBBG	LKPR	0		1
+CMI8575	LBBG	LKPR	0		1
+CMI8611	LBPD	EIDW	0		1
+CMI8777	USHH	LKPR	0		1
+CMI895	UUEE	LKPR	0		1
+CMI9	UKBB	LKPR	0		1
+CMI917	UKBB	LKPR	0		1
+CMI93	UUEE	LKPR	0		1
+CMI931	UDYZ	LKPR	0		1
+CMI9400	LKPR	LKVO	0		1
+CMI961	PGUM	RJAA	0		1
+CMI962	RJAA	PGUM	0		1

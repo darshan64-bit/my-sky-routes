@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+GVAC	SID	16.7414	-22.9494	CV	Espargos	Amílcar Cabral International Airport
+GVNP	RAI	14.9411	-23.4847	CV	Praia	Nelson Mandela International Airport
+GVSF	SFL	14.8850	-24.4800	CV	São Filipe	São Filipe Airport
+GVSN	SNE	16.5889	-24.2841	CV	Preguiça	Preguiça Airport
+GVSV	VXE	16.8334	-25.0553	CV	São Pedro	Cesaria Evora International Airport
+
+flight	from	to	days	last	listed
+NTB804	GVNP	GVAC	0		1
+NTB805	GVAC	GVNP	0		1
+NTB810	GVNP	GVSV	0		1
+NTB811	GVSV	GVNP	0		1
+NTB834	GVNP	GVSF	0		1
+NTB835	GVSF	GVNP	0		1
+NTB840	GVNP	GVSN	0		1

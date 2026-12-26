@@ -1,0 +1,16 @@
+airport	iata	latitude	longitude	country	city	name
+EEKA	KDL	58.9908	22.8307	EE	Kärdla	Kärdla Airport
+EETN	TLL	59.4132	24.8326	EE	Tallinn	Lennart Meri Tallinn Airport
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+EFSA	SVL	61.9431	28.9451	FI	Savonlinna	Savonlinna Airport
+EYVI	VNO	54.6341	25.2858	LT	Vilnius	Vilnius International Airport
+UMMS	MSQ	53.8881	28.0400	BY	Minsk	Minsk National Airport
+
+flight	from	to	days	last	listed
+KTB310	EYVI	UMMS	0		1
+KTB501	EFSA	EFHK	0		1
+KTB502	EFHK	EFSA	0		1
+KTB503	EFSA	EFHK	0		1
+KTB504	EFHK	EFSA	0		1
+KTB621	UMMS	EYVI	0		1
+KTB672	EETN	EEKA	0		1

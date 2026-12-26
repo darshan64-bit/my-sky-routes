@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+KBOI	BOI	43.5644	-116.2230	US	Boise	Boise Air Terminal/Gowen Field
+KSLC	SLC	40.7889	-111.9799	US	Salt Lake City	Salt Lake City International Airport
+
+flight	from	to	days	last	listed
+WAE1393	KBOI	KSLC	0		1
+WAE1393	KSLC	KBOI	0		1

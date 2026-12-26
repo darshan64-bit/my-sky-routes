@@ -1,0 +1,49 @@
+airport	iata	latitude	longitude	country	city	name
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EDDR	SCN	49.2145	7.1097	DE	Saarbrücken	Saarbrücken Airport
+EHBK	MST	50.9111	5.7694	NL	Maastricht	Maastricht Aachen Airport
+EKEB	EBJ	55.5259	8.5534	DK	Esbjerg	Esbjerg Airport
+EPLL	LCJ	51.7219	19.3981	PL	Łódź	Łódź Władysław Reymont Airport
+ESKN	NYO	58.7897	16.9115	SE	Stockholm / Nyköping	Stockholm Skavsta Airport
+ESMT	HAD	56.6911	12.8202	SE	Halmstad	Halmstad Airport
+LIBF	FOG	41.4336	15.5346	IT	Foggia	Foggia Gino Lisa Airport
+LICJ	PMO	38.1760	13.0910	IT	Palermo	Falcone–Borsellino Airport
+LIEO	OLB	40.8990	9.5185	IT	Olbia	Olbia Costa Smeralda Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LIME	BGY	45.6694	9.7089	IT	Bergamo	Il Caravaggio International Airport
+LIMF	TRN	45.2008	7.6496	IT	Torino	Turin Airport
+LIML	LIN	45.4451	9.2767	IT	Milan	Milano Linate Airport
+LIPK	FRL	44.1948	12.0701	IT	Forlì	Forlì-Luigi Ridolfi International Airport
+LIPX	VRN	45.3950	10.8873	IT	Verona	Verona Villafranca Valerio Catullo Airport
+LIPZ	VCE	45.5053	12.3519	IT	Venezia	Venice Marco Polo Airport
+LQTZ	TZL	44.4599	18.7236	BA	Tuzla	Tuzla International Airport
+
+flight	from	to	days	last	listed
+LWI202	LICJ	LIPK	0		1
+LWI221	LIBF	LIMC	0		1
+LWI222	LIMC	LIBF	0		1
+LWI223	LIBF	LIMC	0		1
+LWI231	LIBF	LIME	0		1
+LWI232	LIME	LIBF	0		1
+LWI241	LIBF	LIMF	0		1
+LWI242	LIMF	LIBF	0		1
+LWI243	LIBF	LIMF	0		1
+LWI244	LIMF	LIBF	0		1
+LWI251	LIBF	LIPZ	0		1
+LWI252	LIPZ	LIBF	0		1
+LWI263	LIBF	LIPX	0		1
+LWI264	LIPX	LIBF	0		1
+LWI271	LIBF	LIML	0		1
+LWI272	LIML	LIBF	0		1
+LWI281	LIBF	LIML	0		1
+LWI282	LIML	LIBF	0		1
+LWI313	LQTZ	ESKN	0		1
+LWI314	ESKN	LQTZ	0		1
+LWI316	ESMT	LQTZ	0		1
+LWI321	LQTZ	EKEB	0		1
+LWI322	EKEB	LQTZ	0		1
+LWI332	EHBK	LQTZ	0		1
+LWI342	EDDR	LQTZ	0		1
+LWI4251	LIPK	LIEO	0		1
+LWI442	EDDM	LIBF	0		1
+LWI807	LIPK	EPLL	0		1

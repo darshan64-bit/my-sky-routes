@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+HEAX	HBE	30.9325	29.6964	EG	Alexandria	Alexandria International Airport
+HLLB	BEN	32.0968	20.2695	LY	Benghazi	Benina International Airport
+HLLM	MJI	32.8918	13.2879	LY	Tripoli	Mitiga International Airport
+HLLQ	LAQ	32.7890	21.9549	LY	Al Bayda'	Al Abraq International Airport
+
+flight	from	to	days	last	listed
+TLR101	HLLM	HLLB	0		1
+TLR102	HLLB	HLLM	0		1
+TLR105	HLLM	HLLB	0		1
+TLR107	HLLM	HLLB	0		1
+TLR141	HEAX	HLLB	0		1
+TLR147	HLLB	HEAX	0		1
+TLR148	HEAX	HLLB	0		1
+TLR149	HLLB	HEAX	0		1
+TLR150	HEAX	HLLB	0		1
+TLR401	HLLB	HLLQ	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+
+flight	from	to	days	last	listed
+PSW9557	ULLI	EDDP	0		1

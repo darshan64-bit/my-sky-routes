@@ -1,0 +1,50 @@
+airport	iata	latitude	longitude	country	city	name
+CYKA	YKA	50.7030	-120.4486	CA	Kamloops	Kamloops John Moose Fulton Field Regional Airport
+CYLW	YLW	49.9561	-119.3780	CA	Kelowna	Kelowna International Airport
+CYQM	YQM	46.1132	-64.6772	CA	Moncton	Greater Moncton Roméo LeBlanc International Airport
+CYQR	YQR	50.4319	-104.6609	CA	Regina	Regina International Airport
+CYVR	YVR	49.1939	-123.1840	CA	Vancouver	Vancouver International Airport
+CYWG	YWG	49.9100	-97.2399	CA	Winnipeg	Winnipeg / James Armstrong Richardson International Airport
+CYXS	YXS	53.8843	-122.6666	CA	Prince George	Prince George (International) Airport
+CYXT	YXT	54.4685	-128.5760	CA	Terrace	Northwest Regional Airport Terrace-Kitimat
+CYYC	YYC	51.1188	-114.0099	CA	Calgary	Calgary International Airport
+CYYJ	YYJ	48.6472	-123.4278	CA	Victoria	Victoria International Airport
+CYYT	YYT	47.6186	-52.7519	CA	St. John's	St. John's International Airport
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+
+flight	from	to	days	last	listed
+KFA1552	CYYC	CYXT	0		1
+KFA1553	CYXT	CYYC	0		1
+KFA1570	CYQR	CYXT	0		1
+KFA1570	CYWG	CYQR	0		1
+KFA1570	CYYC	CYWG	0		1
+KFA201	CYLW	CYVR	1	2026-11-02	0
+KFA203	EBBR	CYYZ	0		1
+KFA206	CYQM	EBBR	0		1
+KFA288	CYQM	CYYT	0		1
+KFA5578	CYXS	CYVR	1	2026-12-10	0
+KFA574	CYVR	CYYJ	4	2026-12-09	0
+KFA574	CYYJ	CYVR	44	2026-12-24	1
+KFA575	CYVR	CYYJ	47	2026-12-24	1
+KFA576	CYKA	CYLW	2	2026-12-01	0
+KFA576	CYLW	CYVR	18	2026-12-23	1
+KFA576	CYVR	CYLW	3	2026-12-22	0
+KFA576	CYVR	CYYJ	1	2026-12-07	0
+KFA577	CYLW	CYVR	1	2026-11-19	0
+KFA577	CYVR	CYLW	31	2026-12-24	1
+KFA577	CYYJ	CYVR	1	2026-11-10	0
+KFA578	CYKA	CYVR	7	2026-11-25	1
+KFA578	CYKA	CYXS	0		1
+KFA578	CYVR	CYKA	0		1
+KFA578	CYXS	CYKA	0		1
+KFA578	CYXS	CYLW	3	2026-12-24	0
+KFA578	CYXS	CYVR	1	2026-11-19	0
+KFA579	CYLW	CYXS	8	2026-12-24	0
+KFA815	KMIA	SVMI	0		1
+KFA816	SVMI	KMIA	0		1
+KFA817	KMIA	SVMI	0		1
+KFA818	SVMI	KMIA	0		1
+KFA819	KMIA	SVMI	0		1

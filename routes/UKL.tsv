@@ -1,0 +1,60 @@
+airport	iata	latitude	longitude	country	city	name
+BIKF	KEF	63.9850	-22.6056	IS	Reykjavík	Keflavik International Airport
+CYMX	YMX	45.6795	-74.0387	CA	Montréal	Montreal Mirabel International Airport
+CYYT	YYT	47.6186	-52.7519	CA	St. John's	St. John's International Airport
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+EICK	ORK	51.8413	-8.4911	IE	Cork	Cork International Airport
+ESGG	GOT	57.6628	12.2798	SE	Gothenburg	Göteborg Landvetter Airport
+GCFV	FUE	28.4527	-13.8638	ES	Fuerteventura Island	Fuerteventura Airport
+GMTT	TNG	35.7317	-5.9215	MA	Tangier	Tangier Ibn Battuta Airport
+KBMI	BMI	40.4771	-88.9159	US	Bloomington-Normal	Central Illinois Regional Airport at Bloomington-Normal
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+KLCK	LCK	39.8138	-82.9278	US	Columbus	Rickenbacker International Airport
+KLRD	LRD	27.5438	-99.4616	US	Laredo	Laredo International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+KTOL	TOL	41.5868	-83.8078	US	Toledo	Eugene F. Kranz Toledo Express Airport
+LFLX	CHR	46.8602	1.7283	FR	Châteauroux/Déols	Châteauroux Déols airport
+LFOK	XCR	48.7733	4.2061	FR	Châlons/Vatry	Chalons Vatry airport
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+LHPR		47.6284	17.8047	HU	Győr	Győr-Pér Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+LLOV	VDA	29.9403	34.9358	IL	Eilat	Ovda Airport
+LTFJ	SAW	40.8986	29.3092	TR	Istanbul	Istanbul Sabiha Gökçen International Airport
+LUKK	RMO	46.9277	28.9317	MD	Chişinău	Chişinău International Airport
+LWSK	SKP	41.9581	21.6226	MK	Skopje	Skopje International Airport
+LYNI	INI	43.3365	21.8562	RS	Nis	Niš Constantine the Great Airport
+LZIB	BTS	48.1702	17.2127	SK	Bratislava	M. R. Štefánik Airport
+MMGL	GDL	20.5233	-103.3101	MX	Guadalajara	Guadalajara International Airport
+TTPP	POS	10.5953	-61.3376	TT	Port of Spain	Piarco International Airport
+UKOO	ODS	46.4272	30.6726	UA	Odessa	Odesa International Airport
+UTAK	KRW	40.0628	53.0051	TM	Krasnovodsk	Turkmenbaşy International Airport
+
+flight	from	to	days	last	listed
+UKL4028	LTFJ	EBLG	0		1
+UKL4031	LFLX	UKOO	0		1
+UKL4043	EBLG	EICK	0		1
+UKL4044	LLOV	LHBP	0		1
+UKL4045	EICK	LFOK	0		1
+UKL4052	EDDV	GCFV	0		1
+UKL4068	LWSK	EDDP	0		1
+UKL4092	UTAK	LYNI	0		1
+UKL5000	LUKK	LZIB	0		1
+UKL5002	KLRD	KBMI	1	2026-11-11	0
+UKL5002	MMGL	KLRD	1	2026-11-11	0
+UKL5003	KBMI	KIAH	1	2026-11-12	0
+UKL5003	KLRD	KIAH	1	2026-11-05	0
+UKL5004	KIAH	TTPP	1	2026-11-05	0
+UKL5004	KMIA	KLCK	1	2026-10-21	0
+UKL5005	KLCK	KLRD	1	2026-10-22	0
+UKL5005	KLCK	KMIA	1	2026-10-24	0
+UKL5005	TTPP	KIAH	1	2026-11-06	0
+UKL5010	LHPR	ESGG	0		1
+UKL5050	KMIA	KLCK	1	2026-10-21	0
+UKL5051	BIKF	CYMX	1	2026-11-21	0
+UKL5051	CYMX	KLRD	1	2026-11-22	0
+UKL5056	GMTT	LIRF	0		1
+UKL5059	KTOL	KIAH	1	2026-11-17	0
+UKL5100	EGBB	CYYT	0		1

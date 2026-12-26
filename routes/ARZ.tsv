@@ -1,0 +1,52 @@
+airport	iata	latitude	longitude	country	city	name
+DTNH	NBE	36.0758	10.4386	TN	Enfidha	Enfidha - Hammamet International Airport
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+KABQ	ABQ	35.0400	-106.6089	US	Albuquerque	Albuquerque International Sunport
+KCHS	CHS	32.8962	-80.0382	US	Charleston	Charleston International Airport
+KEDW	EDW	34.9108	-117.8864	US	Edwards	Edwards Air Force Base
+KGLS	GLS	29.2653	-94.8604	US	Galveston	Scholes International At Galveston Airport
+KJWY		32.4587	-96.9124	US	Midlothian/Waxahachie	Mid-Way Regional Airport
+KMQY	MQY	36.0090	-86.5201	US	Smyrna	Smyrna Airport
+KNHK	NHK	38.2860	-76.4118	US	Patuxent River	Patuxent River Naval Air Station (Trapnell Field)
+KNPA	NPA	30.3527	-87.3186	US	Pensacola	Naval Air Station Pensacola Forrest Sherman Field
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+
+flight	from	to	days	last	listed
+ARZ413	KCHS	KJWY	1	2026-11-12	0
+ARZ413	KJWY	KCHS	1	2026-11-08	0
+ARZ413	KJWY	KNHK	1	2026-12-10	0
+ARZ413	KMQY	KJWY	1	2026-12-19	0
+ARZ413	KNHK	KMQY	1	2026-12-19	0
+ARZ578	KJWY	KGLS	1	2026-11-17	0
+ARZ675	KABQ	KEDW	1	2026-10-26	0
+ARZ675	KABQ	KJWY	1	2026-11-14	0
+ARZ675	KEDW	KABQ	1	2026-11-13	0
+ARZ675	KJWY	KABQ	1	2026-10-26	0
+ARZ675	KJWY	KNPA	1	2026-12-01	0
+ARZ675	KNPA	KJWY	1	2026-12-18	0
+ARZ8102	LEPA	EDDL	0		1
+ARZ8111	EDDL	LTAI	0		1
+ARZ8112	LTAI	EDDL	0		1
+ARZ8119	EDDL	HECA	0		1
+ARZ8120	HEGN	EDDL	0		1
+ARZ8211	EDDL	LTAI	0		1
+ARZ8212	LTAI	EDDL	0		1
+ARZ8335	EDDK	DTNH	0		1
+ARZ8336	DTNH	EDDL	0		1
+ARZ8402	LEPA	EDDL	0		1
+ARZ8412	LTAI	EDDL	0		1
+ARZ8419	EDDL	HEGN	0		1
+ARZ8420	HEGN	EDDL	0		1
+ARZ8512	LTAI	EDDL	0		1
+ARZ8523	EDDL	MDPC	0		1
+ARZ8612	LTAI	EDDL	0		1
+ARZ8619	EDDL	HEGN	0		1
+ARZ8702	LEPA	EDDL	0		1
+ARZ8711	EDDL	LTAI	0		1
+ARZ8712	LTAI	EDDL	0		1
+ARZ8719	EDDL	HEGN	0		1

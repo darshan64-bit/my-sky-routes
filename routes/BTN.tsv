@@ -1,0 +1,34 @@
+airport	iata	latitude	longitude	country	city	name
+VAAH	AMD	23.0772	72.6347	IN	Ahmedabad	Sardar Vallabh Patel International Airport
+VABB	BOM	19.0887	72.8679	IN	Mumbai	Chhatrapati Shivaji Maharaj International Airport
+VECC	CCU	22.6540	88.4476	IN	Kolkata	Netaji Subhash Chandra Bose International Airport
+VEGY	GAY	24.7443	84.9512	IN	Gaya	Gaya Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+VIDP	DEL	28.5556	77.0952	IN	New Delhi	Indira Gandhi International Airport
+VNKT	KTM	27.6966	85.3591	NP	Kathmandu	Tribhuvan International Airport
+VQPR	PBH	27.4032	89.4246	BT	Paro	Paro International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+VVTS	SGN	10.8188	106.6520	VN	Ho Chi Minh City	Tan Son Nhat International Airport
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+
+flight	from	to	days	last	listed
+BTN700	VECC	VTBS	30	2026-12-17	1
+BTN700	VQPR	VECC	0		1
+BTN701	VECC	VQPR	0		1
+BTN701	VTBS	VECC	11	2026-12-08	1
+BTN702	VQPR	VTBS	0		1
+BTN703	VTBS	VQPR	0		1
+BTN706	VEGY	VTBS	0		1
+BTN707	VTBS	VEGY	0		1
+BTN709	WMKK	VQPR	0		1
+BTN712	VECC	VAAH	0		1
+BTN712	VQPR	VECC	0		1
+BTN718	VABB	VQPR	0		1
+BTN722	VECC	VTBS	1	2026-10-31	0
+BTN748	VTBS	VHHH	2	2026-10-31	0
+BTN773	VNKT	VIDP	0		1
+BTN773	VQPR	VNKT	0		1
+BTN774	VIDP	VNKT	0		1
+BTN774	VNKT	VQPR	0		1
+BTN777	VVTS	VQPR	0		1
+BTN789	VHHH	VTBS	1	2026-11-26	0

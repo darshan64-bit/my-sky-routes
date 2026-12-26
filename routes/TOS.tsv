@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+MHLM	SAP	15.4526	-87.9236	HN	La Mesa	Ramón Villeda Morales International Airport
+MHRO	RTB	16.3168	-86.5230	HN	Roatan Island	Juan Manuel Gálvez International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+MZBZ	BZE	17.5400	-88.3036	BZ	Belize City	Philip S. W. Goldson International Airport
+
+flight	from	to	days	last	listed
+TOS2201	MHLM	MZBZ	0		1
+TOS2300	MZBZ	MHRO	0		1
+TOS2301	MHRO	MZBZ	0		1
+TOS6610	MMUN	MZBZ	0		1
+TOS6610	MZBZ	MMUN	0		1
+TOS6611	MMUN	MZBZ	0		1

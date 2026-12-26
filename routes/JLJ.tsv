@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+RJTT	HND	35.5497	139.7870	JP	Tokyo	Tokyo Haneda International Airport
+VVTS	SGN	10.8188	106.6520	VN	Ho Chi Minh City	Tan Son Nhat International Airport
+
+flight	from	to	days	last	listed
+JLJ70	VVTS	RJTT	0		1
+JLJ759	RJAA	VVTS	0		1
+JLJ79	RJTT	VVTS	0		1

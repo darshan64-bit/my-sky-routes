@@ -1,0 +1,22 @@
+airport	iata	latitude	longitude	country	city	name
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SEGU	GYE	-2.1574	-79.8836	EC	Guayaquil	José Joaquín de Olmedo International Airport
+SEQM	UIO	-0.1254	-78.3543	EC	Quito	Mariscal Sucre International Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+
+flight	from	to	days	last	listed
+MPD38	SAEZ	LEMD	0		1
+MPD40	SAEZ	LEMD	0		1
+MPD41	LEMD	SAEZ	0		1
+MPD900	SKBO	LEMD	0		1
+MPD924	SEGU	LEMD	0		1
+MPD924	SEQM	SEGU	0		1
+MPD925	LEMD	SEQM	0		1
+MPD925	SEQM	SEGU	0		1
+MPD926	SEGU	LEMD	0		1
+MPD926	SEQM	SEGU	0		1
+MPD974	SPJC	LEMD	0		1
+MPD975	LEMD	SPJC	0		1
+MPD977	LEMD	SPJC	0		1

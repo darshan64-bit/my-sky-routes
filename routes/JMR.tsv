@@ -1,0 +1,16 @@
+airport	iata	latitude	longitude	country	city	name
+SAME	MDZ	-32.8317	-68.7929	AR	Mendoza	Governor Francisco Gabrielli International Airport
+SCEL	SCL	-33.3930	-70.7858	CL	Santiago	Comodoro Arturo Merino Benítez International Airport
+SCFA	ANF	-23.4453	-70.4452	CL	Antofagasta	Andrés Sabella Gálvez International Airport
+SCIE	CCP	-36.7724	-73.0628	CL	Concepcion	Carriel Sur International Airport
+SCTE	PMC	-41.4431	-73.0941	CL	Puerto Montt	El Tepual International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+
+flight	from	to	days	last	listed
+JMR1030	SCIE	SCEL	0		1
+JMR1032	SCIE	SCEL	0		1
+JMR1033	SCEL	SCTE	0		1
+JMR200	SCEL	SPJC	0		1
+JMR202	SCEL	SPJC	0		1
+JMR403	SAME	SCEL	0		1
+JMR54	SCEL	SCFA	0		1

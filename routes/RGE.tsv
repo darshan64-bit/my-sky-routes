@@ -1,0 +1,16 @@
+airport	iata	latitude	longitude	country	city	name
+VGEG	CGP	22.2496	91.8133	BD	Chittagong	Shah Amanat International Airport
+VGHS	DAC	23.8433	90.3978	BD	Dhaka	Hazrat Shahjalal International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+WSSS	SIN	1.3502	103.9940	SG	Singapore	Singapore Changi Airport
+
+flight	from	to	days	last	listed
+RGE782	VGHS	WMKK	0		1
+RGE783	WMKK	VGHS	0		1
+RGE784	VGHS	WSSS	0		1
+RGE785	WSSS	VGHS	0		1
+RGE786	VGEG	VTBS	0		1
+RGE787	VTBS	VGEG	0		1
+RGE788	VGHS	WSSS	0		1
+RGE789	WSSS	VGHS	0		1

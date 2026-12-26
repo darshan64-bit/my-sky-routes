@@ -1,0 +1,32 @@
+airport	iata	latitude	longitude	country	city	name
+DBBB	COO	6.3572	2.3843	BJ	Cotonou	Cotonou Cadjehoun International Airport
+FAKN	MQP	-25.3833	31.1053	ZA	Mpumalanga	Kruger Mpumalanga International Airport
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+FCBB	BZV	-4.2517	15.2530	CG	Brazzaville	Maya-Maya International Airport
+FKKD	DLA	4.0061	9.7195	CM	Douala	Douala International Airport
+FKKL	MVR	10.4514	14.2574	CM	Maroua	Salak Airport
+FKYS	NSI	3.7226	11.5533	CM	Yaoundé	Yaoundé Nsimalen International Airport
+FOOL	LBV	0.4590	9.4121	GA	Libreville	Libreville Leon M'ba International Airport
+FTTJ	NDJ	12.1337	15.0340	TD	N'Djamena	N'Djamena International Airport
+
+flight	from	to	days	last	listed
+CRC1604	FAOR	FAKN	0		1
+CRC1604	FCBB	FAOR	0		1
+CRC1604	FKYS	FCBB	0		1
+CRC1605	FAKN	FCBB	0		1
+CRC1605	FCBB	FKYS	0		1
+CRC212	FKKD	FKYS	0		1
+CRC212	FKYS	FKKL	0		1
+CRC213	FKKL	FKYS	0		1
+CRC213	FKYS	FKKD	0		1
+CRC222	FKKD	FKYS	0		1
+CRC223	FKYS	FKKD	0		1
+CRC306	FKKD	FOOL	0		1
+CRC306	FOOL	DBBB	0		1
+CRC307	DBBB	FOOL	0		1
+CRC307	FOOL	FKKD	0		1
+CRC312	FKKD	FKYS	0		1
+CRC312	FKYS	FTTJ	0		1
+CRC313	FKYS	FKKD	0		1
+CRC313	FTTJ	FKYS	0		1
+CRC320	FKKD	DBBB	0		1

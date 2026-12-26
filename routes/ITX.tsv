@@ -1,0 +1,33 @@
+airport	iata	latitude	longitude	country	city	name
+BITF		65.6760	-24.0061	IS	Tálknafjörður	Tálknafjörður Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+LEMG	AGP	36.6749	-4.4991	ES	Málaga	Málaga-Costa del Sol Airport
+UELL	NER	56.9139	124.9140	RU	Chulman	Chulman Airport
+UERR	MJZ	62.5347	114.0390	RU	Mirny	Mirny Airport
+UERT		59.4580	112.5630	RU	Vitim	Vitim Airport
+UHWW	VVO	43.3963	132.1482	RU	Vladivostok	Vladivostok International Airport
+UIAA	HTA	52.0248	113.3058	RU	Chita	Chita-Kadala International Airport
+UIII	IKT	52.2667	104.3956	RU	Irkutsk	Irkutsk International Airport
+UNKL	KJA	56.1757	92.4858	RU	Krasnoyarsk	Krasnoyarsk International Airport
+UNNT	OVB	55.0198	82.6187	RU	Novosibirsk	Novosibirsk Tolmachevo Airport
+URKK	KRR	45.0345	39.1742	RU	Krasnodar	Krasnodar Pashkovsky International Airport
+USNN	NJC	60.9493	76.4836	RU	Nizhnevartovsk	Nizhnevartovsk Airport
+UWUU	UFA	54.5575	55.8744	RU	Ufa	Ufa International Airport
+
+flight	from	to	days	last	listed
+ITX2469	LEMG	EGKK	0		1
+ITX703	UNKL	UELL	0		1
+ITX704	UELL	UNKL	0		1
+ITX706	URKK	USNN	0		1
+ITX737	UIAA	UHWW	0		1
+ITX737	UIII	UIAA	0		1
+ITX801	UNNT	UWUU	0		1
+ITX802	UWUU	UNNT	0		1
+ITX803	UWUU	UIII	0		1
+ITX804	UIII	UWUU	0		1
+ITX808	UERR	UNKL	0		1
+ITX809	UERR	UNKL	0		1
+ITX810	UNKL	UERR	0		1
+ITX811	BITF	UNKL	0		1
+ITX899	UNNT	UERT	0		1
+ITX900	UERT	UNNT	0		1

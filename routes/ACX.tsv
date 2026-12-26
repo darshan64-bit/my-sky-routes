@@ -1,0 +1,75 @@
+airport	iata	latitude	longitude	country	city	name
+CYMX	YMX	45.6795	-74.0387	CA	Montréal	Montreal Mirabel International Airport
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDFH	HHN	49.9464	7.2617	DE	Hahn	Frankfurt-Hahn Airport
+EDOP	SZW	53.4270	11.7834	DE	Parchim	Schwerin Parchim
+EGMH	MSE	51.3422	1.3461	GB	Manston	Kent International Airport
+GOOY	DKR	14.7423	-17.4792	SN	Dakar	Léopold Sédar Senghor International Airport
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+HSSK	KRT	15.5895	32.5532	SD	Khartoum	Khartoum International Airport
+KDFW	DFW	32.8968	-97.0380	US	Dallas-Fort Worth	Dallas Fort Worth International Airport
+KORD	ORD	41.9786	-87.9048	US	Chicago	Chicago O'Hare International Airport
+MMMX	MEX	19.4358	-99.0703	MX	Mexico City	Mexico City Benito Juárez International Airport
+OKKK	KWI	29.2245	47.9698	KW	Kuwait City	Kuwait International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+TNCC	CUR	12.1889	-68.9598	CW	Willemstad	Hato International Airport
+UAAA	ALA	43.3543	77.0428	KZ	Almaty	Almaty International Airport
+UBBB	GYD	40.4728	50.0509	AZ	Baku	Heydar Aliyev International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+UNNT	OVB	55.0198	82.6187	RU	Novosibirsk	Novosibirsk Tolmachevo Airport
+UTAA	ASB	37.9868	58.3610	TM	Ashgabat	Ashgabat International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+VABB	BOM	19.0887	72.8679	IN	Mumbai	Chhatrapati Shivaji Maharaj International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+ZWWW	URC	43.9136	87.4794	CN	Ürümqi	Ürümqi Tianshan International Airport
+
+flight	from	to	days	last	listed
+ACX3141	EDDF	MMMX	0		1
+ACX3161	KORD	MMMX	0		1
+ACX3162	TNCC	EDFH	0		1
+ACX3207	CYMX	MMMX	0		1
+ACX3232	KDFW	EDDF	0		1
+ACX3621	EDFH	GOOY	0		1
+ACX3717	EBLG	DNMM	0		1
+ACX3721	EDDF	KORD	0		1
+ACX3725	EBLG	DNMM	0		1
+ACX4172	EDFH	EGMH	0		1
+ACX4172	HKJK	EDFH	0		1
+ACX4260	EDDF	UAAA	0		1
+ACX4741	EDFH	HSSK	0		1
+ACX4742	HSSK	EDFH	0		1
+ACX4743	UNNT	EDFH	0		1
+ACX4744	HSSK	EDFH	0		1
+ACX4746	EGMH	EDDF	0		1
+ACX5422	ZWWW	EDOP	0		1
+ACX5433	UNNT	EDFH	0		1
+ACX5435	EDFH	UTAA	0		1
+ACX5436	OMSJ	EDFH	0		1
+ACX5437	HSSK	EDFH	0		1
+ACX5440	OMSJ	EDFH	0		1
+ACX5453	EDFH	OKKK	0		1
+ACX8238	UUEE	EDDF	0		1
+ACX8240	UUEE	EDFH	0		1
+ACX8242	UUEE	EDDF	0		1
+ACX8431	EDFH	UNNT	0		1
+ACX8435	UNNT	EDFH	0		1
+ACX8641	EDFH	UAAA	0		1
+ACX8642	UNNT	EDFH	0		1
+ACX8643	EDFH	UDYZ	0		1
+ACX8645	EDFH	UAAA	0		1
+ACX8651	EDFH	UAAA	0		1
+ACX8652	UNNT	EDFH	0		1
+ACX8712	UNNT	EDDF	0		1
+ACX8712	VHHH	UNNT	0		1
+ACX8721	UBBB	RJAA	0		1
+ACX8732	UNNT	EDDF	0		1
+ACX8732	VHHH	UNNT	0		1
+ACX8735	RJAA	VHHH	0		1
+ACX8736	UNNT	EDFH	0		1
+ACX8739	UNNT	EDFH	0		1
+ACX8741	EDFH	VABB	0		1
+ACX8743	EDFH	VABB	0		1
+ACX8744	UNNT	EDFH	0		1

@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+KFSD	FSD	43.5855	-96.7412	US	Sioux Falls	Sioux Falls Regional Airport
+KHON	HON	44.3852	-98.2285	US	Huron	Huron Regional Airport
+KPIR	PIR	44.3827	-100.2860	US	Pierre	Pierre Regional Airport
+
+flight	from	to	days	last	listed
+CCQ1580	KFSD	KPIR	55	2026-12-24	1
+CCQ1580	KPIR	KFSD	1	2026-11-14	0
+CCQ1581	KHON	KFSD	0		1
+CCQ1581	KPIR	KFSD	4	2026-12-25	0
+CCQ1581	KPIR	KHON	0		1

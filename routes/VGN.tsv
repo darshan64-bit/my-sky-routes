@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+ESOE	ORB	59.2237	15.0380	SE	Örebro	Örebro Airport
+GCLP	LPA	27.9319	-15.3866	ES	Gran Canaria Island	Gran Canaria Airport
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+
+flight	from	to	days	last	listed
+VGN1666	GCLP	ESOE	0		1
+VGN292	EGKK	DNMM	0		1
+VGN8448	EKCH	LKPR	0		1

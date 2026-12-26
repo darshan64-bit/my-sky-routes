@@ -1,0 +1,30 @@
+airport	iata	latitude	longitude	country	city	name
+VDPP	PNH	11.5472	104.8447	KH	Phnom Penh	Phnom Penh International Airport
+VDSA	SAI	13.3697	104.2238	KH	Soutr Nikom	Siem Reap-Angkor International Airport
+VDSV	KOS	10.5706	103.6321	KH	Sihanukville	Sihanouk International Airport
+VDTI	KTI	11.3600	104.9213	KH	Phnom Penh	Techo International Airport
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+VVTS	SGN	10.8188	106.6520	VN	Ho Chi Minh City	Tan Son Nhat International Airport
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+WSSS	SIN	1.3502	103.9940	SG	Singapore	Singapore Changi Airport
+
+flight	from	to	days	last	listed
+KTC103	VDSA	VDPP	0		1
+KTC162	WMKK	VDTI	0		1
+KTC163	VDTI	WMKK	0		1
+KTC164	WMKK	VDTI	0		1
+KTC165	VDTI	WMKK	0		1
+KTC166	WMKK	VDPP	0		1
+KTC167	VDPP	WMKK	0		1
+KTC168	WMKK	VDTI	0		1
+KTC169	VDTI	WMKK	0		1
+KTC171	VDSA	WMKK	0		1
+KTC172	WMKK	VDSA	0		1
+KTC173	VDSA	WMKK	0		1
+KTC174	WMKK	VDSV	0		1
+KTC175	VDSV	WMKK	0		1
+KTC320	VDSA	WSSS	0		1
+KTC321	WSSS	VDSA	0		1
+KTC600	VDPP	VVTS	0		1
+KTC601	VVTS	VDPP	0		1
+KTC620	VDTI	VVNB	0		1

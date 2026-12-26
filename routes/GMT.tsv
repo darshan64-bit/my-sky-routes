@@ -1,0 +1,34 @@
+airport	iata	latitude	longitude	country	city	name
+MMBT	HUX	15.7754	-96.2605	MX	Huatulco	Bahías de Huatulco International Airport
+MMMD	MID	20.9305	-89.6455	MX	Mérida	Manuel Crescencio Rejón International Airport
+MMMX	MEX	19.4358	-99.0703	MX	Mexico City	Mexico City Benito Juárez International Airport
+MMMY	MTY	25.7785	-100.1070	MX	Monterrey	Monterrey International Airport
+MMPR	PVR	20.6799	-105.2544	MX	Puerto Vallarta	Puerto Vallarta International Airport
+MMSM	NLU	19.7438	-99.0151	MX	Reyes Acozac	Felipe Ángeles International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+MNMG	MGA	12.1415	-86.1682	NI	Managua	Augusto C. Sandino (Managua) International Airport
+MTPP	PAP	18.5800	-72.2926	HT	Port-au-Prince	Toussaint Louverture International Airport
+MUHA	HAV	22.9892	-82.4091	CU	Havana	José Martí International Airport
+
+flight	from	to	days	last	listed
+GMT101	MMMX	MMSM	0		1
+GMT122	MMPR	MMMY	0		1
+GMT125	MMMY	MMPR	0		1
+GMT127	MMPR	MMMY	0		1
+GMT161	MMMY	MMUN	0		1
+GMT162	MMUN	MMMY	0		1
+GMT187	MMMY	MMUN	0		1
+GMT188	MMUN	MMMY	0		1
+GMT201	MMMY	MMMX	0		1
+GMT3351	MNMG	MMMY	0		1
+GMT3500	MMMY	MTPP	0		1
+GMT4350	MTPP	MNMG	0		1
+GMT4351	MNMG	MTPP	0		1
+GMT734	MMBT	MMMX	0		1
+GMT760	MMMX	MMMD	0		1
+GMT761	MMMD	MMMX	0		1
+GMT775	MMUN	MMMX	0		1
+GMT7774	MUHA	MMUN	0		1
+GMT7777	MMUN	MUHA	0		1
+GMT780	MMMX	MMUN	0		1
+GMT783	MMUN	MMMX	0		1

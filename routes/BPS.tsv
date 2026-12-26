@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+EFPO	POR	61.4617	21.8000	FI	Pori	Pori Airport
+EFSA	SVL	61.9431	28.9451	FI	Savonlinna	Savonlinna Airport
+LGMK	JMK	37.4351	25.3481	GR	Mykonos Island	Mykonos Island National Airport
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+
+flight	from	to	days	last	listed
+BPS2092	LHBP	LGMK	0		1
+BPS650	EFSA	EFHK	0		1
+BPS650S	EFSA	EFHK	0		1
+BPS654S	EFSA	EFHK	0		1
+BPS655S	EFHK	EFSA	0		1
+BPS695	EFHK	EFPO	0		1
+BPS695P	EFHK	EFPO	0		1
+BPS696	EFPO	EFHK	0		1
+BPS699	EFHK	EFPO	0		1

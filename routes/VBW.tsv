@@ -1,0 +1,45 @@
+airport	iata	latitude	longitude	country	city	name
+DBBB	COO	6.3572	2.3843	BJ	Cotonou	Cotonou Cadjehoun International Airport
+DFFD	OUA	12.3532	-1.5124	BF	Ouagadougou	Ouagadougou Thomas Sankara International Airport
+DFOO	BOY	11.1601	-4.3310	BF	Bobo Dioulasso	Bobo Dioulasso Airport
+DGAA	ACC	5.6052	-0.1668	GH	Accra	Kotoka International Airport
+DIAP	ABJ	5.2614	-3.9263	CI	Abidjan	Félix-Houphouët-Boigny International Airport
+DRRN	NIM	13.4815	2.1836	NE	Niamey	Diori Hamani International Airport
+DXXX	LFW	6.1656	1.2545	TG	Lomé	Lomé–Tokoin International Airport
+FOOL	LBV	0.4590	9.4121	GA	Libreville	Libreville Leon M'ba International Airport
+GABS	BKO	12.5335	-7.9499	ML	Senou	Modibo Keita International Airport
+GOBD	DSS	14.6709	-17.0728	SN	Diass	Blaise Diagne International Airport
+
+flight	from	to	days	last	listed
+VBW501	DFFD	DFOO	0		1
+VBW502	DFOO	DFFD	0		1
+VBW507	DFFD	DFOO	0		1
+VBW507	DFOO	DIAP	0		1
+VBW508	DFOO	DFFD	0		1
+VBW508	DIAP	DFOO	0		1
+VBW510	DFFD	DXXX	0		1
+VBW511	DXXX	DFFD	0		1
+VBW518	DIAP	DFFD	0		1
+VBW519	DFFD	DGAA	0		1
+VBW519	DGAA	DIAP	0		1
+VBW519	DIAP	DFFD	0		1
+VBW520	DFFD	DIAP	0		1
+VBW520	DGAA	DFFD	0		1
+VBW520	DIAP	DGAA	0		1
+VBW527	DFFD	GABS	0		1
+VBW527	GABS	GOBD	0		1
+VBW528	GOBD	DFFD	0		1
+VBW530	DFFD	DRRN	0		1
+VBW531	DRRN	DFFD	0		1
+VBW555	DFFD	GABS	0		1
+VBW556	GABS	DFFD	0		1
+VBW558	DBBB	DFFD	0		1
+VBW558	DFFD	DXXX	0		1
+VBW558	DXXX	DBBB	0		1
+VBW561	DBBB	DFFD	0		1
+VBW561	FOOL	DBBB	0		1
+VBW566	DFFD	GABS	0		1
+VBW566	GABS	GOBD	0		1
+VBW567	GABS	DFFD	0		1
+VBW567	GOBD	GABS	0		1
+VBW570	DFFD	GOBD	0		1

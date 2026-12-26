@@ -1,0 +1,21 @@
+airport	iata	latitude	longitude	country	city	name
+CYUL	YUL	45.4678	-73.7423	CA	Montréal	Montreal / Pierre Elliott Trudeau International Airport
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+LDZA	ZAG	45.7429	16.0688	HR	Zagreb	Zagreb Franjo Tuđman International Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LGTS	SKG	40.5193	22.9700	GR	Thessaloniki	Thessaloniki Macedonia International Airport
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+
+flight	from	to	days	last	listed
+SGR423	CYUL	CYYZ	0		1
+SGR423	LGAV	CYUL	0		1
+SGR424	CYUL	LGAV	0		1
+SGR424	CYYZ	CYUL	0		1
+SGR425	LDZA	CYYZ	0		1
+SGR425	LGAV	LDZA	0		1
+SGR426	CYYZ	LDZA	0		1
+SGR426	LDZA	LGAV	0		1
+SGR427	LGTS	LHBP	0		1
+SGR427	LHBP	CYYZ	0		1
+SGR428	CYYZ	LHBP	0		1
+SGR428	LHBP	LGTS	0		1

@@ -1,0 +1,36 @@
+airport	iata	latitude	longitude	country	city	name
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OIAA	ABD	30.3679	48.2301	IR	Abadan	Abadan Ayatollah Jami International Airport
+OIAW	AWZ	31.3364	48.7638	IR	Ahwaz	Qasem Soleimani International Airport
+OIBB	BUZ	28.9448	50.8346	IR	Bushehr	Bushehr Airport
+OIBK	KIH	26.5254	53.9805	IR	Kish Island	Kish International Airport
+OIBP	PGU	27.3796	52.7377	IR	Assaluyeh	Persian Gulf International Airport
+OIBV	LVP	26.8107	53.3543	IR	Lavan	Lavan Airport
+OIFM	IFN	32.7551	51.8839	IR	Isfahan	Isfahan Shahid Beheshti International Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OIII	THR	35.6892	51.3144	IR	Tehran	Mehrabad International Airport
+OIKB	BND	27.2183	56.3778	IR	Bandar Abbas	Bandar Abbas International Airport
+OIMM	MHD	36.2348	59.6429	IR	Mashhad	Mashhad International Airport
+OINZ	SRY	36.6444	53.1888	IR	Sari	Sari Dasht-e Naz International Airport
+OISS	SYZ	29.5392	52.5898	IR	Shiraz	Shiraz Shahid Dastghaib International Airport
+
+flight	from	to	days	last	listed
+IRZ121	OIBP	OIII	0		1
+IRZ123	OIFM	OIBP	0		1
+IRZ124	OIBP	OISS	0		1
+IRZ131	OIAW	OIII	0		1
+IRZ156	OIII	OISS	0		1
+IRZ157	OISS	OIII	0		1
+IRZ159	OISS	OIII	0		1
+IRZ161	OIBV	OIII	0		1
+IRZ163	OIMM	OIII	0		1
+IRZ167	OIAA	OIII	0		1
+IRZ170	OIII	OIMM	0		1
+IRZ172	OIII	OIBB	0		1
+IRZ173	OIBB	OIII	0		1
+IRZ174	OIII	OIBK	0		1
+IRZ175	OIBK	OIII	0		1
+IRZ182	OIII	OIKB	0		1
+IRZ183	OIKB	OIII	0		1
+IRZ192	OINZ	OIBP	0		1
+IRZ8256	OIIE	LTFM	0		1

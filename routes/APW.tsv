@@ -1,0 +1,58 @@
+airport	iata	latitude	longitude	country	city	name
+KALB	ALB	42.7483	-73.8017	US	Albany	Albany International Airport
+KCLE	CLE	41.4117	-81.8498	US	Cleveland	Cleveland Hopkins International Airport
+KGMU	GMU	34.8479	-82.3502	US	Greenville	Greenville Downtown Airport
+KHZY	JFN	41.7780	-80.6955	US	Ashtabula	Northeast Ohio Regional Airport
+KJST	JST	40.3161	-78.8339	US	Johnstown	John Murtha Johnstown Cambria County Airport
+KLUK	LUK	39.1024	-84.4189	US	Cincinnati	Cincinnati Municipal Airport Lunken Field
+KMGW	MGW	39.6433	-79.9176	US	Morgantown	Morgantown Municipal Airport Walter L. (Bill) Hart Field
+KMMU	MMU	40.7991	-74.4149	US	Morristown	Morristown Municipal Airport
+KOPF	OPF	25.9070	-80.2784	US	Miami	Miami-Opa Locka Executive Airport
+KOSU	OSU	40.0798	-83.0730	US	Columbus	The Ohio State University Airport - Don Scott Field
+KTTN	TTN	40.2767	-74.8135	US	Trenton	Trenton Mercer Airport
+RCTP	TPE	25.0777	121.2330	TW	Taipei	Taiwan Taoyuan International Airport
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+RJCC	CTS	42.7748	141.6904	JP	Sapporo	New Chitose Airport
+RJFF	FUK	33.5859	130.4510	JP	Fukuoka	Fukuoka Airport
+RKPK	PUS	35.1795	128.9380	KR	Busan	Gimhae International Airport
+RKSI	ICN	37.4691	126.4510	KR	Seoul	Incheon International Airport
+ROAH	OKA	26.1924	127.6398	JP	Naha	Naha International Airport
+RPVM	CEB	10.3093	123.9797	PH	Lapu-Lapu City	Mactan Cebu International Airport
+
+flight	from	to	days	last	listed
+APW103	RJAA	RCTP	0		1
+APW6	KALB	KJST	1	2026-11-17	0
+APW6	KCLE	KLUK	1	2026-11-16	0
+APW6	KGMU	KJST	1	2026-11-13	0
+APW6	KHZY	KOSU	2	2026-10-23	0
+APW6	KJST	KALB	1	2026-11-15	0
+APW6	KJST	KGMU	1	2026-11-13	0
+APW6	KJST	KTTN	1	2026-12-03	0
+APW6	KLUK	KCLE	1	2026-11-16	0
+APW6	KMMU	KMGW	1	2026-11-14	0
+APW6	KOPF	KOSU	1	2026-10-21	0
+APW6	KOSU	KHZY	1	2026-10-21	0
+APW6	KOSU	KOPF	1	2026-10-19	0
+APW6	KTTN	KJST	1	2026-12-03	0
+APW603	RPVM	RJAA	0		1
+APW604	RJAA	RPVM	0		1
+APW8520	RJCC	RJAA	0		1
+APW8521	RJAA	RJCC	0		1
+APW8522	RJCC	RJAA	0		1
+APW8523	RJAA	RJCC	0		1
+APW8527	RJAA	RJCC	0		1
+APW8528	RJCC	RJAA	0		1
+APW8541	RJAA	RJFF	0		1
+APW8542	RJFF	RJAA	0		1
+APW8543	RJAA	RJFF	0		1
+APW8544	RJFF	RJAA	0		1
+APW8665	RJAA	ROAH	0		1
+APW8666	ROAH	RJAA	0		1
+APW884	RKPK	RJAA	0		1
+APW885	RJAA	RKPK	0		1
+APW888	RKPK	RJAA	0		1
+APW889	RJAA	RKPK	0		1
+APW892	RKSI	RJAA	0		1
+APW893	RJAA	RKSI	0		1
+APW905	RJAA	RJCC	0		1
+APW909	RJAA	RJCC	0		1

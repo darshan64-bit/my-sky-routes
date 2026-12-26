@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+FACT	CPT	-33.9740	18.6043	ZA	Cape Town	Cape Town International Airport
+FALE	DUR	-29.6144	31.1197	ZA	Durban	King Shaka International Airport
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+FLHN	LVI	-17.8215	25.8196	ZM	Livingstone	Harry Mwanga Nkumbula International Airport
+FLKK	LUN	-15.3308	28.4527	ZM	Lusaka	Kenneth Kaunda International Airport
+
+flight	from	to	days	last	listed
+PFZ20	FLKK	FAOR	0		1
+PFZ23	FAOR	FLKK	0		1
+PFZ27	FAOR	FACT	1	2026-12-19	0
+PFZ37	FALE	FLKK	0		1
+PFZ704	FLKK	FLHN	0		1

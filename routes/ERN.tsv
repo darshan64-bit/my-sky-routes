@@ -1,0 +1,46 @@
+airport	iata	latitude	longitude	country	city	name
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+LATI	TIA	41.4147	19.7206	AL	Tirana	Tirana International Airport Mother Teresa
+LGZA	ZTH	37.7509	20.8843	GR	Zakynthos Island	Zakynthos International Airport Dionysios Solomos
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LIME	BGY	45.6694	9.7089	IT	Bergamo	Il Caravaggio International Airport
+LIMJ	GOA	44.4120	8.8407	IT	Genova	Genoa Cristoforo Colombo Airport
+LIPE	BLQ	44.5354	11.2887	IT	Bologna	Bologna Guglielmo Marconi Airport
+LIPX	VRN	45.3950	10.8873	IT	Verona	Verona Villafranca Valerio Catullo Airport
+LIPZ	VCE	45.5053	12.3519	IT	Venezia	Venice Marco Polo Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+LIRN	NAP	40.8860	14.2908	IT	Napoli	Naples International Airport
+LIRP	PSA	43.6839	10.3927	IT	Pisa	Pisa International Airport
+UKKK	IEV	50.4019	30.4519	UA	Kiev	Igor Sikorsky Kyiv International Airport (Zhuliany)
+UKLL	LWO	49.8125	23.9561	UA	Lviv	Lviv International Airport
+
+flight	from	to	days	last	listed
+ERN102	LATI	LIMC	0		1
+ERN201	LIME	LATI	0		1
+ERN202	LATI	LIME	0		1
+ERN203	LIRP	LATI	0		1
+ERN204	LATI	LIRP	0		1
+ERN207	LIPX	LATI	0		1
+ERN208	LATI	LIPX	0		1
+ERN214	LATI	LIPZ	0		1
+ERN215	LIPZ	LATI	0		1
+ERN217	LIPE	LATI	0		1
+ERN218	LATI	LIPE	0		1
+ERN219	LIMJ	LATI	0		1
+ERN225	LIRF	LATI	0		1
+ERN226	LATI	LIRF	0		1
+ERN235	LIRF	UKKK	0		1
+ERN236	UKKK	LIRF	0		1
+ERN237	LIRF	UKLL	0		1
+ERN254	LIMJ	UKKK	0		1
+ERN275	LIRN	UKKK	0		1
+ERN276	UKKK	LIRN	0		1
+ERN277	LIRN	UKLL	0		1
+ERN278	UKLL	LIRN	0		1
+ERN297	LIPZ	UKLL	0		1
+ERN401	LIMC	LATI	0		1
+ERN402	LATI	LIMC	0		1
+ERN497	LIMC	UKKK	0		1
+ERN874	LGZA	LIRN	0		1
+ERN897	LIPX	EGCC	0		1
+ERN898	EGCC	LIPX	0		1

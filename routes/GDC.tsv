@@ -1,0 +1,32 @@
+airport	iata	latitude	longitude	country	city	name
+ZBAA	PEK	40.0773	116.5967	CN	Beijing	Beijing Capital International Airport
+ZBLA	HLD	49.2086	119.8223	CN	Hailar	Hulunbuir Hailar Airport
+ZBMZ	NZH	49.5667	117.3300	CN	Manzhouli	Manzhouli Xijiao Airport
+ZGKL	KWL	25.2198	110.0396	CN	Guilin City	Guilin Liangjiang International Airport
+ZHHH	WUH	30.7748	114.2137	CN	Wuhan	Wuhan Tianhe International Airport
+ZJSY	SYX	18.3029	109.4120	CN	Sanya	Sanya Phoenix International Airport
+ZLIC	INC	38.3228	106.3932	CN	Yinchuan	Yinchuan Hedong International Airport
+ZSAQ	AQG	30.5822	117.0500	CN	Anqing, Anhui Province	Anqing Tianzhushan Airport / Anqing North Air Base
+ZSJJ	JIU	29.4769	115.8011	CN	Jiujiang	Jiujiang Lushan Airport
+ZYHB	HRB	45.6234	126.2500	CN	Harbin	Harbin Taiping International Airport
+
+flight	from	to	days	last	listed
+GDC6261	ZBAA	ZGKL	0		1
+GDC6265	ZBAA	ZLIC	0		1
+GDC6266	ZLIC	ZBAA	0		1
+GDC7127	ZBAA	ZSAQ	0		1
+GDC7128	ZSAQ	ZBAA	0		1
+GDC7139	ZBAA	ZYHB	0		1
+GDC7140	ZYHB	ZBAA	0		1
+GDC7149	ZBAA	ZBMZ	0		1
+GDC7150	ZBMZ	ZBAA	0		1
+GDC7159	ZBAA	ZSJJ	0		1
+GDC7160	ZSJJ	ZBAA	0		1
+GDC7173	ZYHB	ZHHH	0		1
+GDC7174	ZHHH	ZYHB	0		1
+GDC7179	ZBAA	ZJSY	0		1
+GDC7180	ZJSY	ZBAA	0		1
+GDC7669	ZBAA	ZLIC	0		1
+GDC7670	ZLIC	ZBAA	0		1
+GDC7885	ZBAA	ZBLA	0		1
+GDC7886	ZBLA	ZBAA	0		1

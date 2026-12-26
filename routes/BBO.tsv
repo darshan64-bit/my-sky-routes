@@ -1,0 +1,36 @@
+airport	iata	latitude	longitude	country	city	name
+EGLC	LCY	51.5053	0.0553	GB	London	London City Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LEIB	IBZ	38.8729	1.3731	ES	Ibiza	Ibiza Airport
+LFBD	BOD	44.8287	-0.7154	FR	Bordeaux	Bordeaux–Mérignac Airport
+LFMN	NCE	43.6584	7.2159	FR	Nice	Nice-Côte d'Azur Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LIPZ	VCE	45.5053	12.3519	IT	Venezia	Venice Marco Polo Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+LSGG	GVA	46.2381	6.1090	CH	Geneva	Geneva International Airport
+
+flight	from	to	days	last	listed
+BBO104	LIRF	LSGG	0		1
+BBO110	LIRF	LSGG	0		1
+BBO158	LIPZ	LSGG	0		1
+BBO236	LFBD	LSGG	0		1
+BBO292	LFMN	LSGG	0		1
+BBO292	LSGG	LGAV	0		1
+BBO294	LFMN	LSGG	0		1
+BBO294	LGAV	LFMN	0		1
+BBO295	LGAV	LSGG	0		1
+BBO295	LSGG	LFMN	0		1
+BBO381	LEIB	LSGG	0		1
+BBO613	LSGG	LROP	0		1
+BBO614	LROP	LSGG	0		1
+BBO706	LCLK	LSGG	0		1
+BBO711	LSGG	LGAV	0		1
+BBO712	LGAV	LSGG	0		1
+BBO716	LGAV	LSGG	0		1
+BBO901	LSGG	EGLC	0		1
+BBO902	EGLC	LSGG	0		1
+BBO902	LSGG	LIPZ	0		1
+BBO905	LIPZ	LSGG	0		1
+BBO905	LSGG	EGLC	0		1
+BBO906	EGLC	LSGG	0		1

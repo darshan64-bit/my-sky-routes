@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+HKKI	KIS	-0.0861	34.7289	KE	Kisumu	Kisumu International Airport
+HKNW	WIL	-1.3217	36.8148	KE	Nairobi	Nairobi Wilson Airport
+HKRE		-1.2773	36.8623	KE	Nairobi	Moi Air Base
+HKWJ	WJR	1.7332	40.0916	KE	Wajir	Wajir Airport
+
+flight	from	to	days	last	listed
+RNG841	HKNW	HKWJ	0		1
+RNG842	HKNW	HKRE	1	2026-12-21	0
+RNG842	HKWJ	HKNW	0		1
+RNG930	HKNW	HKKI	0		1
+RNG931	HKKI	HKNW	0		1
+RNG932	HKNW	HKKI	0		1
+RNG933	HKKI	HKNW	0		1

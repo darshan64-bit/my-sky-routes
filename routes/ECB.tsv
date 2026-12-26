@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+LDDU	DBV	42.5622	18.2655	HR	Dubrovnik	Dubrovnik Ruđer Bošković Airport
+LDSP	SPU	43.5389	16.2980	HR	Split	Split Saint Jerome Airport
+
+flight	from	to	days	last	listed
+ECB2321	LDDU	LDSP	0		1
+ECB2421	LDDU	LDSP	0		1
+ECB2421	LDSP	LDDU	0		1
+ECB2422	LDSP	LDDU	0		1

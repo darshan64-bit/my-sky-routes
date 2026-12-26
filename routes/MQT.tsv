@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EGPE	INV	57.5425	-4.0475	GB	Inverness	Inverness Airport
+LFRO	LAI	48.7544	-3.4717	FR	Lannion	Lannion Airport
+
+flight	from	to	days	last	listed
+MQT62	EGPE	LFRO	0		1

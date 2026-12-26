@@ -1,0 +1,46 @@
+airport	iata	latitude	longitude	country	city	name
+DIAP	ABJ	5.2614	-3.9263	CI	Abidjan	Félix-Houphouët-Boigny International Airport
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EBOS	OST	51.1998	2.8747	BE	Ostend	Ostend-Bruges International Airport
+EGCN	DSA	53.4805	-1.0107	GB	Doncaster	Robin Hood Doncaster Sheffield Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+FLKK	LUN	-15.3308	28.4527	ZM	Lusaka	Kenneth Kaunda International Airport
+FWKI	LLW	-13.7894	33.7810	MW	Lilongwe	Kamuzu International Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+HUEN	EBB	0.0424	32.4435	UG	Kampala	Entebbe International Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+SGAS	ASU	-25.2402	-57.5192	PY	Asunción	Silvio Pettirossi International Airport
+
+flight	from	to	days	last	listed
+AJK2601	EGSS	EBLG	0		1
+AJK2602	EGSS	EBLG	0		1
+AJK2602	HECA	EGSS	0		1
+AJK2602	HKJK	HECA	0		1
+AJK2603	HKJK	EGCN	0		1
+AJK2604	EGSS	EBLG	0		1
+AJK2604	HKJK	EGSS	0		1
+AJK2605	EGSS	EBLG	0		1
+AJK2605	HKJK	EGSS	0		1
+AJK2606	EGSS	EBLG	0		1
+AJK2613	DIAP	DNMM	0		1
+AJK2613	DNMM	HUEN	0		1
+AJK2613	EBLG	DIAP	0		1
+AJK2616	EBLG	DNMM	0		1
+AJK2617	EBOS	HKJK	0		1
+AJK2620	DNMM	EBLG	0		1
+AJK2623	DIAP	EBLG	0		1
+AJK2625	DNMM	EBLG	0		1
+AJK2627	DNMM	EBLG	0		1
+AJK4222	HUEN	EBOS	0		1
+AJK4425	HUEN	EBLG	0		1
+AJK4496	EBLG	LGAV	0		1
+AJK4498	EBLG	HUEN	0		1
+AJK4518	EGSS	FWKI	0		1
+AJK4523	EBLG	EGSS	0		1
+AJK4851	OMDW	EBLG	0		1
+AJK4909	SGAS	EBLG	0		1
+AJK8250	EBLG	FLKK	0		1
+AJK8310	HUEN	EBLG	0		1

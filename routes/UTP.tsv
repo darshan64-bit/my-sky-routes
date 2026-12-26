@@ -1,0 +1,24 @@
+airport	iata	latitude	longitude	country	city	name
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+ELLX	LUX	49.6268	6.2121	LU	Luxembourg	Luxembourg-Findel International Airport
+VABB	BOM	19.0887	72.8679	IN	Mumbai	Chhatrapati Shivaji Maharaj International Airport
+VGHS	DAC	23.8433	90.3978	BD	Dhaka	Hazrat Shahjalal International Airport
+VIDP	DEL	28.5556	77.0952	IN	New Delhi	Indira Gandhi International Airport
+VOBL	BLR	13.1979	77.7063	IN	Bengaluru	Kempegowda International Airport Bengaluru
+VOMM	MAA	12.9900	80.1693	IN	Chennai	Chennai International Airport
+ZHHH	WUH	30.7748	114.2137	CN	Wuhan	Wuhan Tianhe International Airport
+ZPPP	KMG	25.1103	102.9367	CN	Kunming	Kunming Changshui International Airport
+
+flight	from	to	days	last	listed
+UTP8002	EBLG	ZHHH	0		1
+UTP8003	ZHHH	ELLX	0		1
+UTP8004	ELLX	ZHHH	0		1
+UTP9899	ZPPP	VIDP	0		1
+UTP9929	ZPPP	VGHS	0		1
+UTP9930	VGHS	ZPPP	0		1
+UTP9943	ZPPP	VIDP	0		1
+UTP9944	VIDP	ZPPP	0		1
+UTP9946	VABB	ZPPP	0		1
+UTP9947	ZPPP	VOMM	0		1
+UTP9948	VOMM	ZPPP	0		1
+UTP9949	ZPPP	VOBL	0		1

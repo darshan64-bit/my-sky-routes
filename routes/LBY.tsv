@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+LATI	TIA	41.4147	19.7206	AL	Tirana	Tirana International Airport Mother Teresa
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LIMJ	GOA	44.4120	8.8407	IT	Genova	Genoa Cristoforo Colombo Airport
+LIMZ	CUF	44.5475	7.6230	IT	Cuneo	Cuneo International Airport
+LIPE	BLQ	44.5354	11.2887	IT	Bologna	Bologna Guglielmo Marconi Airport
+LIPZ	VCE	45.5053	12.3519	IT	Venezia	Venice Marco Polo Airport
+
+flight	from	to	days	last	listed
+LBY102	LIMJ	LATI	0		1
+LBY341	LATI	LIMZ	0		1
+LBY342	LIMZ	LATI	0		1
+LBY674	LIPZ	LATI	0		1
+LBY701	LATI	LEPA	0		1
+LBY932	LIPE	LATI	0		1

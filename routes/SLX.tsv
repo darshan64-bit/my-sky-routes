@@ -1,0 +1,48 @@
+airport	iata	latitude	longitude	country	city	name
+KDLH	DLH	46.8419	-92.1987	US	Duluth	Duluth International Airport
+KORD	ORD	41.9786	-87.9048	US	Chicago	Chicago O'Hare International Airport
+SBAA	CDJ	-8.3483	-49.3015	BR	Conceição Do Araguaia	Conceição do Araguaia Airport
+SBBE	BEL	-1.3793	-48.4762	BR	Belém	Val de Cans/Júlio Cezar Ribeiro International Airport
+SBBR	BSB	-15.8692	-47.9208	BR	Brasília	Presidente Juscelino Kubitschek International Airport
+SBCJ	CKS	-6.1178	-50.0034	BR	Carajás	Carajás Airport
+SBGO	GYN	-16.6320	-49.2207	BR	Goiânia	Santa Genoveva International Airport
+SBHT	ATM	-3.2531	-52.2539	BR	Altamira	Altamira Interstate Airport
+SBMA	MAB	-5.3686	-49.1380	BR	Marabá	João Correa da Rocha Airport
+SBPJ	PMW	-10.2915	-48.3570	BR	Palmas	Brigadeiro Lysias Rodrigues Airport
+SDOW	OIA	-6.7630	-51.0499	BR	Ourilândia Do Norte	Ourilândia do Norte Airport
+SNDC	RDC	-8.0312	-49.9797	BR	Redenção	Redenção Airport
+SWFX	SXO	-11.6324	-50.6896	BR	São Félix Do Araguaia	São Félix do Araguaia Airport
+SWGI	GRP	-11.7396	-49.1322	BR	Gurupi	Gurupi Airport
+
+flight	from	to	days	last	listed
+SLX4682	KDLH	KORD	1	2026-12-14	0
+SLX6402	SBBE	SBMA	0		1
+SLX6402	SBMA	SNDC	0		1
+SLX6402	SNDC	SBAA	0		1
+SLX6403	SBAA	SNDC	0		1
+SLX6403	SBMA	SBBE	0		1
+SLX6403	SNDC	SBMA	0		1
+SLX6404	SBBE	SBMA	0		1
+SLX6404	SBMA	SDOW	0		1
+SLX6405	SBCJ	SBMA	0		1
+SLX6405	SBMA	SBBE	0		1
+SLX6405	SDOW	SBCJ	0		1
+SLX6408	SBMA	SDOW	0		1
+SLX6409	SDOW	SBMA	0		1
+SLX6410	SBBR	SWGI	0		1
+SLX6410	SBGO	SBBR	0		1
+SLX6410	SWGI	SWFX	0		1
+SLX6411	SBBR	SBGO	0		1
+SLX6411	SWFX	SWGI	0		1
+SLX6411	SWGI	SBBR	0		1
+SLX6412	SBGO	SBPJ	0		1
+SLX6412	SBHT	SBBE	0		1
+SLX6412	SBMA	SBHT	0		1
+SLX6412	SBPJ	SBMA	0		1
+SLX6413	SBBE	SBHT	0		1
+SLX6413	SBHT	SBMA	0		1
+SLX6413	SBMA	SBPJ	0		1
+SLX6413	SBPJ	SBGO	0		1
+SLX6418	SBCJ	SDOW	0		1
+SLX6418	SBMA	SBCJ	0		1
+SLX6419	SDOW	SBMA	0		1

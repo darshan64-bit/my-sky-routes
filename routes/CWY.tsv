@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+EGAA	BFS	54.6575	-6.2158	GB	Belfast	Belfast International Airport
+EGKB	BQH	51.3308	0.0325	GB	London	London Biggin Hill Airport
+EGNS	IOM	54.0831	-4.6239	IM	Castletown	Isle of Man Airport
+EGNT	NCL	55.0380	-1.6896	GB	Newcastle	Newcastle International Airport
+EGNX	EMA	52.8311	-1.3281	GB	Nottingham	East Midlands Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+
+flight	from	to	days	last	listed
+CWY10G	EGSS	EGAA	0		1
+CWY12G	EGSS	EGAA	0		1
+CWY2105	EGNS	EGNX	0		1
+CWY2G	EGNT	EGAA	0		1
+CWY999A	EGAA	EGSS	0		1
+CWY999B	EGKB	EGAA	0		1
+CWY999E	EGAA	EGSS	0		1
+CWY999F	EGSS	EGAA	0		1

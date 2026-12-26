@@ -1,0 +1,133 @@
+airport	iata	latitude	longitude	country	city	name
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EETN	TLL	59.4132	24.8326	EE	Tallinn	Lennart Meri Tallinn Airport
+EHBK	MST	50.9111	5.7694	NL	Maastricht	Maastricht Aachen Airport
+EVRA	RIX	56.9208	23.9707	LV	Riga	Riga International Airport
+EYPA	PLQ	55.9732	21.0939	LT	Palanga	Palanga International Airport
+EYSA	SQQ	55.8939	23.3950	LT	Šiauliai	Šiauliai International Airport
+EYVI	VNO	54.6341	25.2858	LT	Vilnius	Vilnius International Airport
+GCTS	TFS	28.0445	-16.5725	ES	Tenerife Island	Tenerife Sur Airport
+GMTT	TNG	35.7317	-5.9215	MA	Tangier	Tangier Ibn Battuta Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+HEMA	RMF	25.5555	34.5924	EG	Marsa Alam	Marsa Alam International Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+KABE	ABE	40.6518	-75.4428	US	Allentown	Lehigh Valley International Airport
+KBGR	BGR	44.8064	-68.8267	US	Bangor	Bangor International Airport
+KBTR	BTR	30.5332	-91.1496	US	Baton Rouge	Baton Rouge Metropolitan Airport
+KBTV	BTV	44.4719	-73.1533	US	Burlington	Patrick Leahy Burlington International Airport
+KDCA	DCA	38.8521	-77.0377	US	Washington	Ronald Reagan Washington National Airport
+KEWR	EWR	40.6894	-74.1705	US	Newark	Newark Liberty International Airport
+KIAD	IAD	38.9445	-77.4558	US	Washington	Washington Dulles International Airport
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+KICT	ICT	37.6503	-97.4286	US	Wichita	Wichita Dwight D. Eisenhower National Airport
+KORD	ORD	41.9786	-87.9048	US	Chicago	Chicago O'Hare International Airport
+KPHL	PHL	39.8719	-75.2411	US	Philadelphia	Philadelphia International Airport
+KPNS	PNS	30.4727	-87.1866	US	Pensacola	Pensacola International Airport
+KPWM	PWM	43.6462	-70.3093	US	Portland	Portland International Jetport
+KRIC	RIC	37.5052	-77.3197	US	Richmond	Richmond International Airport
+KROC	ROC	43.1189	-77.6724	US	Rochester	Frederick Douglass Greater Rochester International Airport
+KSTL	STL	38.7487	-90.3700	US	St Louis	St. Louis Lambert International Airport
+KTYS	TYS	35.8110	-83.9940	US	Knoxville	McGhee Tyson Airport
+KXNA	XNA	36.2819	-94.3068	US	Fayetteville/Springdale/	Northwest Arkansas National Airport
+LBBG	BOJ	42.5699	27.5152	BG	Burgas	Burgas Airport
+LBWN	VAR	43.2321	27.8251	BG	Varna	Varna Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LGIR	HER	35.3397	25.1803	GR	Heraklion	Heraklion International Nikos Kazantzakis Airport
+LGRP	RHO	36.4054	28.0862	GR	Rodes Island	Rhodes International Airport "Diagoras"
+LOWS	SZG	47.7933	13.0043	AT	Salzburg	Salzburg Airport
+LPMA	FNC	32.6978	-16.7746	PT	Funchal	Cristiano Ronaldo International Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+LTFE	BJV	37.2493	27.6640	TR	Bodrum	Milas Bodrum International Airport
+LTFG	GZP	36.2988	32.2970	TR	Alanya	Gazipaşa-Alanya Airport
+UCFM	BSZ	43.0613	74.4776	KG	Bishkek	Manas International Airport
+UGSB	BUS	41.6094	41.6003	GE	Batumi	Alexander Kartveli Batumi International Airport
+VECC	CCU	22.6540	88.4476	IN	Kolkata	Netaji Subhash Chandra Bose International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+YSSY	SYD	-33.9461	151.1770	AU	Sydney	Sydney Kingsford Smith International Airport
+
+flight	from	to	days	last	listed
+GJT12Y	LTAI	EYVI	0		1
+GJT25H	EYVI	LTAI	25	2026-11-10	1
+GJT28Q	EYVI	LOWS	0		1
+GJT2FX	HESH	EYVI	0		1
+GJT2JK	EETN	HEGN	0		1
+GJT2LW	EYVI	LBWN	0		1
+GJT2XJ	LPMA	EYVI	3	2026-10-27	0
+GJT3001	EYVI	HEMA	0		1
+GJT3302	GCTS	EYVI	0		1
+GJT3328	LGIR	EYVI	0		1
+GJT33Q	HESH	EETN	0		1
+GJT3514	LBBG	EETN	0		1
+GJT36BG	LBBG	EYVI	0		1
+GJT3763	EYVI	LEBL	0		1
+GJT3902	LTAI	EYVI	0		1
+GJT3GZ	EYVI	UGSB	0		1
+GJT3PD	HEGN	EVRA	0		1
+GJT3PZ	LBWN	EETN	0		1
+GJT3WK	HESH	EVRA	0		1
+GJT4166	KBGR	KEWR	1	2026-10-16	0
+GJT4395	KEWR	KBTV	1	2026-12-01	0
+GJT4396	KEWR	KRIC	1	2026-11-05	0
+GJT4412	KORD	KSTL	1	2026-12-13	0
+GJT4428	KXNA	KORD	1	2026-12-04	0
+GJT4430	KIAD	KPHL	2	2026-11-15	0
+GJT4456	KBTR	KIAH	1	2026-10-26	0
+GJT4463	KORD	KABE	1	2026-12-22	0
+GJT4465	KEWR	KROC	1	2026-10-23	0
+GJT4500	KEWR	KDCA	1	2026-11-10	0
+GJT4508	KTYS	KEWR	1	2026-11-23	0
+GJT4533	KIAH	KPNS	1	2026-11-08	0
+GJT4542	KPWM	KIAD	1	2026-11-15	0
+GJT4552	KICT	KIAH	1	2026-10-18	0
+GJT4560	KDCA	KEWR	1	2026-12-08	0
+GJT4575	KPHL	KIAD	1	2026-11-17	0
+GJT4577	KORD	KICT	1	2026-10-18	0
+GJT4606	KORD	KRIC	1	2026-11-01	0
+GJT46R	EYVI	LBBG	0		1
+GJT48P	HEGN	EYVI	0		1
+GJT5061	EETN	HEGN	0		1
+GJT5062	HEGN	EETN	0		1
+GJT52V	HEGN	EYVI	0		1
+GJT53A	LTFG	EYVI	0		1
+GJT53B	EYVI	LTFG	0		1
+GJT54E	EYVI	LTAI	16	2026-11-08	1
+GJT56U	HEGN	EETN	0		1
+GJT57X	EYVI	LGRP	0		1
+GJT58T	LTAI	EYVI	0		1
+GJT5CP	UGSB	EYVI	0		1
+GJT5EC	EYVI	HEGN	0		1
+GJT5XG	GCTS	EYVI	0		1
+GJT62D	HEGN	EETN	0		1
+GJT62K	EYVI	HESH	0		1
+GJT642	GMTT	LROP	0		1
+GJT65G	EYVI	LGIR	0		1
+GJT66T	EYVI	LTFE	0		1
+GJT706	UCFM	EBLG	0		1
+GJT706	VHHH	UCFM	0		1
+GJT707	EBLG	VHHH	0		1
+GJT708	UCFM	EBLG	0		1
+GJT708	VHHH	UCFM	0		1
+GJT709	EBLG	VHHH	0		1
+GJT724	YSSY	VHHH	0		1
+GJT729	EHBK	VECC	0		1
+GJT72B	EYVI	HEGN	0		1
+GJT78V	LGIR	EYVI	0		1
+GJT7HP	HESH	EYVI	0		1
+GJT7JR	EYVI	LTAI	0		1
+GJT7KL	EYVI	LTAI	12	2026-11-09	1
+GJT7MN	LTAI	EYVI	9	2026-11-08	1
+GJT7PN	LBBG	EYVI	0		1
+GJT7W	EYVI	HESH	0		1
+GJT7XU	LTAI	EYVI	19	2026-11-08	1
+GJT86W	EYVI	GCTS	0		1
+GJT8GU	LBWN	EYVI	0		1
+GJT8VZ	EYVI	LPMA	1	2026-10-26	0
+GJT92Q	EVRA	HESH	0		1
+GJT954B	LTAI	EYVI	0		1
+GJT99	EYPA	EYVI	1	2026-12-22	0
+GJT9902	EYVI	EYSA	1	2026-11-11	0
+GJT9CV	EYVI	HESH	0		1
+GJT9LC	EETN	LBWN	0		1
+GJT9NV	LTAI	EYVI	22	2026-11-10	1
+GJT9PV	HESH	EYVI	0		1

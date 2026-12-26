@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OITT	TBZ	38.1339	46.2350	IR	Tabriz	Tabriz International Airport
+
+flight	from	to	days	last	listed
+DZD7888	OITT	LTFM	0		1
+DZD7889	LTFM	OITT	0		1
+DZD9310	OIIE	LTFM	0		1
+DZD9311	LTFM	OIIE	0		1

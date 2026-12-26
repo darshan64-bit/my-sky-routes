@@ -1,0 +1,25 @@
+airport	iata	latitude	longitude	country	city	name
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+LTCG	TZX	40.9951	39.7897	TR	Trabzon	Trabzon International Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OJAI	AMM	31.7226	35.9932	JO	Amman	Queen Alia International Airport
+OJAM	ADJ	31.9727	35.9916	JO	Amman	Marka International (Amman Civil) Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+UGSB	BUS	41.6094	41.6003	GE	Batumi	Alexander Kartveli Batumi International Airport
+
+flight	from	to	days	last	listed
+FJR1001	OLBA	OJAI	0		1
+FJR200	OJAI	HESH	0		1
+FJR201	HESH	OJAI	0		1
+FJR300	OJAI	LTFM	0		1
+FJR301	LTFM	OJAM	0		1
+FJR302	OJAI	LTFM	0		1
+FJR303	LTFM	OJAI	0		1
+FJR304	OJAI	LTFM	0		1
+FJR305	LTFM	OJAI	0		1
+FJR500	OJAI	UGSB	0		1
+FJR501	UGSB	OJAI	0		1
+FJR700	OJAI	LTCG	0		1
+FJR800	OJAI	LTAI	0		1
+FJR801	LTAI	OJAI	0		1

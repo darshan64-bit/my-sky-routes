@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+UATE	SCO	43.8601	51.0909	KZ	Aktau	Aktau International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+
+flight	from	to	days	last	listed
+AMW221	UDYZ	OIIE	0		1
+AMW502	UATE	UDYZ	1	2026-11-30	0
+AMW909	UDYZ	UUWW	0		1
+AMW910	UUWW	UDYZ	0		1
+AMW922	UUWW	UDYZ	0		1

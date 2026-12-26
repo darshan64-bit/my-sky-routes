@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+GEML	MLN	35.2798	-2.9563	ES	Melilla Island	Melilla Airport
+LEMG	AGP	36.6749	-4.4991	ES	Málaga	Málaga-Costa del Sol Airport
+
+flight	from	to	days	last	listed
+UGC113B	GEML	LEMG	0		1
+UGC113C	LEMG	GEML	0		1
+UGC113D	GEML	LEMG	0		1

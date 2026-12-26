@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+LQSA	SJJ	43.8246	18.3315	BA	Sarajevo	Sarajevo International Airport
+
+flight	from	to	days	last	listed
+FBS106	EGGW	LQSA	0		1
+FBS108	LIRF	LQSA	0		1

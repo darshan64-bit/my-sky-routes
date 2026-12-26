@@ -1,0 +1,26 @@
+airport	iata	latitude	longitude	country	city	name
+CYUL	YUL	45.4678	-73.7423	CA	Montréal	Montreal / Pierre Elliott Trudeau International Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+KEWR	EWR	40.6894	-74.1705	US	Newark	Newark Liberty International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KLAS	LAS	36.0834	-115.1518	US	Las Vegas	Harry Reid International Airport
+LFPO	ORY	48.7295	2.3590	FR	Paris	Paris-Orly Airport
+TFFR	PTP	16.2654	-61.5328	GP	Pointe-à-Pitre Le Raizet	Maryse Condé International Airport
+
+flight	from	to	days	last	listed
+BOS1	LFPO	KEWR	0		1
+BOS10	KEWR	LFPO	0		1
+BOS11	LFPO	KLAS	0		1
+BOS2	TFFR	LFPO	0		1
+BOS3	LFPO	KEWR	0		1
+BOS33	LFPO	KJFK	0		1
+BOS4	KEWR	LFPO	0		1
+BOS5	LFPO	KJFK	0		1
+BOS6	KJFK	LFPO	0		1
+BOS7	LFPO	CYUL	0		1
+BOS8005	LFPO	KJFK	0		1
+BOS8007	LFPO	CYUL	0		1
+BOS8008	CYUL	LFPO	0		1
+BOS8012	KEWR	LFPO	0		1
+BOS8032	KEWR	EGSS	0		1
+BOS9	LFPO	KEWR	0		1

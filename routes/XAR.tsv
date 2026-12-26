@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+WAAA	UPG	-5.0755	119.5537	ID	Ujung Pandang-Celebes Island	Sultan Hasanuddin International Airport
+WAHH	JOG	-7.7882	110.4320	ID	Yogyakarta	Adisutjipto International Airport
+WICC	BDO	-6.9006	107.5760	ID	Bandung-Java Island	Husein Sastranegara International Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+WIOO	PNK	-0.1523	109.4045	ID	Pontianak-Borneo Island	Supadio International Airport
+WIPP	PLM	-2.8977	104.6981	ID	Palembang-Sumatra Island	Sultan Mahmud Badaruddin II Airport
+
+flight	from	to	days	last	listed
+XAR740	WICC	WIPP	0		1
+XAR830	WAHH	WIOO	0		1
+XAR900	WIII	WAAA	0		1

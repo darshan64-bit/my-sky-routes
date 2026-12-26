@@ -1,0 +1,112 @@
+airport	iata	latitude	longitude	country	city	name
+KAGC	AGC	40.3544	-79.9302	US	Pittsburgh	Allegheny County Airport
+KAHN	AHN	33.9488	-83.3256	US	Athens	Athens Ben Epps Airport
+KAPF	APF	26.1526	-81.7753	US	Naples	Naples Municipal Airport
+KATL	ATL	33.6367	-84.4281	US	Atlanta	Hartsfield Jackson Atlanta International Airport
+KAVL	AVL	35.4355	-82.5419	US	Asheville	Asheville Regional Airport
+KBCT	BCT	26.3785	-80.1077	US	Boca Raton	Boca Raton Airport
+KBGR	BGR	44.8064	-68.8267	US	Bangor	Bangor International Airport
+KBVY	BVY	42.5842	-70.9165	US	Beverly	Beverly Regional Airport
+KBWI	BWI	39.1754	-76.6683	US	Baltimore	Baltimore/Washington International Thurgood Marshall Airport
+KCAK	CAK	40.9161	-81.4422	US	Akron	Akron Canton Regional Airport
+KCGF	CGF	41.5651	-81.4864	US	Cleveland	Cuyahoga County Airport
+KCHA	CHA	35.0353	-85.2038	US	Chattanooga	Chattanooga Metropolitan Airport (Lovell Field)
+KCLE	CLE	41.4117	-81.8498	US	Cleveland	Cleveland Hopkins International Airport
+KCLT	CLT	35.2140	-80.9431	US	Charlotte	Charlotte Douglas International Airport
+KCMH	CMH	39.9980	-82.8919	US	Columbus	John Glenn Columbus International Airport
+KCRE	CRE	33.8117	-78.7239	US	North Myrtle Beach	Grand Strand Airport
+KDAB	DAB	29.1825	-81.0595	US	Daytona Beach	Daytona Beach International Airport
+KDJT	DJT	26.6832	-80.0956	US	West Palm Beach	President Donald J. Trump International Airport
+KDSM	DSM	41.5340	-93.6567	US	Des Moines	Des Moines International Airport
+KDTS	DSI	30.4001	-86.4715	US	Destin	Destin Executive Airport
+KECP	ECP	30.3571	-85.7954	US	Panama City Beach	Northwest Florida Beaches International Airport
+KERI	ERI	42.0831	-80.1739	US	Erie	Erie International Tom Ridge Field
+KFRG	FRG	40.7286	-73.4143	US	Farmingdale	Republic Airport
+KGSP	GSP	34.8957	-82.2189	US	Greenville	Greenville-Spartanburg International Airport
+KHPN	HPN	41.0670	-73.7076	US	White Plains	Westchester County Airport
+KHXD	HHH	32.2244	-80.6975	US	Hilton Head Island	Hilton Head Airport
+KIAD	IAD	38.9445	-77.4558	US	Washington	Washington Dulles International Airport
+KIND	IND	39.7173	-86.2944	US	Indianapolis	Indianapolis International Airport
+KIPT	IPT	41.2421	-76.9224	US	Williamsport	Williamsport Regional Airport
+KITH	ITH	42.4910	-76.4584	US	Ithaca	Ithaca Tompkins Regional Airport
+KJAX	JAX	30.4925	-81.6878	US	Jacksonville	Jacksonville International Airport
+KMCO	MCO	28.4294	-81.3090	US	Orlando	Orlando International Airport
+KMIE	MIE	40.2423	-85.3959	US	Muncie	Delaware County Johnson Field
+KORF	ORF	36.8953	-76.2010	US	Norfolk	Norfolk International Airport
+KOSU	OSU	40.0798	-83.0730	US	Columbus	The Ohio State University Airport - Don Scott Field
+KPDK	PDK	33.8763	-84.3021	US	Atlanta	DeKalb Peachtree Airport
+KPHL	PHL	39.8719	-75.2411	US	Philadelphia	Philadelphia International Airport
+KPIR	PIR	44.3827	-100.2860	US	Pierre	Pierre Regional Airport
+KPIT	PIT	40.4915	-80.2329	US	Pittsburgh	Pittsburgh International Airport
+KPNE	PNE	40.0824	-75.0106	US	Philadelphia	Northeast Philadelphia Airport
+KPSM	PSM	43.0779	-70.8233	US	Portsmouth	Portsmouth International Airport at Pease
+KPWK	PWK	42.1142	-87.9015	US	Chicago/Prospect Heights/Wheeling	Chicago Executive Airport
+KRMG	RMG	34.3506	-85.1580	US	Rome	Richard B Russell Airport
+KROA	ROA	37.3255	-79.9754	US	Roanoke	Roanoke–Blacksburg Regional Airport
+KRSW	RSW	26.5347	-81.7528	US	Fort Myers	Southwest Florida International Airport
+KSAV	SAV	32.1266	-81.2000	US	Savannah	Savannah Hilton Head International Airport
+KSGJ	UST	29.9592	-81.3398	US	St Augustine	Northeast Florida Regional Airport
+KSPI	SPI	39.8441	-89.6779	US	Springfield	Abraham Lincoln Capital Airport
+KTEB	TEB	40.8501	-74.0608	US	Teterboro	Teterboro Airport
+KTYS	TYS	35.8110	-83.9940	US	Knoxville	McGhee Tyson Airport
+KWVL	WVL	44.5332	-69.6755	US	Waterville	Waterville Robert Lafleur Airport
+
+flight	from	to	days	last	listed
+OPT314	KRMG	KWVL	0		1
+OPT317	KORF	KHPN	0		1
+OPT353	KTEB	KFRG	0		1
+OPT354	KSPI	KPHL	0		1
+OPT366	KMCO	KRSW	0		1
+OPT369	KBGR	KDJT	0		1
+OPT407	KAGC	KCGF	1	2026-10-19	0
+OPT407	KAHN	KATL	1	2026-10-17	0
+OPT407	KAPF	KECP	1	2026-10-26	0
+OPT407	KATL	KHPN	1	2026-10-17	0
+OPT407	KBCT	KRSW	1	2026-11-11	0
+OPT407	KBVY	KCGF	1	2026-11-24	0
+OPT407	KBWI	KIAD	1	2026-11-15	0
+OPT407	KCAK	KBCT	1	2026-11-11	0
+OPT407	KCGF	KCAK	1	2026-11-11	0
+OPT407	KCGF	KERI	1	2026-12-17	0
+OPT407	KCGF	KIND	1	2026-11-29	0
+OPT407	KCGF	KMIE	1	2026-10-20	0
+OPT407	KCGF	KOSU	1	2026-12-02	0
+OPT407	KCGF	KSAV	1	2026-11-25	0
+OPT407	KCLE	KCGF	1	2026-11-17	0
+OPT407	KCLT	KTYS	1	2026-11-30	0
+OPT407	KCMH	KPIT	1	2026-11-28	0
+OPT407	KCRE	KIAD	1	2026-12-21	0
+OPT407	KDAB	KGSP	1	2026-12-10	0
+OPT407	KDJT	KJAX	1	2026-12-05	0
+OPT407	KDSM	KRSW	1	2026-11-20	0
+OPT407	KDTS	KRSW	1	2026-11-18	0
+OPT407	KECP	KPWK	1	2026-10-27	0
+OPT407	KERI	KGSP	1	2026-12-17	0
+OPT407	KERI	KPSM	1	2026-12-14	0
+OPT407	KGSP	KERI	1	2026-12-14	0
+OPT407	KGSP	KPDK	1	2026-12-10	0
+OPT407	KGSP	KROA	1	2026-12-18	0
+OPT407	KHPN	KTEB	1	2026-10-18	0
+OPT407	KIAD	KAHN	1	2026-10-17	0
+OPT407	KIAD	KCGF	1	2026-12-21	0
+OPT407	KIAD	KCLT	1	2026-11-15	0
+OPT407	KIND	KCLT	1	2026-11-29	0
+OPT407	KIPT	KDTS	1	2026-11-18	0
+OPT407	KITH	KIAD	1	2026-10-16	0
+OPT407	KJAX	KSAV	1	2026-12-05	0
+OPT407	KMIE	KPIR	1	2026-10-20	0
+OPT407	KMIE	KPNE	1	2026-10-25	0
+OPT407	KOSU	KRSW	1	2026-12-02	0
+OPT407	KPDK	KGSP	1	2026-12-13	0
+OPT407	KPHL	KCGF	1	2026-12-16	0
+OPT407	KPIR	KMIE	1	2026-10-24	0
+OPT407	KPIT	KAVL	1	2026-11-28	0
+OPT407	KPNE	KAPF	1	2026-10-25	0
+OPT407	KPSM	KPHL	1	2026-12-15	0
+OPT407	KPWK	KCGF	1	2026-10-27	0
+OPT407	KRSW	KDJT	1	2026-12-02	0
+OPT407	KRSW	KIAD	1	2026-11-12	0
+OPT407	KSAV	KDAB	1	2026-12-10	0
+OPT407	KSAV	KHXD	1	2026-11-26	0
+OPT407	KSGJ	KBWI	1	2026-11-14	0
+OPT407	KTEB	KCHA	1	2026-10-18	0

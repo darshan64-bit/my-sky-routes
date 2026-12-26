@@ -1,0 +1,62 @@
+airport	iata	latitude	longitude	country	city	name
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+EGHH	BOH	50.7805	-1.8396	GB	Bournemouth	Bournemouth Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EHBK	MST	50.9111	5.7694	NL	Maastricht	Maastricht Aachen Airport
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+KEWR	EWR	40.6894	-74.1705	US	Newark	Newark Liberty International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+KRFD	RFD	42.1954	-89.0972	US	Chicago/Rockford	Chicago Rockford International Airport
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+OKKK	KWI	29.2245	47.9698	KW	Kuwait City	Kuwait International Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+RKSI	ICN	37.4691	126.4510	KR	Seoul	Incheon International Airport
+UACC	NQZ	51.0270	71.4671	KZ	Astana	Nursultan Nazarbayev International Airport
+UAKK	KGF	49.6708	73.3344	KZ	Karaganda	Sary-Arka Airport
+UZSA	NVI	40.1176	65.1727	UZ	Navoi	Navoi International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+VVTS	SGN	10.8188	106.6520	VN	Ho Chi Minh City	Tan Son Nhat International Airport
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+WSSS	SIN	1.3502	103.9940	SG	Singapore	Singapore Changi Airport
+ZGSZ	SZX	22.6395	113.8033	CN	Shenzhen	Shenzhen Bao'an International Airport
+
+flight	from	to	days	last	listed
+LGT1	LTBA	EIDW	0		1
+LGT1001	EGHH	OMDW	0		1
+LGT1001	OMDW	RKSI	0		1
+LGT1001	RKSI	ZGSZ	0		1
+LGT2874	OMDW	EBLG	0		1
+LGT2874	VHHH	OMDW	0		1
+LGT2875	EBLG	VHHH	0		1
+LGT2876	UAKK	EBLG	0		1
+LGT2876	VHHH	UAKK	0		1
+LGT3309	EHBK	UACC	0		1
+LGT3321	KLAX	EBLG	0		1
+LGT3325	EHBK	VVTS	0		1
+LGT3326	OMDW	EHBK	0		1
+LGT3326	VVTS	OMDW	0		1
+LGT5502	EGLL	KJFK	0		1
+LGT5503	KJFK	EHBK	0		1
+LGT5519	KRFD	EHBK	0		1
+LGT5523	KJFK	EHBK	0		1
+LGT5524	EHBK	KJFK	0		1
+LGT5533	KJFK	EHBK	0		1
+LGT5534	EHBK	KJFK	0		1
+LGT6603	EHBK	UZSA	0		1
+LGT6603	UZSA	VHHH	0		1
+LGT6604	UZSA	EHBK	0		1
+LGT6604	VHHH	UZSA	0		1
+LGT6607	EHBK	OKKK	0		1
+LGT6611	EHBK	OMDW	0		1
+LGT6612	OMDW	EHBK	0		1
+LGT6633	EHBK	OMDW	0		1
+LGT6633	OMDW	RKSI	0		1
+LGT6633	RKSI	VHHH	0		1
+LGT6634	OMDW	EHBK	0		1
+LGT6634	RKSI	OMDW	0		1
+LGT6634	VHHH	RKSI	0		1
+LGT7	KEWR	EGGW	0		1
+LGT7707	EBLG	WMKK	0		1
+LGT7707	WMKK	WSSS	0		1

@@ -1,0 +1,25 @@
+airport	iata	latitude	longitude	country	city	name
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+HJJJ	JUB	4.8720	31.6011	SS	Juba	Juba International Airport
+HSPN	PZU	19.4346	37.2341	SD	Port Sudan	Port Sudan New International Airport
+HSSK	KRT	15.5895	32.5532	SD	Khartoum	Khartoum International Airport
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+OEMA	MED	24.5534	39.7051	SA	Medina	Prince Mohammad Bin Abdulaziz Airport
+OERK	RUH	24.9576	46.6988	SA	Riyadh	King Khalid International Airport
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+
+flight	from	to	days	last	listed
+SUD102	HSSK	HECA	0		1
+SUD103	HECA	HSSK	0		1
+SUD104	HSPN	HECA	0		1
+SUD148	HSSK	OEJN	0		1
+SUD149	OEJN	HSSK	0		1
+SUD215	OEJN	HSSK	0		1
+SUD218	HSSK	OERK	0		1
+SUD219	OERK	HSSK	0		1
+SUD226	HSSK	OEJN	0		1
+SUD227	OEJN	HSSK	0		1
+SUD230	HSSK	OMAA	0		1
+SUD231	OMAA	HSSK	0		1
+SUD310	HSSK	HJJJ	0		1
+SUD9035	OEMA	HSSK	0		1

@@ -1,0 +1,33 @@
+airport	iata	latitude	longitude	country	city	name
+UCFM	BSZ	43.0613	74.4776	KG	Bishkek	Manas International Airport
+UCFO	OSS	40.6090	72.7933	KG	Osh	Osh International Airport
+UNKL	KJA	56.1757	92.4858	RU	Krasnoyarsk	Krasnoyarsk International Airport
+UNNT	OVB	55.0198	82.6187	RU	Novosibirsk	Novosibirsk Tolmachevo Airport
+URKK	KRR	45.0345	39.1742	RU	Krasnodar	Krasnodar Pashkovsky International Airport
+USRR	SGC	61.3405	73.4058	RU	Surgut	Surgut International Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+UUOB	EGO	50.6438	36.5901	RU	Belgorod	Belgorod International Airport
+ZWWW	URC	43.9136	87.4794	CN	Ürümqi	Ürümqi Tianshan International Airport
+
+flight	from	to	days	last	listed
+LYN404	UUDD	UCFM	0		1
+LYN443	UCFM	USRR	0		1
+LYN444	USRR	UCFM	0		1
+LYN445	UCFO	USRR	0		1
+LYN446	USRR	UCFO	0		1
+LYN457	UCFM	UNNT	0		1
+LYN458	UNNT	UCFM	0		1
+LYN465	UCFM	UNKL	0		1
+LYN466	UNKL	UCFM	0		1
+LYN475	UCFO	UUDD	0		1
+LYN476	UUDD	UCFO	0		1
+LYN477	UCFM	ZWWW	0		1
+LYN478	UCFM	ZWWW	0		1
+LYN485	UCFO	UUDD	0		1
+LYN486	UUDD	UCFO	0		1
+LYN551	UCFO	UNKL	0		1
+LYN552	UNKL	UCFO	0		1
+LYN915	UCFM	URKK	0		1
+LYN916	URKK	UCFM	0		1
+LYN921	UCFM	UUOB	0		1
+LYN922	UUOB	UCFM	0		1

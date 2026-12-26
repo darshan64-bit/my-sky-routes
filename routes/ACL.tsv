@@ -1,0 +1,35 @@
+airport	iata	latitude	longitude	country	city	name
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+MROC	SJO	9.9939	-84.2088	CR	San Jose	Juan Santamaría International Airport
+SEQM	UIO	-0.1254	-78.3543	EC	Quito	Mariscal Sucre International Airport
+SKAR	AXM	4.4528	-75.7664	CO	Armenia	El Eden Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SKCG	CTG	10.4424	-75.5130	CO	Cartagena	Rafael Nuñez International Airport
+SLVR	VVI	-17.6448	-63.1354	BO	Santa Cruz	Viru Viru International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+TNCC	CUR	12.1889	-68.9598	CW	Willemstad	Hato International Airport
+
+flight	from	to	days	last	listed
+ACL1153	TNCC	SKBO	0		1
+ACL1154	SKBO	SEQM	1	2026-11-12	0
+ACL1154	SKBO	TNCC	0		1
+ACL1155	MPTO	SKBO	0		1
+ACL1156	MROC	MPTO	0		1
+ACL1156	SKBO	MROC	0		1
+ACL1158	SKBO	SPJC	0		1
+ACL1160	SKBO	MPTO	17	2026-12-19	0
+ACL1163	SVMI	SKBO	0		1
+ACL1164	SKBO	SVMI	0		1
+ACL1165	KMIA	SKBO	0		1
+ACL1166	SKBO	KMIA	6	2026-12-20	1
+ACL1168	SKBO	SKAR	1	2026-10-22	0
+ACL1169	SKCG	SKBO	0		1
+ACL1170	SKBO	SKCG	0		1
+ACL1171	SEQM	SKBO	0		1
+ACL1172	SKBO	SEQM	17	2026-12-18	1
+ACL5139	SLVR	SKBO	0		1
+ACL862	SKBO	SEQM	4	2026-11-14	0
+ACL864	SKBO	TNCC	0		1
+ACL865	TNCC	SKBO	0		1

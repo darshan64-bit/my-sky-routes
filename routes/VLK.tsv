@@ -1,0 +1,100 @@
+airport	iata	latitude	longitude	country	city	name
+BIKF	KEF	63.9850	-22.6056	IS	Reykjavík	Keflavik International Airport
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EGNM	LBA	53.8659	-1.6606	GB	Leeds	Leeds Bradford Airport
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+LDZA	ZAG	45.7429	16.0688	HR	Zagreb	Zagreb Franjo Tuđman International Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LFLL	LYS	45.7260	5.0901	FR	Lyon	Lyon Saint-Exupéry Airport
+LGKO	KGS	36.7945	27.0911	GR	Kos Island	Kos International Airport "Ippokratis"
+LICC	CTA	37.4668	15.0664	IT	Catania	Catania-Fontanarossa Airport
+LICD	LMP	35.4979	12.6181	IT	Lampedusa	Lampedusa Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LIME	BGY	45.6694	9.7089	IT	Bergamo	Il Caravaggio International Airport
+LIML	LIN	45.4451	9.2767	IT	Milan	Milano Linate Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+RJSN	KIJ	37.9542	139.1122	JP	Niigata	Niigata Airport
+UHHH	KHV	48.5283	135.1886	RU	Khabarovsk	Khabarovsk Novy Airport
+UHPP	PKC	53.1687	158.4511	RU	Petropavlovsk-Kamchatsky	Yelizovo Airport
+UHSS	UUS	46.8855	142.7175	RU	Yuzhno-Sakhalinsk	Yuzhno-Sakhalinsk International Airport
+UHWW	VVO	43.3963	132.1482	RU	Vladivostok	Vladivostok International Airport
+UIII	IKT	52.2667	104.3956	RU	Irkutsk	Irkutsk International Airport
+UNAA	ABA	53.7400	91.3850	RU	Abakan	Abakan International Airport
+UNEE	KEJ	55.2701	86.1072	RU	Kemerovo	Alexei Leonov Kemerovo International Airport
+UNKL	KJA	56.1757	92.4858	RU	Krasnoyarsk	Krasnoyarsk International Airport
+URKK	KRR	45.0345	39.1742	RU	Krasnodar	Krasnodar Pashkovsky International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+WSSS	SIN	1.3502	103.9940	SG	Singapore	Singapore Changi Airport
+
+flight	from	to	days	last	listed
+VLK104	EKCH	BIKF	0		1
+VLK105	EGKK	EDDL	0		1
+VLK131	EDDB	BIKF	0		1
+VLK202	EGKK	BIKF	0		1
+VLK223	EHAM	LGKO	0		1
+VLK224	EHAM	EGKK	0		1
+VLK227	EGNM	LEPA	0		1
+VLK232	LEBL	EGNM	0		1
+VLK2934	LFLL	LICC	0		1
+VLK321	UUWW	UNEE	0		1
+VLK322	UNEE	UUWW	0		1
+VLK340	UUWW	UHHH	0		1
+VLK341	UHWW	UNEE	0		1
+VLK341	UNEE	UUWW	0		1
+VLK361	UHWW	UNAA	0		1
+VLK361	UNAA	UUWW	0		1
+VLK362	UNAA	UHWW	0		1
+VLK362	UUWW	UNAA	0		1
+VLK371	UHWW	UHSS	0		1
+VLK381	UUWW	UNAA	0		1
+VLK382	UNAA	UUWW	0		1
+VLK392	LIME	EGNM	0		1
+VLK397	UHHH	UIII	0		1
+VLK397	UIII	UNKL	0		1
+VLK398	UIII	UHHH	0		1
+VLK398	UNKL	UIII	0		1
+VLK436	UHSS	UHHH	0		1
+VLK442	UHHH	UHPP	0		1
+VLK448	UHHH	UUWW	0		1
+VLK4600	UUEE	UHWW	0		1
+VLK4601	UHWW	UUEE	0		1
+VLK4602	UUEE	UHHH	0		1
+VLK4603	UHHH	UUEE	0		1
+VLK4605	UNAA	UUEE	0		1
+VLK4674	UHWW	VHHH	0		1
+VLK4675	VHHH	UHWW	0		1
+VLK485	UHHH	UIII	0		1
+VLK485	UHWW	UHHH	0		1
+VLK486	UHHH	UHWW	0		1
+VLK486	UIII	UHHH	0		1
+VLK497	UHHH	UNKL	0		1
+VLK497	UHWW	UHHH	0		1
+VLK497	UNKL	URKK	0		1
+VLK6931	LICD	LIMC	0		1
+VLK720	LBSF	LDZA	0		1
+VLK721	LIML	LIRF	0		1
+VLK763	UHWW	VHHH	0		1
+VLK763	VHHH	WSSS	0		1
+VLK764	VHHH	UHWW	0		1
+VLK764	WSSS	VHHH	0		1
+VLK772	VVNB	UHWW	0		1
+VLK808	RJSN	UHWW	0		1
+VLK809	UHHH	RJSN	0		1
+VLK810	RJSN	UHHH	0		1
+VLK8811	UHPP	RJAA	0		1
+VLK8812	RJAA	UHPP	0		1
+VLK8815	UHSS	RJAA	0		1
+VLK8816	RJAA	UHSS	0		1
+VLK8827	UHWW	RJAA	0		1
+VLK8828	RJAA	UHWW	0		1
+VLK8829	UHHH	RJAA	0		1
+VLK8830	RJAA	UHHH	0		1

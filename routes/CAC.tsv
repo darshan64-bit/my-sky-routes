@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+ZSPD	PVG	31.1434	121.8050	CN	Shanghai	Shanghai Pudong International Airport
+
+flight	from	to	days	last	listed
+CAC10	EKCH	ZSPD	0		1

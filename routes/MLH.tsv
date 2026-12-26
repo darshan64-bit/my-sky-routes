@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+EFJY	JYV	62.3995	25.6783	FI	Jyväskylän Maalaiskunta	Jyväskylä Airport
+EFOU	OUL	64.9301	25.3546	FI	Oulu / Oulunsalo	Oulu Airport
+EKBI	BLL	55.7403	9.1570	DK	Billund	Billund Airport
+EYVI	VNO	54.6341	25.2858	LT	Vilnius	Vilnius International Airport
+LBBG	BOJ	42.5699	27.5152	BG	Burgas	Burgas Airport
+LGIR	HER	35.3397	25.1803	GR	Heraklion	Heraklion International Nikos Kazantzakis Airport
+LGRP	RHO	36.4054	28.0862	GR	Rodes Island	Rhodes International Airport "Diagoras"
+LGSA	CHQ	35.5312	24.1507	GR	Souda	Chania International Airport
+
+flight	from	to	days	last	listed
+MLH3092	EKBI	LGSA	0		1
+MLH3711	EFJY	LGRP	0		1
+MLH3811	EFOU	LGRP	0		1
+MLH8322	LGIR	EYVI	0		1
+MLH8451	EYVI	LBBG	0		1
+MLH8452	LBBG	EYVI	0		1

@@ -1,0 +1,42 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+EDFH	HHN	49.9464	7.2617	DE	Hahn	Frankfurt-Hahn Airport
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+FCBB	BZV	-4.2517	15.2530	CG	Brazzaville	Maya-Maya International Airport
+FZAA	FIH	-4.3857	15.4446	CD	Kinshasa	Ndjili International Airport
+LFLX	CHR	46.8602	1.7283	FR	Châteauroux/Déols	Châteauroux Déols airport
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+UBBB	GYD	40.4728	50.0509	AZ	Baku	Heydar Aliyev International Airport
+UTAK	KRW	40.0628	53.0051	TM	Krasnovodsk	Turkmenbaşy International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+ZHCC	CGO	34.5265	113.8492	CN	Zhengzhou	Zhengzhou Xinzheng International Airport
+
+flight	from	to	days	last	listed
+CCC320	EBBR	FZAA	0		1
+CCC320	FZAA	FCBB	0		1
+CCC511	EDDP	SVMI	0		1
+CCC521	EDDP	LFLX	0		1
+CCC537	EBBR	OIIE	0		1
+CCC813	EHAM	UTAK	0		1
+CCC814	UTAK	EBBR	0		1
+CCC814	VHHH	UTAK	0		1
+CCC822	UTAK	EDDP	0		1
+CCC831	EBBR	UBBB	0		1
+CCC832	UTAK	LKPR	0		1
+CCC832	VHHH	UTAK	0		1
+CCC837	EDDP	UTAK	0		1
+CCC837	UTAK	ZHCC	0		1
+CCC83P	EDDP	LKPR	0		1
+CCC841	EBBR	LKPR	0		1
+CCC842	UTAK	EBBR	0		1
+CCC842	VHHH	UTAK	0		1
+CCC846	UTAK	EDFH	0		1
+CCC846	VHHH	UTAK	0		1
+CCC865	EDDP	UTAK	0		1
+CCC866	UTAK	EDDP	0		1
+CCC866	ZHCC	UTAK	0		1
+CCC86P	EBBR	EDDP	0		1
+CCC873	EDFH	UTAK	0		1

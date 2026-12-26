@@ -1,0 +1,33 @@
+airport	iata	latitude	longitude	country	city	name
+KFLL	FLL	26.0726	-80.1527	US	Fort Lauderdale	Fort Lauderdale Hollywood International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+SABE	AEP	-34.5594	-58.4155	AR	Buenos Aires	Aeroparque Jorge Newbery
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SECU	CUE	-2.8895	-78.9844	EC	Cuenca	Mariscal Lamar Airport
+SEGU	GYE	-2.1574	-79.8836	EC	Guayaquil	José Joaquín de Olmedo International Airport
+SEQM	UIO	-0.1254	-78.3543	EC	Quito	Mariscal Sucre International Airport
+SEST	SCY	-0.9102	-89.6174	EC	San Cristóbal	San Cristóbal Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+
+flight	from	to	days	last	listed
+TAE101	SEQM	SAEZ	0		1
+TAE173	SEQM	SECU	0		1
+TAE175	SEQM	SECU	0		1
+TAE195	SEGU	SEST	0		1
+TAE195	SEQM	SEGU	0		1
+TAE317	SEQM	SEGU	0		1
+TAE518	SBGR	SPJC	0		1
+TAE524	SEQM	SKBO	0		1
+TAE524	SKBO	SVMI	0		1
+TAE525	SKBO	SEQM	0		1
+TAE525	SVMI	SKBO	0		1
+TAE541	SEQM	SABE	0		1
+TAE550	SEGU	KJFK	0		1
+TAE551	KJFK	SEGU	0		1
+TAE5551	KJFK	SEQM	0		1
+TAE565	KFLL	SEGU	0		1
+TAE566	SEGU	KFLL	0		1
+TAE758	SEGU	KJFK	0		1

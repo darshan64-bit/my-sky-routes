@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+EGKB	BQH	51.3308	0.0325	GB	London	London Biggin Hill Airport
+EHRD	RTM	51.9569	4.4372	NL	Rotterdam	Rotterdam The Hague Airport
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+OOMS	MCT	23.6002	58.2853	OM	Muscat	Muscat International Airport
+VTBU	UTP	12.6799	101.0050	TH	Rayong	U-Tapao–Rayong–Pattaya International Airport
+VTSP	HKT	8.1133	98.3174	TH	Phuket	Phuket International Airport
+ZBAA	PEK	40.0773	116.5967	CN	Beijing	Beijing Capital International Airport
+
+flight	from	to	days	last	listed
+SHE32F	KIAH	EHRD	0		1
+SHE32G	EHRD	OOMS	0		1
+SHE952	ZBAA	EGKB	0		1
+SHE9901	VTSP	VTBU	1	2026-11-17	0

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+LFSB	BSL	47.6007	7.5211	FR	Saint-Louis	EuroAirport Basel–Mulhouse–Freiburg
+
+flight	from	to	days	last	listed
+ESZ14NM	LFSB	EKCH	0		1

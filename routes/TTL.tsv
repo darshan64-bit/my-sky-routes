@@ -1,0 +1,33 @@
+airport	iata	latitude	longitude	country	city	name
+SBCF	CNF	-19.6357	-43.9669	BR	Belo Horizonte	Tancredo Neves International Airport
+SBCT	CWB	-25.5285	-49.1758	BR	Curitiba	Curitiba-Afonso Pena International Airport
+SBEG	MAO	-3.0386	-60.0497	BR	Manaus	Eduardo Gomes International Airport
+SBFL	FLN	-27.6703	-48.5525	BR	Florianópolis	Hercílio Luz International Airport
+SBGL	GIG	-22.8100	-43.2506	BR	Rio De Janeiro	Rio de Janeiro Galeão – Tom Jobim International Airport
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SBPA	POA	-29.9940	-51.1675	BR	Porto Alegre	Porto Alegre-Salgado Filho International Airport
+SBRF	REC	-8.1275	-34.9230	BR	Recife	Recife/Guararapes - Gilberto Freyre International Airport
+SBVT	VIX	-20.2580	-40.2850	BR	Vitória	Eurico de Aguiar Salles International Airport
+
+flight	from	to	days	last	listed
+TTL5678	SBPA	SBGR	0		1
+TTL5679	SBGR	SBPA	0		1
+TTL5680	SBCT	SBGR	0		1
+TTL5680	SBFL	SBCT	0		1
+TTL5681	SBGR	SBFL	0		1
+TTL5682	SBVT	SBGR	0		1
+TTL5683	SBGL	SBVT	0		1
+TTL5683	SBGR	SBGL	0		1
+TTL5684	SBRF	SBGR	0		1
+TTL5685	SBGR	SBRF	0		1
+TTL5686	SBCF	SBGR	0		1
+TTL5686	SBRF	SBCF	0		1
+TTL5687	SBGR	SBRF	0		1
+TTL5688	SBFL	SBGR	0		1
+TTL5688	SBPA	SBFL	0		1
+TTL5689	SBFL	SBPA	0		1
+TTL5689	SBGR	SBFL	0		1
+TTL9901	SBGR	SBGL	0		1
+TTL9902	SBGL	SBGR	0		1
+TTL9983	SBGR	SBEG	0		1
+TTL9984	SBEG	SBGR	0		1

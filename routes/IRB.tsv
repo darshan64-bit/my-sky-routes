@@ -1,0 +1,53 @@
+airport	iata	latitude	longitude	country	city	name
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+LTBJ	ADB	38.2924	27.1570	TR	İzmir	Adnan Menderes International Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OAKB	KBL	34.5659	69.2123	AF	Kabul	Kabul International Airport
+OIAW	AWZ	31.3364	48.7638	IR	Ahwaz	Qasem Soleimani International Airport
+OIBK	KIH	26.5254	53.9805	IR	Kish Island	Kish International Airport
+OIFM	IFN	32.7551	51.8839	IR	Isfahan	Isfahan Shahid Beheshti International Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OIII	THR	35.6892	51.3144	IR	Tehran	Mehrabad International Airport
+OIKB	BND	27.2183	56.3778	IR	Bandar Abbas	Bandar Abbas International Airport
+OIMM	MHD	36.2348	59.6429	IR	Mashhad	Mashhad International Airport
+OISS	SYZ	29.5392	52.5898	IR	Shiraz	Shiraz Shahid Dastghaib International Airport
+OITR	OMH	37.6681	45.0687	IR	Urmia	Urmia Airport
+OITT	TBZ	38.1339	46.2350	IR	Tabriz	Tabriz International Airport
+OIZC	ZBR	25.4432	60.3822	IR	Chabahar	Chabahar Konarak International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+
+flight	from	to	days	last	listed
+IRB710	EGLL	OIIE	0		1
+IRB8097	OIBK	OIII	0		1
+IRB912	OIII	OIKB	0		1
+IRB913	OIKB	OIII	0		1
+IRB919	OIZC	OIII	0		1
+IRB954	OIMM	OIAW	0		1
+IRB9700	OIIE	LTFM	0		1
+IRB9701	LTFM	OIIE	0		1
+IRB9702	OIIE	LTFM	0		1
+IRB9703	LTFM	OIIE	0		1
+IRB9708	LTFM	OITT	0		1
+IRB9709	OITT	LTFM	0		1
+IRB9710	OIIE	LTFM	0		1
+IRB9711	LTFM	OIIE	0		1
+IRB9718	OITT	LTFM	0		1
+IRB9720	OIIE	OMDB	0		1
+IRB9721	OMDB	OIIE	0		1
+IRB9722	OIMM	OMDB	0		1
+IRB9723	OMDB	OIMM	0		1
+IRB9729	OIFM	LTFM	0		1
+IRB973	OIBK	OITT	0		1
+IRB9730	LTFM	OISS	0		1
+IRB9731	OISS	LTFM	0		1
+IRB9734	LTFM	OIMM	0		1
+IRB9735	OIMM	LTFM	0		1
+IRB9737	OMDB	OISS	0		1
+IRB9740	OIIE	LTBJ	0		1
+IRB9741	LTBJ	OIIE	0		1
+IRB9744	OIFM	LTFM	0		1
+IRB9745	LTFM	OIFM	0		1
+IRB9746	OITR	LTFM	0		1
+IRB9782	OIIE	OAKB	0		1
+IRB9783	OAKB	OIIE	0		1
+IRB997	OIBK	OIII	0		1

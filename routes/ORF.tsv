@@ -1,0 +1,19 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+OBBI	BAH	26.2673	50.6376	BH	Manama	Bahrain International Airport
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+OOMS	MCT	23.6002	58.2853	OM	Muscat	Muscat International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+
+flight	from	to	days	last	listed
+ORF3	LTAI	OOMS	1	2026-11-13	0
+ORF3	OBBI	OOMS	1	2026-10-28	0
+ORF3	OMAA	OOMS	2	2026-12-10	0
+ORF3	OOMS	EBBR	1	2026-12-13	0
+ORF3	OOMS	LTAI	1	2026-11-10	0
+ORF3	OOMS	OBBI	1	2026-10-28	0
+ORF3	OOMS	OMAA	2	2026-12-10	0
+ORF3	VTBS	OOMS	1	2026-11-04	0
+ORF6	EGSS	OOMS	0		1

@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+DAAG	ALG	36.6939	3.2145	DZ	Algiers	Houari Boumediene Airport
+DAOO	ORN	35.6206	-0.6225	DZ	Oran	Oran Es-Sénia (Ahmed Ben Bella) International Airport
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDLP	PAD	51.6125	8.6175	DE	Paderborn	Paderborn Lippstadt Airport
+LFBO	TLS	43.6291	1.3638	FR	Toulouse	Toulouse-Blagnac Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+
+flight	from	to	days	last	listed
+DVA1044	DAAG	LFBO	0		1
+DVA1085	DAOO	LFPG	0		1
+DVA2071	EDDF	DAAG	0		1
+DVA365	EDLP	EDDF	0		1

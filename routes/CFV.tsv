@@ -1,0 +1,16 @@
+airport	iata	latitude	longitude	country	city	name
+MMGL	GDL	20.5233	-103.3101	MX	Guadalajara	Guadalajara International Airport
+MMPB	PBC	19.1585	-98.3716	MX	Puebla	Hermanos Serdán International Airport
+MMSD	SJD	23.1519	-109.7207	MX	San José del Cabo	Los Cabos International Airport
+MMTG	TGZ	16.5616	-93.0257	MX	Tuxtla Gutiérrez	Angel Albino Corzo International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+SKPQ	PAL	5.4836	-74.6574	CO	La Dorada	German Olano Air Base
+
+flight	from	to	days	last	listed
+CFV710	MMPB	MMTG	0		1
+CFV729	MMGL	MMSD	0		1
+CFV729	MMPB	MMGL	0		1
+CFV729	MMTG	MMPB	0		1
+CFV729	MMUN	SKPQ	0		1
+CFV729	SKPQ	MMTG	0		1
+CFV730	SKPQ	MMUN	0		1

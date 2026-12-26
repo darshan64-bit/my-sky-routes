@@ -1,0 +1,62 @@
+airport	iata	latitude	longitude	country	city	name
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+EDDT	TXL	52.5597	13.2877	DE	Berlin	Berlin-Tegel International Airport
+EDFH	HHN	49.9464	7.2617	DE	Hahn	Frankfurt-Hahn Airport
+EETN	TLL	59.4132	24.8326	EE	Tallinn	Lennart Meri Tallinn Airport
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+EGPF	GLA	55.8719	-4.4331	GB	Glasgow	Glasgow Airport
+KGSP	GSP	34.8957	-82.2189	US	Greenville	Greenville-Spartanburg International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+LEAL	ALC	38.2822	-0.5582	ES	Alicante	Alicante-Elche Miguel Hernández Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LEZG	ZAZ	41.6662	-1.0415	ES	Zaragoza	Zaragoza Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+MMMX	MEX	19.4358	-99.0703	MX	Mexico City	Mexico City Benito Juárez International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+OAKB	KBL	34.5659	69.2123	AF	Kabul	Kabul International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+PANC	ANC	61.1790	-149.9926	US	Anchorage	Ted Stevens Anchorage International Airport
+VVTS	SGN	10.8188	106.6520	VN	Ho Chi Minh City	Tan Son Nhat International Airport
+WADD	DPS	-8.7484	115.1671	ID	Denpasar-Bali Island	Denpasar I Gusti Ngurah Rai International Airport
+ZGHA	CSX	28.1892	113.2200	CN	Changsha	Changsha Huanghua International Airport
+ZGSZ	SZX	22.6395	113.8033	CN	Shenzhen	Shenzhen Bao'an International Airport
+ZWWW	URC	43.9136	87.4794	CN	Ürümqi	Ürümqi Tianshan International Airport
+
+flight	from	to	days	last	listed
+PLM1003	LEMD	MMUN	0		1
+PLM200	EETN	LEZG	0		1
+PLM200	ZGSZ	EETN	0		1
+PLM228P	LEMD	LTFM	1	2026-10-26	0
+PLM231P	LTFM	LEMD	1	2026-11-29	0
+PLM233P	LEAL	LEMD	1	2026-12-02	0
+PLM356	LGAV	EGBB	0		1
+PLM356	OAKB	LGAV	0		1
+PLM361	OAKB	OMDB	0		1
+PLM361	OMDB	EGBB	0		1
+PLM37	EETN	EDFH	0		1
+PLM37	ZWWW	EETN	0		1
+PLM500P	LEMD	EDDT	0		1
+PLM502	ZGSZ	EDDP	0		1
+PLM5103	MMUN	LEMD	0		1
+PLM526	EDDM	KGSP	0		1
+PLM527P	MMMX	PANC	0		1
+PLM527P	PANC	ZGHA	0		1
+PLM571P	LEMD	EGPF	1	2026-12-17	0
+PLM6008	LEMD	MDPC	0		1
+PLM6108	EETN	LEMD	0		1
+PLM6126	EETN	LEMD	0		1
+PLM7003	LEMD	MMUN	0		1
+PLM940	LEZG	KMIA	0		1
+PLM9420	LGAV	WADD	0		1
+PLM963	EDFH	KJFK	0		1
+PLM963	ZGSZ	EDFH	0		1
+PLM980	EETN	KJFK	0		1
+PLM980	ZGSZ	EETN	0		1
+PLM980P	EETN	ZGSZ	0		1
+PLM980P	KJFK	EETN	0		1
+PLM999	EETN	KJFK	0		1
+PLM999	VVTS	EETN	0		1

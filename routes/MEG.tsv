@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+PTRO	ROR	7.3670	134.5441	PW	Babelthuap Island	Roman Tmetuchl International Airport
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+VMMC	MFM	22.1496	113.5920	MO	Taipa	Macau International Airport
+VRMM	MLE	4.1918	73.5291	MV	Malé	Velana International Airport
+ZBAA	PEK	40.0773	116.5967	CN	Beijing	Beijing Capital International Airport
+
+flight	from	to	days	last	listed
+MEG188	VRMM	ZBAA	0		1
+MEG189	RJAA	ZBAA	0		1
+MEG6153	PTRO	VHHH	0		1
+MEG6156	VMMC	PTRO	0		1
+MEG6157	PTRO	VMMC	0		1
+MEG6158	VHHH	PTRO	0		1

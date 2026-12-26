@@ -1,0 +1,32 @@
+airport	iata	latitude	longitude	country	city	name
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+VCBI	CMB	7.1808	79.8841	LK	Colombo	Bandaranaike International Colombo Airport
+VGHS	DAC	23.8433	90.3978	BD	Dhaka	Hazrat Shahjalal International Airport
+VOMM	MAA	12.9900	80.1693	IN	Chennai	Chennai International Airport
+VRMM	MLE	4.1918	73.5291	MV	Malé	Velana International Airport
+VVTS	SGN	10.8188	106.6520	VN	Ho Chi Minh City	Tan Son Nhat International Airport
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+
+flight	from	to	days	last	listed
+EXV362	VVTS	VCBI	0		1
+EXV721	VCBI	WMKK	0		1
+EXV722	WMKK	VCBI	0		1
+EXV724	WMKK	VCBI	0		1
+EXV811	VCBI	VRMM	0		1
+EXV812	VRMM	VCBI	0		1
+EXV813	VCBI	VRMM	0		1
+EXV814	VRMM	VCBI	0		1
+EXV821	VCBI	OMDB	0		1
+EXV822	OMDB	VCBI	0		1
+EXV823	VCBI	OMDB	0		1
+EXV824	OMDB	VCBI	0		1
+EXV831	VCBI	VOMM	0		1
+EXV832	VOMM	VCBI	0		1
+EXV833	VCBI	VOMM	0		1
+EXV834	VOMM	VCBI	0		1
+EXV911	VCBI	VGHS	0		1
+EXV912	VGHS	VCBI	0		1
+EXV922	VRMM	VCBI	0		1
+EXV924	VRMM	VCBI	0		1
+EXV931	VCBI	VGHS	0		1
+EXV932	VGHS	VCBI	0		1

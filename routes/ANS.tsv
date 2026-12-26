@@ -1,0 +1,74 @@
+airport	iata	latitude	longitude	country	city	name
+SABE	AEP	-34.5594	-58.4155	AR	Buenos Aires	Aeroparque Jorge Newbery
+SACO	COR	-31.3123	-64.2083	AR	Cordoba	Ingeniero Aeronáutico Ambrosio L.V. Taravella International Airport
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SAME	MDZ	-32.8317	-68.7929	AR	Mendoza	Governor Francisco Gabrielli International Airport
+SANR	RHD	-27.4966	-64.9360	AR	Termas de Río Hondo	Termas de Río Hondo international Airport
+SANT	TUC	-26.8374	-65.1042	AR	San Miguel de Tucuman	Teniente Benjamín Matienzo International Airport
+SARI	IGR	-25.7373	-54.4734	AR	Puerto Iguazu	Cataratas Del Iguazú International Airport
+SASA	SLA	-24.8560	-65.4862	AR	Salta	Martín Miguel de Güemes International Airport
+SASJ	JUJ	-24.3928	-65.0978	AR	San Salvador de Jujuy	Gobernador Horacio Guzman International Airport
+SAVC	CRD	-45.7869	-67.4634	AR	Comodoro Rivadavia	General Enrique Mosconi International Airport
+SAVY	PMY	-42.7592	-65.1027	AR	Puerto Madryn	El Tehuelche Airport
+SAZB	BHI	-38.7250	-62.1693	AR	Bahia Blanca	Comandante Espora Airport
+SAZS	BRC	-41.1512	-71.1575	AR	San Carlos de Bariloche	Teniente Luis Candelaria International Airport
+SBFL	FLN	-27.6703	-48.5525	BR	Florianópolis	Hercílio Luz International Airport
+SBPA	POA	-29.9940	-51.1675	BR	Porto Alegre	Porto Alegre-Salgado Filho International Airport
+SBPS	BPS	-16.4384	-39.0806	BR	Porto Seguro	Porto Seguro International Airport
+SCEL	SCL	-33.3930	-70.7858	CL	Santiago	Comodoro Arturo Merino Benítez International Airport
+SUMU	MVD	-34.8356	-56.0265	UY	Montevideo	Carrasco General Cesáreo L. Berisso International Airport
+
+flight	from	to	days	last	listed
+ANS300	SAEZ	SACO	13	2026-12-04	0
+ANS302	SAEZ	SACO	1	2026-12-03	0
+ANS303	SACO	SAEZ	5	2026-12-02	0
+ANS304	SAEZ	SACO	1	2026-11-19	0
+ANS400	SAEZ	SAZS	0		1
+ANS401	SAZS	SAEZ	0		1
+ANS402	SAEZ	SAZS	0		1
+ANS403	SAZS	SAEZ	0		1
+ANS541	SAZS	SAEZ	0		1
+ANS550	SABE	SAVY	0		1
+ANS551	SAVY	SABE	0		1
+ANS552	SABE	SAVC	0		1
+ANS553	SAVC	SABE	0		1
+ANS555	SAVY	SABE	0		1
+ANS562	SABE	SANR	0		1
+ANS570	SABE	SARI	0		1
+ANS571	SARI	SABE	0		1
+ANS573	SARI	SABE	0		1
+ANS574	SABE	SARI	0		1
+ANS605	SBPS	SAEZ	0		1
+ANS614	SABE	SBPA	0		1
+ANS620	SABE	SACO	0		1
+ANS621	SACO	SABE	0		1
+ANS623	SAZS	SAEZ	0		1
+ANS637	SANR	SABE	0		1
+ANS650	SAEZ	SAZS	0		1
+ANS654	SAZB	SAEZ	1	2026-10-24	0
+ANS663	SAZS	SAEZ	0		1
+ANS681	SCEL	SAEZ	2	2026-12-21	0
+ANS700	SCEL	SBFL	3	2026-12-08	0
+ANS701	SBFL	SAEZ	2	2026-11-17	0
+ANS701	SBFL	SCEL	1	2026-12-14	0
+ANS701	SCEL	SAEZ	3	2026-12-15	0
+ANS702	SCEL	SAEZ	1	2026-12-08	0
+ANS851	SASA	SABE	0		1
+ANS854	SABE	SASJ	0		1
+ANS855	SASJ	SABE	0		1
+ANS856	SABE	SASA	0		1
+ANS858	SABE	SANT	0		1
+ANS859	SANT	SABE	0		1
+ANS860	SABE	SAZS	0		1
+ANS861	SAZS	SABE	0		1
+ANS870	SABE	SAME	0		1
+ANS871	SAME	SABE	0		1
+ANS872	SABE	SAME	0		1
+ANS891	SACO	SABE	0		1
+ANS892	SABE	SACO	0		1
+ANS893	SACO	SABE	0		1
+ANS900	SAEZ	SUMU	2	2026-11-28	0
+ANS901	SBFL	SAEZ	1	2026-12-23	0
+ANS901	SUMU	SAEZ	2	2026-11-28	0
+ANS902	SAEZ	SUMU	2	2026-11-29	0
+ANS903	SUMU	SAEZ	2	2026-11-29	0

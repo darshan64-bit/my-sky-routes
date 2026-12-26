@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+UUOO	VOZ	51.8143	39.2309	RU	Voronezh	Voronezh International Airport
+
+flight	from	to	days	last	listed
+POT761	UUOO	EDDM	0		1

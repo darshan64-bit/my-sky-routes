@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+EGPA	KOI	58.9579	-2.9051	GB	Orkney Islands	Kirkwall Airport
+EGPB	LSI	59.8789	-1.2956	GB	Lerwick	Sumburgh Airport
+EGPD	ABZ	57.2019	-2.1978	GB	Aberdeen	Aberdeen International Airport
+EGPE	INV	57.5425	-4.0475	GB	Inverness	Inverness Airport
+EGPH	EDI	55.9501	-3.3723	GB	Edinburgh	Edinburgh Airport
+
+flight	from	to	days	last	listed
+BDI18B	EGPA	EGPE	0		1
+BDI18P	EGPD	EGPE	0		1
+BDI20A	EGPD	EGPB	0		1
+BDI20C	EGPA	EGPD	0		1
+BDI20N	EGPD	EGPB	0		1
+BDI20S	EGPA	EGPD	0		1
+BDI29A	EGPE	EGPD	0		1
+BDI29B	EGPD	EGPH	0		1
+BDI29C	EGPH	EGPD	0		1

@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+SBBR	BSB	-15.8692	-47.9208	BR	Brasília	Presidente Juscelino Kubitschek International Airport
+SBGL	GIG	-22.8100	-43.2506	BR	Rio De Janeiro	Rio de Janeiro Galeão – Tom Jobim International Airport
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SBKP	VCP	-23.0074	-47.1345	BR	Campinas	Viracopos International Airport
+SBSR	SJP	-20.8171	-49.4070	BR	São José Do Rio Preto	Prof. Eribelto Manoel Reino State Airport
+
+flight	from	to	days	last	listed
+AGX3493	SBSR	SBGR	0		1
+AGX3641	SBBR	SBKP	0		1
+AGX3641	SBKP	SBGL	0		1

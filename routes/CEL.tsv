@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+DBBB	COO	6.3572	2.3843	BJ	Cotonou	Cotonou Cadjehoun International Airport
+DXXX	LFW	6.1656	1.2545	TG	Lomé	Lomé–Tokoin International Airport
+FGSL	SSG	3.7553	8.7087	GQ	Malabo	Malabo International Airport
+GOBD	DSS	14.6709	-17.0728	SN	Diass	Blaise Diagne International Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+
+flight	from	to	days	last	listed
+CEL366	DBBB	DXXX	0		1
+CEL366	DXXX	FGSL	0		1
+CEL366	FGSL	DBBB	0		1
+CEL371	DBBB	FGSL	0		1
+CEL371	GOBD	DBBB	0		1
+CEL501	LEMD	FGSL	0		1

@@ -1,0 +1,130 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EBCI	CRL	50.4620	4.4596	BE	Brussels	Brussels South Charleroi Airport
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EBOS	OST	51.1998	2.8747	BE	Ostend	Ostend-Bruges International Airport
+EFTP	TMP	61.4141	23.6044	FI	Tampere / Pirkkala	Tampere-Pirkkala Airport
+EGAA	BFS	54.6575	-6.2158	GB	Belfast	Belfast International Airport
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EGNX	EMA	52.8311	-1.3281	GB	Nottingham	East Midlands Airport
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+ENAL	AES	62.5604	6.1108	NO	Ålesund	Ålesund Airport
+ENBR	BGO	60.2934	5.2181	NO	Bergen	Bergen Airport, Flesland
+ENGM	OSL	60.1939	11.1004	NO	Oslo	Oslo-Gardermoen International Airport
+ENHD	HAU	59.3453	5.2084	NO	Karmøy	Haugesund Airport, Karmøy
+ENRY		59.3788	10.7854	NO	Rygge	Moss Airport, Rygge
+ENTO	TRF	59.1867	10.2586	NO	Torp	Sandefjord Airport, Torp
+ENVA	TRD	63.4578	10.9240	NO	Trondheim	Trondheim Airport, Værnes
+EPGD	GDN	54.3776	18.4662	PL	Gdańsk	Gdańsk Lech Wałęsa Airport
+EPKT	KTW	50.4760	19.0807	PL	Katowice	Katowice Wojciech Korfanty International Airport
+EPWA	WAW	52.1657	20.9671	PL	Warsaw	Warsaw Chopin Airport
+EPWR	WRO	51.1037	16.8821	PL	Wrocław	Copernicus Wrocław Airport
+ESGG	GOT	57.6628	12.2798	SE	Gothenburg	Göteborg Landvetter Airport
+ESMS	MMX	55.5356	13.3763	SE	Malmö	Malmö Sturup Airport
+ESPA	LLA	65.5438	22.1220	SE	Luleå	Luleå Airport
+ESSA	ARN	59.6485	17.9288	SE	Stockholm	Stockholm-Arlanda Airport
+GCLP	LPA	27.9319	-15.3866	ES	Gran Canaria Island	Gran Canaria Airport
+KBFI	BFI	47.5270	-122.2999	US	Seattle	King County International Airport - Boeing Field
+KBWI	BWI	39.1754	-76.6683	US	Baltimore	Baltimore/Washington International Thurgood Marshall Airport
+KCVG	CVG	39.0488	-84.6678	US	Cincinnati	Cincinnati Northern Kentucky International Airport
+KELP	ELP	31.8099	-106.3756	US	El Paso	El Paso International Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+LBBG	BOJ	42.5699	27.5152	BG	Burgas	Burgas Airport
+LDDU	DBV	42.5622	18.2655	HR	Dubrovnik	Dubrovnik Ruđer Bošković Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LFMN	NCE	43.6584	7.2159	FR	Nice	Nice-Côte d'Azur Airport
+LFPB	LBG	48.9623	2.4365	FR	Paris	Paris-Le Bourget International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LFPO	ORY	48.7295	2.3590	FR	Paris	Paris-Orly Airport
+LFQQ	LIL	50.5666	3.1024	FR	Lille/Lesquin	Lille Airport
+LGSA	CHQ	35.5312	24.1507	GR	Souda	Chania International Airport
+LSGG	GVA	46.2381	6.1090	CH	Geneva	Geneva International Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+LTBJ	ADB	38.2924	27.1570	TR	İzmir	Adnan Menderes International Airport
+LTBS	DLM	36.7131	28.7925	TR	Dalaman	Dalaman International Airport
+LTCG	TZX	40.9951	39.7897	TR	Trabzon	Trabzon International Airport
+LTFE	BJV	37.2493	27.6640	TR	Bodrum	Milas Bodrum International Airport
+LTFJ	SAW	40.8986	29.3092	TR	Istanbul	Istanbul Sabiha Gökçen International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+
+flight	from	to	days	last	listed
+ABC0	LFPO	LDDU	0		1
+ABC101	LGSA	EPWR	0		1
+ABC1817	KBFI	KLAX	0		1
+ABC1882	EBCI	LTAI	0		1
+ABC1917	KLAX	KBFI	0		1
+ABC223	LTAI	EFTP	0		1
+ABC233	LSGG	LFPB	0		1
+ABC25	EPWA	EPWR	0		1
+ABC2573	LTBJ	EBBR	0		1
+ABC2581	LTBS	EBBR	0		1
+ABC2886	EBOS	LTBJ	0		1
+ABC2887	LTFE	EBLG	0		1
+ABC31	EPWA	EPGD	0		1
+ABC3576	EBOS	LTAI	0		1
+ABC3577	LTAI	EBBR	0		1
+ABC413	LFPB	LEBL	0		1
+ABC441	LTAI	ENVA	0		1
+ABC442	ESGG	LTAI	0		1
+ABC4437	LTFJ	EGKK	0		1
+ABC4572	EBBR	LTAI	0		1
+ABC4573	LTBJ	EBBR	0		1
+ABC4581	LTBS	EBBR	0		1
+ABC468	ENRY	LTAI	0		1
+ABC469	LTAI	ENHD	0		1
+ABC470	ENHD	LTAI	0		1
+ABC481	LTAI	EKCH	0		1
+ABC482	EKCH	LTAI	0		1
+ABC524	LFPG	LTBA	0		1
+ABC529	KCVG	KELP	0		1
+ABC534	GCLP	EKCH	0		1
+ABC539	LTBJ	LFQQ	0		1
+ABC555	KCVG	KBWI	0		1
+ABC5577	LTAI	EBBR	0		1
+ABC5579	LTFE	EBBR	0		1
+ABC577	LTAI	EBBR	0		1
+ABC5886	EBOS	EBLG	0		1
+ABC601	LTBJ	EGCC	0		1
+ABC602	EGCC	LTBJ	0		1
+ABC626	EGNX	LTAI	0		1
+ABC6357	EPKT	LBBG	0		1
+ABC6358	EPKT	LBBG	0		1
+ABC639	LTBS	EGAA	0		1
+ABC640	EGAA	LTBS	0		1
+ABC654	EGNX	LTBS	0		1
+ABC6572	EBBR	LTAI	0		1
+ABC6577	LTAI	EBBR	0		1
+ABC6579	LTFE	EBBR	0		1
+ABC6881	LTAI	EBBR	0		1
+ABC6888	EBOS	LTFE	0		1
+ABC712	EHAM	LTAI	0		1
+ABC741	LTAI	ENVA	0		1
+ABC743	LTAI	ENGM	0		1
+ABC744	ESPA	LTAI	0		1
+ABC752	ENBR	LTAI	0		1
+ABC7581	LTBS	EBBR	0		1
+ABC7882	EBBR	LTBA	0		1
+ABC7883	LTAI	EBOS	0		1
+ABC7884	EBOS	LTAI	0		1
+ABC831	LTAI	ESMS	0		1
+ABC832	ESMS	ESSA	0		1
+ABC833	LTAI	ENAL	0		1
+ABC834	ESGG	LTAI	0		1
+ABC835	LTAI	ESGG	0		1
+ABC836	ESGG	LTAI	0		1
+ABC841	LTAI	ENGM	0		1
+ABC842	ENGM	LTAI	0		1
+ABC844	ENTO	LTAI	0		1
+ABC849	LTBS	ENBR	0		1
+ABC850	ENBR	LTBS	0		1
+ABC851	LTAI	ENBR	0		1
+ABC852	ENBR	LTAI	0		1
+ABC908	LTCG	EKCH	0		1
+ABC910	EGGW	LFMN	0		1
+ABC917	LEBL	LFPB	0		1
+ABC9533	EPWA	EKCH	0		1
+ABC973	MMUN	LFPO	0		1

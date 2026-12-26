@@ -1,0 +1,22 @@
+airport	iata	latitude	longitude	country	city	name
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGNX	EMA	52.8311	-1.3281	GB	Nottingham	East Midlands Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+EGVN	BZZ	51.7500	-1.5836	GB	Brize Norton	RAF Brize Norton
+EGYP	MPN	-51.8226	-58.4458	FK	Mount Pleasant	Mount Pleasant Airport / RAF Mount Pleasant
+GVAC	SID	16.7414	-22.9494	CV	Espargos	Amílcar Cabral International Airport
+
+flight	from	to	days	last	listed
+TOW2230	EGVN	GVAC	0		1
+TOW2230	GVAC	EGYP	0		1
+TOW2231	EGYP	GVAC	0		1
+TOW2231	GVAC	EGVN	0		1
+TOW2232	EGVN	GVAC	0		1
+TOW2232	GVAC	EGYP	0		1
+TOW2233	EGSS	EGNX	1	2026-11-07	0
+TOW2233	EGSS	EGVN	1	2026-11-28	0
+TOW2233	EGYP	GVAC	0		1
+TOW2233	GVAC	EGVN	0		1
+TOW354P	EGCC	EGSS	1	2026-11-06	0
+TOW863	EGNX	EGVN	1	2026-11-13	0
+TOW875P	EGCC	EGNX	1	2026-11-08	0

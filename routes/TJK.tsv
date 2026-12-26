@@ -1,0 +1,39 @@
+airport	iata	latitude	longitude	country	city	name
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+UAAA	ALA	43.3543	77.0428	KZ	Almaty	Almaty International Airport
+UADD	DMB	42.8536	71.3036	KZ	Taraz	Taraz International Airport
+UCFM	BSZ	43.0613	74.4776	KG	Bishkek	Manas International Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+UNNT	OVB	55.0198	82.6187	RU	Novosibirsk	Novosibirsk Tolmachevo Airport
+USNN	NJC	60.9493	76.4836	RU	Nizhnevartovsk	Nizhnevartovsk Airport
+USRR	SGC	61.3405	73.4058	RU	Surgut	Surgut International Airport
+USSS	SVX	56.7431	60.8027	RU	Yekaterinburg	Koltsovo Airport
+UTDD	DYU	38.5437	68.8230	TJ	Dushanbe	Dushanbe International Airport
+UTDL	LBD	40.2154	69.6947	TJ	Khudzhand	Khujand International Airport
+UTDT	KQT	37.8663	68.8645	TJ	Kurgan-Tyube	Bokhtar International Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+
+flight	from	to	days	last	listed
+TJK106	OIIE	UTDD	0		1
+TJK4702	UUDD	UTDT	0		1
+TJK4801	UADD	USSS	0		1
+TJK4805	UTDD	USRR	0		1
+TJK4806	USRR	UTDD	0		1
+TJK4849	UTDD	UCFM	0		1
+TJK4850	UCFM	UTDD	0		1
+TJK4852	ULLI	UTDD	0		1
+TJK4863	UTDD	UNNT	0		1
+TJK4864	UNNT	UTDD	0		1
+TJK4897	UTDD	UAAA	0		1
+TJK4898	UAAA	UTDD	0		1
+TJK4911	UTDL	USRR	0		1
+TJK4912	USRR	UTDL	0		1
+TJK4923	UADD	USNN	0		1
+TJK4929	UTDL	UNNT	0		1
+TJK4930	UNNT	UTDL	0		1
+TJK4952	ULLI	UTDL	0		1
+TJK627	UTDD	UUDD	0		1
+TJK628	UUDD	UTDD	0		1
+TJK629	UTDD	UUDD	0		1
+TJK645	UTDL	UUDD	0		1
+TJK646	UTDD	UTDL	0		1

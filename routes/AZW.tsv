@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+FVFA	VFA	-18.0974	25.8369	ZW	Victoria Falls	Victoria Falls International Airport
+FVJN	BUQ	-20.0163	28.6229	ZW	Bulawayo	Joshua Mqabuko Nkomo International Airport
+FVRG	HRE	-17.9318	31.0928	ZW	Harare	Robert Gabriel Mugabe International Airport
+HTDA	DAR	-6.8735	39.2073	TZ	Dar es Salaam	Julius Nyerere International Airport
+
+flight	from	to	days	last	listed
+AZW315	FVJN	FAOR	0		1
+AZW322	FVRG	FVFA	0		1
+AZW323	FVFA	FVRG	0		1
+AZW438	FVRG	HTDA	0		1
+AZW462	FAOR	FVRG	0		1
+AZW467	FVRG	FAOR	0		1
+AZW724	FVRG	EGKK	0		1
+AZW725	EGKK	FVRG	0		1

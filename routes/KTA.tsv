@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+OPKC	KHI	24.9065	67.1608	PK	Karachi	Jinnah International Airport
+OPLA	LHE	31.5216	74.4036	PK	Lahore	Allama Iqbal International Airport
+
+flight	from	to	days	last	listed
+KTA1732	OMSJ	OPKC	0		1
+KTA721	OPLA	OMDW	0		1
+KTA722	OMDW	OPLA	0		1

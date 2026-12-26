@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+SKCL	CLO	3.5427	-76.3819	CO	Cali	Alfonso Bonilla Aragon International Airport
+SKSP	ADZ	12.5836	-81.7112	CO	San Andrés	Gustavo Rojas Pinilla International Airport
+
+flight	from	to	days	last	listed
+GCA1519	SKCL	SKSP	0		1

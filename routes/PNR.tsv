@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LEVD	VLL	41.7061	-4.8519	ES	Valladolid	Valladolid Airport
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+
+flight	from	to	days	last	listed
+PNR7771	LEVD	LKPR	0		1

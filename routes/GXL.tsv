@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+EDDH	HAM	53.6304	9.9882	DE	Hamburg	Hamburg Helmut Schmidt Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+GCFV	FUE	28.4527	-13.8638	ES	Fuerteventura Island	Fuerteventura Airport
+GMAD	AGA	30.3225	-9.4120	MA	Agadir	Al Massira Airport
+
+flight	from	to	days	last	listed
+GXL29	GMAD	EDDH	0		1
+GXL332	EDDL	GCFV	0		1

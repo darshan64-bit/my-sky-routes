@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+UNAA	ABA	53.7400	91.3850	RU	Abakan	Abakan International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+ZHEC	EHU	30.3412	115.0393	CN	Ezhou, Hubei	Ezhou Huahu International Airport
+ZUUU	CTU	30.5583	103.9460	CN	Chengdu	Chengdu Shuangliu International Airport
+
+flight	from	to	days	last	listed
+ERF9331	UUEE	ZHEC	0		1
+ERF9332	ZHEC	UUEE	0		1
+ERF9406	UNAA	UUWW	0		1
+ERF9406	ZUUU	UNAA	0		1

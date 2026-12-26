@@ -1,0 +1,16 @@
+airport	iata	latitude	longitude	country	city	name
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+KLAS	LAS	36.0834	-115.1518	US	Las Vegas	Harry Reid International Airport
+KMCO	MCO	28.4294	-81.3090	US	Orlando	Orlando International Airport
+MKJS	MBJ	18.5034	-77.9132	JM	Montego Bay	Sangster International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+
+flight	from	to	days	last	listed
+CJL206	CYYZ	KMCO	0		1
+CJL207	KMCO	CYYZ	0		1
+CJL240	CYYZ	KLAS	0		1
+CJL241	KLAS	CYYZ	0		1
+CJL502	CYYZ	MMUN	0		1
+CJL503	MMUN	CYYZ	0		1
+CJL636	CYYZ	MKJS	0		1
+CJL637	MKJS	CYYZ	0		1

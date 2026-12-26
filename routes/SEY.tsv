@@ -1,0 +1,84 @@
+airport	iata	latitude	longitude	country	city	name
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+FIMP	MRU	-20.4302	57.6836	MU	Port Louis	Sir Seewoosagur Ramgoolam International Airport
+FMMI	TNR	-18.7969	47.4788	MG	Antananarivo	Ivato International Airport
+FSIA	SEZ	-4.6743	55.5218	SC	Mahe Island	Seychelles International Airport
+FSPP	PRI	-4.3193	55.6916	SC	Praslin Island	Praslin Island Airport
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+LATI	TIA	41.4147	19.7206	AL	Tirana	Tirana International Airport Mother Teresa
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LSZH	ZRH	47.4581	8.5481	CH	Zürich	Zürich Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+OPIS	ISB	33.5490	72.8257	PK	Islamabad	Islamabad International Airport
+UAAA	ALA	43.3543	77.0428	KZ	Almaty	Almaty International Airport
+VABB	BOM	19.0887	72.8679	IN	Mumbai	Chhatrapati Shivaji Maharaj International Airport
+VCBI	CMB	7.1808	79.8841	LK	Colombo	Bandaranaike International Colombo Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+
+flight	from	to	days	last	listed
+SEY1	EDDF	FSIA	0		1
+SEY1	EGLL	EDDF	0		1
+SEY10	FSIA	LSZH	0		1
+SEY10	LSZH	EGLL	0		1
+SEY1008	FSIA	LFPG	0		1
+SEY1032	FSIA	LTFM	0		1
+SEY1049	FSIA	FIMP	0		1
+SEY1055	FIMP	FMMI	0		1
+SEY11	EGLL	LIRF	0		1
+SEY11	LIRF	FSIA	0		1
+SEY113	LFPG	HKJK	0		1
+SEY12	FSIA	LIRF	0		1
+SEY12	LIRF	EGLL	0		1
+SEY14	FSIA	EDDL	0		1
+SEY16	FSIA	LFPG	0		1
+SEY17	LFPG	FSIA	0		1
+SEY18	FSIA	OMAA	2	2026-10-19	1
+SEY19	OMAA	FSIA	0		1
+SEY2	EDDF	EGLL	0		1
+SEY2	FSIA	EDDF	0		1
+SEY21	LLBG	FSIA	0		1
+SEY22	FSIA	LLBG	0		1
+SEY260	FSIA	VABB	0		1
+SEY261	VABB	FSIA	0		1
+SEY262	FSIA	VCBI	0		1
+SEY263	VCBI	FSIA	0		1
+SEY3076	FSIA	FSPP	0		1
+SEY3083	FSPP	FSIA	0		1
+SEY31	EGKK	LIRF	0		1
+SEY31	LIRF	FSIA	0		1
+SEY3106	FSIA	FSPP	0		1
+SEY3142	FSIA	FSPP	0		1
+SEY3156	FSIA	FSPP	0		1
+SEY3161	FSPP	FSIA	0		1
+SEY32	FSIA	LIRF	0		1
+SEY32	LIRF	EGKK	0		1
+SEY3207	FSPP	FSIA	0		1
+SEY48	FIMP	FSIA	0		1
+SEY49	FSIA	FIMP	0		1
+SEY54	FIMP	FSIA	0		1
+SEY55	FSIA	FIMP	0		1
+SEY60	FAOR	FSIA	0		1
+SEY61	FSIA	FAOR	0		1
+SEY62	FAOR	FSIA	0		1
+SEY7	LFPG	FSIA	0		1
+SEY75	OMAA	FSIA	0		1
+SEY75	UAAA	OMAA	0		1
+SEY76	FSIA	OMAA	0		1
+SEY76	OMAA	UAAA	0		1
+SEY77	OMAA	FSIA	0		1
+SEY77	UAAA	OMAA	0		1
+SEY78	FSIA	OMAA	0		1
+SEY78	OMAA	UAAA	0		1
+SEY8	FSIA	LFPG	0		1
+SEY86	FSIA	OMAA	0		1
+SEY86	OMAA	VHHH	0		1
+SEY9	EGLL	LSZH	0		1
+SEY9	LSZH	FSIA	0		1
+SEY9505	OPIS	LATI	0		1

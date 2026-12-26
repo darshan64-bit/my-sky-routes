@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+OMAD	AZI	24.4271	54.4599	AE	Abu Dhabi	Al Bateen Executive Airport
+
+flight	from	to	days	last	listed
+LJB6619	OMAD	EGGW	0		1

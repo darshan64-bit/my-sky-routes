@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SPQT	IQT	-3.7847	-73.3088	PE	Iquitos	Coronel FAP Francisco Secada Vignetta International Airport
+
+flight	from	to	days	last	listed
+LFE2231	SPQT	SPJC	0		1

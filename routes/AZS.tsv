@@ -1,0 +1,16 @@
+airport	iata	latitude	longitude	country	city	name
+LBBG	BOJ	42.5699	27.5152	BG	Burgas	Burgas Airport
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+OMAL	AAN	24.2617	55.6092	AE	Al Ain	Al Ain International Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+ORBI	BGW	33.2625	44.2346	IQ	Baghdad	Baghdad International Airport / New Al Muthana Air Base
+VOHS	HYD	17.2313	78.4299	IN	Hyderabad	Rajiv Gandhi International Airport
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+
+flight	from	to	days	last	listed
+AZS1201	LBBG	ORBI	0		1
+AZS1202	ORBI	LBBG	0		1
+AZS1504	VOHS	OMDW	1	2026-10-16	0
+AZS1572	VOHS	VVNB	1	2026-12-13	0
+AZS1586	VOHS	OMDW	1	2026-12-21	0
+AZS4901	OMAL	OMAA	1	2026-11-24	0

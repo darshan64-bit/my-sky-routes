@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+LEIB	IBZ	38.8729	1.3731	ES	Ibiza	Ibiza Airport
+LIME	BGY	45.6694	9.7089	IT	Bergamo	Il Caravaggio International Airport
+LIPE	BLQ	44.5354	11.2887	IT	Bologna	Bologna Guglielmo Marconi Airport
+LIPZ	VCE	45.5053	12.3519	IT	Venezia	Venice Marco Polo Airport
+
+flight	from	to	days	last	listed
+VLF302	LEIB	LIME	0		1
+VLF303	LIPZ	LEIB	0		1
+VLF304	LEIB	LIPE	0		1

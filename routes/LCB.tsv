@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SPZO	CUZ	-13.5357	-71.9388	PE	Cusco	Alejandro Velasco Astete International Airport
+
+flight	from	to	days	last	listed
+LCB2507	SPJC	SPZO	0		1

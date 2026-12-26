@@ -1,0 +1,102 @@
+airport	iata	latitude	longitude	country	city	name
+RJBB	KIX	34.4273	135.2440	JP	Osaka	Kansai International Airport
+RKSI	ICN	37.4691	126.4510	KR	Seoul	Incheon International Airport
+RPLC	CRK	15.1860	120.5600	PH	Angeles City	Clark International Airport / Clark Air Base
+RPLL	MNL	14.5086	121.0200	PH	Manila	Ninoy Aquino International Airport
+UAAA	ALA	43.3543	77.0428	KZ	Almaty	Almaty International Airport
+VGHS	DAC	23.8433	90.3978	BD	Dhaka	Hazrat Shahjalal International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+VVTS	SGN	10.8188	106.6520	VN	Ho Chi Minh City	Tan Son Nhat International Airport
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+WSSS	SIN	1.3502	103.9940	SG	Singapore	Singapore Changi Airport
+ZBAA	PEK	40.0773	116.5967	CN	Beijing	Beijing Capital International Airport
+ZBYN	TYN	37.7469	112.6280	CN	Taiyuan	Taiyuan Wusu International Airport
+ZGGG	CAN	23.3924	113.2990	CN	Guangzhou	Guangzhou Baiyun International Airport
+ZGNN	NNG	22.5981	108.1819	CN	Nanning	Nanning Wuxu International Airport
+ZGSZ	SZX	22.6395	113.8033	CN	Shenzhen	Shenzhen Bao'an International Airport
+ZGYY	YYA	29.3117	113.2816	CN	Yueyang	Yueyang Sanhe Airport
+ZHCC	CGO	34.5265	113.8492	CN	Zhengzhou	Zhengzhou Xinzheng International Airport
+ZHEC	EHU	30.3412	115.0393	CN	Ezhou, Hubei	Ezhou Huahu International Airport
+ZJHK	HAK	19.9349	110.4590	CN	Haikou	Haikou Meilan International Airport
+ZSAM	XMN	24.5439	118.1275	CN	Xiamen	Xiamen Gaoqi International Airport
+ZSHC	HGH	30.2361	120.4289	CN	Hangzhou	Hangzhou Xiaoshan International Airport
+ZSJN	TNA	36.8572	117.2160	CN	Jinan	Jinan Yaoqiang International Airport
+ZSLY	LYI	35.0529	118.4118	CN	Linyi	Linyi Qiyang Airport
+ZSNB	NGB	29.8267	121.4620	CN	Ningbo	Ningbo Lishe International Airport
+ZSNJ	NKG	31.7350	118.8659	CN	Nanjing	Nanjing Lukou International Airport
+ZSNT	NTG	32.0736	120.9801	CN	Nantong	Nantong Xingdong International Airport
+ZSPD	PVG	31.1434	121.8050	CN	Shanghai	Shanghai Pudong International Airport
+ZSQD	TAO	36.3620	120.0882	CN	Qingdao	Qingdao Jiaodong International Airport
+ZSWA	WHA	31.1045	118.6669	CN	Wanzhi	Wuhu Xuanzhou Airport
+ZUCK	CKG	29.7123	106.6519	CN	Chongqing	Chongqing Jiangbei International Airport
+ZUGY	KWE	26.5418	106.8040	CN	Guiyang	Guiyang Longdongbao International Airport
+
+flight	from	to	days	last	listed
+CTJ3801	ZJHK	WSSS	0		1
+CTJ3802	WSSS	ZJHK	0		1
+CTJ3803	ZBAA	ZGGG	0		1
+CTJ3804	ZGGG	ZBAA	0		1
+CTJ3805	ZGSZ	ZHCC	0		1
+CTJ3806	ZHCC	ZGSZ	0		1
+CTJ3807	ZHCC	ZBYN	0		1
+CTJ3808	ZBYN	ZHCC	0		1
+CTJ3809	ZHCC	ZSNT	0		1
+CTJ3810	ZSNT	ZHCC	0		1
+CTJ3811	ZHCC	VTBS	0		1
+CTJ3812	VTBS	ZHCC	0		1
+CTJ3813	ZHCC	RPLC	0		1
+CTJ3814	RPLC	ZHCC	0		1
+CTJ3815	ZHCC	ZGGG	0		1
+CTJ3816	ZGGG	ZHCC	0		1
+CTJ3817	ZHCC	RJBB	0		1
+CTJ3818	RJBB	ZHCC	0		1
+CTJ3819	ZBAA	ZGGG	0		1
+CTJ3820	ZGGG	RPLC	0		1
+CTJ3821	RPLC	ZBAA	0		1
+CTJ3822	VGHS	ZGNN	0		1
+CTJ3823	ZGSZ	VVTS	0		1
+CTJ3824	VVTS	ZGSZ	0		1
+CTJ3825	ZJHK	ZHEC	0		1
+CTJ3826	ZHEC	ZJHK	0		1
+CTJ3827	ZJHK	WMKK	0		1
+CTJ3828	WMKK	ZJHK	0		1
+CTJ3829	ZGNN	RPLL	0		1
+CTJ3830	RPLL	ZGNN	0		1
+CTJ3831	ZGNN	RPLC	0		1
+CTJ3832	RPLC	ZGNN	0		1
+CTJ3833	ZGNN	VGHS	0		1
+CTJ3834	VGHS	ZGNN	0		1
+CTJ3837	ZSAM	RPLC	0		1
+CTJ3838	RPLC	ZSAM	0		1
+CTJ3841	ZGYY	VGHS	0		1
+CTJ3842	VGHS	ZGYY	0		1
+CTJ3843	ZSLY	RKSI	0		1
+CTJ3844	RKSI	ZSLY	0		1
+CTJ3845	ZGYY	VVNB	0		1
+CTJ3846	VVNB	ZGYY	0		1
+CTJ3849	ZSJN	RKSI	0		1
+CTJ3850	RKSI	ZSJN	0		1
+CTJ3851	ZHCC	RPLL	0		1
+CTJ3852	RJBB	ZSNB	0		1
+CTJ3853	ZSPD	RJBB	0		1
+CTJ3854	RJBB	ZSPD	0		1
+CTJ3855	ZSQD	ZSHC	0		1
+CTJ3856	ZSHC	ZSQD	0		1
+CTJ3857	ZBYN	UAAA	0		1
+CTJ3858	UAAA	ZBYN	0		1
+CTJ3859	ZUCK	VTBS	0		1
+CTJ3860	VTBS	ZUCK	0		1
+CTJ3861	ZUCK	VVNB	0		1
+CTJ3862	VVNB	ZUCK	0		1
+CTJ3863	ZUCK	ZGGG	0		1
+CTJ3864	ZGGG	ZUCK	0		1
+CTJ3865	ZHCC	ZSWA	0		1
+CTJ3866	ZSWA	ZHCC	0		1
+CTJ3867	ZSWA	RJBB	0		1
+CTJ3868	RJBB	ZSWA	0		1
+CTJ3873	ZUGY	VGHS	0		1
+CTJ3874	VGHS	ZUGY	0		1
+CTJ3879	ZUGY	VGHS	0		1
+CTJ3885	ZSNJ	RJBB	0		1
+CTJ3886	RJBB	ZSNJ	0		1

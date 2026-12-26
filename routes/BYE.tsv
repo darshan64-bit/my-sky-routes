@@ -1,0 +1,18 @@
+airport	iata	latitude	longitude	country	city	name
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EGNX	EMA	52.8311	-1.3281	GB	Nottingham	East Midlands Airport
+EGPF	GLA	55.8719	-4.4331	GB	Glasgow	Glasgow Airport
+EGPH	EDI	55.9501	-3.3723	GB	Edinburgh	Edinburgh Airport
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+EPWA	WAW	52.1657	20.9671	PL	Warsaw	Warsaw Chopin Airport
+LOWW	VIE	48.1103	16.5697	AT	Vienna	Vienna International Airport
+
+flight	from	to	days	last	listed
+BYE1265	EGNX	EDDF	0		1
+BYE1603	EGPH	EKCH	0		1
+BYE1604	EKCH	EGPH	0		1
+BYE1605	EGPH	EKCH	0		1
+BYE1606	EKCH	EGPH	0		1
+BYE1682	EKCH	EGPF	0		1
+BYE1683	EGPF	EKCH	0		1
+BYE170	LOWW	EPWA	1	2026-10-30	0

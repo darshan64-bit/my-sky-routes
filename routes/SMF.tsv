@@ -1,0 +1,25 @@
+airport	iata	latitude	longitude	country	city	name
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+LTFJ	SAW	40.8986	29.3092	TR	Istanbul	Istanbul Sabiha Gökçen International Airport
+OJAI	AMM	31.7226	35.9932	JO	Amman	Queen Alia International Airport
+
+flight	from	to	days	last	listed
+SMF100	LTFJ	LTBA	1	2026-11-04	0
+SMF101	LTBA	EBLG	1	2026-11-07	0
+SMF110	LLBG	OJAI	1	2026-11-06	0
+SMF801	LLBG	EBLG	0		1
+SMF802	EBLG	LLBG	0		1
+SMF803	LLBG	EBLG	0		1
+SMF804	EBLG	LLBG	0		1
+SMF809	LLBG	EBLG	0		1
+SMF810	EBLG	LLBG	0		1
+SMF821	LLBG	EBLG	0		1
+SMF822	EBLG	LLBG	0		1
+SMF841	LLBG	EBLG	0		1
+SMF842	EBLG	LLBG	0		1
+SMF871	LLBG	EBLG	0		1
+SMF872	EBLG	LLBG	0		1
+SMF881	LLBG	EBLG	0		1
+SMF882	EBLG	LLBG	0		1

@@ -1,0 +1,91 @@
+airport	iata	latitude	longitude	country	city	name
+BIKF	KEF	63.9850	-22.6056	IS	Reykjavík	Keflavik International Airport
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+EKBI	BLL	55.7403	9.1570	DK	Billund	Billund Airport
+EPKK	KRK	50.0777	19.7848	PL	Kraków	Kraków John Paul II International Airport
+EPRZ	RZE	50.1098	22.0242	PL	Rzeszów	Rzeszów-Jasionka Airport
+ESNU	UME	63.7918	20.2828	SE	Umeå	Umeå Airport
+LATI	TIA	41.4147	19.7206	AL	Tirana	Tirana International Airport Mother Teresa
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+LDDU	DBV	42.5622	18.2655	HR	Dubrovnik	Dubrovnik Ruđer Bošković Airport
+LFLL	LYS	45.7260	5.0901	FR	Lyon	Lyon Saint-Exupéry Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LFQQ	LIL	50.5666	3.1024	FR	Lille/Lesquin	Lille Airport
+LFRS	NTE	47.1532	-1.6107	FR	Nantes	Nantes Atlantique Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LGIR	HER	35.3397	25.1803	GR	Heraklion	Heraklion International Nikos Kazantzakis Airport
+LGKO	KGS	36.7945	27.0911	GR	Kos Island	Kos International Airport "Ippokratis"
+LGMK	JMK	37.4351	25.3481	GR	Mykonos Island	Mykonos Island National Airport
+LGMT	MJT	39.0574	26.5986	GR	Mytilene	Mytilene International Airport
+LGRP	RHO	36.4054	28.0862	GR	Rodes Island	Rhodes International Airport "Diagoras"
+LGTS	SKG	40.5193	22.9700	GR	Thessaloniki	Thessaloniki Macedonia International Airport
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+LJLJ	LJU	46.2237	14.4576	SI	Ljubljana	Ljubljana Jože Pučnik Airport
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LOWW	VIE	48.1103	16.5697	AT	Vienna	Vienna International Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+LZIB	BTS	48.1702	17.2127	SK	Bratislava	M. R. Štefánik Airport
+LZKZ	KSC	48.6631	21.2411	SK	Košice	Košice International Airport
+UNNT	OVB	55.0198	82.6187	RU	Novosibirsk	Novosibirsk Tolmachevo Airport
+URMM	MRV	44.2251	43.0819	RU	Mineralnyye Vody	Mineralnye Vody Airport
+URWA	ASF	46.2828	48.0105	RU	Astrakhan	Astrakhan Narimanovo Boris M. Kustodiev International Airport
+URWW	VOG	48.7813	44.3392	RU	Volgograd	Volgograd International Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+UWWW	KUF	53.5049	50.1643	RU	Samara	Kurumoch International Airport
+
+flight	from	to	days	last	listed
+AZI100P	LGTS	LBSF	0		1
+AZI115	LGMT	LGAV	0		1
+AZI313	URMM	LGTS	0		1
+AZI415	LGMK	LGTS	0		1
+AZI514	LGTS	LROP	0		1
+AZI515	LROP	LGTS	0		1
+AZI570	LGTS	LDDU	0		1
+AZI634	LGTS	LKPR	0		1
+AZI640	LGTS	LKPR	0		1
+AZI646	LGTS	LKPR	0		1
+AZI650	LGTS	EPKK	0		1
+AZI675P	EKBI	LFPG	0		1
+AZI675P	LFPG	LGRP	0		1
+AZI681	LGTS	LZIB	0		1
+AZI681P	LGTS	LZKZ	0		1
+AZI721	EGSS	BIKF	0		1
+AZI721	LATI	EGSS	0		1
+AZI765	EDDL	LGTS	0		1
+AZI810	LGKO	LFPG	0		1
+AZI812	LGKO	LFRS	0		1
+AZI813	LFLL	LFRS	0		1
+AZI813	LFRS	LGKO	0		1
+AZI827	ESNU	LGIR	0		1
+AZI830	LLBG	LJLJ	0		1
+AZI831	EDDB	LLBG	0		1
+AZI831	LJLJ	EDDB	0		1
+AZI840	LGTS	LKPR	0		1
+AZI841	LKPR	LGTS	0		1
+AZI846	LLBG	EDDB	0		1
+AZI847	EDDB	LLBG	0		1
+AZI847A	LHBP	LLBG	0		1
+AZI850	LGTS	LOWW	0		1
+AZI873	LGTS	EDDM	0		1
+AZI876	LLBG	EDDB	0		1
+AZI877	EDDB	LLBG	0		1
+AZI878	LGIR	EPRZ	0		1
+AZI890	LGTS	LHBP	0		1
+AZI891	LHBP	LGTS	0		1
+AZI892	LGTS	LZIB	0		1
+AZI893	LZIB	LGTS	0		1
+AZI901	UUDD	LGTS	0		1
+AZI903	UUDD	LGTS	0		1
+AZI910	LATI	LFQQ	0		1
+AZI911	LFQQ	LATI	0		1
+AZI920	LGTS	UNNT	0		1
+AZI941	UWWW	LGTS	0		1
+AZI952	LGTS	URWA	0		1
+AZI953	URWA	LGTS	0		1
+AZI961	URWW	LGTS	0		1
+AZI966	LGIR	LFPG	0		1
+AZI978	LGIR	LFRS	0		1

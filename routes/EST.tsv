@@ -1,0 +1,19 @@
+airport	iata	latitude	longitude	country	city	name
+ESNG	GEV	67.1324	20.8146	SE	Gällivare	Gällivare Airport
+ESNX	AJR	65.5903	19.2819	SE	Arvidsjaur	Arvidsjaur Airport
+ESSA	ARN	59.6485	17.9288	SE	Stockholm	Stockholm-Arlanda Airport
+MMMY	MTY	25.7785	-100.1070	MX	Monterrey	Monterrey International Airport
+MMSM	NLU	19.7438	-99.0151	MX	Reyes Acozac	Felipe Ángeles International Airport
+MMSP	SLP	22.2620	-100.9357	MX	San Luis Potosí	Ponciano Arriaga International Airport
+
+flight	from	to	days	last	listed
+EST522	MMSP	MMMY	0		1
+EST730	MMSM	MMMY	1	2026-11-29	0
+EST811	ESNG	ESNX	0		1
+EST811	ESNX	ESSA	0		1
+EST812	ESNX	ESNG	0		1
+EST812	ESSA	ESNX	0		1
+EST815	ESNG	ESNX	0		1
+EST815	ESNX	ESSA	0		1
+EST816	ESNX	ESNG	0		1
+EST816	ESSA	ESNX	0		1

@@ -1,0 +1,59 @@
+airport	iata	latitude	longitude	country	city	name
+WAAA	UPG	-5.0755	119.5537	ID	Ujung Pandang-Celebes Island	Sultan Hasanuddin International Airport
+WADL	LOP	-8.7600	116.2782	ID	Mataram	Lombok International Airport
+WAEE	TTE	0.8310	127.3816	ID	Ternate	Sultan Babullah Airport
+WAFF	PLW	-0.9165	119.9086	ID	Palu	Mutiara - SIS Al-Jufrie Airport
+WAHS	SRG	-6.9707	110.3732	ID	Semarang-Java Island	Jenderal Ahmad Yani Airport
+WALL	BPN	-1.2683	116.8945	ID	Kotamadya Balikpapan	Sultan Aji Muhammad Sulaiman Sepinggan International Airport
+WAMG	GTO	0.6371	122.8500	ID	Gorontalo-Celebes Island	Jalaluddin Airport
+WAMM	MDC	1.5486	124.9262	ID	Manado-Celebes Island	Sam Ratulangi International Airport
+WAOO	BDJ	-3.4401	114.7612	ID	Banjarmasin-Borneo Island	Syamsudin Noor International Airport
+WAWW	KDI	-4.0816	122.4180	ID	Kendari-Celebes Island	Haluoleo Airport
+WIDD	BTH	1.1210	104.1190	ID	Batam Island	Hang Nadim International Airport
+WIDM	MWK	3.3481	106.2580	ID	Palmatak	Matak Airport
+WIHH	HLP	-6.2670	106.8903	ID	Jakarta	Halim Perdanakusuma International Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+WIMM	KNO	3.6378	98.8706	ID	Kuala Namu	Kualanamu International Airport
+ZSWZ	WNZ	27.9106	120.8535	CN	Wenzhou	Wenzhou Longwan International Airport
+
+flight	from	to	days	last	listed
+OEY100	WIII	WIDD	1	2026-10-23	0
+OEY101	WIDD	WIII	1	2026-10-23	1
+OEY102	WIII	WIDD	11	2026-12-16	1
+OEY103	WIDD	WIII	5	2026-12-17	1
+OEY106	WIII	WIDD	12	2026-12-24	1
+OEY107	WIDD	WIII	13	2026-12-24	1
+OEY120	WIII	WIMM	0		1
+OEY121	WIMM	WIII	0		1
+OEY150	WIHH	WIDM	0		1
+OEY151	WIDM	WIHH	0		1
+OEY200	WIII	WALL	0		1
+OEY201	WALL	WIII	0		1
+OEY202	WAOO	WALL	0		1
+OEY202	WIII	WAOO	0		1
+OEY210	WIII	WALL	0		1
+OEY211	WALL	WIII	0		1
+OEY272	WAHS	WAAA	0		1
+OEY273	WAAA	WAHS	0		1
+OEY300	WAFF	WAMM	0		1
+OEY300	WIII	WAFF	0		1
+OEY306	WAFF	WAMM	0		1
+OEY306	WIII	WAFF	0		1
+OEY307	WAMM	WIII	0		1
+OEY308	WIII	WAMM	0		1
+OEY309	WAFF	WIII	0		1
+OEY309	WAMM	WAFF	0		1
+OEY314	WIII	WAEE	0		1
+OEY315	WAEE	WIII	0		1
+OEY316	WAMG	WAEE	0		1
+OEY316	WIII	WAMG	0		1
+OEY317	WAEE	WAWW	0		1
+OEY320	WIII	WAAA	0		1
+OEY321	WAAA	WIII	0		1
+OEY322	WIII	WAAA	0		1
+OEY323	WAAA	WIII	0		1
+OEY361	WAWW	WIII	0		1
+OEY363	WAWW	WIII	0		1
+OEY700	WIII	WADL	0		1
+OEY810	WALL	ZSWZ	0		1
+OEY811	ZSWZ	WIII	0		1

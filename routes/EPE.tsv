@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+OPKC	KHI	24.9065	67.1608	PK	Karachi	Jinnah International Airport
+OPLA	LHE	31.5216	74.4036	PK	Lahore	Allama Iqbal International Airport
+
+flight	from	to	days	last	listed
+EPE784	OPKC	OPLA	0		1
+EPE787	OPLA	OPKC	0		1
+EPE789	OPLA	OPKC	0		1
+EPE804	OPKC	OMDW	0		1
+EPE804	OPLA	OPKC	0		1

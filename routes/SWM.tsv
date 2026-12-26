@@ -1,0 +1,87 @@
+airport	iata	latitude	longitude	country	city	name
+PTRO	ROR	7.3670	134.5441	PW	Babelthuap Island	Roman Tmetuchl International Airport
+RCYU	HUN	24.0232	121.6180	TW	Hualien City	Hualien Chiashan Airport
+RKSI	ICN	37.4691	126.4510	KR	Seoul	Incheon International Airport
+RKTU	CJJ	36.7156	127.5003	KR	Cheongju	Cheongju International Airport/Cheongju Air Base (K-59/G-513)
+VDPP	PNH	11.5472	104.8447	KH	Phnom Penh	Phnom Penh International Airport
+VDSA	SAI	13.3697	104.2238	KH	Soutr Nikom	Siem Reap-Angkor International Airport
+VDSR	REP	13.4107	103.8130	KH	Siem Reap	Angkor International Airport
+VDSV	KOS	10.5706	103.6321	KH	Sihanukville	Sihanouk International Airport
+VDTI	KTI	11.3600	104.9213	KH	Phnom Penh	Techo International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+VMMC	MFM	22.1496	113.5920	MO	Taipa	Macau International Airport
+VTBD	DMK	13.9126	100.6070	TH	Bangkok	Don Mueang International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+ZBAA	PEK	40.0773	116.5967	CN	Beijing	Beijing Capital International Airport
+ZGGG	CAN	23.3924	113.2990	CN	Guangzhou	Guangzhou Baiyun International Airport
+ZGHA	CSX	28.1892	113.2200	CN	Changsha	Changsha Huanghua International Airport
+ZGNN	NNG	22.5981	108.1819	CN	Nanning	Nanning Wuxu International Airport
+ZSCN	KHN	28.8648	115.9027	CN	Nanchang	Nanchang Changbei International Airport
+ZSNB	NGB	29.8267	121.4620	CN	Ningbo	Ningbo Lishe International Airport
+ZSNJ	NKG	31.7350	118.8659	CN	Nanjing	Nanjing Lukou International Airport
+ZSPD	PVG	31.1434	121.8050	CN	Shanghai	Shanghai Pudong International Airport
+ZSQD	TAO	36.3620	120.0882	CN	Qingdao	Qingdao Jiaodong International Airport
+ZSQZ	JJN	24.7959	118.5886	CN	Quanzhou	Quanzhou Jinjiang International Airport
+ZUTF	TFU	30.3125	104.4413	CN	Chengdu	Chengdu Tianfu International Airport
+ZUUU	CTU	30.5583	103.9460	CN	Chengdu	Chengdu Shuangliu International Airport
+
+flight	from	to	days	last	listed
+SWM1679	VTBS	VDPP	0		1
+SWM211	VDSR	RKSI	0		1
+SWM212	RKSI	VDSR	0		1
+SWM2129	RKSI	VDSA	0		1
+SWM213	VDSR	RKSI	0		1
+SWM214	RKSI	VDSR	0		1
+SWM215	VDTI	RKSI	0		1
+SWM216	RKSI	VDTI	0		1
+SWM2639	VDSR	RKTU	0		1
+SWM268	VMMC	PTRO	0		1
+SWM269	PTRO	VMMC	0		1
+SWM270	VMMC	VDPP	0		1
+SWM315	VDSR	VVNB	0		1
+SWM316	VVNB	VDSR	0		1
+SWM3595	VDPP	RCYU	0		1
+SWM3596	RCYU	VDPP	0		1
+SWM3598	RCYU	VDSR	0		1
+SWM363	VDSV	VMMC	0		1
+SWM367	VDSV	ZGGG	0		1
+SWM368	ZGGG	VDSV	0		1
+SWM387	VDPP	VMMC	0		1
+SWM388	VMMC	VDPP	0		1
+SWM391	VDTI	ZGGG	0		1
+SWM392	ZGGG	VDTI	0		1
+SWM417	VDSR	ZSQD	0		1
+SWM424	ZUUU	VDSR	0		1
+SWM455	VDSR	ZSNJ	0		1
+SWM456	ZSNJ	VDSR	0		1
+SWM457	VDSR	ZBAA	0		1
+SWM458	ZBAA	VDSR	0		1
+SWM460	ZGNN	VDSV	0		1
+SWM471	VDSR	ZSNB	0		1
+SWM472	ZSNB	VDSR	0		1
+SWM485	VDSR	ZSCN	0		1
+SWM486	ZSCN	VDSR	0		1
+SWM637	VDTI	ZGHA	0		1
+SWM638	ZGHA	VDTI	0		1
+SWM670	VDPP	VTBD	0		1
+SWM671	VTBD	VDPP	0		1
+SWM672	VDPP	VTBS	0		1
+SWM673	VTBS	VDPP	0		1
+SWM674	VDPP	VTBS	0		1
+SWM675	VTBS	VDPP	0		1
+SWM676	VDPP	VTBS	0		1
+SWM677	VTBS	VDPP	0		1
+SWM678	VDPP	VTBS	0		1
+SWM679	VTBS	VDPP	0		1
+SWM681	VTBS	VDPP	0		1
+SWM689	VDTI	ZSQZ	0		1
+SWM690	ZSQZ	VDTI	0		1
+SWM768	VDPP	ZSPD	0		1
+SWM769	ZSPD	VDPP	0		1
+SWM775	PTRO	VMMC	0		1
+SWM776	VMMC	PTRO	0		1
+SWM781	PTRO	VHHH	0		1
+SWM782	VHHH	PTRO	0		1
+SWM927	VDTI	ZUTF	0		1
+SWM928	ZUTF	VDTI	0		1

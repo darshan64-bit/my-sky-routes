@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGHH	BOH	50.7805	-1.8396	GB	Bournemouth	Bournemouth Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+TBPB	BGI	13.0747	-59.4910	BB	Bridgetown	Grantley Adams International Airport
+ZSFZ	FOC	25.9293	119.6725	CN	Fuzhou	Fuzhou Changle International Airport
+
+flight	from	to	days	last	listed
+MLT1972	EGKK	TBPB	0		1
+MLT1974	EGCC	TBPB	0		1
+MLT1975	TBPB	EGCC	0		1
+MLT461	ZSFZ	EGHH	0		1

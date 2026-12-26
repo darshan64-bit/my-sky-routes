@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EGVN	BZZ	51.7500	-1.5836	GB	Brize Norton	RAF Brize Norton
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+OMAD	AZI	24.4271	54.4599	AE	Abu Dhabi	Al Bateen Executive Airport
+OMFJ	FJR	25.1084	56.3281	AE	Fujeirah	Fujairah International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+
+flight	from	to	days	last	listed
+MXM3703	OMSJ	OMFJ	1	2026-10-25	0
+MXM3704	OMFJ	OMSJ	2	2026-11-07	0
+MXM3722	OMAD	EGVN	0		1
+MXM3722	OMFJ	OMAA	1	2026-10-28	0
+MXM3723	OMAA	EBLG	1	2026-11-08	0
+MXM3724	EBLG	OMAA	1	2026-11-09	0

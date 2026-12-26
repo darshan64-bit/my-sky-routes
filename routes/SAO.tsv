@@ -1,0 +1,29 @@
+airport	iata	latitude	longitude	country	city	name
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+LBWN	VAR	43.2321	27.8251	BG	Varna	Varna Airport
+LCPH	PFO	34.7180	32.4857	CY	Paphos	Paphos International Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LTFE	BJV	37.2493	27.6640	TR	Bodrum	Milas Bodrum International Airport
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+MUVR	VRA	23.0344	-81.4353	CU	Varadero	Juan Gualberto Gomez International Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+VTSP	HKT	8.1133	98.3174	TH	Phuket	Phuket International Airport
+
+flight	from	to	days	last	listed
+SAO303	UUDD	LCPH	0		1
+SAO331	UUDD	LEBL	0		1
+SAO518	CYYZ	UUDD	0		1
+SAO527	UUDD	VTSP	0		1
+SAO528	VTSP	UUDD	0		1
+SAO553	UUDD	MDPC	0		1
+SAO587	UUDD	MMUN	0		1
+SAO588	MMUN	UUDD	0		1
+SAO594	MUVR	UUDD	0		1
+SAO910	UUDD	LEPA	0		1
+SAO914	LBWN	UUDD	0		1
+SAO915	LTFE	UUDD	0		1
+SAO924	LBWN	UUDD	0		1
+SAO999	UUDD	KMIA	0		1

@@ -1,0 +1,29 @@
+airport	iata	latitude	longitude	country	city	name
+DXXX	LFW	6.1656	1.2545	TG	Lomé	Lomé–Tokoin International Airport
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KORD	ORD	41.9786	-87.9048	US	Chicago	Chicago O'Hare International Airport
+LIBR	BDS	40.6576	17.9470	IT	Brindisi	Brindisi Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+UAAA	ALA	43.3543	77.0428	KZ	Almaty	Almaty International Airport
+UNKL	KJA	56.1757	92.4858	RU	Krasnoyarsk	Krasnoyarsk International Airport
+
+flight	from	to	days	last	listed
+MRR115	EDDF	EBLG	0		1
+MRR17	EBLG	DXXX	0		1
+MRR233	UNKL	LIMC	0		1
+MRR234	LIMC	UNKL	0		1
+MRR251	UAAA	LIMC	0		1
+MRR272	LIMC	OMDB	0		1
+MRR273	UNKL	LIMC	0		1
+MRR274	LIMC	UNKL	0		1
+MRR631	KORD	LIMC	0		1
+MRR632	LIMC	KJFK	0		1
+MRR661	KORD	LIBR	0		1
+MRR662	KJFK	LIMC	0		1
+MRR671	KJFK	LIMC	0		1
+MRR8189	KORD	EDDF	0		1
+MRR8324	LIMC	OMSJ	0		1

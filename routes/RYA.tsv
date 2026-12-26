@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+PANC	ANC	61.1790	-149.9926	US	Anchorage	Ted Stevens Anchorage International Airport
+PANI	ANI	61.5816	-159.5430	US	Aniak	Aniak Airport
+
+flight	from	to	days	last	listed
+RYA101	PANC	PANI	0		1
+RYA102	PANC	PANI	0		1
+RYA901	PANI	PANC	0		1
+RYA902	PANI	PANC	0		1

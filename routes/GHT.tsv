@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+HLLM	MJI	32.8918	13.2879	LY	Tripoli	Mitiga International Airport
+HSSK	KRT	15.5895	32.5532	SD	Khartoum	Khartoum International Airport
+
+flight	from	to	days	last	listed
+GHT651	HLLM	HSSK	0		1

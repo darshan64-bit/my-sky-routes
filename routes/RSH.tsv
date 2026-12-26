@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+VOBG		12.9500	77.6682	IN	Bangalore	HAL Airport
+VOMM	MAA	12.9900	80.1693	IN	Chennai	Chennai International Airport
+
+flight	from	to	days	last	listed
+RSH609	VOMM	VOBG	0		1

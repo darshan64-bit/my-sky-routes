@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+SBEG	MAO	-3.0386	-60.0497	BR	Manaus	Eduardo Gomes International Airport
+SBKP	VCP	-23.0074	-47.1345	BR	Campinas	Viracopos International Airport
+
+flight	from	to	days	last	listed
+BPC6301	SBKP	SBEG	0		1
+BPC6302	SBEG	SBKP	0		1

@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+SBLP	LAZ	-13.2621	-43.4081	BR	Bom Jesus Da Lapa	Bom Jesus da Lapa Airport
+SBSV	SSA	-12.9086	-38.3225	BR	Salvador	Deputado Luiz Eduardo Magalhães International Airport
+SNGI	GNM	-14.2082	-42.7461	BR	Guanambi	Guanambi Airport
+
+flight	from	to	days	last	listed
+ABJ4861	SBLP	SNGI	0		1
+ABJ4861	SBSV	SBLP	0		1
+ABJ4861	SNGI	SBSV	0		1
+ABJ4862	SBSV	SBLP	0		1
+ABJ4863	SBLP	SNGI	0		1
+ABJ4863	SNGI	SBSV	0		1

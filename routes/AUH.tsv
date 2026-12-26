@@ -1,0 +1,22 @@
+airport	iata	latitude	longitude	country	city	name
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EGLF	FAB	51.2758	-0.7763	GB	Farnborough	Farnborough Airport
+GMME	RBA	34.0515	-6.7515	MA	Rabat	Rabat-Salé Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LFPB	LBG	48.9623	2.4365	FR	Paris	Paris-Le Bourget International Airport
+LFSB	BSL	47.6007	7.5211	FR	Saint-Louis	EuroAirport Basel–Mulhouse–Freiburg
+LTAC	ESB	40.1281	32.9951	TR	Ankara	Esenboğa International Airport
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+OMAL	AAN	24.2617	55.6092	AE	Al Ain	Al Ain International Airport
+
+flight	from	to	days	last	listed
+AUH1	OMAA	LCLK	0		1
+AUH10	OMAA	LTAC	0		1
+AUH101	OMAA	LFPB	0		1
+AUH2	OMAA	OEJN	0		1
+AUH3	LFPB	OMAA	0		1
+AUH4	LFSB	OMAA	0		1
+AUH405	EGKK	GMME	0		1
+AUH6	OMAA	EGLF	0		1
+AUH884	OMAA	OMAL	0		1

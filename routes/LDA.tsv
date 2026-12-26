@@ -1,0 +1,30 @@
+airport	iata	latitude	longitude	country	city	name
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+KIAD	IAD	38.9445	-77.4558	US	Washington	Washington Dulles International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+LICC	CTA	37.4668	15.0664	IT	Catania	Catania-Fontanarossa Airport
+LOWI	INN	47.2602	11.3440	AT	Innsbruck	Innsbruck Airport
+LOWL	LNZ	48.2354	14.1881	AT	Linz	Linz-Hörsching Airport
+LOWW	VIE	48.1103	16.5697	AT	Vienna	Vienna International Airport
+RJCC	CTS	42.7748	141.6904	JP	Sapporo	New Chitose Airport
+RJNA	NKM	35.2558	136.9241	JP	Nagoya	Nagoya Airport / JASDF Komaki Air Base
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+VIDP	DEL	28.5556	77.0952	IN	New Delhi	Indira Gandhi International Airport
+
+flight	from	to	days	last	listed
+LDA1471	LOWW	LOWL	0		1
+LDA216	RJCC	RJNA	1	2026-12-25	0
+LDA306M	EKCH	LOWW	0		1
+LDA34	VIDP	LOWW	0		1
+LDA602	UUDD	LOWW	0		1
+LDA71	LOWW	CYYZ	0		1
+LDA72	CYYZ	LOWW	0		1
+LDA87	LOWW	KJFK	0		1
+LDA88	KJFK	LOWW	0		1
+LDA93	LOWW	KIAD	0		1
+LDA9363	LOWI	EGKK	0		1
+LDA9364	EGKK	LOWI	0		1
+LDA94	KIAD	LOWW	0		1
+LDA9809	LOWW	LICC	0		1

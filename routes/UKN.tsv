@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EGGD	BRS	51.3823	-2.7165	GB	Bristol	Bristol Airport
+LRCL	CLJ	46.7860	23.6857	RO	Cluj-Napoca	Avram Iancu Cluj International Airport
+UKBB	KBP	50.3450	30.8947	UA	Kiev	Boryspil International Airport
+UKKK	IEV	50.4019	30.4519	UA	Kiev	Igor Sikorsky Kyiv International Airport (Zhuliany)
+
+flight	from	to	days	last	listed
+UKN1115	UKBB	EGGD	0		1
+UKN1150	EBBR	UKBB	0		1
+UKN8419	LRCL	UKKK	0		1

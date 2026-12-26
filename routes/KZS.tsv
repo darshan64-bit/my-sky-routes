@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+UAAA	ALA	43.3543	77.0428	KZ	Almaty	Almaty International Airport
+UKBB	KBP	50.3450	30.8947	UA	Kiev	Boryspil International Airport
+
+flight	from	to	days	last	listed
+KZS401	UAAA	UKBB	0		1

@@ -1,0 +1,22 @@
+airport	iata	latitude	longitude	country	city	name
+CYGK	YGK	44.2253	-76.5969	CA	Kingston	Kingston Norman Rogers Airport
+CYHM	YHM	43.1713	-79.9294	CA	Hamilton	John C. Munro Hamilton International Airport
+CYMX	YMX	45.6795	-74.0387	CA	Montréal	Montreal Mirabel International Airport
+CYQB	YQB	46.7911	-71.3933	CA	Quebec	Quebec Jean Lesage International Airport
+CYQG	YQG	42.2756	-82.9556	CA	Windsor	Windsor International Airport
+CYQR	YQR	50.4319	-104.6609	CA	Regina	Regina International Airport
+CYWG	YWG	49.9100	-97.2399	CA	Winnipeg	Winnipeg / James Armstrong Richardson International Airport
+CYXE	YXE	52.1707	-106.7008	CA	Saskatoon	Saskatoon John G. Diefenbaker International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+
+flight	from	to	days	last	listed
+SLQ721	CYQR	CYWG	0		1
+SLQ721	CYXE	CYQR	0		1
+SLQ734	CYHM	CYQG	0		1
+SLQ735	CYQG	CYHM	0		1
+SLQ746	CYWG	CYQR	0		1
+SLQ747	CYQR	CYWG	0		1
+SLQ760	CYMX	CYQB	0		1
+SLQ782	CYHM	CYGK	0		1
+SLQ783	CYGK	CYHM	0		1
+SLQ9743	KJFK	CYHM	0		1

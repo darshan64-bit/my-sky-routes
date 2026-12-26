@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+LBWN	VAR	43.2321	27.8251	BG	Varna	Varna Airport
+LGMT	MJT	39.0574	26.5986	GR	Mytilene	Mytilene International Airport
+
+flight	from	to	days	last	listed
+BGF206	LBSF	LGMT	0		1
+BGF206	LGMT	LBSF	0		1
+BGF24	LBWN	LBSF	0		1
+BGF4	LBSF	LBWN	0		1

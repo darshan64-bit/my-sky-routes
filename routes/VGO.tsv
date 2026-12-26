@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+VTBD	DMK	13.9126	100.6070	TH	Bangkok	Don Mueang International Airport
+VTSP	HKT	8.1133	98.3174	TH	Phuket	Phuket International Airport
+ZHHH	WUH	30.7748	114.2137	CN	Wuhan	Wuhan Tianhe International Airport
+ZSWX	WUX	31.4970	120.4304	CN	Wuxi	Sunan Shuofang International Airport
+
+flight	from	to	days	last	listed
+VGO842	ZHHH	VTBD	0		1
+VGO865	VTBD	ZSWX	0		1
+VGO898	ZSWX	VTSP	0		1

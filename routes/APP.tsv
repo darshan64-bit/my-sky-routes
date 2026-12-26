@@ -1,0 +1,24 @@
+airport	iata	latitude	longitude	country	city	name
+LEMG	AGP	36.6749	-4.4991	ES	Málaga	Málaga-Costa del Sol Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LFQQ	LIL	50.5666	3.1024	FR	Lille/Lesquin	Lille Airport
+LFRG	DOL	49.3652	0.1545	FR	Deauville	Deauville Normandie airport
+LGIR	HER	35.3397	25.1803	GR	Heraklion	Heraklion International Nikos Kazantzakis Airport
+LGKO	KGS	36.7945	27.0911	GR	Kos Island	Kos International Airport "Ippokratis"
+LGKR	CFU	39.6014	19.9122	GR	Kerkyra Island	Corfu Ioannis Kapodistrias International Airport
+LICJ	PMO	38.1760	13.0910	IT	Palermo	Falcone–Borsellino Airport
+LYPG	TGD	42.3594	19.2519	ME	Podgorica	Podgorica Airport / Podgorica Golubovci Airbase
+
+flight	from	to	days	last	listed
+APP731	LFQQ	LGKO	0		1
+APP732	LGKO	LFRG	0		1
+APP735	LGKO	LFQQ	0		1
+APP737	LGIR	LFQQ	0		1
+APP743	LFQQ	LGKR	0		1
+APP744	LGKR	LFPG	0		1
+APP746	LGKR	LFQQ	0		1
+APP747	LFQQ	LICJ	0		1
+APP748	LICJ	LFQQ	0		1
+APP749	LFQQ	LEMG	0		1
+APP752	LEMG	LFQQ	0		1
+APP754	LYPG	LFQQ	0		1

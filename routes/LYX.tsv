@@ -1,0 +1,27 @@
+airport	iata	latitude	longitude	country	city	name
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+EETN	TLL	59.4132	24.8326	EE	Tallinn	Lennart Meri Tallinn Airport
+EKBI	BLL	55.7403	9.1570	DK	Billund	Billund Airport
+EVRA	RIX	56.9208	23.9707	LV	Riga	Riga International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+LBBG	BOJ	42.5699	27.5152	BG	Burgas	Burgas Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LIPO	VBS	45.4289	10.3306	IT	Brescia	Brescia Gabriele d'Annunzio Airport
+LOWL	LNZ	48.2354	14.1881	AT	Linz	Linz-Hörsching Airport
+LPMA	FNC	32.6978	-16.7746	PT	Funchal	Cristiano Ronaldo International Airport
+LZIB	BTS	48.1702	17.2127	SK	Bratislava	M. R. Štefánik Airport
+MROC	SJO	9.9939	-84.2088	CR	San Jose	Juan Santamaría International Airport
+
+flight	from	to	days	last	listed
+LYX214	LPMA	EVRA	0		1
+LYX3845	EKBI	EDDP	0		1
+LYX4126	EDDP	LOWL	0		1
+LYX4127	LOWL	EDDP	0		1
+LYX5334	EDDP	LZIB	0		1
+LYX5335	LZIB	EDDP	0		1
+LYX568	LBBG	EETN	0		1
+LYX6304	MROC	KMIA	0		1
+LYX7509	LIPO	EDDP	0		1
+LYX7510	EDDP	LIPO	0		1
+LYX7836	EDDP	LGAV	0		1
+LYX7837	LGAV	EDDP	0		1

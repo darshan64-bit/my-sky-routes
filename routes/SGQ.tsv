@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+OEAB	AHB	18.2404	42.6566	SA	Abha	Abha International Airport
+OEDF	DMM	26.4691	49.7982	SA	Ad Dammam	King Fahd International Airport
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+OEMA	MED	24.5534	39.7051	SA	Medina	Prince Mohammad Bin Abdulaziz Airport
+OERK	RUH	24.9576	46.6988	SA	Riyadh	King Khalid International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+
+flight	from	to	days	last	listed
+SGQ111	OERK	OMDB	0		1
+SGQ112	OMDB	OERK	0		1
+SGQ116	OMDB	OERK	0		1
+SGQ202	OERK	OEDF	0		1
+SGQ204	OERK	OEDF	0		1
+SGQ323	OEDF	OEAB	0		1
+SGQ376	OEMA	OEDF	0		1
+SGQ511	OEJN	OERK	0		1

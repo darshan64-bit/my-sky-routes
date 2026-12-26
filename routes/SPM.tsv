@@ -1,0 +1,19 @@
+airport	iata	latitude	longitude	country	city	name
+CYHZ	YHZ	44.8808	-63.5086	CA	Halifax	Halifax / Stanfield International Airport
+CYQM	YQM	46.1132	-64.6772	CA	Moncton	Greater Moncton Roméo LeBlanc International Airport
+CYUL	YUL	45.4678	-73.7423	CA	Montréal	Montreal / Pierre Elliott Trudeau International Airport
+CYYT	YYT	47.6186	-52.7519	CA	St. John's	St. John's International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LFVP	FSP	46.7627	-56.1750	PM	Saint-Pierre	Saint-Pierre Pointe-Blanche Airport
+
+flight	from	to	days	last	listed
+SPM1121	LFVP	CYHZ	0		1
+SPM1122	CYHZ	LFVP	0		1
+SPM1123	CYQM	CYUL	1	2026-12-19	0
+SPM1123	LFVP	CYUL	0		1
+SPM1124	CYUL	CYQM	1	2026-11-28	0
+SPM1124	CYUL	LFVP	0		1
+SPM1127	CYYT	LFVP	0		1
+SPM1128	LFVP	CYYT	0		1
+SPM637	LFPG	LFVP	0		1
+SPM638	LFVP	LFPG	0		1

@@ -1,0 +1,28 @@
+airport	iata	latitude	longitude	country	city	name
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SBEG	MAO	-3.0386	-60.0497	BR	Manaus	Eduardo Gomes International Airport
+SBKP	VCP	-23.0074	-47.1345	BR	Campinas	Viracopos International Airport
+SCEL	SCL	-33.3930	-70.7858	CL	Santiago	Comodoro Arturo Merino Benítez International Airport
+SEGU	GYE	-2.1574	-79.8836	EC	Guayaquil	José Joaquín de Olmedo International Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SKBQ	BAQ	10.8896	-74.7808	CO	Barranquilla	Ernesto Cortissoz International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+
+flight	from	to	days	last	listed
+CIU4845	SAEZ	SCEL	0		1
+CIU4845	SBKP	SAEZ	0		1
+CIU4845	SCEL	SVMI	0		1
+CIU4845	SKBO	SPJC	0		1
+CIU4845	SVMI	SKBO	0		1
+CIU4846	SBEG	SBKP	0		1
+CIU4846	SEGU	SKBO	0		1
+CIU4846	SKBO	SKBQ	0		1
+CIU4846	SKBQ	SVMI	0		1
+CIU4846	SPJC	SEGU	0		1
+CIU4846	SVMI	SBEG	0		1
+CIU4847	KMIA	SPJC	0		1
+CIU4847	SBKP	KMIA	0		1
+CIU4848	KMIA	SBKP	0		1
+CIU4848	SPJC	KMIA	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+UKFF	SIP	45.0522	33.9751	UA	Simferopol	Simferopol International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+
+flight	from	to	days	last	listed
+GFG106	UKFF	UUEE	0		1

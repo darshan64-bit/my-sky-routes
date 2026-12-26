@@ -1,0 +1,23 @@
+airport	iata	latitude	longitude	country	city	name
+VDPP	PNH	11.5472	104.8447	KH	Phnom Penh	Phnom Penh International Airport
+VDTI	KTI	11.3600	104.9213	KH	Phnom Penh	Techo International Airport
+VTBD	DMK	13.9126	100.6070	TH	Bangkok	Don Mueang International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+VTBU	UTP	12.6799	101.0050	TH	Rayong	U-Tapao–Rayong–Pattaya International Airport
+VVTS	SGN	10.8188	106.6520	VN	Ho Chi Minh City	Tan Son Nhat International Airport
+VYYY	RGN	16.9073	96.1332	MM	Yangon	Yangon International Airport
+
+flight	from	to	days	last	listed
+PTW712	VTBU	VTBS	3	2026-11-28	1
+PTW713	VTBS	VTBU	25	2026-12-19	1
+PTW714	VTBU	VTBS	23	2026-12-20	1
+PTW716	VTBD	VTBS	6	2026-12-16	0
+PTW717	VTBS	VTBD	6	2026-12-15	0
+PTW914	VTBS	VYYY	0		1
+PTW915	VYYY	VTBS	0		1
+PTW922	VTBS	VDPP	0		1
+PTW923	VDPP	VTBS	0		1
+PTW926	VTBS	VDTI	0		1
+PTW927	VDTI	VTBS	0		1
+PTW952	VTBS	VVTS	0		1
+PTW953	VVTS	VTBS	0		1

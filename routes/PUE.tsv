@@ -1,0 +1,88 @@
+airport	iata	latitude	longitude	country	city	name
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDFH	HHN	49.9464	7.2617	DE	Hahn	Frankfurt-Hahn Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EPKT	KTW	50.4760	19.0807	PL	Katowice	Katowice Wojciech Korfanty International Airport
+EPWA	WAW	52.1657	20.9671	PL	Warsaw	Warsaw Chopin Airport
+GCXO	TFN	28.4828	-16.3417	ES	Tenerife Island	Tenerife Norte-Ciudad de La Laguna Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+MDCY	AZS	19.2693	-69.7374	DO	Samana	Samaná El Catey International Airport
+MDSD	SDQ	18.4297	-69.6689	DO	Santo Domingo	Las Américas International Airport
+MUCU	SCU	19.9747	-75.8355	CU	Santiago	Antonio Maceo International Airport
+MUHA	HAV	22.9892	-82.4091	CU	Havana	José Martí International Airport
+MUHG	HOG	20.7851	-76.3155	CU	Holguin	Frank Pais International Airport
+MUVR	VRA	23.0344	-81.4353	CU	Varadero	Juan Gualberto Gomez International Airport
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SEGU	GYE	-2.1574	-79.8836	EC	Guayaquil	José Joaquín de Olmedo International Airport
+SEQM	UIO	-0.1254	-78.3543	EC	Quito	Mariscal Sucre International Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SKCG	CTG	10.4424	-75.5130	CO	Cartagena	Rafael Nuñez International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SUMU	MVD	-34.8356	-56.0265	UY	Montevideo	Carrasco General Cesáreo L. Berisso International Airport
+SVMG	PMV	10.9126	-63.9666	VE	Isla Margarita	Del Caribe Santiago Mariño International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+ZGSZ	SZX	22.6395	113.8033	CN	Shenzhen	Shenzhen Bao'an International Airport
+ZUUU	CTU	30.5583	103.9460	CN	Chengdu	Chengdu Shuangliu International Airport
+
+flight	from	to	days	last	listed
+PUE1471	LEMD	ZUUU	0		1
+PUE1472	LEMD	MUHA	0		1
+PUE221	LEMD	SKBO	0		1
+PUE221	SKBO	SKCG	0		1
+PUE221	SKCG	LEMD	0		1
+PUE221R	SKCG	LEMD	0		1
+PUE231	LEMD	SKBO	0		1
+PUE231	SKBO	SKCG	0		1
+PUE231	SKCG	LEMD	0		1
+PUE301	LEMD	SPJC	18	2026-11-16	1
+PUE302	SPJC	LEMD	16	2026-11-17	1
+PUE3021	SPJC	LEMD	0		1
+PUE3714	SVMI	LEMD	0		1
+PUE3715	LEMD	SVMI	0		1
+PUE401	LEMD	MDSD	0		1
+PUE402	MDSD	LEMD	0		1
+PUE403	LEMD	MDCY	0		1
+PUE434	EDDF	MUHA	0		1
+PUE434	MUHA	MUHG	0		1
+PUE434	MUHG	EDDF	0		1
+PUE470	MUCU	LEMD	0		1
+PUE470	MUHA	MUCU	0		1
+PUE471	LEMD	MUCU	0		1
+PUE471	MUCU	MUHA	0		1
+PUE501	LEMD	SAEZ	13	2026-11-14	1
+PUE501A	LEMD	SAEZ	1	2026-11-12	0
+PUE502	SAEZ	LEMD	2	2026-11-12	0
+PUE502	SAEZ	SUMU	4	2026-11-07	1
+PUE502	SUMU	LEMD	0		1
+PUE601	LEMD	SEQM	0		1
+PUE601	SEGU	LEMD	0		1
+PUE601	SEQM	SEGU	0		1
+PUE701	LEMD	SVMI	0		1
+PUE702	SVMI	LEMD	0		1
+PUE703	LEMD	SVMI	0		1
+PUE711	GCXO	SVMI	0		1
+PUE712	SVMI	GCXO	0		1
+PUE721	LEMD	SKCG	0		1
+PUE722	SKCG	LEMD	0		1
+PUE782	ZGSZ	EDFH	0		1
+PUE789	ZGSZ	EDFH	0		1
+PUE821	LEMD	ZUUU	0		1
+PUE822	ZUUU	LEMD	0		1
+PUE851	LEMD	ZUUU	0		1
+PUE855	LEMD	ZUUU	0		1
+PUE901P	EGKK	LEMD	1	2026-11-23	0
+PUE902P	LEPA	LEMD	1	2026-10-31	0
+PUE911	LEMD	SVMI	0		1
+PUE912	SVMI	LEMD	0		1
+PUE914	GCXO	SVMI	0		1
+PUE921	EPWA	SKCG	0		1
+PUE922	SKCG	EPWA	0		1
+PUE941	EPWA	MUVR	0		1
+PUE942	MUVR	EPWA	0		1
+PUE943	EPKT	MUVR	0		1
+PUE944	MUVR	EPKT	0		1
+PUE971	EPWA	SVMG	0		1
+PUE972	SVMG	EPWA	0		1
+PUE973	EPKT	SVMG	0		1
+PUE974	SVMG	EPKT	0		1

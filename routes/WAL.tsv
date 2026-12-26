@@ -1,0 +1,63 @@
+airport	iata	latitude	longitude	country	city	name
+KBIL	BIL	45.8089	-108.5412	US	Billings	Billings Logan International Airport
+KBOI	BOI	43.5644	-116.2230	US	Boise	Boise Air Terminal/Gowen Field
+KDJT	DJT	26.6832	-80.0956	US	West Palm Beach	President Donald J. Trump International Airport
+KFLL	FLL	26.0726	-80.1527	US	Fort Lauderdale	Fort Lauderdale Hollywood International Airport
+KHOU	HOU	29.6453	-95.2768	US	Houston	William P. Hobby Airport
+KHSV	HSV	34.6362	-86.7744	US	Huntsville	Huntsville International Airport
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+KIND	IND	39.7173	-86.2944	US	Indianapolis	Indianapolis International Airport
+KMFE	MFE	26.1761	-98.2380	US	Mc Allen	McAllen Miller International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+KNYL	YUM	32.6509	-114.6094	US	Yuma	Yuma International Airport / Marine Corps Air Station Yuma
+KRDU	RDU	35.8787	-78.7873	US	Raleigh/Durham	Raleigh-Durham International Airport
+KTPA	TPA	27.9755	-82.5332	US	Tampa	Tampa International Airport
+KYNG	YNG	41.2607	-80.6791	US	Youngstown/Warren	Youngstown Warren Regional Airport
+MGGT	GUA	14.5829	-90.5275	GT	Guatemala City	La Aurora International Airport
+MTPP	PAP	18.5800	-72.2926	HT	Port-au-Prince	Toussaint Louverture International Airport
+MUCM	CMW	21.4199	-77.8480	CU	Camaguey	Ignacio Agramonte International Airport
+MUHA	HAV	22.9892	-82.4091	CU	Havana	José Martí International Airport
+MUSC	SNU	22.4922	-79.9431	CU	Santa Clara	Abel Santamaria International Airport
+TNCC	CUR	12.1889	-68.9598	CW	Willemstad	Hato International Airport
+
+flight	from	to	days	last	listed
+WAL102	KNYL	KMFE	0		1
+WAL1523	KMIA	KRDU	1	2026-11-09	0
+WAL201	KFLL	KMIA	1	2026-12-16	0
+WAL201	TNCC	KMIA	0		1
+WAL203	TNCC	KMIA	0		1
+WAL230	KMIA	KIAH	1	2026-12-23	0
+WAL253	MUHA	KMIA	0		1
+WAL256	KHSV	KHOU	1	2026-11-06	0
+WAL257	KHOU	KHSV	1	2026-11-08	0
+WAL270	KMIA	MUCM	0		1
+WAL290	KTPA	MUHA	0		1
+WAL291	MUHA	KTPA	0		1
+WAL502	KMIA	MUHA	0		1
+WAL504	KMIA	MUHA	0		1
+WAL508	MTPP	KMIA	0		1
+WAL509	KMIA	MTPP	0		1
+WAL512	KMIA	MUSC	0		1
+WAL522	KMIA	MUCM	0		1
+WAL565	KMIA	KTPA	1	2026-12-25	0
+WAL601	MGGT	KMFE	0		1
+WAL610	TNCC	KMIA	0		1
+WAL611	KMIA	TNCC	0		1
+WAL612	KFLL	KMIA	1	2026-12-15	0
+WAL808	KBIL	KBOI	1	2026-12-05	0
+WAL808	KIND	KBIL	1	2026-12-05	0
+WAL9100	KYNG	KMIA	1	2026-12-25	0
+WAL9240	KMIA	KIAH	1	2026-12-20	0
+WAL9256	KMIA	KHSV	1	2026-11-06	0
+WAL9257	KHSV	KMIA	1	2026-11-08	0
+WAL9290	KMIA	KTPA	1	2026-10-30	0
+WAL9291	KTPA	KMIA	1	2026-10-30	0
+WAL9500	KMIA	KDJT	1	2026-11-19	0
+WAL9501	KFLL	KMIA	1	2026-11-24	0
+WAL9523	KRDU	KMIA	1	2026-11-09	0
+WAL9611	KMIA	KFLL	2	2026-12-22	0
+WAL9612	KFLL	KMIA	4	2026-12-14	0
+WAL9805	KMIA	KYNG	1	2026-12-21	0
+WAL9805	KYNG	KMIA	2	2026-12-20	0
+WAL9808	KMIA	KIND	1	2026-12-04	0
+WAL9809	KBOI	KMIA	1	2026-12-06	0

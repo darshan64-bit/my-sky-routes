@@ -1,0 +1,18 @@
+airport	iata	latitude	longitude	country	city	name
+PADQ	ADQ	57.7500	-152.4940	US	Kodiak	Kodiak Airport
+PAEN	ENA	60.5709	-151.2452	US	Kenai	Kenai Municipal Airport
+PAFA	FAI	64.8151	-147.8560	US	Fairbanks	Fairbanks International Airport
+PAHO	HOM	59.6445	-151.4792	US	Homer	Homer Airport
+PANC	ANC	61.1790	-149.9926	US	Anchorage	Ted Stevens Anchorage International Airport
+
+flight	from	to	days	last	listed
+TNV122	PADQ	PANC	0		1
+TNV122	PANC	PADQ	0		1
+TNV132	PAFA	PANC	0		1
+TNV132	PANC	PAFA	0		1
+TNV141	PAHO	PANC	0		1
+TNV141	PANC	PAHO	0		1
+TNV142	PAHO	PANC	0		1
+TNV142	PANC	PAHO	0		1
+TNV152	PAEN	PANC	0		1
+TNV152	PANC	PAEN	0		1

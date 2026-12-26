@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+URMM	MRV	44.2251	43.0819	RU	Mineralnyye Vody	Mineralnye Vody Airport
+UUOK	URS	51.7506	36.2956	RU	Kursk	Kursk East Airport
+
+flight	from	to	days	last	listed
+BGM561	UUOK	URMM	0		1
+BGM562	URMM	UUOK	0		1

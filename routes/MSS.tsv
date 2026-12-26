@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+
+flight	from	to	days	last	listed
+MSS731	HECA	EDDB	0		1
+MSS787	HECA	EDDM	0		1

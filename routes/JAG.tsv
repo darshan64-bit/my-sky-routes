@@ -1,0 +1,31 @@
+airport	iata	latitude	longitude	country	city	name
+GMFO	OUD	34.7896	-1.9260	MA	Oujda	Oujda Angads Airport
+HCMH	HGA	9.5141	44.0835	SO	Hargeisa	Egal International Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+OJAM	ADJ	31.9727	35.9916	JO	Amman	Marka International (Amman Civil) Airport
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+OMAD	AZI	24.4271	54.4599	AE	Abu Dhabi	Al Bateen Executive Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+OMFJ	FJR	25.1084	56.3281	AE	Fujeirah	Fujairah International Airport
+OMRK	RKT	25.6135	55.9388	AE	Ras Al Khaimah	Ras Al Khaimah International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+OPLA	LHE	31.5216	74.4036	PK	Lahore	Allama Iqbal International Airport
+RJGG	NGO	34.8584	136.8050	JP	Tokoname	Chubu Centrair International Airport
+RJTT	HND	35.5497	139.7870	JP	Tokyo	Tokyo Haneda International Airport
+
+flight	from	to	days	last	listed
+JAG1311	OMSJ	HCMH	0		1
+JAG1312	HCMH	OMFJ	0		1
+JAG1312	OMFJ	OMSJ	0		1
+JAG1315	OMDW	OMRK	1	2026-12-02	0
+JAG1315	OMDW	OMSJ	2	2026-11-29	0
+JAG1315	OPLA	OMDW	1	2026-12-04	0
+JAG1318	OMDW	OMSJ	1	2026-11-22	0
+JAG1319	OMDW	OMSJ	1	2026-12-16	0
+JAG1322	OMDW	OMRK	1	2026-11-12	0
+JAG209	RJTT	RJGG	1	2026-11-05	0
+JAG3780	OMAA	OMSJ	1	2026-11-06	0
+JAG3780	OMDW	OMAD	1	2026-10-21	0
+JAG3781	LTAI	OMDW	1	2026-11-13	0
+JAG3783	OMAD	GMFO	1	2026-10-25	0
+JAG3848	OJAM	OMRK	1	2026-12-01	0

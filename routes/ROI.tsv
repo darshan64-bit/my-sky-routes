@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+SVBC	BLA	10.1111	-64.6922	VE	Barcelona	General José Antonio Anzoategui International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+SVPR	PZO	8.2885	-62.7604	VE	Puerto Ordaz-Ciudad Guayana	General Manuel Carlos Piar International Airport
+
+flight	from	to	days	last	listed
+ROI1222	SVBC	KMIA	0		1
+ROI1223	KMIA	SVMI	0		1
+ROI802	SVPR	SVBC	0		1
+ROI803	SVBC	SVPR	0		1

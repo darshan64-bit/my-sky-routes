@@ -1,0 +1,66 @@
+airport	iata	latitude	longitude	country	city	name
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+GCTS	TFS	28.0445	-16.5725	ES	Tenerife Island	Tenerife Sur Airport
+GMFF	FEZ	33.9273	-4.9780	MA	Fes	Fes Saïss International Airport
+GMME	RBA	34.0515	-6.7515	MA	Rabat	Rabat-Salé Airport
+HELX	LXR	25.6710	32.7064	EG	Luxor	Luxor International Airport
+KABQ	ABQ	35.0400	-106.6089	US	Albuquerque	Albuquerque International Sunport
+KCHA	CHA	35.0353	-85.2038	US	Chattanooga	Chattanooga Metropolitan Airport (Lovell Field)
+KEWR	EWR	40.6894	-74.1705	US	Newark	Newark Liberty International Airport
+KIAD	IAD	38.9445	-77.4558	US	Washington	Washington Dulles International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LEZL	SVQ	37.4180	-5.8931	ES	Sevilla	Seville Airport
+LFPB	LBG	48.9623	2.4365	FR	Paris	Paris-Le Bourget International Airport
+LFPO	ORY	48.7295	2.3590	FR	Paris	Paris-Orly Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+LOWW	VIE	48.1103	16.5697	AT	Vienna	Vienna International Airport
+LPPT	LIS	38.7813	-9.1359	PT	Lisbon	Lisbon Humberto Delgado Airport
+SOCA	CAY	4.8200	-52.3613	GF	Cayenne / Rochambeau	Cayenne – Félix Eboué Airport
+
+flight	from	to	days	last	listed
+TWN1	LFPO	KEWR	0		1
+TWN104	KEWR	LFPO	0		1
+TWN11	LFPO	KIAD	0		1
+TWN12	KIAD	LFPO	0		1
+TWN121	KEWR	EDDM	0		1
+TWN2	KEWR	LFPO	0		1
+TWN21	LFPO	LEBL	0		1
+TWN22	KABQ	KEWR	0		1
+TWN3	LFPO	KEWR	0		1
+TWN34	LFPO	LEMD	0		1
+TWN3651	LIMC	LEMD	0		1
+TWN4	KEWR	LFPO	0		1
+TWN401	GMME	GMFF	0		1
+TWN404	LEZL	LEPA	0		1
+TWN5	LFPO	KEWR	0		1
+TWN500	HELX	EDDM	0		1
+TWN501	GCTS	SOCA	0		1
+TWN501	LFPO	GCTS	0		1
+TWN502	LPPT	LFPO	0		1
+TWN502	SOCA	LPPT	0		1
+TWN508	EDDM	HELX	0		1
+TWN541	KEWR	LOWW	0		1
+TWN551	LKPR	KEWR	0		1
+TWN6	KEWR	LFPO	0		1
+TWN8001	LFPO	KEWR	0		1
+TWN8002	KEWR	LFPO	0		1
+TWN8003	LFPO	KEWR	0		1
+TWN8004	KEWR	LFPO	0		1
+TWN8005	LFPO	KJFK	0		1
+TWN8006	KJFK	LFPO	0		1
+TWN860	EDDV	KEWR	0		1
+TWN860	KEWR	KCHA	0		1
+TWN861	KCHA	KIAD	0		1
+TWN861	KIAD	EDDV	0		1
+TWN901	KJFK	LFPO	0		1
+TWN902	EGLL	LFPO	0		1
+TWN902P	EGLL	LFPO	0		1
+TWN9500	LFPO	LFPB	0		1
+TWN9811	LFPO	LIMC	0		1
+TWN9912	LFPO	KEWR	0		1

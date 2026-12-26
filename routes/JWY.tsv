@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+TBPB	BGI	13.0747	-59.4910	BB	Bridgetown	Grantley Adams International Airport
+TKPK	SKB	17.3108	-62.7191	KN	Basseterre	Robert L. Bradshaw International Airport
+
+flight	from	to	days	last	listed
+JWY732	TBPB	TKPK	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+
+flight	from	to	days	last	listed
+BGN511	VTBS	VVNB	0		1

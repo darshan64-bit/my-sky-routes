@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+RKSI	ICN	37.4691	126.4510	KR	Seoul	Incheon International Airport
+VVTS	SGN	10.8188	106.6520	VN	Ho Chi Minh City	Tan Son Nhat International Airport
+
+flight	from	to	days	last	listed
+COY4703	RKSI	VVTS	0		1
+COY4704	VVTS	RKSI	0		1

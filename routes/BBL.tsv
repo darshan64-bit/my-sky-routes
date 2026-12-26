@@ -1,0 +1,28 @@
+airport	iata	latitude	longitude	country	city	name
+WAAA	UPG	-5.0755	119.5537	ID	Ujung Pandang-Celebes Island	Sultan Hasanuddin International Airport
+WADD	DPS	-8.7484	115.1671	ID	Denpasar-Bali Island	Denpasar I Gusti Ngurah Rai International Airport
+WALL	BPN	-1.2683	116.8945	ID	Kotamadya Balikpapan	Sultan Aji Muhammad Sulaiman Sepinggan International Airport
+WAOO	BDJ	-3.4401	114.7612	ID	Banjarmasin-Borneo Island	Syamsudin Noor International Airport
+WARR	SUB	-7.3798	112.7870	ID	Surabaya	Juanda International Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+WIOO	PNK	-0.1523	109.4045	ID	Pontianak-Borneo Island	Supadio International Airport
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+WMSA	SZB	3.1306	101.5490	MY	Subang	Sultan Abdul Aziz Shah International Airport
+
+flight	from	to	days	last	listed
+BBL1001	WIII	WMSA	1	2026-11-09	0
+BBL1002	WMSA	WIII	1	2026-11-09	0
+BBL1007	WIII	WMKK	1	2026-12-04	0
+BBL1008	WMKK	WIII	1	2026-12-04	0
+BBL5677	WIII	WALL	0		1
+BBL5678	WALL	WIII	0		1
+BBL611	WIII	WIOO	0		1
+BBL612	WIOO	WIII	0		1
+BBL675	WIII	WAOO	0		1
+BBL676	WAOO	WIII	0		1
+BBL763	WIII	WARR	0		1
+BBL764	WARR	WIII	0		1
+BBL77	WIII	WAAA	0		1
+BBL773	WIII	WADD	0		1
+BBL774	WADD	WIII	0		1
+BBL78	WAAA	WIII	0		1

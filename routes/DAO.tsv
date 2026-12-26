@@ -1,0 +1,32 @@
+airport	iata	latitude	longitude	country	city	name
+HCGR	GGR	8.4585	48.5681	SO	Garowe	Garowe Airport
+HCMF	BSA	11.2752	49.1392	SO	Bosaso	Bender Qassim International Airport
+HCMH	HGA	9.5141	44.0835	SO	Hargeisa	Egal International Airport
+HCMM	MGQ	2.0144	45.3047	SO	Mogadishu	Aden Adde International Airport
+KGRR	GRR	42.8808	-85.5228	US	Grand Rapids	Gerald R. Ford International Airport
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+SAVQ	MQD	-41.2431	-68.7078	AR	Maquinchao	Maquinchao Airport
+
+flight	from	to	days	last	listed
+DAO164	HCMH	OEJN	0		1
+DAO164	HCMM	HCMH	0		1
+DAO165	HCMH	HCMM	0		1
+DAO165	OEJN	HCMH	0		1
+DAO166	HCMM	OEJN	0		1
+DAO167	OEJN	HCMM	0		1
+DAO168	SAVQ	OEJN	0		1
+DAO169	HCMH	HCMM	0		1
+DAO169	OEJN	HCMH	0		1
+DAO184	HCMM	KGRR	0		1
+DAO184	KGRR	OMDB	0		1
+DAO185	HCGR	HCMM	0		1
+DAO185	OMDB	HCGR	0		1
+DAO186	HCMF	OMDB	0		1
+DAO186	HCMM	HCMF	0		1
+DAO187	HCMF	HCMM	0		1
+DAO187	OMDB	HCMF	0		1
+DAO188	HCMH	OMDB	0		1
+DAO188	HCMM	HCMH	0		1
+DAO189	HCMF	HCMM	0		1
+DAO189	OMDB	HCMF	0		1

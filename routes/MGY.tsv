@@ -1,0 +1,35 @@
+airport	iata	latitude	longitude	country	city	name
+FMMI	TNR	-18.7969	47.4788	MG	Antananarivo	Ivato International Airport
+FMMT	TMM	-18.1135	49.3923	MG	Toamasina (Tamatave)	Toamasina Ambalamanasy Airport
+FMMV	MOQ	-20.2847	44.3176	MG	Morondava, Madagascar	Morondava Airport
+FMNA	DIE	-12.3494	49.2917	MG	Antsiranana	Arrachart Airport
+FMNM	MJN	-15.6668	46.3512	MG	Mahajanga	Amborovy Airport
+FMNN	NOS	-13.3121	48.3148	MG	Nosy Be	Nosy Be International Airport
+FMNR	WMN	-15.4377	49.6891	MG	Maroantsetra, Madagascar	Maroantsetra Airport
+FMNS	SVB	-14.2786	50.1747	MG	Sambava, Madagascar	Sambava Airport
+FMSD	FTU	-25.0381	46.9561	MG	Tôlanaro	Tôlanaro Airport
+FMST	TLE	-23.3834	43.7285	MG	Toliara (Tuléar), Madagascar	Toliara Airport
+
+flight	from	to	days	last	listed
+MGY310	FMMI	FMNS	0		1
+MGY311	FMNS	FMMI	0		1
+MGY313	FMNA	FMMI	0		1
+MGY320	FMMI	FMNN	0		1
+MGY322	FMMI	FMNN	0		1
+MGY323	FMNN	FMMI	0		1
+MGY326	FMMI	FMNN	0		1
+MGY327	FMNN	FMMI	0		1
+MGY417	FMNR	FMMI	0		1
+MGY504	FMMI	FMMT	0		1
+MGY700	FMMI	FMMV	0		1
+MGY701	FMMV	FMMI	0		1
+MGY703	FMMV	FMMI	0		1
+MGY711	FMSD	FMMI	0		1
+MGY715	FMSD	FMMI	0		1
+MGY716	FMMI	FMSD	0		1
+MGY717	FMSD	FMMI	0		1
+MGY718	FMMI	FMST	0		1
+MGY719	FMST	FMMI	0		1
+MGY820	FMMI	FMNM	0		1
+MGY821	FMNM	FMMI	0		1
+MGY824	FMMI	FMNM	0		1

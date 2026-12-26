@@ -1,0 +1,106 @@
+airport	iata	latitude	longitude	country	city	name
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EGPF	GLA	55.8719	-4.4331	GB	Glasgow	Glasgow Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+HDAM	JIB	11.5473	43.1595	DJ	Djibouti City	Djibouti-Ambouli Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+LATI	TIA	41.4147	19.7206	AL	Tirana	Tirana International Airport Mother Teresa
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LJLJ	LJU	46.2237	14.4576	SI	Ljubljana	Ljubljana Jože Pučnik Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LOWW	VIE	48.1103	16.5697	AT	Vienna	Vienna International Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+LTCG	TZX	40.9951	39.7897	TR	Trabzon	Trabzon International Airport
+LTFJ	SAW	40.8986	29.3092	TR	Istanbul	Istanbul Sabiha Gökçen International Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+OEMA	MED	24.5534	39.7051	SA	Medina	Prince Mohammad Bin Abdulaziz Airport
+OJAI	AMM	31.7226	35.9932	JO	Amman	Queen Alia International Airport
+OJAQ	AQJ	29.6116	35.0181	JO	Aqaba	King Hussein International Airport
+OKKK	KWI	29.2245	47.9698	KW	Kuwait City	Kuwait International Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+OMRK	RKT	25.6135	55.9388	AE	Ras Al Khaimah	Ras Al Khaimah International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+OPIS	ISB	33.5490	72.8257	PK	Islamabad	Islamabad International Airport
+ORBI	BGW	33.2625	44.2346	IQ	Baghdad	Baghdad International Airport / New Al Muthana Air Base
+UACC	NQZ	51.0270	71.4671	KZ	Astana	Nursultan Nazarbayev International Airport
+UGSB	BUS	41.6094	41.6003	GE	Batumi	Alexander Kartveli Batumi International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+VGHS	DAC	23.8433	90.3978	BD	Dhaka	Hazrat Shahjalal International Airport
+ZGGG	CAN	23.3924	113.2990	CN	Guangzhou	Guangzhou Baiyun International Airport
+
+flight	from	to	days	last	listed
+JAV115	OJAI	OJAQ	0		1
+JAV116	OJAQ	OJAI	0		1
+JAV1211	OJAI	LLBG	0		1
+JAV1262	LTFM	OJAI	0		1
+JAV1271	OJAI	LTFM	0		1
+JAV1272	LTFM	OJAI	0		1
+JAV1273	OJAI	LTFM	0		1
+JAV1274	LTFM	OJAI	0		1
+JAV1300	OJAI	OEJN	0		1
+JAV1816	HESH	OJAI	0		1
+JAV2261	LJLJ	LTFJ	0		1
+JAV251	OJAI	LTAI	0		1
+JAV252	LTAI	OJAI	0		1
+JAV253	OJAI	LTAI	0		1
+JAV254	LTAI	OJAI	0		1
+JAV261	OJAI	LTFJ	0		1
+JAV262	LTFJ	OJAI	0		1
+JAV263	OJAI	LTFJ	0		1
+JAV271	OJAI	LTFM	42	2026-12-25	1
+JAV272	LTFM	OJAI	31	2026-12-22	1
+JAV273	OJAI	LTFM	0		1
+JAV277	OJAI	LTFM	0		1
+JAV278	LTFM	OJAI	0		1
+JAV280	OJAI	LTCG	5	2026-10-28	0
+JAV281	LTCG	OJAI	5	2026-10-28	1
+JAV282	OJAI	LTCG	0		1
+JAV283	LTCG	OJAI	0		1
+JAV301	OEJN	OJAI	0		1
+JAV303	OEJN	OJAI	0		1
+JAV3351	OJAI	OKKK	1	2026-10-24	0
+JAV3352	OKKK	OJAI	1	2026-10-29	0
+JAV3484	EGSS	OJAI	0		1
+JAV3743	OJAI	LJLJ	0		1
+JAV3812	ORBI	LATI	0		1
+JAV400	OJAI	OEMA	0		1
+JAV4357	OLBA	EGPF	0		1
+JAV441	OJAI	UGTB	6	2026-12-25	1
+JAV442	UGTB	OJAI	4	2026-10-23	1
+JAV4441	OJAI	UGTB	0		1
+JAV4483	OPIS	EGBB	0		1
+JAV4484	EGBB	OPIS	0		1
+JAV4491	OPIS	EGCC	0		1
+JAV4492	EGCC	OPIS	0		1
+JAV4493	OPIS	LFPG	0		1
+JAV4494	LFPG	OPIS	0		1
+JAV4495	OPIS	EGLL	0		1
+JAV4496	EGLL	OPIS	0		1
+JAV4523	OJAI	OMRK	0		1
+JAV4523	OMRK	VGHS	0		1
+JAV4551	OJAI	UGSB	0		1
+JAV552	UGSB	OJAI	0		1
+JAV6011	HDAM	OEJN	0		1
+JAV621	OJAI	OKKK	0		1
+JAV663	OJAI	OMDB	0		1
+JAV664	OMDB	OJAI	0		1
+JAV667	OJAI	OMSJ	0		1
+JAV668	OMSJ	OJAI	0		1
+JAV6873	UACC	LEMD	0		1
+JAV6873	ZGGG	UACC	0		1
+JAV7326	ORBI	OJAI	0		1
+JAV7688	LOWW	OLBA	0		1
+JAV795	OJAI	UUDD	0		1
+JAV811	OJAI	HECA	0		1
+JAV812	HECA	OJAI	0		1
+JAV815	OJAI	HESH	0		1
+JAV816	HESH	OJAI	0		1
+JAV817	OJAI	HESH	0		1
+JAV9912	LATI	OJAI	0		1

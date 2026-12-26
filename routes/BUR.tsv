@@ -1,0 +1,77 @@
+airport	iata	latitude	longitude	country	city	name
+BKPR	PRN	42.5728	21.0358	XK	Prishtina	Priština Adem Jashari International Airport
+DTNH	NBE	36.0758	10.4386	TN	Enfidha	Enfidha - Hammamet International Airport
+EPWA	WAW	52.1657	20.9671	PL	Warsaw	Warsaw Chopin Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+LEZG	ZAZ	41.6662	-1.0415	ES	Zaragoza	Zaragoza Airport
+LFMN	NCE	43.6584	7.2159	FR	Nice	Nice-Côte d'Azur Airport
+LFSB	BSL	47.6007	7.5211	FR	Saint-Louis	EuroAirport Basel–Mulhouse–Freiburg
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LLSD	SDV	32.1147	34.7822	IL	Tel Aviv	Sde Dov Airport
+LRCL	CLJ	46.7860	23.6857	RO	Cluj-Napoca	Avram Iancu Cluj International Airport
+LRCV	CRA	44.3181	23.8886	RO	Craiova	Craiova International Airport
+LRIA	IAS	47.1796	27.6214	RO	Iaşi	Iaşi International Airport
+LROD	OMR	47.0253	21.9025	RO	Oradea	Oradea International Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+LRSB	SBZ	45.7858	24.0867	RO	Sibiu	Sibiu International Airport
+LRSV	SCV	47.6875	26.3541	RO	Suceava	Suceava Ștefan cel Mare International Airport
+LRTM	TGM	46.4677	24.4125	RO	Târgu Mureş	Târgu Mureş Transilvania International Airport
+LRTR	TSR	45.8099	21.3379	RO	Timişoara	Timișoara Traian Vuia International Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+LTFE	BJV	37.2493	27.6640	TR	Bodrum	Milas Bodrum International Airport
+UBBB	GYD	40.4728	50.0509	AZ	Baku	Heydar Aliyev International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+
+flight	from	to	days	last	listed
+BUR101	LROP	LTAI	0		1
+BUR102	LROP	LRCL	0		1
+BUR102	LTAI	LROP	0		1
+BUR104	LTAI	LRCL	0		1
+BUR105	LRSV	LTAI	0		1
+BUR1066	LTAI	LRSV	0		1
+BUR108	LTAI	LRTR	0		1
+BUR111	LROP	LLBG	0		1
+BUR112	LLBG	LROP	0		1
+BUR202	LTAI	LROD	0		1
+BUR2022	HEGN	LRTM	0		1
+BUR203	LROP	LTFE	0		1
+BUR204	LTFE	LROP	0		1
+BUR206	LTAI	LRSB	0		1
+BUR211P	LROP	LFSB	0		1
+BUR3011	LRSB	HEGN	0		1
+BUR302	LEZG	LROP	0		1
+BUR3022	HEGN	LRSB	0		1
+BUR3033	LRCL	HEGN	0		1
+BUR3055	LRIA	HEGN	0		1
+BUR311	UDYZ	LFMN	0		1
+BUR402	LTAI	LROP	0		1
+BUR403	LRIA	LTAI	0		1
+BUR404	LTAI	LRTR	0		1
+BUR405	LRSB	LTAI	0		1
+BUR4055	LRSV	LTAI	0		1
+BUR406	LTAI	LRSB	0		1
+BUR502	LTAI	LROP	0		1
+BUR5044	LTAI	LRSV	0		1
+BUR505	LRSB	LTAI	0		1
+BUR506	LTAI	LRSB	0		1
+BUR511	LRIA	LTAI	0		1
+BUR512	LTAI	LROP	0		1
+BUR513	LROP	LTAI	0		1
+BUR514	LTAI	LRTR	0		1
+BUR516	LTAI	LROP	0		1
+BUR601P	LROP	LLBG	0		1
+BUR606	DTNH	LRCV	0		1
+BUR612P	LBSF	EPWA	0		1
+BUR702	HEGN	LRSV	0		1
+BUR703	LRSV	HEGN	0		1
+BUR704	HEGN	LROP	0		1
+BUR711	UBBB	LBSF	0		1
+BUR711P	LROP	LBSF	0		1
+BUR712	LBSF	UBBB	0		1
+BUR712P	UBBB	LROP	0		1
+BUR713P	LLSD	LROP	0		1
+BUR716P	BKPR	LROP	0		1
+BUR721	LRTR	HEGN	0		1
+BUR776	LROP	LLBG	0		1
+BUR777	LLBG	LROP	0		1

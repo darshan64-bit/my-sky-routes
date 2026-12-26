@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+LFBI	PIS	46.5877	0.3067	FR	Poitiers/Biard	Poitiers-Biard Airport
+LFBP	PUF	43.3800	-0.4186	FR	Pau/Pyrénées (Uzein)	Pau Pyrénées Airport
+LFQQ	LIL	50.5666	3.1024	FR	Lille/Lesquin	Lille Airport
+LFRN	RNS	48.0695	-1.7348	FR	Rennes	Rennes-Saint-Jacques Airport
+
+flight	from	to	days	last	listed
+FMY8032	LFQQ	LFRN	0		1
+FMY8343	LFBI	LFBP	1	2026-10-29	0

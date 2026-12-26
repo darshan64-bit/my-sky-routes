@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+EGBJ	GLO	51.8942	-2.1672	GB	Staverton	Gloucestershire Airport
+EGCM		53.8347	-1.1947	GB	Tadcaster, North Yorkshire	Leeds East Airport
+EGFF	CWL	51.3967	-3.3433	GB	Cardiff	Cardiff International Airport
+EGGD	BRS	51.3823	-2.7165	GB	Bristol	Bristol Airport
+EGTC		52.0722	-0.6167	GB	Cranfield	Cranfield Airport
+EGTK	OXF	51.8369	-1.3200	GB	Kidlington	London Oxford Airport
+
+flight	from	to	days	last	listed
+EXM12	EGTK	EGGD	0		1
+EXM14	EGCM	EGTK	1	2026-11-30	0
+EXM18	EGBJ	EGTK	1	2026-11-20	0
+EXM42	EGFF	EGBJ	1	2026-11-10	0
+EXM63	EGTC	EGTK	0		1
+EXM63	EGTK	EGTC	0		1

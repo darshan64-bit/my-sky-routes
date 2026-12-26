@@ -1,0 +1,40 @@
+airport	iata	latitude	longitude	country	city	name
+CYLW	YLW	49.9561	-119.3780	CA	Kelowna	Kelowna International Airport
+CYVR	YVR	49.1939	-123.1840	CA	Vancouver	Vancouver International Airport
+CYYC	YYC	51.1188	-114.0099	CA	Calgary	Calgary International Airport
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+KBFI	BFI	47.5270	-122.2999	US	Seattle	King County International Airport - Boeing Field
+KBOS	BOS	42.3620	-71.0079	US	Boston	Boston Logan International Airport
+KDFW	DFW	32.8968	-97.0380	US	Dallas-Fort Worth	Dallas Fort Worth International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KLAS	LAS	36.0834	-115.1518	US	Las Vegas	Harry Reid International Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+KMCO	MCO	28.4294	-81.3090	US	Orlando	Orlando International Airport
+KMRY	MRY	36.5868	-121.8442	US	Monterey	Monterey Regional Airport
+KPSP	PSP	33.8297	-116.5070	US	Palm Springs	Palm Springs International Airport
+KSMF	SMF	38.6954	-121.5910	US	Sacramento	Sacramento International Airport
+MDST	STI	19.4041	-70.6044	DO	Santiago	Cibao International Airport
+
+flight	from	to	days	last	listed
+JBA123	KJFK	KMCO	0		1
+JBA214	KDFW	KBOS	0		1
+JBA287	KBOS	KLAX	0		1
+JBA312	CYLW	CYVR	1	2026-12-18	0
+JBA312	CYVR	CYLW	1	2026-12-18	0
+JBA314	CYLW	CYVR	0		1
+JBA314	CYVR	CYLW	0		1
+JBA325	CYVR	CYYZ	1	2026-10-26	0
+JBA325	CYYZ	CYVR	1	2026-10-27	0
+JBA351	CYVR	CYLW	1	2026-12-10	0
+JBA392	CYVR	CYYC	1	2026-11-06	0
+JBA392	CYVR	KBFI	4	2026-12-13	0
+JBA392	CYVR	KLAS	1	2026-11-19	0
+JBA392	CYVR	KPSP	2	2026-11-30	0
+JBA392	CYYC	CYVR	1	2026-11-06	0
+JBA392	KBFI	CYVR	3	2026-12-14	0
+JBA392	KBFI	KMRY	1	2026-11-23	0
+JBA392	KLAS	CYVR	1	2026-11-22	0
+JBA392	KMRY	CYVR	1	2026-11-27	0
+JBA392	KPSP	CYVR	2	2026-11-30	0
+JBA392	KSMF	CYVR	1	2026-10-23	0
+JBA837	KJFK	MDST	0		1

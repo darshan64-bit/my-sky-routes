@@ -1,0 +1,31 @@
+airport	iata	latitude	longitude	country	city	name
+DAAG	ALG	36.6939	3.2145	DZ	Algiers	Houari Boumediene Airport
+DAAS	QSF	36.1785	5.3299	DZ	Sétif	Ain Arnat Airport
+DAON	TLM	35.0127	-1.4571	DZ	Tlemcen	Zenata – Messali El Hadj Airport
+DAOO	ORN	35.6206	-0.6225	DZ	Oran	Oran Es-Sénia (Ahmed Ben Bella) International Airport
+EYVI	VNO	54.6341	25.2858	LT	Vilnius	Vilnius International Airport
+LFMH	EBU	45.5406	4.2964	FR	Saint-Étienne/Bouthéon	Saint-Étienne-Bouthéon Airport
+LFMK	CCF	43.2160	2.3063	FR	Carcassonne/Salvaza	Carcassonne Salvaza Airport
+LFOB	BVA	49.4544	2.1128	FR	Beauvais/Tillé	Beauvais-Tillé airport
+LFOK	XCR	48.7733	4.2061	FR	Châlons/Vatry	Chalons Vatry airport
+
+flight	from	to	days	last	listed
+TLB403	LFOK	DAAG	0		1
+TLB412	DAOO	LFOK	0		1
+TLB414	DAOO	LFOK	0		1
+TLB422	DAON	LFOK	0		1
+TLB511	LFMK	DAOO	0		1
+TLB512	DAOO	LFMK	0		1
+TLB611	LFMH	DAOO	0		1
+TLB612	DAOO	LFMH	0		1
+TLB651	LFMH	DAAS	0		1
+TLB746	LFOK	DAON	0		1
+TLB748	LFOK	DAAG	0		1
+TLB750	LFOK	DAOO	0		1
+TLB752	LFMK	DAOO	0		1
+TLB777	DAOO	LFMH	0		1
+TLB788	LFOK	DAOO	0		1
+TLB789	DAOO	LFOK	0		1
+TLB790	LFMK	DAOO	0		1
+TLB801	LFOK	EYVI	0		1
+TLB821	DAOO	LFOB	0		1

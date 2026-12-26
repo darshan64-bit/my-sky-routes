@@ -1,0 +1,30 @@
+airport	iata	latitude	longitude	country	city	name
+KARG	ARG	36.1247	-90.9251	US	Walnut Ridge	Walnut Ridge Regional Airport
+LJLJ	LJU	46.2237	14.4576	SI	Ljubljana	Ljubljana Jože Pučnik Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+URKA	AAQ	45.0021	37.3473	RU	Anapa	Anapa Vityazevo Airport
+USPP	PEE	57.9145	56.0212	RU	Perm	Perm International Airport
+USSS	SVX	56.7431	60.8027	RU	Yekaterinburg	Koltsovo Airport
+UUBC	KLF	54.5500	36.3667	RU	Kaluga	Grabtsevo Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+UUYH	UCT	63.5669	53.8047	RU	Ukhta	Ukhta Airport
+UUYS	USK	66.0047	57.3672	RU	Usinsk	Usinsk Airport
+UUYY	SCW	61.6470	50.8451	RU	Syktyvkar	Syktyvkar Airport
+
+flight	from	to	days	last	listed
+KMA701	ULLI	UUYS	0		1
+KMA705	UUDD	UUYY	0		1
+KMA706	UUYY	UUDD	0		1
+KMA707	UUDD	UUYH	0		1
+KMA708	UUYH	UUDD	0		1
+KMA719	KARG	ULLI	0		1
+KMA735	ULLI	UUYY	0		1
+KMA738	ULLI	UUBC	0		1
+KMA746	UUYS	UUDD	0		1
+KMA747	UUDD	UUYS	0		1
+KMA750	UUDD	UUYH	0		1
+KMA751	UUYH	UUDD	0		1
+KMA753	USPP	ULLI	0		1
+KMA9309	LJLJ	UUDD	0		1
+KMA9526	USSS	URKA	0		1
+KMA9527	URKA	USSS	0		1

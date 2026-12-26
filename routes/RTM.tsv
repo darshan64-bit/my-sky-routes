@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+SEGU	GYE	-2.1574	-79.8836	EC	Guayaquil	José Joaquín de Olmedo International Airport
+
+flight	from	to	days	last	listed
+RTM1505	MPTO	SEGU	0		1
+RTM505	MPTO	SEGU	0		1

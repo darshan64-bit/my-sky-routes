@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+KFSD	FSD	43.5855	-96.7412	US	Sioux Falls	Sioux Falls Regional Airport
+KPIR	PIR	44.3827	-100.2860	US	Pierre	Pierre Regional Airport
+
+flight	from	to	days	last	listed
+IRQ7582	KPIR	KFSD	0		1
+IRQ8582	KFSD	KPIR	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+VCBI	CMB	7.1808	79.8841	LK	Colombo	Bandaranaike International Colombo Airport
+
+flight	from	to	days	last	listed
+ETC401	VCBI	OMDB	0		1

@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+KSAV	SAV	32.1266	-81.2000	US	Savannah	Savannah Hilton Head International Airport
+KTEB	TEB	40.8501	-74.0608	US	Teterboro	Teterboro Airport
+
+flight	from	to	days	last	listed
+CLA23	KSAV	KTEB	0		1
+CLA23	KTEB	EGGW	0		1

@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+MSLP	SAL	13.4445	-89.0558	SV	Santa Clara	El Salvador International Airport Saint Óscar Arnulfo Romero y Galdámez
+SABE	AEP	-34.5594	-58.4155	AR	Buenos Aires	Aeroparque Jorge Newbery
+SBFL	FLN	-27.6703	-48.5525	BR	Florianópolis	Hercílio Luz International Airport
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SBNF	NVT	-26.8794	-48.6510	BR	Navegantes	Ministro Victor Konder International Airport
+SBSP	CGH	-23.6277	-46.6546	BR	São Paulo	Congonhas–Deputado Freitas Nobre Airport
+
+flight	from	to	days	last	listed
+TAN3086	SBSP	SBFL	1	2026-11-13	0
+TAN3989	SBNF	SBSP	1	2026-12-17	0
+TAN685	CYYZ	MSLP	0		1
+TAN8140	SBGR	SABE	1	2026-12-08	0
+TAN9056	SBGR	SBNF	1	2026-12-14	0

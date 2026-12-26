@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+ZBTJ	TSN	39.1244	117.3460	CN	Tianjin	Tianjin Binhai International Airport
+ZSPD	PVG	31.1434	121.8050	CN	Shanghai	Shanghai Pudong International Airport
+
+flight	from	to	days	last	listed
+AHA3305	ZBTJ	ZSPD	0		1
+AHA3305	ZSPD	EDDF	0		1
+AHA3306	EDDF	ZSPD	0		1
+AHA3306	ZSPD	ZBTJ	0		1

@@ -1,0 +1,16 @@
+airport	iata	latitude	longitude	country	city	name
+WIHH	HLP	-6.2670	106.8903	ID	Jakarta	Halim Perdanakusuma International Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+WSSS	SIN	1.3502	103.9940	SG	Singapore	Singapore Changi Airport
+
+flight	from	to	days	last	listed
+RGM368	WIHH	WSSS	2	2026-12-02	0
+RGM368	WIII	WSSS	5	2026-12-05	0
+RGM369	WSSS	WIHH	3	2026-12-01	1
+RGM801	WIII	WSSS	0		1
+RGM803	WIII	WSSS	2	2026-10-24	0
+RGM804	WSSS	WIII	0		1
+RGM805	WMKK	WSSS	1	2026-10-17	0
+RGM806	WSSS	WIII	2	2026-10-24	0
+RGM808	WSSS	WMKK	1	2026-10-17	0

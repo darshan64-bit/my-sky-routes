@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+
+flight	from	to	days	last	listed
+MEV209	DNMM	EGKK	0		1
+MEV210	EGKK	DNMM	0		1
+MEV3100	DNMM	OEJN	0		1

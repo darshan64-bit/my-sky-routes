@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+MGGT	GUA	14.5829	-90.5275	GT	Guatemala City	La Aurora International Airport
+MHLM	SAP	15.4526	-87.9236	HN	La Mesa	Ramón Villeda Morales International Airport
+MHTG	TGU	14.0609	-87.2172	HN	Tegucigalpa	Toncontín Airport
+
+flight	from	to	days	last	listed
+ISV723	MHTG	MHLM	0		1
+ISV751	MGGT	MHTG	0		1

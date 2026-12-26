@@ -1,0 +1,37 @@
+airport	iata	latitude	longitude	country	city	name
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+RKPK	PUS	35.1795	128.9380	KR	Busan	Gimhae International Airport
+RKTN	TAE	35.8944	128.6570	KR	Daegu	Daegu International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+VTSP	HKT	8.1133	98.3174	TH	Phuket	Phuket International Airport
+ZBAA	PEK	40.0773	116.5967	CN	Beijing	Beijing Capital International Airport
+ZBTJ	TSN	39.1244	117.3460	CN	Tianjin	Tianjin Binhai International Airport
+ZGHA	CSX	28.1892	113.2200	CN	Changsha	Changsha Huanghua International Airport
+ZSNJ	NKG	31.7350	118.8659	CN	Nanjing	Nanjing Lukou International Airport
+ZUCK	CKG	29.7123	106.6519	CN	Chongqing	Chongqing Jiangbei International Airport
+ZYHB	HRB	45.6234	126.2500	CN	Harbin	Harbin Taiping International Airport
+ZYTX	SHE	41.6398	123.4837	CN	Shenyang	Shenyang Taoxian International Airport
+
+flight	from	to	days	last	listed
+JAA187	RKTN	VTBS	0		1
+JAA188	VTBS	RKTN	0		1
+JAA197	RKPK	VTSP	0		1
+JAA198	VTSP	RKPK	0		1
+JAA812	VTSP	ZSNJ	0		1
+JAA813	ZSNJ	VTSP	0		1
+JAA814	VTSP	ZBTJ	0		1
+JAA815	ZBTJ	VTSP	0		1
+JAA818	VTSP	ZUCK	0		1
+JAA819	ZUCK	VTSP	0		1
+JAA826	VTSP	ZYHB	0		1
+JAA827	ZYHB	VTSP	0		1
+JAA830	VTSP	ZBAA	0		1
+JAA831	ZBAA	VTSP	0		1
+JAA840	VTSP	ZGHA	0		1
+JAA841	ZGHA	VTSP	0		1
+JAA914	VTBS	ZBTJ	0		1
+JAA915	ZBTJ	VTBS	0		1
+JAA916	VTBS	ZYTX	0		1
+JAA917	ZYTX	VTBS	0		1
+JAA988	VTBS	RJAA	0		1
+JAA989	VTBS	RJAA	0		1

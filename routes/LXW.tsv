@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+VLBK	BOR	20.3240	100.1654	LA	Bokeo Province	Bokeo International Airport
+VLVT	VTE	17.9851	102.5667	LA	Vientiane	Wattay International Airport
+
+flight	from	to	days	last	listed
+LXW288	VLVT	VLBK	0		1

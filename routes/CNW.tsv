@@ -1,0 +1,34 @@
+airport	iata	latitude	longitude	country	city	name
+VGHS	DAC	23.8433	90.3978	BD	Dhaka	Hazrat Shahjalal International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+VVTS	SGN	10.8188	106.6520	VN	Ho Chi Minh City	Tan Son Nhat International Airport
+ZGGG	CAN	23.3924	113.2990	CN	Guangzhou	Guangzhou Baiyun International Airport
+ZGSZ	SZX	22.6395	113.8033	CN	Shenzhen	Shenzhen Bao'an International Airport
+ZHCC	CGO	34.5265	113.8492	CN	Zhengzhou	Zhengzhou Xinzheng International Airport
+ZLXY	XIY	34.4422	108.7624	CN	Xi'an	Xi'an Xianyang International Airport
+ZLYL	UYN	38.3597	109.5909	CN	Yulin, Shaanxi	Yulin Yuyang Airport
+ZSHC	HGH	30.2361	120.4289	CN	Hangzhou	Hangzhou Xiaoshan International Airport
+ZSQZ	JJN	24.7959	118.5886	CN	Quanzhou	Quanzhou Jinjiang International Airport
+ZSWX	WUX	31.4970	120.4304	CN	Wuxi	Sunan Shuofang International Airport
+ZUUU	CTU	30.5583	103.9460	CN	Chengdu	Chengdu Shuangliu International Airport
+
+flight	from	to	days	last	listed
+CNW9608	ZSHC	ZGSZ	0		1
+CNW9614	VTBS	ZHCC	0		1
+CNW9617	ZLXY	ZGGG	0		1
+CNW9618	ZGGG	ZLXY	0		1
+CNW9621	ZUUU	VTBS	0		1
+CNW9622	VTBS	ZUUU	0		1
+CNW9629	ZUUU	VGHS	0		1
+CNW9630	VGHS	ZUUU	0		1
+CNW9632	VVTS	ZGSZ	1	2026-11-25	1
+CNW9633	ZGSZ	ZSQZ	2	2026-12-02	0
+CNW9635	ZGGG	ZSHC	0		1
+CNW9636	ZSHC	ZGGG	0		1
+CNW9639	ZGGG	ZSWX	0		1
+CNW9640	ZSWX	ZGGG	0		1
+CNW9643	ZUUU	ZSHC	0		1
+CNW9644	ZSHC	ZUUU	0		1
+CNW9649	ZLXY	ZSHC	0		1
+CNW9650	ZLXY	ZLYL	0		1
+CNW9650	ZSHC	ZLXY	0		1

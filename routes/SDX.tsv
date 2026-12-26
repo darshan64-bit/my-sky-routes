@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+KAFW	AFW	32.9904	-97.3195	US	Fort Worth	Perot Field/Fort Worth Alliance Airport
+KSTL	STL	38.7487	-90.3700	US	St Louis	St. Louis Lambert International Airport
+LTBS	DLM	36.7131	28.7925	TR	Dalaman	Dalaman International Airport
+
+flight	from	to	days	last	listed
+SDX1135	EDDK	LTBS	0		1
+SDX3077	KSTL	KAFW	1	2026-11-09	0

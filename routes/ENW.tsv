@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LEBB	BIO	43.3011	-2.9106	ES	Bilbao	Bilbao Airport
+LECO	LCG	43.3021	-8.3773	ES	Culleredo	A Coruña Airport
+
+flight	from	to	days	last	listed
+ENW353	LEBB	LECO	0		1

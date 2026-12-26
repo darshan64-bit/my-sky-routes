@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+EGNT	NCL	55.0380	-1.6896	GB	Newcastle	Newcastle International Airport
+LIPX	VRN	45.3950	10.8873	IT	Verona	Verona Villafranca Valerio Catullo Airport
+
+flight	from	to	days	last	listed
+NLV1645	LIPX	EGNT	0		1
+NLV1646	EGNT	LIPX	0		1

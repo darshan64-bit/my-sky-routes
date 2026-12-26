@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+FPST	TMS	0.3782	6.7122	ST	São Tomé	São Tomé International Airport
+LPPT	LIS	38.7813	-9.1359	PT	Lisbon	Lisbon Humberto Delgado Airport
+
+flight	from	to	days	last	listed
+STP501	LPPT	FPST	0		1
+STP502	FPST	LPPT	0		1
+STP507	LPPT	FPST	0		1
+STP508	FPST	LPPT	0		1

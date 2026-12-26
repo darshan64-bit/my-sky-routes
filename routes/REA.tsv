@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+MDSD	SDQ	18.4297	-69.6689	DO	Santo Domingo	Las Américas International Airport
+TNCC	CUR	12.1889	-68.9598	CW	Willemstad	Hato International Airport
+
+flight	from	to	days	last	listed
+REA200	KMIA	MDSD	0		1
+REA201	MDSD	KMIA	0		1
+REA202	KMIA	MDSD	0		1
+REA203	MDSD	KMIA	0		1
+REA300	TNCC	MDSD	0		1
+REA301	MDSD	TNCC	0		1

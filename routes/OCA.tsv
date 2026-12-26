@@ -1,0 +1,60 @@
+airport	iata	latitude	longitude	country	city	name
+MDSD	SDQ	18.4297	-69.6689	DO	Santo Domingo	Las Américas International Airport
+SVBC	BLA	10.1111	-64.6922	VE	Barcelona	General José Antonio Anzoategui International Airport
+SVBM	BRM	10.0427	-69.3586	VE	Barquisimeto	Jacinto Lara International Airport
+SVJC	LSP	11.7808	-70.1515	VE	Paraguaná	Josefa Camejo International Airport
+SVMC	MAR	10.5575	-71.7293	VE	Maracaibo	La Chinita International Airport
+SVMG	PMV	10.9126	-63.9666	VE	Isla Margarita	Del Caribe Santiago Mariño International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+SVMT	MUN	9.7490	-63.1533	VE	Maturin	José Tadeo Monagas International Airport
+SVPR	PZO	8.2885	-62.7604	VE	Puerto Ordaz-Ciudad Guayana	General Manuel Carlos Piar International Airport
+SVVA	VLN	10.1497	-67.9284	VE	Valencia	Arturo Michelena International Airport
+TNCA	AUA	12.5011	-70.0143	AW	Oranjestad	Queen Beatrix International Airport
+TNCC	CUR	12.1889	-68.9598	CW	Willemstad	Hato International Airport
+
+flight	from	to	days	last	listed
+OCA1403	SVVA	TNCA	0		1
+OCA1412	SVMI	TNCC	0		1
+OCA400	SVMI	TNCA	0		1
+OCA420	SVMI	MDSD	0		1
+OCA421	MDSD	SVMI	0		1
+OCA422	SVMI	MDSD	0		1
+OCA700	SVVA	SVMI	0		1
+OCA701	SVMI	SVVA	0		1
+OCA711	SVMI	SVBM	0		1
+OCA712	SVBM	SVMI	0		1
+OCA717	SVMI	SVBM	0		1
+OCA718	SVBM	SVMI	0		1
+OCA720	SVMI	SVJC	0		1
+OCA721	SVJC	SVMI	0		1
+OCA740	SVPR	SVMI	0		1
+OCA743	SVMI	SVPR	0		1
+OCA744	SVPR	SVMI	0		1
+OCA745	SVMI	SVPR	0		1
+OCA746	SVPR	SVMI	0		1
+OCA747	SVMI	SVPR	0		1
+OCA750	SVMC	SVMI	0		1
+OCA751	SVMI	SVMC	0		1
+OCA752	SVMC	SVMI	0		1
+OCA755	SVMI	SVMC	0		1
+OCA756	SVMC	SVMI	0		1
+OCA757	SVMI	SVMC	0		1
+OCA770	SVMT	SVMI	0		1
+OCA773	SVMI	SVMT	0		1
+OCA774	SVMT	SVMI	0		1
+OCA775	SVMI	SVMT	0		1
+OCA776	SVMT	SVMI	0		1
+OCA779	SVMI	SVMT	0		1
+OCA783	SVMI	SVMG	0		1
+OCA970	SVBC	SVPR	0		1
+OCA970	SVMC	SVVA	0		1
+OCA970	SVPR	SVMG	0		1
+OCA970	SVVA	SVBC	0		1
+OCA971	SVBC	SVVA	0		1
+OCA971	SVMG	SVPR	0		1
+OCA971	SVPR	SVBC	0		1
+OCA971	SVVA	SVMC	0		1
+OCA972	SVBC	SVMC	0		1
+OCA972	SVMI	SVBC	0		1
+OCA973	SVBC	SVMI	0		1
+OCA973	SVMC	SVBC	0		1

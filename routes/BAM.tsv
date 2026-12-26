@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+
+flight	from	to	days	last	listed
+BAM440	EGLL	EHAM	0		1
+BAM56	FAOR	EGLL	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+ESMS	MMX	55.5356	13.3763	SE	Malmö	Malmö Sturup Airport
+LEAM	LEI	36.8439	-2.3701	ES	Almería	Almería Airport
+
+flight	from	to	days	last	listed
+PRA627	ESMS	LEAM	0		1

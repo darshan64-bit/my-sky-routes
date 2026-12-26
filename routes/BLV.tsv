@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+LFPB	LBG	48.9623	2.4365	FR	Paris	Paris-Le Bourget International Airport
+ZBAA	PEK	40.0773	116.5967	CN	Beijing	Beijing Capital International Airport
+ZBTJ	TSN	39.1244	117.3460	CN	Tianjin	Tianjin Binhai International Airport
+
+flight	from	to	days	last	listed
+BLV11	ZBTJ	ZBAA	0		1
+BLV279	LFPB	ZBTJ	0		1

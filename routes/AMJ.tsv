@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LFPB	LBG	48.9623	2.4365	FR	Paris	Paris-Le Bourget International Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+
+flight	from	to	days	last	listed
+AMJ80	LFPB	OLBA	0		1

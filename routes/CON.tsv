@@ -1,0 +1,29 @@
+airport	iata	latitude	longitude	country	city	name
+KCNM	CNM	32.3375	-104.2630	US	Carlsbad	Cavern City Air Terminal
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+KMAF	MAF	31.9425	-102.2020	US	Midland	Midland International Air and Space Port
+KXWA	XWA	48.2609	-103.7512	US	Williston, North Dakota	Williston Basin International Airport
+PAFA	FAI	64.8151	-147.8560	US	Fairbanks	Fairbanks International Airport
+PAKU	UUK	70.3308	-149.5980	US	Kuparuk	Ugnu-Kuparuk Airport
+PALP	DQH	70.3443	-150.9450	US	Deadhorse	Alpine Airstrip
+PANC	ANC	61.1790	-149.9926	US	Anchorage	Ted Stevens Anchorage International Airport
+PAQT	NUI	70.2100	-151.0060	US	Nuiqsut	Nuiqsut Airport
+
+flight	from	to	days	last	listed
+CON100	KCNM	KMAF	1	2026-12-16	0
+CON100	KIAH	KMAF	31	2026-12-17	0
+CON100	KIAH	KXWA	1	2026-12-14	0
+CON100	KMAF	KIAH	30	2026-12-16	0
+CON100	KXWA	KIAH	1	2026-12-18	0
+CON100	KXWA	KMAF	1	2026-12-14	0
+CON131	PANC	PAQT	0		1
+CON132	PAFA	PANC	1	2026-10-28	0
+CON132	PAQT	PANC	0		1
+CON151	PANC	PAKU	0		1
+CON152	PAKU	PANC	0		1
+CON152	PANC	PAKU	0		1
+CON232	PALP	PANC	0		1
+CON251	PANC	PAKU	0		1
+CON252	PAKU	PANC	0		1
+CON351	PANC	PAKU	0		1
+CON352	PAKU	PANC	0		1

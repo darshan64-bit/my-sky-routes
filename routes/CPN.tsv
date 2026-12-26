@@ -1,0 +1,47 @@
+airport	iata	latitude	longitude	country	city	name
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OIAA	ABD	30.3679	48.2301	IR	Abadan	Abadan Ayatollah Jami International Airport
+OIAW	AWZ	31.3364	48.7638	IR	Ahwaz	Qasem Soleimani International Airport
+OIBK	KIH	26.5254	53.9805	IR	Kish Island	Kish International Airport
+OIFM	IFN	32.7551	51.8839	IR	Isfahan	Isfahan Shahid Beheshti International Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OIII	THR	35.6892	51.3144	IR	Tehran	Mehrabad International Airport
+OIKB	BND	27.2183	56.3778	IR	Bandar Abbas	Bandar Abbas International Airport
+OIMM	MHD	36.2348	59.6429	IR	Mashhad	Mashhad International Airport
+OISS	SYZ	29.5392	52.5898	IR	Shiraz	Shiraz Shahid Dastghaib International Airport
+OITR	OMH	37.6681	45.0687	IR	Urmia	Urmia Airport
+OITT	TBZ	38.1339	46.2350	IR	Tabriz	Tabriz International Airport
+ORBI	BGW	33.2625	44.2346	IQ	Baghdad	Baghdad International Airport / New Al Muthana Air Base
+ORNI	NJF	31.9911	44.4050	IQ	Najaf	Al Najaf International Airport
+
+flight	from	to	days	last	listed
+CPN12	OIII	OIAW	0		1
+CPN18	OIII	OIAW	0		1
+CPN22	OIII	OIMM	0		1
+CPN23	OIMM	OIII	0		1
+CPN24	OIII	OIMM	0		1
+CPN25	OIMM	OIII	0		1
+CPN26	OIII	OIMM	0		1
+CPN28	OIII	OIMM	0		1
+CPN29	OIMM	OIII	0		1
+CPN45	OIBK	OIII	0		1
+CPN47	OITT	OIIE	0		1
+CPN48	OIII	OISS	0		1
+CPN49	OISS	OIII	0		1
+CPN6909	OISS	OIII	0		1
+CPN6939	OIAA	OIII	0		1
+CPN6958	OIMM	OIFM	0		1
+CPN6959	OIFM	OIMM	0		1
+CPN6961	OIKB	OIII	0		1
+CPN6970	OIII	OIAW	0		1
+CPN6994	OIII	OIBK	0		1
+CPN7900	OIIE	ORNI	0		1
+CPN7901	ORNI	OIIE	0		1
+CPN7902	OIIE	LTFM	0		1
+CPN7903	LTFM	OIIE	0		1
+CPN7906	OIIE	ORBI	0		1
+CPN7908	OITT	LTFM	0		1
+CPN7909	LTFM	OITT	0		1
+CPN7972	OIIE	LTFM	0		1
+CPN7978	OITR	LTFM	0		1
+CPN7979	LTFM	OITR	0		1

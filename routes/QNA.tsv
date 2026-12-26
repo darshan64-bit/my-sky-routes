@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LEAS	OVD	43.5636	-6.0346	ES	Ranón	Asturias Airport
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+
+flight	from	to	days	last	listed
+QNA454	LKPR	LEAS	0		1

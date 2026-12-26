@@ -1,0 +1,35 @@
+airport	iata	latitude	longitude	country	city	name
+BKPR	PRN	42.5728	21.0358	XK	Prishtina	Priština Adem Jashari International Airport
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+HLMS	MRA	32.3250	15.0610	LY	Misratah	Misrata International Airport
+LDZA	ZAG	45.7429	16.0688	HR	Zagreb	Zagreb Franjo Tuđman International Airport
+LEVC	VLC	39.4892	-0.4810	ES	Valencia	Valencia Airport
+LFBT	LDE	43.1787	-0.0064	FR	Tarbes/Lourdes/Pyrénées	Tarbes-Lourdes-Pyrénées Airport
+LFSB	BSL	47.6007	7.5211	FR	Saint-Louis	EuroAirport Basel–Mulhouse–Freiburg
+LICA	SUF	38.9062	16.2460	IT	Lamezia Terme	Lamezia Terme Sant'Eufemia International Airport
+LICD	LMP	35.4979	12.6181	IT	Lampedusa	Lampedusa Airport
+LIME	BGY	45.6694	9.7089	IT	Bergamo	Il Caravaggio International Airport
+LIPX	VRN	45.3950	10.8873	IT	Verona	Verona Villafranca Valerio Catullo Airport
+LIRN	NAP	40.8860	14.2908	IT	Napoli	Naples International Airport
+LMML	MLA	35.8459	14.4915	MT	Luqa	Malta International Airport
+LPPS	PXO	33.0734	-16.3500	PT	Vila Baleira	Porto Santo Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+
+flight	from	to	days	last	listed
+MMO1160	LIME	LICD	0		1
+MMO116P	LIME	LICA	1	2026-10-26	0
+MMO116P	LIME	LIRN	1	2026-10-16	0
+MMO1200	LEVC	LIME	1	2026-12-07	0
+MMO120P	LIME	LEVC	1	2026-12-07	0
+MMO1211	LFBT	LIME	1	2026-10-26	1
+MMO1240	LIME	LPPS	0		1
+MMO1241	LPPS	LIME	0		1
+MMO1510	LIPX	EDDV	1	2026-10-22	0
+MMO1511	EDDV	LIPX	1	2026-10-22	0
+MMO151P	LIPX	LIME	1	2026-10-22	0
+MMO1630	LMML	LROP	0		1
+MMO1806	BKPR	EDDM	0		1
+MMO1814	LDZA	LFSB	0		1
+MMO1815	LFSB	BKPR	0		1
+MMO320	LMML	HLMS	0		1

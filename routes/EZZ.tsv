@@ -1,0 +1,29 @@
+airport	iata	latitude	longitude	country	city	name
+BKPR	PRN	42.5728	21.0358	XK	Prishtina	Priština Adem Jashari International Airport
+GMMX	RAK	31.6048	-8.0358	MA	Marrakech	Marrakesh Menara Airport
+GVAC	SID	16.7414	-22.9494	CV	Espargos	Amílcar Cabral International Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LDZA	ZAG	45.7429	16.0688	HR	Zagreb	Zagreb Franjo Tuđman International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LFSB	BSL	47.6007	7.5211	FR	Saint-Louis	EuroAirport Basel–Mulhouse–Freiburg
+LGIR	HER	35.3397	25.1803	GR	Heraklion	Heraklion International Nikos Kazantzakis Airport
+LGRP	RHO	36.4054	28.0862	GR	Rodes Island	Rhodes International Airport "Diagoras"
+LIEE	CAG	39.2515	9.0543	IT	Cagliari	Cagliari Elmas Airport
+LIPE	BLQ	44.5354	11.2887	IT	Bologna	Bologna Guglielmo Marconi Airport
+LIPK	FRL	44.1948	12.0701	IT	Forlì	Forlì-Luigi Ridolfi International Airport
+LRTR	TSR	45.8099	21.3379	RO	Timişoara	Timișoara Traian Vuia International Airport
+
+flight	from	to	days	last	listed
+EZZ1806	BKPR	LFSB	0		1
+EZZ1807	LFSB	BKPR	0		1
+EZZ27P	LIPK	LDZA	1	2026-11-05	0
+EZZ28	LIPK	LDZA	1	2026-12-04	0
+EZZ7018	LCLK	LRTR	1	2026-11-25	0
+EZZ8018	LIEE	LIPE	1	2026-11-26	0
+EZZ8051	LFPG	LGIR	0		1
+EZZ805W	LFPG	LGRP	0		1
+EZZ8060	GMMX	LFPG	0		1
+EZZ8064	LGIR	LFPG	0		1
+EZZ9017	LRTR	LIEE	1	2026-11-25	0
+EZZ9018	LIPE	LDZA	1	2026-11-26	0
+EZZ9812	LDZA	GVAC	1	2026-11-28	0

@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+KDJT	DJT	26.6832	-80.0956	US	West Palm Beach	President Donald J. Trump International Airport
+KTEB	TEB	40.8501	-74.0608	US	Teterboro	Teterboro Airport
+LFMN	NCE	43.6584	7.2159	FR	Nice	Nice-Côte d'Azur Airport
+
+flight	from	to	days	last	listed
+GTH403	KTEB	LFMN	0		1
+GTH64	KTEB	KDJT	0		1

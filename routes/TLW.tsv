@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+BKPR	PRN	42.5728	21.0358	XK	Prishtina	Priština Adem Jashari International Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+LWSK	SKP	41.9581	21.6226	MK	Skopje	Skopje International Airport
+
+flight	from	to	days	last	listed
+TLW536	BKPR	EDDL	0		1
+TLW537	EDDL	BKPR	0		1
+TLW542	BKPR	EDDV	0		1
+TLW558	LWSK	EDDL	0		1

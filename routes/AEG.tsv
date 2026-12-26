@@ -1,0 +1,48 @@
+airport	iata	latitude	longitude	country	city	name
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDDG	FMO	52.1338	7.6885	DE	Münster	Münster Osnabrück Airport
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EDSB	FKB	48.7794	8.0805	DE	Baden-Baden	Karlsruhe Baden-Baden Airport
+EETN	TLL	59.4132	24.8326	EE	Tallinn	Lennart Meri Tallinn Airport
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+EKBI	BLL	55.7403	9.1570	DK	Billund	Billund Airport
+EPRZ	RZE	50.1098	22.0242	PL	Rzeszów	Rzeszów-Jasionka Airport
+ESGJ	JKG	57.7576	14.0687	SE	Jönköping	Jönköping Airport
+ESOK	KSD	59.4447	13.3374	SE	Karlstad	Karlstad Airport
+EVRA	RIX	56.9208	23.9707	LV	Riga	Riga International Airport
+EYKA	KUN	54.9640	24.0858	LT	Kaunas	Kaunas International Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LIPE	BLQ	44.5354	11.2887	IT	Bologna	Bologna Guglielmo Marconi Airport
+LRCL	CLJ	46.7860	23.6857	RO	Cluj-Napoca	Avram Iancu Cluj International Airport
+LRTR	TSR	45.8099	21.3379	RO	Timişoara	Timișoara Traian Vuia International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+
+flight	from	to	days	last	listed
+AEG401	EDSB	ESGJ	25	2026-12-01	1
+AEG402	ESGJ	EKBI	25	2026-12-02	1
+AEG403	EKBI	EDSB	25	2026-12-02	1
+AEG421	EDDF	LRTR	0		1
+AEG421	LRTR	UGTB	0		1
+AEG431	EDSB	LIPE	12	2026-12-23	1
+AEG432	LIPE	EDSB	12	2026-12-24	1
+AEG460	EDDF	EGBB	0		1
+AEG461	EGBB	EIDW	0		1
+AEG462	EIDW	EDDF	0		1
+AEG471	EDSB	LEMD	7	2026-12-03	1
+AEG472	LEMD	EDSB	7	2026-12-04	1
+AEG481	EDDF	EPRZ	0		1
+AEG482	EPRZ	EDDF	0		1
+AEG6911	EVRA	EYKA	52	2026-12-23	1
+AEG6911	EYKA	EDDK	49	2026-12-23	1
+AEG6912	EDDK	EYKA	40	2026-12-23	1
+AEG6912	EYKA	EVRA	50	2026-12-23	1
+AEG6913	EDDG	EDDK	1	2026-11-28	0
+AEG7003	EETN	EFHK	0		1
+AEG7004	EFHK	EETN	0		1
+AEG7005	EETN	EFHK	0		1
+AEG7006	EFHK	EETN	0		1
+AEG7012	LRCL	LRTR	0		1
+AEG9101	EDDK	ESOK	1	2026-12-19	0
+AEG9102	ESOK	EDDK	1	2026-12-20	0

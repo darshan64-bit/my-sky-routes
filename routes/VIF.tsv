@@ -1,0 +1,18 @@
+airport	iata	latitude	longitude	country	city	name
+ENBO	BOO	67.2692	14.3653	NO	Bodø	Bodø Airport
+ENBS	BJF	70.6003	29.6926	NO	Båtsfjord	Båtsfjord Airport
+ENKR	KKN	69.7258	29.8913	NO	Kirkenes	Kirkenes Airport, Høybuktmoen
+ENRA	MQN	66.3639	14.3014	NO	Mo i Rana	Mo i Rana Airport, Røssvoll
+ENSS	VAW	70.3554	31.0449	NO	Vardø	Vardø Airport, Svartnes
+ENVA	TRD	63.4578	10.9240	NO	Trondheim	Trondheim Airport, Værnes
+ENVD	VDS	70.0653	29.8447	NO	Vadsø	Vadsø Airport
+
+flight	from	to	days	last	listed
+VIF3WK	ENRA	ENBO	1	2026-11-14	0
+VIF54T	ENKR	ENVD	1	2026-12-07	0
+VIF54T	ENVD	ENSS	1	2026-12-07	0
+VIF5J	ENVA	ENRA	1	2026-11-13	0
+VIF8NY	ENBO	ENRA	1	2026-12-08	0
+VIF8NY	ENRA	ENVA	1	2026-12-08	0
+VIF9022	ENVA	ENBO	0		1
+VIF955	ENSS	ENBS	1	2026-12-07	0

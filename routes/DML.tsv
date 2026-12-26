@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+EYVI	VNO	54.6341	25.2858	LT	Vilnius	Vilnius International Airport
+LGIR	HER	35.3397	25.1803	GR	Heraklion	Heraklion International Nikos Kazantzakis Airport
+LGKR	CFU	39.6014	19.9122	GR	Kerkyra Island	Corfu Ioannis Kapodistrias International Airport
+LGRP	RHO	36.4054	28.0862	GR	Rodes Island	Rhodes International Airport "Diagoras"
+LGRX	GPA	38.1511	21.4256	GR	Patras	Patras Araxos Agamemnon Airport
+
+flight	from	to	days	last	listed
+DML3327	EYVI	LGIR	0		1
+DML3328	LGIR	EYVI	0		1
+DML3372	LGKR	EYVI	0		1
+DML3373	EYVI	LGRP	0		1
+DML3374	LGRP	EYVI	0		1
+DML3611	EYVI	LGRX	0		1
+DML3612	LGRX	EYVI	0		1

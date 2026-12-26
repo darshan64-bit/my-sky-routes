@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+CTP9	YAU	61.6622	-73.3214	CA	Kattiniq	Donaldson Airport
+CYQB	YQB	46.7911	-71.3933	CA	Quebec	Quebec Jean Lesage International Airport
+CYUL	YUL	45.4678	-73.7423	CA	Montréal	Montreal / Pierre Elliott Trudeau International Airport
+KFTW	FTW	32.8199	-97.3608	US	Fort Worth	Fort Worth Meacham International Airport
+
+flight	from	to	days	last	listed
+RAG300	CYUL	KFTW	1	2026-12-18	0
+RAG350	CYQB	CTP9	0		1
+RAG350	CYUL	CYQB	11	2026-12-23	1
+RAG351	CYQB	CYUL	11	2026-12-23	0
+RAG550	CYUL	CYQB	11	2026-12-18	0
+RAG551	CTP9	CYQB	0		1
+RAG551	CYQB	CYUL	10	2026-12-18	1

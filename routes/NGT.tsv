@@ -1,0 +1,52 @@
+airport	iata	latitude	longitude	country	city	name
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+LBWN	VAR	43.2321	27.8251	BG	Varna	Varna Airport
+LFLL	LYS	45.7260	5.0901	FR	Lyon	Lyon Saint-Exupéry Airport
+LIPZ	VCE	45.5053	12.3519	IT	Venezia	Venice Marco Polo Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+UGSB	BUS	41.6094	41.6003	GE	Batumi	Alexander Kartveli Batumi International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+URKK	KRR	45.0345	39.1742	RU	Krasnodar	Krasnodar Pashkovsky International Airport
+URMM	MRV	44.2251	43.0819	RU	Mineralnyye Vody	Mineralnye Vody Airport
+URRP	ROV	47.4939	39.9247	RU	Rostov-on-Don	Platov International Airport
+URSS	AER	43.4499	39.9566	RU	Sochi	Sochi International Airport
+USSS	SVX	56.7431	60.8027	RU	Yekaterinburg	Koltsovo Airport
+UUOO	VOZ	51.8143	39.2309	RU	Voronezh	Voronezh International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+UZNU	UGC	41.5827	60.6434	UZ	Urgench	Urgench International Airport
+
+flight	from	to	days	last	listed
+NGT1721	UDYZ	LBWN	0		1
+NGT1722	LBWN	UDYZ	0		1
+NGT1723	UGTB	UDYZ	0		1
+NGT1730	HESH	UDYZ	0		1
+NGT1753	UZNU	UDYZ	0		1
+NGT2734	UGSB	UDYZ	0		1
+NGT2937	UDYZ	UGSB	0		1
+NGT4200	UDYZ	LIPZ	0		1
+NGT4201	LIPZ	UDYZ	0		1
+NGT723	UGTB	UDYZ	0		1
+NGT724	UDYZ	UGTB	0		1
+NGT725	UGTB	UDYZ	0		1
+NGT728	OIIE	UDYZ	0		1
+NGT732	LFLL	UDYZ	0		1
+NGT743	UDYZ	URMM	0		1
+NGT747	UDYZ	UUOO	0		1
+NGT748	UUOO	UDYZ	0		1
+NGT751	UDYZ	URRP	0		1
+NGT755	UDYZ	URSS	0		1
+NGT757	UDYZ	URKK	0		1
+NGT758	URKK	UDYZ	0		1
+NGT763	UDYZ	USSS	0		1
+NGT784	OLBA	UDYZ	0		1
+NGT796	LLBG	UDYZ	0		1
+NGT927	UUWW	UDYZ	0		1
+NGT928	UDYZ	UUWW	0		1
+NGT929	UUWW	UDYZ	0		1
+NGT930	UDYZ	UUWW	0		1
+NGT935	UUWW	UDYZ	0		1
+NGT936	UDYZ	UUWW	0		1
+NGT9928	UGTB	UUWW	0		1

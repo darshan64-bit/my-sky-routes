@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+VLVT	VTE	17.9851	102.5667	LA	Vientiane	Wattay International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+
+flight	from	to	days	last	listed
+LKA65	VLVT	VTBS	0		1
+LKA66	VTBS	VLVT	0		1
+LKA68	VLVT	VTBS	0		1
+LKA69	VTBS	VLVT	0		1

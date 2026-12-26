@@ -1,0 +1,28 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EINN	SNN	52.7020	-8.9248	IE	Shannon	Shannon Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+LBWN	VAR	43.2321	27.8251	BG	Varna	Varna Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LFBD	BOD	44.8287	-0.7154	FR	Bordeaux	Bordeaux–Mérignac Airport
+LGIR	HER	35.3397	25.1803	GR	Heraklion	Heraklion International Nikos Kazantzakis Airport
+LGSR	JTR	36.4000	25.4786	GR	Santorini Island	Santorini International Airport
+LPPR	OPO	41.2481	-8.6814	PT	Porto	Francisco de Sá Carneiro Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+
+flight	from	to	days	last	listed
+VBB1121	LFBD	EINN	0		1
+VBB112P	EBBR	EINN	0		1
+VBB3003	LBWN	LGSR	0		1
+VBB4001	LBSF	LGIR	0		1
+VBB4002	LGIR	LBSF	0		1
+VBB4003	LBWN	LGSR	0		1
+VBB4004	LGSR	LBWN	0		1
+VBB5103	LBSF	LTAI	0		1
+VBB5104	LTAI	LBSF	0		1
+VBB6004	LTAI	LBSF	0		1
+VBB6005	LBSF	HEGN	0		1
+VBB6006	HEGN	LBSF	0		1
+VBB7001	LBSF	LBWN	0		1
+VBB7111	LEPA	LPPR	0		1

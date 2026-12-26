@@ -1,0 +1,22 @@
+airport	iata	latitude	longitude	country	city	name
+RPLL	MNL	14.5086	121.0200	PH	Manila	Ninoy Aquino International Airport
+RPMH	CGM	9.2539	124.7091	PH	Camiguin	Camiguin Airport
+RPNS	IAO	9.8591	126.0140	PH	Del Carmen	Siargao Airport
+RPUO	BSO	20.4513	121.9800	PH	Basco	Basco Airport
+RPVV	USU	12.1219	120.1008	PH	Coron	Francisco B. Reyes (Busuanga) Airport
+
+flight	from	to	days	last	listed
+MSJ421	RPLL	RPNS	0		1
+MSJ422	RPNS	RPLL	0		1
+MSJ511	RPLL	RPMH	0		1
+MSJ512	RPMH	RPLL	0		1
+MSJ711	RPLL	RPVV	0		1
+MSJ712	RPVV	RPLL	0		1
+MSJ713	RPLL	RPVV	0		1
+MSJ714	RPVV	RPLL	0		1
+MSJ715	RPLL	RPVV	0		1
+MSJ716	RPVV	RPLL	0		1
+MSJ717	RPLL	RPVV	0		1
+MSJ718	RPVV	RPLL	0		1
+MSJ816	RPLL	RPUO	0		1
+MSJ817	RPUO	RPLL	0		1

@@ -1,0 +1,38 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EIME		53.3017	-6.4513	IE	Baldonnel	Casement Air Base
+KHST	HST	25.4886	-80.3836	US	Homestead	Homestead Air Reserve Base
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+KMLB	MLB	28.1020	-80.6411	US	Melbourne	Melbourne Orlando International Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LFBO	TLS	43.6291	1.3638	FR	Toulouse	Toulouse-Blagnac Airport
+LFJL	ETZ	48.9821	6.2513	FR	Metz / Nancy	Metz-Nancy-Lorraine Airport
+LFOE	EVX	49.0287	1.2199	FR	Évreux/Fauville	Évreux-Fauville (BA 105) Air Base
+LFPV	VIY	48.7744	2.2031	FR	Villacoublay/Vélizy	Vélizy-Villacoublay Air Base
+LFSL	BVE	45.0397	1.4856	FR	St Dizier	Brive Souillac airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+TFFF	FDF	14.5910	-61.0032	MQ	Fort-de-France	Martinique Aimé Césaire International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+
+flight	from	to	days	last	listed
+CTM1	EBBR	LFPV	1	2026-11-27	0
+CTM1	EDDB	LFPV	1	2026-11-19	0
+CTM1	EIME	LFPV	1	2026-11-13	0
+CTM1	LFBO	LFPV	1	2026-11-23	0
+CTM1	LFPV	EBBR	1	2026-11-26	0
+CTM1	LFPV	EDDB	1	2026-11-19	0
+CTM1	LFPV	EIME	1	2026-11-12	0
+CTM1	LFPV	LFBO	1	2026-11-22	0
+CTM1	LFPV	LFJL	1	2026-12-01	0
+CTM1283	LFSL	LFPV	1	2026-10-26	0
+CTM2000	LCLK	LLBG	0		1
+CTM2000	LLBG	LCLK	0		1
+CTM2034	LFOE	LFBO	0		1
+CTM5	KHST	KMLB	1	2026-12-16	0
+CTM5	KMIA	KHST	1	2026-12-14	0
+CTM5	KMLB	LFPV	1	2026-12-17	0
+CTM5	LFPV	TFFF	1	2026-12-11	0
+CTM5	OLBA	LFPV	1	2026-12-22	0
+CTM5	UGTB	LFPV	1	2026-11-18	0

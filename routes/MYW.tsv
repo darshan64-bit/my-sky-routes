@@ -1,0 +1,27 @@
+airport	iata	latitude	longitude	country	city	name
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+GMFO	OUD	34.7896	-1.9260	MA	Oujda	Oujda Angads Airport
+LBWN	VAR	43.2321	27.8251	BG	Varna	Varna Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+OEDF	DMM	26.4691	49.7982	SA	Ad Dammam	King Fahd International Airport
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+VGHS	DAC	23.8433	90.3978	BD	Dhaka	Hazrat Shahjalal International Airport
+ZSNJ	NKG	31.7350	118.8659	CN	Nanjing	Nanjing Lukou International Airport
+
+flight	from	to	days	last	listed
+MYW1027	UDYZ	LBWN	0		1
+MYW1028	LBWN	UDYZ	0		1
+MYW1042	OEDF	UGTB	0		1
+MYW301	UGTB	LLBG	0		1
+MYW302	LLBG	UGTB	0		1
+MYW310	UDYZ	UGTB	0		1
+MYW5036	UGTB	EHAM	0		1
+MYW5060	UGTB	LFPG	1	2026-11-20	0
+MYW5061	LFPG	UGTB	1	2026-11-25	0
+MYW6002	ZSNJ	VGHS	0		1
+MYW6003	VGHS	ZSNJ	0		1
+MYW6106	GMFO	OMAA	1	2026-12-04	0
+MYW6109	GMFO	UGTB	1	2026-12-07	0

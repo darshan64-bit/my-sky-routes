@@ -1,0 +1,16 @@
+airport	iata	latitude	longitude	country	city	name
+SBBR	BSB	-15.8692	-47.9208	BR	Brasília	Presidente Juscelino Kubitschek International Airport
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SBKP	VCP	-23.0074	-47.1345	BR	Campinas	Viracopos International Airport
+SBPA	POA	-29.9940	-51.1675	BR	Porto Alegre	Porto Alegre-Salgado Filho International Airport
+SBSV	SSA	-12.9086	-38.3225	BR	Salvador	Deputado Luiz Eduardo Magalhães International Airport
+
+flight	from	to	days	last	listed
+MWM5801	SBBR	SBKP	1	2026-12-24	0
+MWM9201	SBBR	SBKP	1	2026-12-19	0
+MWM9620	SBKP	SBGR	0		1
+MWM9621	SBGR	SBKP	1	2026-12-17	0
+MWM9621	SBPA	SBKP	2	2026-12-08	0
+MWM9622	SBKP	SBGR	2	2026-12-22	0
+MWM9623	SBGR	SBKP	3	2026-12-22	0
+MWM9702	SBGR	SBSV	0		1

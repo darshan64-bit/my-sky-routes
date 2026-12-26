@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+
+flight	from	to	days	last	listed
+SNL74F	LEBL	EBBR	0		1

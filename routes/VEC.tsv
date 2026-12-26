@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+TNCA	AUA	12.5011	-70.0143	AW	Oranjestad	Queen Beatrix International Airport
+TNCC	CUR	12.1889	-68.9598	CW	Willemstad	Hato International Airport
+
+flight	from	to	days	last	listed
+VEC313	TNCA	TNCC	0		1
+VEC314	TNCC	TNCA	0		1

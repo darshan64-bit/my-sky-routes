@@ -1,0 +1,27 @@
+airport	iata	latitude	longitude	country	city	name
+WADD	DPS	-8.7484	115.1671	ID	Denpasar-Bali Island	Denpasar I Gusti Ngurah Rai International Airport
+YBBN	BNE	-27.3842	153.1170	AU	Brisbane	Brisbane International Airport
+YBTL	TSV	-19.2529	146.7665	AU	Townsville	Townsville Airport / RAAF Base Townsville
+YGLA	GLT	-23.8698	151.2254	AU	Gladstone	Gladstone Airport
+YMML	MEL	-37.6707	144.8379	AU	Melbourne	Melbourne Airport
+YPPD	PHE	-20.3828	118.6298	AU	Port Hedland	Port Hedland International Airport
+YPPH	PER	-31.9403	115.9670	AU	Perth	Perth International Airport
+
+flight	from	to	days	last	listed
+AGC201	YPPH	WADD	0		1
+AGC202	WADD	YPPH	0		1
+AGC226	YBBN	WADD	0		1
+AGC227	WADD	YBBN	0		1
+AGC510	YBBN	YPPD	0		1
+AGC511	YPPD	YBBN	0		1
+AGC520	YBBN	YGLA	0		1
+AGC521	YGLA	YBBN	0		1
+AGC524	YBBN	YGLA	0		1
+AGC525	YGLA	YBBN	0		1
+AGC535	YBTL	YBBN	0		1
+AGC536	YBBN	YBTL	0		1
+AGC551	YMML	YBBN	0		1
+AGC560	YBBN	YMML	0		1
+AGC574	YBBN	YMML	0		1
+AGC663	YMML	YBBN	0		1
+AGC665	YMML	YBBN	0		1

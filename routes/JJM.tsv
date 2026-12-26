@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+SBCT	CWB	-25.5285	-49.1758	BR	Curitiba	Curitiba-Afonso Pena International Airport
+SBSP	CGH	-23.6277	-46.6546	BR	São Paulo	Congonhas–Deputado Freitas Nobre Airport
+
+flight	from	to	days	last	listed
+JJM370	SBCT	SBSP	0		1

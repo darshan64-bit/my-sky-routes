@@ -1,0 +1,3029 @@
+airport	iata	latitude	longitude	country	city	name
+BIKF	KEF	63.9850	-22.6056	IS	Reykjavík	Keflavik International Airport
+CYEG	YEG	53.3097	-113.5800	CA	Edmonton	Edmonton International Airport
+CYOW	YOW	45.3225	-75.6692	CA	Ottawa	Ottawa Macdonald-Cartier International Airport
+CYQB	YQB	46.7911	-71.3933	CA	Quebec	Quebec Jean Lesage International Airport
+CYQL	YQL	49.6303	-112.8000	CA	Lethbridge	Lethbridge County Airport
+CYUL	YUL	45.4678	-73.7423	CA	Montréal	Montreal / Pierre Elliott Trudeau International Airport
+CYVR	YVR	49.1939	-123.1840	CA	Vancouver	Vancouver International Airport
+CYYC	YYC	51.1188	-114.0099	CA	Calgary	Calgary International Airport
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+CZBB	YDT	49.0743	-123.0069	CA	Delta	Boundary Bay Airport
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EDDS	STR	48.6899	9.2220	DE	Stuttgart	Stuttgart Airport
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+EGAC	BHD	54.6181	-5.8725	GB	Belfast	George Best Belfast City Airport
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGGD	BRS	51.3823	-2.7165	GB	Bristol	Bristol Airport
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+EGHH	BOH	50.7805	-1.8396	GB	Bournemouth	Bournemouth Airport
+EGKB	BQH	51.3308	0.0325	GB	London	London Biggin Hill Airport
+EGLF	FAB	51.2758	-0.7763	GB	Farnborough	Farnborough Airport
+EGNR	CEG	53.1781	-2.9778	GB	Hawarden	Hawarden Airport
+EGPF	GLA	55.8719	-4.4331	GB	Glasgow	Glasgow Airport
+EGPH	EDI	55.9501	-3.3723	GB	Edinburgh	Edinburgh Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+EGTK	OXF	51.8369	-1.3200	GB	Kidlington	London Oxford Airport
+EGWU	NHT	51.5530	-0.4182	GB	London	RAF Northolt
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+EHBK	MST	50.9111	5.7694	NL	Maastricht	Maastricht Aachen Airport
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+EINN	SNN	52.7020	-8.9248	IE	Shannon	Shannon Airport
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+ESGG	GOT	57.6628	12.2798	SE	Gothenburg	Göteborg Landvetter Airport
+ESSA	ARN	59.6485	17.9288	SE	Stockholm	Stockholm-Arlanda Airport
+EVRA	RIX	56.9208	23.9707	LV	Riga	Riga International Airport
+FACT	CPT	-33.9740	18.6043	ZA	Cape Town	Cape Town International Airport
+FALA	HLA	-25.9390	27.9266	ZA	Johannesburg	Lanseria International Airport
+KABE	ABE	40.6518	-75.4428	US	Allentown	Lehigh Valley International Airport
+KABI	ABI	32.4113	-99.6819	US	Abilene	Abilene Regional Airport
+KABQ	ABQ	35.0400	-106.6089	US	Albuquerque	Albuquerque International Sunport
+KABR	ABR	45.4491	-98.4218	US	Aberdeen	Aberdeen Regional Airport
+KACK	ACK	41.2531	-70.0602	US	Nantucket	Nantucket Memorial Airport
+KACT	ACT	31.6113	-97.2305	US	Waco	Waco Regional Airport
+KACY	ACY	39.4562	-74.5775	US	Atlantic City	Atlantic City International Airport
+KAEX	AEX	31.3258	-92.5467	US	Alexandria	Alexandria International Airport
+KAFW	AFW	32.9904	-97.3195	US	Fort Worth	Perot Field/Fort Worth Alliance Airport
+KAGC	AGC	40.3544	-79.9302	US	Pittsburgh	Allegheny County Airport
+KAGS	AGS	33.3699	-81.9645	US	Augusta	Augusta Regional At Bush Field
+KAHN	AHN	33.9488	-83.3256	US	Athens	Athens Ben Epps Airport
+KALB	ALB	42.7483	-73.8017	US	Albany	Albany International Airport
+KALN	ALN	38.8903	-90.0460	US	Alton/St Louis	St Louis Regional Airport
+KAPA	APA	39.5701	-104.8490	US	Denver	Centennial Airport
+KAPF	APF	26.1526	-81.7753	US	Naples	Naples Municipal Airport
+KATL	ATL	33.6367	-84.4281	US	Atlanta	Hartsfield Jackson Atlanta International Airport
+KATW	ATW	44.2585	-88.5190	US	Appleton	Appleton International Airport
+KAUS	AUS	30.1975	-97.6620	US	Austin	Austin Bergstrom International Airport
+KAVL	AVL	35.4355	-82.5419	US	Asheville	Asheville Regional Airport
+KAVP	AVP	41.3371	-75.7242	US	Wilkes-Barre/Scranton	Wilkes-Barre/Scranton International Airport
+KAZO	AZO	42.2321	-85.5496	US	Kalamazoo	Kalamazoo/Battle Creek International Airport
+KBAF	BAF	42.1578	-72.7156	US	Westfield/Springfield	Westfield-Barnes Regional Airport
+KBAZ		29.7045	-98.0422	US	New Braunfels	New Braunfels National Airport
+KBCT	BCT	26.3785	-80.1077	US	Boca Raton	Boca Raton Airport
+KBDL	BDL	41.9386	-72.6880	US	Hartford	Bradley International Airport
+KBDR	BDR	41.1635	-73.1262	US	Bridgeport	Igor I Sikorsky Memorial Airport
+KBED	BED	42.4700	-71.2890	US	Bedford	Laurence G Hanscom Field
+KBFI	BFI	47.5270	-122.2999	US	Seattle	King County International Airport - Boeing Field
+KBGR	BGR	44.8064	-68.8267	US	Bangor	Bangor International Airport
+KBHB	BHB	44.4500	-68.3615	US	Bar Harbor	Hancock County-Bar Harbor Airport
+KBHM	BHM	33.5629	-86.7507	US	Birmingham	Birmingham-Shuttlesworth International Airport
+KBIS	BIS	46.7727	-100.7469	US	Bismarck	Bismarck Municipal Airport
+KBJC	BJC	39.9088	-105.1170	US	Denver	Rocky Mountain Metropolitan Airport
+KBKL	BKL	41.5175	-81.6833	US	Cleveland	Burke Lakefront Airport
+KBNA	BNA	36.1245	-86.6782	US	Nashville	Nashville International Airport
+KBOI	BOI	43.5644	-116.2230	US	Boise	Boise Air Terminal/Gowen Field
+KBOS	BOS	42.3620	-71.0079	US	Boston	Boston Logan International Airport
+KBQK	BQK	31.2588	-81.4665	US	Brunswick	Brunswick Golden Isles Airport
+KBRO	BRO	25.9072	-97.4252	US	Brownsville	Brownsville South Padre Island International Airport
+KBTL	BTL	42.3073	-85.2515	US	Battle Creek	Battle Creek Executive Airport at Kellogg Field
+KBTR	BTR	30.5332	-91.1496	US	Baton Rouge	Baton Rouge Metropolitan Airport
+KBUF	BUF	42.9405	-78.7322	US	Buffalo	Buffalo Niagara International Airport
+KBUR	BUR	34.2028	-118.3581	US	Burbank	Hollywood Burbank/Bob Hope Airport
+KBVY	BVY	42.5842	-70.9165	US	Beverly	Beverly Regional Airport
+KBWI	BWI	39.1754	-76.6683	US	Baltimore	Baltimore/Washington International Thurgood Marshall Airport
+KBYH	BYH	35.9643	-89.9440	US	Blytheville	Arkansas International Airport
+KBZN	BZN	45.7789	-111.1537	US	Bozeman	Bozeman Yellowstone International Airport
+KCAE	CAE	33.9382	-81.1230	US	Columbia	Columbia Metropolitan Airport
+KCAK	CAK	40.9161	-81.4422	US	Akron	Akron Canton Regional Airport
+KCCR	CCR	37.9897	-122.0570	US	Concord	Buchanan Field
+KCEF	CEF	42.1940	-72.5348	US	Springfield/Chicopee	Westover Metropolitan Airport / Westover Air Reserve Base
+KCGF	CGF	41.5651	-81.4864	US	Cleveland	Cuyahoga County Airport
+KCHA	CHA	35.0353	-85.2038	US	Chattanooga	Chattanooga Metropolitan Airport (Lovell Field)
+KCHO	CHO	38.1386	-78.4529	US	Charlottesville	Charlottesville Albemarle Airport
+KCHS	CHS	32.8962	-80.0382	US	Charleston	Charleston International Airport
+KCLE	CLE	41.4117	-81.8498	US	Cleveland	Cleveland Hopkins International Airport
+KCLT	CLT	35.2140	-80.9431	US	Charlotte	Charlotte Douglas International Airport
+KCMA		34.2137	-119.0940	US	Camarillo	Camarillo Airport
+KCMH	CMH	39.9980	-82.8919	US	Columbus	John Glenn Columbus International Airport
+KCMI	CMI	40.0398	-88.2762	US	Champaign/Urbana	University of Illinois Willard Airport
+KCNM	CNM	32.3375	-104.2630	US	Carlsbad	Cavern City Air Terminal
+KCOE	COE	47.7743	-116.8200	US	Coeur d'Alene	Coeur D'Alene Airport - Pappy Boyington Field
+KCOS	COS	38.8058	-104.7010	US	Colorado Springs	City of Colorado Springs Municipal Airport
+KCOU	COU	38.8181	-92.2196	US	Columbia	Columbia Regional Airport
+KCRQ	CLD	33.1283	-117.2800	US	Carlsbad	McClellan-Palomar Airport
+KCSG	CSG	32.5164	-84.9396	US	Columbus	Columbus Airport
+KCVG	CVG	39.0488	-84.6678	US	Cincinnati	Cincinnati Northern Kentucky International Airport
+KCXO	CXO	30.3518	-95.4145	US	Houston	Conroe-North Houston Regional Airport
+KCYS	CYS	41.1557	-104.8120	US	Cheyenne	Cheyenne Regional Jerry Olson Field
+KDAB	DAB	29.1825	-81.0595	US	Daytona Beach	Daytona Beach International Airport
+KDAL	DAL	32.8448	-96.8477	US	Dallas	Dallas Love Field
+KDAN	DAN	36.5729	-79.3361	US	Danville	Danville Regional Airport
+KDAY	DAY	39.9024	-84.2194	US	Dayton	James M. Cox Dayton International Airport
+KDCA	DCA	38.8521	-77.0377	US	Washington	Ronald Reagan Washington National Airport
+KDEN	DEN	39.8600	-104.6738	US	Denver	Denver International Airport
+KDET	DET	42.4092	-83.0099	US	Detroit	Coleman A. Young Municipal Airport
+KDFW	DFW	32.8968	-97.0380	US	Dallas-Fort Worth	Dallas Fort Worth International Airport
+KDJT	DJT	26.6832	-80.0956	US	West Palm Beach	President Donald J. Trump International Airport
+KDPA	DPA	41.9078	-88.2486	US	Chicago/West Chicago	Dupage Airport
+KDSM	DSM	41.5340	-93.6567	US	Des Moines	Des Moines International Airport
+KDTS	DSI	30.4001	-86.4715	US	Destin	Destin Executive Airport
+KDTW	DTW	42.2138	-83.3538	US	Detroit	Detroit Metropolitan Wayne County Airport
+KECP	ECP	30.3571	-85.7954	US	Panama City Beach	Northwest Florida Beaches International Airport
+KEDC		30.3980	-97.5669	US	Austin	Austin Executive Airport
+KELM	ELM	42.1599	-76.8916	US	Elmira/Corning	Elmira Corning Regional Airport
+KERI	ERI	42.0831	-80.1739	US	Erie	Erie International Tom Ridge Field
+KEWR	EWR	40.6894	-74.1705	US	Newark	Newark Liberty International Airport
+KFAR	FAR	46.9207	-96.8158	US	Fargo	Hector International Airport
+KFLG	FLG	35.1398	-111.6698	US	Flagstaff	Flagstaff Pulliam Airport
+KFLL	FLL	26.0726	-80.1527	US	Fort Lauderdale	Fort Lauderdale Hollywood International Airport
+KFNL	FNL	40.4497	-105.0113	US	Fort Collins/Loveland	Northern Colorado Regional Airport
+KFRG	FRG	40.7286	-73.4143	US	Farmingdale	Republic Airport
+KFTW	FTW	32.8199	-97.3608	US	Fort Worth	Fort Worth Meacham International Airport
+KFTY	FTY	33.7791	-84.5214	US	Atlanta	Fulton County Airport Brown Field
+KFWA	FWA	40.9789	-85.1945	US	Fort Wayne	Fort Wayne International Airport
+KFXE	FXE	26.1973	-80.1707	US	Fort Lauderdale	Fort Lauderdale Executive Airport
+KGEG	GEG	47.6199	-117.5340	US	Spokane	Spokane International Airport
+KGJT	GJT	39.1267	-108.5294	US	Grand Junction	Grand Junction Regional Airport
+KGLH	GLH	33.4829	-90.9856	US	Greenville	Mid Delta Regional Airport
+KGLS	GLS	29.2653	-94.8604	US	Galveston	Scholes International At Galveston Airport
+KGMU	GMU	34.8479	-82.3502	US	Greenville	Greenville Downtown Airport
+KGRB	GRB	44.4835	-88.1308	US	Green Bay	Austin Straubel International Airport
+KGRR	GRR	42.8808	-85.5228	US	Grand Rapids	Gerald R. Ford International Airport
+KGSO	GSO	36.0994	-79.9373	US	Greensboro	Piedmont Triad International Airport
+KGYY	GYY	41.6171	-87.4132	US	Gary	Gary/Chicago International Airport
+KHDN	HDN	40.4812	-107.2180	US	Hayden	Yampa Valley Airport
+KHIO	HIO	45.5404	-122.9500	US	Portland	Portland Hillsboro Airport
+KHLG	HLG	40.1750	-80.6463	US	Wheeling	Wheeling Ohio County Airport
+KHOU	HOU	29.6453	-95.2768	US	Houston	William P. Hobby Airport
+KHPN	HPN	41.0670	-73.7076	US	White Plains	Westchester County Airport
+KHXD	HHH	32.2244	-80.6975	US	Hilton Head Island	Hilton Head Airport
+KHYA	HYA	41.6693	-70.2804	US	Hyannis	Cape Cod Gateway Airport
+KHYR	HYR	46.0252	-91.4443	US	Hayward	Sawyer County Airport
+KIAD	IAD	38.9445	-77.4558	US	Washington	Washington Dulles International Airport
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+KICT	ICT	37.6503	-97.4286	US	Wichita	Wichita Dwight D. Eisenhower National Airport
+KILG	ILG	39.6787	-75.6065	US	Wilmington	Wilmington Airport
+KILM	ILM	34.2723	-77.9051	US	Wilmington	Wilmington International Airport
+KIND	IND	39.7173	-86.2944	US	Indianapolis	Indianapolis International Airport
+KINT	INT	36.1337	-80.2220	US	Winston Salem	Smith Reynolds Airport
+KISM	ISM	28.2898	-81.4371	US	Orlando	Kissimmee Gateway Airport
+KISP	ISP	40.7963	-73.1017	US	Islip	Long Island MacArthur Airport
+KIWA	AZA	33.3078	-111.6550	US	Phoenix	Mesa Gateway Airport
+KJAC	JAC	43.6073	-110.7380	US	Jackson	Jackson Hole Airport
+KJAX	JAX	30.4925	-81.6878	US	Jacksonville	Jacksonville International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KJQF	USA	35.3878	-80.7091	US	Concord	Concord-Padgett Regional Airport
+KLAS	LAS	36.0834	-115.1518	US	Las Vegas	Harry Reid International Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+KLBB	LBB	33.6636	-101.8230	US	Lubbock	Lubbock Preston Smith International Airport
+KLEB	LEB	43.6261	-72.3042	US	Lebanon	Lebanon Municipal Airport
+KLEX	LEX	38.0351	-84.6067	US	Lexington	Blue Grass Airport
+KLFT	LFT	30.2053	-91.9876	US	Lafayette	Lafayette Regional Airport
+KLGA	LGA	40.7772	-73.8726	US	New York	LaGuardia Airport
+KLGB	LGB	33.8165	-118.1499	US	Long Beach	Long Beach International Airport
+KLIT	LIT	34.7292	-92.2236	US	Little Rock	Bill & Hillary Clinton National Airport/Adams Field
+KLNK	LNK	40.8449	-96.7618	US	Lincoln	Lincoln Airport
+KLOU	LOU	38.2280	-85.6637	US	Louisville	Bowman Field
+KLRD	LRD	27.5438	-99.4616	US	Laredo	Laredo International Airport
+KLUK	LUK	39.1024	-84.4189	US	Cincinnati	Cincinnati Municipal Airport Lunken Field
+KLWM	LWM	42.7172	-71.1234	US	Lawrence	Lawrence Municipal Airport
+KLYH	LYH	37.3267	-79.2004	US	Lynchburg	Lynchburg Regional Airport - Preston Glenn Field
+KMAF	MAF	31.9425	-102.2020	US	Midland	Midland International Air and Space Port
+KMCC	MCC	38.6676	-121.4010	US	Sacramento	McClellan Airfield
+KMCO	MCO	28.4294	-81.3090	US	Orlando	Orlando International Airport
+KMDT	MDT	40.1928	-76.7623	US	Harrisburg	Harrisburg International Airport
+KMDW	MDW	41.7860	-87.7524	US	Chicago	Chicago Midway International Airport
+KMEM	MEM	35.0438	-89.9763	US	Memphis	Frederick W. Smith International Airport
+KMFD	MFD	40.8214	-82.5166	US	Mansfield	Mansfield Lahm Regional Airport
+KMGW	MGW	39.6433	-79.9176	US	Morgantown	Morgantown Municipal Airport Walter L. (Bill) Hart Field
+KMHR	MHR	38.5547	-121.2980	US	Sacramento	Sacramento Mather Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+KMIE	MIE	40.2423	-85.3959	US	Muncie	Delaware County Johnson Field
+KMKC	MKC	39.1232	-94.5928	US	Kansas City	Charles B. Wheeler Downtown Airport
+KMKE	MKE	42.9472	-87.8966	US	Milwaukee	General Mitchell International Airport
+KMLB	MLB	28.1020	-80.6411	US	Melbourne	Melbourne Orlando International Airport
+KMMU	MMU	40.7991	-74.4149	US	Morristown	Morristown Municipal Airport
+KMOD	MOD	37.6258	-120.9540	US	Modesto	Modesto City Co-Harry Sham Field
+KMQY	MQY	36.0090	-86.5201	US	Smyrna	Smyrna Airport
+KMRY	MRY	36.5868	-121.8442	US	Monterey	Monterey Regional Airport
+KMSO	MSO	46.9158	-114.0911	US	Missoula	Missoula Montana Airport
+KMSP	MSP	44.8801	-93.2217	US	Minneapolis	Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field
+KMSY	MSY	29.9934	-90.2647	US	New Orleans	Louis Armstrong New Orleans International Airport
+KMTN	MTN	39.3257	-76.4138	US	Baltimore	Martin State Airport
+KMVY	MVY	41.3931	-70.6143	US	Martha's Vineyard	Martha's Vineyard Airport
+KMWH	MWH	47.2077	-119.3200	US	Moses Lake	Grant County International Airport
+KMYR	MYR	33.6797	-78.9283	US	Myrtle Beach	Myrtle Beach International Airport
+KNEW	NEW	30.0424	-90.0283	US	New Orleans	Lakefront Airport
+KNUQ	NUQ	37.4161	-122.0490	US	Mountain View	Moffett Federal Airfield
+KOAK	OAK	37.7201	-122.2212	US	Oakland	Oakland San Francisco Bay Airport
+KOKC	OKC	35.3934	-97.5982	US	Oklahoma City	OKC Will Rogers World Airport
+KOLM	OLM	46.9694	-122.9030	US	Olympia	Olympia Regional Airport
+KOMA	OMA	41.3032	-95.8941	US	Omaha	Eppley Airfield
+KONT	ONT	34.0560	-117.6010	US	Ontario	Ontario International Airport
+KOPF	OPF	25.9070	-80.2784	US	Miami	Miami-Opa Locka Executive Airport
+KOQU	NCO	41.5971	-71.4121	US	North Kingstown	Quonset State Airport
+KORD	ORD	41.9786	-87.9048	US	Chicago	Chicago O'Hare International Airport
+KORF	ORF	36.8953	-76.2010	US	Norfolk	Norfolk International Airport
+KORL	ORL	28.5455	-81.3329	US	Orlando	Orlando Executive Airport
+KOSU	OSU	40.0798	-83.0730	US	Columbus	The Ohio State University Airport - Don Scott Field
+KPAE	PAE	47.9063	-122.2820	US	Everett	Seattle Paine Field International Airport
+KPDK	PDK	33.8763	-84.3021	US	Atlanta	DeKalb Peachtree Airport
+KPDX	PDX	45.5887	-122.5980	US	Portland	Portland International Airport
+KPGV	PGV	35.6355	-77.3843	US	Greenville	Pitt-Greenville Airport
+KPHF	PHF	37.1319	-76.4930	US	Newport News	Newport News Williamsburg International Airport
+KPHL	PHL	39.8719	-75.2411	US	Philadelphia	Philadelphia International Airport
+KPHX	PHX	33.4353	-112.0059	US	Phoenix	Phoenix Sky Harbor International Airport
+KPIE	PIE	27.9102	-82.6874	US	St Petersburg-Clearwater	St. Petersburg Clearwater International Airport
+KPIT	PIT	40.4915	-80.2329	US	Pittsburgh	Pittsburgh International Airport
+KPNE	PNE	40.0824	-75.0106	US	Philadelphia	Northeast Philadelphia Airport
+KPRB	PRB	35.6729	-120.6270	US	Paso Robles	Paso Robles Municipal Airport
+KPRC	PRC	34.6535	-112.4199	US	Prescott	Prescott Regional Airport - Ernest A. Love Field
+KPSM	PSM	43.0779	-70.8233	US	Portsmouth	Portsmouth International Airport at Pease
+KPSP	PSP	33.8297	-116.5070	US	Palm Springs	Palm Springs International Airport
+KPTK	PTK	42.6655	-83.4201	US	Pontiac	Oakland County International Airport
+KPVD	PVD	41.7250	-71.4257	US	Providence	Rhode Island T. F. Green International Airport
+KPVU	PVU	40.2189	-111.7224	US	Provo	Provo Municipal Airport
+KPWK	PWK	42.1142	-87.9015	US	Chicago/Prospect Heights/Wheeling	Chicago Executive Airport
+KPWM	PWM	43.6462	-70.3093	US	Portland	Portland International Jetport
+KRDD	RDD	40.5090	-122.2930	US	Redding	Redding Municipal Airport
+KRDG	RDG	40.3785	-75.9652	US	Reading	Reading Regional Airport (Carl A Spaatz Field)
+KRDU	RDU	35.8787	-78.7873	US	Raleigh/Durham	Raleigh-Durham International Airport
+KRIC	RIC	37.5052	-77.3197	US	Richmond	Richmond International Airport
+KRKD	RKD	44.0601	-69.0992	US	Rockland	Knox County Regional Airport
+KRNO	RNO	39.4991	-119.7680	US	Reno	Reno Tahoe International Airport
+KROC	ROC	43.1189	-77.6724	US	Rochester	Frederick Douglass Greater Rochester International Airport
+KRST	RST	43.9083	-92.5000	US	Rochester	Rochester International Airport
+KRSW	RSW	26.5347	-81.7528	US	Fort Myers	Southwest Florida International Airport
+KRVS	RVS	36.0396	-95.9846	US	Tulsa	Tulsa Riverside Airport
+KRYY		34.0132	-84.5972	US	Atlanta	Cobb County International Airport-McCollum Field
+KSAC	SAC	38.5125	-121.4930	US	Sacramento	Sacramento Executive Airport
+KSAF	SAF	35.6171	-106.0890	US	Santa Fe	Santa Fe Municipal Airport
+KSAN	SAN	32.7336	-117.1900	US	San Diego	San Diego International Airport
+KSAT	SAT	29.5337	-98.4698	US	San Antonio	San Antonio International Airport
+KSAV	SAV	32.1266	-81.2000	US	Savannah	Savannah Hilton Head International Airport
+KSBA	SBA	34.4262	-119.8400	US	Santa Barbara	Santa Barbara Municipal Airport
+KSBN	SBN	41.7083	-86.3169	US	South Bend	South Bend International Airport
+KSBP	SBP	35.2368	-120.6420	US	San Luis Obispo	San Luis County Regional Airport
+KSCK	SCK	37.8933	-121.2381	US	Stockton	Stockton Metropolitan Airport
+KSDF	SDF	38.1706	-85.7351	US	Louisville	Louisville Muhammad Ali International Airport
+KSDM	SDM	32.5726	-116.9800	US	San Diego	Brown Field Municipal Airport
+KSEA	SEA	47.4479	-122.3103	US	Seattle	Seattle–Tacoma International Airport
+KSFB	SFB	28.7743	-81.2346	US	Orlando	Orlando Sanford International Airport
+KSFO	SFO	37.6198	-122.3748	US	San Francisco	San Francisco International Airport
+KSGF	SGF	37.2450	-93.3886	US	Springfield	Springfield Branson National Airport
+KSGJ	UST	29.9592	-81.3398	US	St Augustine	Northeast Florida Regional Airport
+KSGR	SGR	29.6223	-95.6565	US	Houston	Sugar Land Regional Airport
+KSGU	SGU	37.0364	-113.5103	US	St George	St George Regional Airport
+KSHV	SHV	32.4447	-93.8267	US	Shreveport	Shreveport Regional Airport
+KSJC	SJC	37.3625	-121.9292	US	San Jose	Mineta San Jose International Airport
+KSJT	SJT	31.3577	-100.4960	US	San Angelo	San Angelo Regional Mathis Field
+KSKF	SKF	29.3842	-98.5811	US	San Antonio	Lackland Air Force Base
+KSLC	SLC	40.7889	-111.9799	US	Salt Lake City	Salt Lake City International Airport
+KSMF	SMF	38.6954	-121.5910	US	Sacramento	Sacramento International Airport
+KSMX	SMX	34.8989	-120.4570	US	Santa Maria	Santa Maria Public Airport Captain G Allan Hancock Field
+KSNA	SNA	33.6751	-117.8693	US	Santa Ana	John Wayne Orange County International Airport
+KSNS	SNS	36.6628	-121.6060	US	Salinas	Salinas Municipal Airport
+KSPI	SPI	39.8441	-89.6779	US	Springfield	Abraham Lincoln Capital Airport
+KSRQ	SRQ	27.3946	-82.5544	US	Sarasota/Bradenton	Sarasota Bradenton International Airport
+KSSI	SSI	31.1518	-81.3913	US	Brunswick	St Simons Island Airport
+KSTL	STL	38.7487	-90.3700	US	St Louis	St. Louis Lambert International Airport
+KSTS	STS	38.5090	-122.8130	US	Santa Rosa	Charles M. Schulz Sonoma County Airport
+KSUN	SUN	43.5044	-114.2960	US	Hailey	Friedman Memorial Airport
+KSUS	SUS	38.6621	-90.6520	US	St Louis	Spirit of St Louis Airport
+KSWF	SWF	41.5042	-74.1089	US	Newburgh	New York Stewart International Airport
+KSWO	SWO	36.1621	-97.0856	US	Stillwater	Stillwater Regional Airport
+KSYR	SYR	43.1112	-76.1063	US	Syracuse	Syracuse Hancock International Airport
+KTCL	TCL	33.2206	-87.6114	US	Tuscaloosa	Tuscaloosa National Airport
+KTEB	TEB	40.8501	-74.0608	US	Teterboro	Teterboro Airport
+KTEX	TEX	37.9538	-107.9080	US	Telluride	Telluride Regional Airport
+KTIW	TIW	47.2674	-122.5773	US	Tacoma	Tacoma Narrows Airport
+KTLH	TLH	30.4012	-84.3543	US	Tallahassee	Tallahassee International Airport
+KTMB	TMB	25.6479	-80.4328	US	Miami	Miami Executive Airport
+KTPA	TPA	27.9755	-82.5332	US	Tampa	Tampa International Airport
+KTPL	TPL	31.1525	-97.4078	US	Temple	Draughon Miller Central Texas Regional Airport
+KTRI	TRI	36.4752	-82.4074	US	Bristol/Johnson/Kingsport	Tri-Cities Regional TN/VA Airport
+KTRK	TKF	39.3186	-120.1406	US	Truckee	Truckee Tahoe Airport
+KTRM	TRM	33.6267	-116.1600	US	Palm Springs	Jacqueline Cochran Regional Airport
+KTTN	TTN	40.2767	-74.8135	US	Trenton	Trenton Mercer Airport
+KTUL	TUL	36.1971	-95.8862	US	Tulsa	Tulsa International Airport
+KTUP	TUP	34.2681	-88.7699	US	Tupelo	Tupelo Regional Airport
+KTUS	TUS	32.1150	-110.9381	US	Tucson	Tucson International Airport
+KTWF	TWF	42.4818	-114.4880	US	Twin Falls	Joslin Field Magic Valley Regional Airport
+KTYR	TYR	32.3541	-95.4024	US	Tyler	Tyler Pounds Regional Airport
+KTYS	TYS	35.8110	-83.9940	US	Knoxville	McGhee Tyson Airport
+KUOX	UOX	34.3843	-89.5368	US	Oxford	University Oxford Airport
+KVGC		42.8438	-75.5614	US	Hamilton	Hamilton Municipal Airport
+KVGT	VGT	36.2091	-115.1940	US	Las Vegas	North Las Vegas Airport
+KVNY	VNY	34.2098	-118.4900	US	Van Nuys	Van Nuys Airport
+KVRB	VRB	27.6556	-80.4179	US	Vero Beach	Vero Beach Regional Airport
+KWJF	WJF	34.7411	-118.2190	US	Lancaster	General William J Fox Airfield
+KWVI	WVI	36.9357	-121.7900	US	Watsonville	Watsonville Municipal Airport
+KXNA	XNA	36.2819	-94.3068	US	Fayetteville/Springdale/	Northwest Arkansas National Airport
+KYIP	YIP	42.2379	-83.5304	US	Detroit	Willow Run Airport
+KYNG	YNG	41.2607	-80.6791	US	Youngstown/Warren	Youngstown Warren Regional Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LEGE	GRO	41.9046	2.7618	ES	Girona	Girona-Costa Brava Airport
+LEIB	IBZ	38.8729	1.3731	ES	Ibiza	Ibiza Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LEMG	AGP	36.6749	-4.4991	ES	Málaga	Málaga-Costa del Sol Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LESO	EAS	43.3565	-1.7906	ES	Hondarribia	San Sebastián Airport
+LEVC	VLC	39.4892	-0.4810	ES	Valencia	Valencia Airport
+LEZL	SVQ	37.4180	-5.8931	ES	Sevilla	Seville Airport
+LFBZ	BIQ	43.4684	-1.5232	FR	Biarritz/Anglet/Bayonne	Biarritz Pays Basque airport
+LFPB	LBG	48.9623	2.4365	FR	Paris	Paris-Le Bourget International Airport
+LFSD	DIJ	47.2689	5.0900	FR	Dijon/Longvic	Dijon Longvic airport
+LFST	SXB	48.5383	7.6282	FR	Strasbourg	Strasbourg Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LGTS	SKG	40.5193	22.9700	GR	Thessaloniki	Thessaloniki Macedonia International Airport
+LIEE	CAG	39.2515	9.0543	IT	Cagliari	Cagliari Elmas Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LIML	LIN	45.4451	9.2767	IT	Milan	Milano Linate Airport
+LIMZ	CUF	44.5475	7.6230	IT	Cuneo	Cuneo International Airport
+LIPZ	VCE	45.5053	12.3519	IT	Venezia	Venice Marco Polo Airport
+LIRA	CIA	41.7988	12.5953	IT	Roma	Ciampino–G. B. Pastine International Airport
+LIRQ	FLR	43.8086	11.2028	IT	Firenze	Florence Airport, Peretola
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LMML	MLA	35.8459	14.4915	MT	Luqa	Malta International Airport
+LPFR	FAO	37.0159	-7.9709	PT	Faro	Faro - Gago Coutinho International Airport
+MMGL	GDL	20.5233	-103.3101	MX	Guadalajara	Guadalajara International Airport
+MMHO	HMO	29.0928	-111.0530	MX	Hermosillo	General Ignacio L. Pesqueira International Airport
+MMIO	SLW	25.5379	-100.9283	MX	Saltillo	Plan de Guadalupe International Airport
+MMMY	MTY	25.7785	-100.1070	MX	Monterrey	Monterrey International Airport
+MMSM	NLU	19.7438	-99.0151	MX	Reyes Acozac	Felipe Ángeles International Airport
+MMTJ	TIJ	32.5410	-116.9700	MX	Tijuana	General Abelardo L. Rodriguez International Airport
+MWCR	GCM	19.2928	-81.3577	KY	Georgetown	Owen Roberts International Airport
+MYEH	ELH	25.4758	-76.6808	BS	North Eleuthera	North Eleuthera Airport
+NZCH	CHC	-43.4890	172.5321	NZ	Christchurch	Christchurch International Airport
+OKKK	KWI	29.2245	47.9698	KW	Kuwait City	Kuwait International Airport
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+OMAD	AZI	24.4271	54.4599	AE	Abu Dhabi	Al Bateen Executive Airport
+OTBD	DIA	25.2594	51.5655	QA	Doha	Doha International Airport
+PANC	ANC	61.1790	-149.9926	US	Anchorage	Ted Stevens Anchorage International Airport
+PHLI	LIH	21.9744	-159.3371	US	Lihue	Lihue Airport
+PHNL	HNL	21.3184	-157.9257	US	Honolulu	Daniel K. Inouye International Airport
+PHOG	OGG	20.8963	-156.4318	US	Kahului	Kahului International Airport
+RCSS	TSA	25.0672	121.5528	TW	Taipei City	Taipei Songshan International Airport
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+RJBB	KIX	34.4273	135.2440	JP	Osaka	Kansai International Airport
+RJTT	HND	35.5497	139.7870	JP	Tokyo	Tokyo Haneda International Airport
+RKSS	GMP	37.5583	126.7910	KR	Seoul	Seoul Gimpo International Airport
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SCEL	SCL	-33.3930	-70.7858	CL	Santiago	Comodoro Arturo Merino Benítez International Airport
+SUMU	MVD	-34.8356	-56.0265	UY	Montevideo	Carrasco General Cesáreo L. Berisso International Airport
+TAPA	ANU	17.1367	-61.7927	AG	St. George	V. C. Bird International Airport
+TIST	STT	18.3371	-64.9773	VI	Charlotte Amalie, Harry S. Truman Airport	Cyril E. King Airport
+TJCP	CPX	18.3130	-65.3039	PR	Culebra Island	Benjamin Rivera Noriega Airport
+TJIG	SIG	18.4568	-66.0981	PR	San Juan	Fernando Luis Ribas Dominicci Airport
+TJSJ	SJU	18.4394	-66.0018	PR	San Juan	Luis Munoz Marin International Airport
+TXKF	BDA	32.3638	-64.6782	BM	Hamilton	L.F. Wade International Airport
+VABB	BOM	19.0887	72.8679	IN	Mumbai	Chhatrapati Shivaji Maharaj International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+VOBG		12.9500	77.6682	IN	Bangalore	HAL Airport
+VOBL	BLR	13.1979	77.7063	IN	Bengaluru	Kempegowda International Airport Bengaluru
+VTBD	DMK	13.9126	100.6070	TH	Bangkok	Don Mueang International Airport
+VTBU	UTP	12.6799	101.0050	TH	Rayong	U-Tapao–Rayong–Pattaya International Airport
+YMML	MEL	-37.6707	144.8379	AU	Melbourne	Melbourne Airport
+YPAD	ADL	-34.9475	138.5334	AU	Adelaide	Adelaide International Airport
+YSSY	SYD	-33.9461	151.1770	AU	Sydney	Sydney Kingsford Smith International Airport
+
+flight	from	to	days	last	listed
+TWY1	KAUS	KSTS	1	2026-10-26	0
+TWY1	KCMA	KSTS	1	2026-11-22	0
+TWY1	KLAS	KCMA	1	2026-11-22	0
+TWY1	KSTS	KAUS	1	2026-10-21	0
+TWY1	KSTS	KGJT	1	2026-11-30	0
+TWY1	KSTS	KLAS	1	2026-11-20	0
+TWY10	KAPA	KTEB	1	2026-11-04	0
+TWY10	KBNA	KDJT	1	2026-11-13	0
+TWY10	KDJT	KEWR	1	2026-11-22	0
+TWY10	KDJT	KSFB	1	2026-12-06	0
+TWY10	KDJT	KTEB	2	2026-11-19	0
+TWY10	KEWR	KTEB	2	2026-11-30	0
+TWY10	KMQY	KTEB	2	2026-10-25	0
+TWY10	KOPF	KTEB	1	2026-12-03	0
+TWY10	KPHL	KTEB	1	2026-11-11	0
+TWY10	KSBN	KTEB	1	2026-11-08	0
+TWY10	KSFB	KDJT	1	2026-12-04	0
+TWY10	KSFB	KTEB	1	2026-12-06	0
+TWY10	KSJC	KPHL	1	2026-11-11	0
+TWY10	KTEB	KAGS	1	2026-10-28	0
+TWY10	KTEB	KAPA	1	2026-11-02	0
+TWY10	KTEB	KBNA	1	2026-11-13	0
+TWY10	KTEB	KDJT	1	2026-11-20	0
+TWY10	KTEB	KMQY	1	2026-10-23	0
+TWY10	KTEB	KOPF	1	2026-12-02	0
+TWY10	KTEB	KSBN	1	2026-11-07	0
+TWY10	KTEB	KSFB	1	2026-12-04	0
+TWY10	KTEB	KSJC	1	2026-11-10	0
+TWY10	KTEB	KVNY	1	2026-11-18	0
+TWY10	KVNY	KDJT	1	2026-11-19	0
+TWY101	KBUF	KRYY	1	2026-11-01	0
+TWY101	KCHS	KRYY	1	2026-11-15	0
+TWY101	KHIO	KPVU	0		1
+TWY101	KRYY	KBUF	1	2026-11-01	0
+TWY101	KRYY	KCHS	1	2026-11-13	0
+TWY1026	CYVR	KTEB	1	2026-10-28	0
+TWY1026	KDAL	KLAX	1	2026-11-23	0
+TWY1026	KLAS	KSJC	3	2026-11-22	0
+TWY1026	KSJC	KDAL	1	2026-11-22	0
+TWY1026	KSJC	KLAS	3	2026-11-22	0
+TWY1026	KSJC	KTUS	1	2026-12-14	0
+TWY1026	LGAV	LGTS	1	2026-11-01	0
+TWY1026	RJBB	KSJC	1	2026-12-13	0
+TWY1026	VOBG	VABB	1	2026-12-08	0
+TWY109	KAPA	KOPF	2	2026-11-12	0
+TWY109	KIAD	KOPF	3	2026-11-15	0
+TWY109	KISM	KOPF	1	2026-10-22	0
+TWY109	KOPF	KAPA	2	2026-11-12	0
+TWY109	KOPF	KIAD	2	2026-11-14	0
+TWY109	KOPF	KISM	1	2026-10-18	0
+TWY109	KOPF	KSJC	1	2026-11-23	0
+TWY109	KSJC	KTEB	1	2026-12-03	0
+TWY109	KTEB	KOPF	1	2026-12-04	0
+TWY11	KAPA	KSFO	1	2026-11-04	0
+TWY11	KIAD	KLAS	1	2026-10-17	0
+TWY11	KLAS	KSJC	1	2026-10-19	0
+TWY11	KPVU	KSJC	1	2026-11-04	0
+TWY11	KSFO	KAPA	1	2026-11-02	0
+TWY11	KSFO	KSJC	1	2026-11-04	0
+TWY11	KSJC	KPVU	1	2026-11-04	0
+TWY11	KSJC	KSFO	1	2026-11-02	0
+TWY11	KSJC	KTEB	3	2026-11-11	0
+TWY11	KSJC	KVNY	1	2026-11-16	0
+TWY11	KTEB	KSJC	3	2026-11-12	0
+TWY11	KVNY	KSJC	1	2026-11-17	0
+TWY1111	KIAD	KVNY	1	2026-11-18	0
+TWY1111	KOAK	KVNY	1	2026-10-25	0
+TWY1111	KVNY	KIAD	1	2026-11-17	0
+TWY1111	KVNY	KOAK	1	2026-10-22	0
+TWY12	KAPA	KRYY	1	2026-10-16	0
+TWY12	KBUF	KROC	1	2026-11-22	0
+TWY12	KBUF	KRYY	1	2026-12-20	0
+TWY12	KDJT	KRYY	1	2026-12-08	0
+TWY12	KDJT	SBGR	1	2026-12-04	0
+TWY12	KIAD	KRYY	1	2026-10-21	0
+TWY12	KROC	KTEB	1	2026-11-29	0
+TWY12	KRYY	KBUF	2	2026-12-19	0
+TWY12	KRYY	KDJT	1	2026-12-02	0
+TWY12	KRYY	KIAD	1	2026-10-21	0
+TWY12	KRYY	KTTN	1	2026-10-27	0
+TWY12	KRYY	LEBL	1	2026-10-25	0
+TWY12	KTEB	KRYY	1	2026-11-29	0
+TWY12	KTTN	KRYY	1	2026-10-28	0
+TWY12	LEBL	KRYY	1	2026-10-27	0
+TWY120	KFLL	KTEB	1	2026-12-13	0
+TWY120	KLAX	KOPF	1	2026-12-24	0
+TWY120	KOPF	KFLL	1	2026-12-12	0
+TWY121	KACK	KILG	0		1
+TWY121	KBHB	KPVD	1	2026-10-19	0
+TWY121	KCHS	KDJT	1	2026-11-14	0
+TWY121	KCHS	KILG	1	2026-11-12	0
+TWY121	KILG	KACK	0		1
+TWY121	KILG	KCHS	1	2026-11-14	0
+TWY121	KILG	KPVD	1	2026-10-19	0
+TWY121	KILG	KSBA	1	2026-11-22	0
+TWY121	KPVD	KBHB	1	2026-10-19	0
+TWY121	KPVD	KILG	1	2026-10-19	0
+TWY121	KSBA	KILG	1	2026-11-28	0
+TWY123	KMHR	KSTS	1	2026-12-04	0
+TWY123	KSTS	KMHR	1	2026-12-04	0
+TWY123	KVNY	KSTS	1	2026-12-02	0
+TWY125	KAFW	KHOU	1	2026-10-20	0
+TWY125	KBJC	KOAK	1	2026-10-16	0
+TWY125	KCMH	KOAK	1	2026-12-02	0
+TWY125	KHOU	KSAT	1	2026-10-21	0
+TWY125	KLAS	KOAK	2	2026-11-19	0
+TWY125	KOAK	KLAS	1	2026-11-16	0
+TWY125	KSJT	KAPA	1	2026-11-04	0
+TWY125	MMMY	KTUS	1	2026-11-24	0
+TWY13	EDDM	EGGW	1	2026-10-26	0
+TWY13	EGGW	KOAK	2	2026-10-28	0
+TWY13	KBZN	KOAK	1	2026-12-10	0
+TWY13	KCMH	KOAK	1	2026-11-08	0
+TWY13	KDAY	KHPN	1	2026-11-22	0
+TWY13	KDAY	KOAK	1	2026-11-27	0
+TWY13	KEWR	KDAY	1	2026-11-27	0
+TWY13	KHPN	KEWR	1	2026-11-22	0
+TWY13	KIAD	KOAK	1	2026-12-07	0
+TWY13	KINT	KCMH	1	2026-11-07	0
+TWY13	KLGB	KOAK	1	2026-11-20	0
+TWY13	KOAK	EDDM	1	2026-10-25	0
+TWY13	KOAK	KBZN	1	2026-12-09	0
+TWY13	KOAK	KDAY	1	2026-11-22	0
+TWY13	KOAK	KIAD	1	2026-12-07	0
+TWY13	KOAK	KINT	2	2026-11-06	0
+TWY13	KOAK	KLGB	1	2026-11-16	0
+TWY13	KOAK	KOPF	1	2026-12-01	0
+TWY13	KOPF	KOAK	1	2026-12-03	0
+TWY131	KAGS	KBTR	1	2026-11-14	0
+TWY131	KAGS	KIAD	1	2026-10-16	0
+TWY131	KAGS	KSJC	1	2026-11-07	0
+TWY131	KBJC	KSJC	1	2026-11-23	0
+TWY131	KBKL	KIAD	1	2026-11-30	0
+TWY131	KBKL	KSJC	1	2026-11-30	0
+TWY131	KCRQ	KBJC	1	2026-11-22	0
+TWY131	KCRQ	KSGR	1	2026-12-17	0
+TWY131	KDCA	KLAS	1	2026-10-18	0
+TWY131	KDCA	KSJC	1	2026-11-03	0
+TWY131	KIAD	KBKL	1	2026-11-30	0
+TWY131	KIAD	KDCA	1	2026-10-17	0
+TWY131	KLAS	KSJC	3	2026-12-14	0
+TWY131	KLAS	KTEB	1	2026-10-19	0
+TWY131	KMRY	KSJC	1	2026-10-31	0
+TWY131	KSGR	KLAS	1	2026-12-20	0
+TWY131	KSJC	KAGS	2	2026-11-13	0
+TWY131	KSJC	KBKL	1	2026-11-29	0
+TWY131	KSJC	KCRQ	1	2026-12-15	0
+TWY131	KSJC	KLAS	1	2026-10-25	0
+TWY131	KSJC	KMRY	1	2026-10-30	0
+TWY131	KSJC	KTEB	1	2026-10-31	0
+TWY131	KSJC	KVNY	1	2026-11-18	0
+TWY131	KSJC	LEZL	1	2026-12-04	0
+TWY131	KTEB	KDCA	1	2026-11-01	0
+TWY131	KTEB	KSJC	1	2026-10-21	0
+TWY131	LEMG	LEZL	1	2026-12-05	0
+TWY136	CZBB	KBZN	1	2026-12-07	0
+TWY136	KAPA	KGJT	1	2026-10-21	0
+TWY136	KBZN	CZBB	1	2026-12-03	0
+TWY136	KBZN	KCRQ	2	2026-12-22	0
+TWY136	KBZN	KDAB	1	2026-11-15	0
+TWY136	KCRQ	KLAX	1	2026-12-14	0
+TWY136	KDAB	KBZN	1	2026-11-20	0
+TWY136	KDAB	KTEB	1	2026-11-17	0
+TWY136	KGJT	KBZN	1	2026-10-30	0
+TWY136	KLAX	KBZN	2	2026-12-21	0
+TWY136	KTEB	KDAB	1	2026-11-18	0
+TWY14	KDJT	KHIO	1	2026-12-19	0
+TWY14	KDJT	KTEB	1	2026-12-17	0
+TWY14	KHIO	KNUQ	2	2026-11-15	0
+TWY14	KHIO	KSJC	1	2026-11-30	0
+TWY14	KIWA	KSJC	1	2026-12-14	0
+TWY14	KNUQ	KHIO	2	2026-11-19	0
+TWY14	KNUQ	KTRM	1	2026-10-16	0
+TWY14	KSJC	KDJT	1	2026-12-15	0
+TWY14	KSJC	KIWA	1	2026-12-04	0
+TWY14	KTEB	KDJT	1	2026-12-18	0
+TWY14	KTRM	KNUQ	1	2026-10-16	0
+TWY141	KBED	KHPN	1	2026-11-18	0
+TWY141	KCHO	KRIC	1	2026-11-05	0
+TWY141	KHPN	KBED	1	2026-11-18	0
+TWY141	KHPN	KLEB	1	2026-10-23	0
+TWY141	KHPN	KPWK	1	2026-12-07	0
+TWY141	KLEB	KHPN	1	2026-10-25	0
+TWY141	KPWK	KHPN	1	2026-12-08	0
+TWY15	KTEB	LIRA	0		1
+TWY151	KBDL	KTEB	1	2026-12-10	0
+TWY151	KTEB	KVNY	1	2026-12-10	0
+TWY16	KBCT	KDJT	2	2026-12-09	0
+TWY16	KBCT	KFLL	2	2026-12-17	0
+TWY16	KBKL	KDJT	1	2026-11-09	0
+TWY16	KBUR	KDJT	1	2026-10-16	0
+TWY16	KDCA	KBCT	1	2026-12-08	0
+TWY16	KDJT	KBKL	1	2026-11-09	0
+TWY16	KDJT	KDCA	1	2026-12-06	0
+TWY16	KDJT	KHPN	1	2026-11-16	0
+TWY16	KDJT	KLAS	1	2026-10-22	0
+TWY16	KDJT	KSAV	2	2026-12-20	0
+TWY16	KDJT	LMML	1	2026-11-24	0
+TWY16	KFLL	KDJT	2	2026-12-19	0
+TWY16	KHPN	KDJT	1	2026-11-21	0
+TWY16	KLAS	KBCT	1	2026-10-23	0
+TWY16	KSAV	KBCT	1	2026-12-17	0
+TWY16	KSAV	KDJT	2	2026-12-20	0
+TWY16	LMML	KBCT	1	2026-11-26	0
+TWY1650	KAGS	KSJC	1	2026-11-07	0
+TWY1650	KLAX	KMRY	1	2026-11-01	0
+TWY1650	KMRY	KSJC	2	2026-11-01	0
+TWY1650	KSJC	KAGS	1	2026-11-04	0
+TWY1650	KSJC	KATW	1	2026-11-08	0
+TWY1650	KSJC	KLAX	1	2026-11-01	0
+TWY1650	KSJC	KMRY	1	2026-10-18	0
+TWY166	CYUL	KBFI	1	2026-10-24	0
+TWY166	KBFI	CYUL	1	2026-10-23	0
+TWY166	KBFI	KDAL	1	2026-11-18	0
+TWY166	KBFI	KDJT	1	2026-11-02	0
+TWY166	KBFI	KLAS	1	2026-11-09	0
+TWY166	KBFI	KMCO	1	2026-11-29	0
+TWY166	KBFI	KMWH	1	2026-11-06	0
+TWY166	KBFI	KSBA	1	2026-10-17	0
+TWY166	KBFI	KSUN	3	2026-12-22	0
+TWY166	KBFI	KTEB	1	2026-12-06	0
+TWY166	KDAL	KBFI	1	2026-11-19	0
+TWY166	KDAN	KBFI	1	2026-12-04	0
+TWY166	KDJT	KBFI	1	2026-11-05	0
+TWY166	KLAS	KBFI	1	2026-11-11	0
+TWY166	KMWH	KPAE	1	2026-11-06	0
+TWY166	KPAE	KBFI	1	2026-11-06	0
+TWY166	KSBA	KBFI	1	2026-10-18	0
+TWY166	KSRQ	KBFI	1	2026-11-23	0
+TWY166	KSUN	KBFI	3	2026-12-19	0
+TWY166	KTEB	KBFI	1	2026-12-10	0
+TWY166	KTMB	KDAN	1	2026-12-03	0
+TWY17	CYYZ	KMMU	1	2026-10-19	0
+TWY17	KFLL	KSFO	1	2026-12-15	0
+TWY17	KLAX	KSFO	1	2026-11-11	0
+TWY17	KMHR	KFLL	1	2026-12-14	0
+TWY17	KMHR	KSFO	4	2026-11-21	0
+TWY17	KMHR	KSJC	1	2026-11-09	0
+TWY17	KMIA	KSFO	1	2026-10-30	0
+TWY17	KMMU	KSFO	1	2026-10-20	0
+TWY17	KSFO	CYYZ	1	2026-10-17	0
+TWY17	KSFO	KMHR	7	2026-12-15	0
+TWY17	KSFO	KMIA	1	2026-10-26	0
+TWY17	KSFO	KTEB	1	2026-11-03	0
+TWY17	KSFO	KTUS	1	2026-11-22	0
+TWY17	KSJC	KLAX	1	2026-11-09	0
+TWY17	KTEB	KSFO	2	2026-11-04	0
+TWY17	LEMD	KSFO	1	2026-11-30	0
+TWY18	KATW	KTEB	1	2026-11-17	0
+TWY18	KCMH	KHPN	1	2026-11-28	0
+TWY18	KHPN	KTEB	1	2026-11-28	0
+TWY18	KLAS	KTEB	1	2026-12-11	0
+TWY18	KPHX	KLAS	1	2026-12-08	0
+TWY18	KRIC	KTEB	1	2026-11-24	0
+TWY18	KSDF	KTEB	1	2026-11-19	0
+TWY18	KTEB	KATW	1	2026-10-19	0
+TWY18	KTEB	KCLT	1	2026-12-01	0
+TWY18	KTEB	KCMH	1	2026-11-27	0
+TWY18	KTEB	KPHX	1	2026-12-08	0
+TWY18	KTEB	KRIC	1	2026-11-24	0
+TWY18	KTEB	KSDF	1	2026-11-19	0
+TWY180	KAGS	KPIE	1	2026-10-27	0
+TWY180	KCRQ	KSJC	1	2026-11-16	0
+TWY180	KPDK	KAGS	1	2026-10-26	0
+TWY180	KPDX	KSJC	2	2026-11-05	0
+TWY180	KPIE	KSJC	1	2026-10-28	0
+TWY180	KSAN	KSJC	1	2026-12-24	0
+TWY180	KSJC	KCRQ	2	2026-12-09	0
+TWY180	KSJC	KPDK	1	2026-10-25	0
+TWY180	KSJC	KPDX	2	2026-11-04	0
+TWY180	KSJC	KSAN	1	2026-12-23	0
+TWY180	KSJC	KSBA	1	2026-11-07	0
+TWY180	KSJC	KSNA	1	2026-12-02	0
+TWY180	KSNA	KSJC	1	2026-12-03	0
+TWY182	KEWR	KTEB	1	2026-12-15	0
+TWY182	KOPF	KVNY	1	2026-12-06	0
+TWY182	KPVD	KSAV	1	2026-11-02	0
+TWY182	KPVD	KTEB	1	2026-10-25	0
+TWY182	KSAV	KVNY	1	2026-11-05	0
+TWY182	KTEB	KOPF	1	2026-11-30	0
+TWY182	KTEB	KPVD	2	2026-11-01	0
+TWY182	KVNY	KEWR	1	2026-12-15	0
+TWY182	KVNY	KTEB	1	2026-11-25	0
+TWY188	KCRQ	KSBA	1	2026-11-14	0
+TWY188	KFAR	KSBA	1	2026-11-29	0
+TWY188	KLAX	KSBA	1	2026-12-03	0
+TWY188	KMRY	KSFO	1	2026-12-07	0
+TWY188	KMSP	KTRK	1	2026-12-19	0
+TWY188	KNUQ	KSBA	1	2026-11-17	0
+TWY188	KNUQ	KSFO	1	2026-10-20	0
+TWY188	KOAK	KNUQ	1	2026-11-16	0
+TWY188	KSBA	KCRQ	1	2026-11-13	0
+TWY188	KSBA	KLAX	1	2026-12-03	0
+TWY188	KSBA	KMRY	1	2026-12-05	0
+TWY188	KSBA	KNUQ	1	2026-10-19	0
+TWY188	KSBA	KOAK	1	2026-11-21	0
+TWY188	KSBA	KSFO	4	2026-12-15	0
+TWY188	KSBA	KVNY	2	2026-12-23	0
+TWY188	KSFO	KSBA	5	2026-12-12	0
+TWY188	KSFO	KTEB	1	2026-10-28	0
+TWY188	KSFO	KVNY	2	2026-12-12	0
+TWY188	KSFO	YSSY	1	2026-11-09	0
+TWY188	KTEB	KSFO	1	2026-10-29	0
+TWY188	KTRK	KSBA	1	2026-12-20	0
+TWY188	KTRK	KVNY	1	2026-12-24	0
+TWY188	KVNY	KOAK	1	2026-11-16	0
+TWY188	KVNY	KSBA	1	2026-12-24	0
+TWY188	KVNY	KSFO	1	2026-12-12	0
+TWY188	KVNY	KTRK	1	2026-12-23	0
+TWY188	YSSY	YPAD	1	2026-11-11	0
+TWY191	EGGW	LEGE	1	2026-11-16	0
+TWY191	KAGS	KSFO	1	2026-11-07	0
+TWY191	KFAR	KSFO	1	2026-11-19	0
+TWY191	KSFO	EGGW	1	2026-11-13	0
+TWY191	KSFO	KAGS	1	2026-11-05	0
+TWY191	KSFO	KRNO	1	2026-11-19	0
+TWY191	LEGE	KFAR	1	2026-11-18	0
+TWY193	KATW	KLGA	1	2026-11-12	0
+TWY193	KAUS	KHPN	1	2026-12-08	0
+TWY193	KBZN	KLGA	1	2026-10-31	0
+TWY193	KBZN	KSAV	1	2026-12-14	0
+TWY193	KHPN	KBZN	1	2026-12-08	0
+TWY193	KLAX	KLGA	1	2026-11-15	0
+TWY193	KLGA	EGLF	1	2026-11-02	0
+TWY193	KLGA	KATW	1	2026-11-04	0
+TWY193	KLGA	KLAX	1	2026-11-13	0
+TWY193	KLGA	KMIA	2	2026-12-04	0
+TWY193	KMIA	KAUS	1	2026-12-06	0
+TWY193	KOPF	KLGA	1	2026-11-29	0
+TWY193	KSAV	KBZN	1	2026-12-19	0
+TWY2	KEWR	KOAK	0		1
+TWY20	KAVL	KDJT	1	2026-12-06	0
+TWY20	KBOS	KFTY	1	2026-10-20	0
+TWY20	KDJT	KAVL	1	2026-12-04	0
+TWY20	KDJT	KFTY	1	2026-11-30	0
+TWY20	KDJT	KHPN	4	2026-12-08	0
+TWY20	KDJT	KMCO	1	2026-11-10	0
+TWY20	KDJT	KSJC	1	2026-11-18	0
+TWY20	KDJT	KTPA	1	2026-11-13	0
+TWY20	KFTY	KDJT	1	2026-11-30	0
+TWY20	KHPN	KBOS	1	2026-10-20	0
+TWY20	KHPN	KDJT	3	2026-12-10	0
+TWY20	KHPN	KMTN	1	2026-11-11	0
+TWY20	KIAD	KHPN	1	2026-11-10	0
+TWY20	KMCO	KDJT	1	2026-10-24	0
+TWY20	KMCO	KIAD	1	2026-11-10	0
+TWY20	KMDW	KHPN	2	2026-10-17	0
+TWY20	KMTN	KTEB	1	2026-11-12	0
+TWY20	KPHX	KDJT	1	2026-11-20	0
+TWY20	KSAN	KDJT	1	2026-10-30	0
+TWY20	KSAN	KSFO	1	2026-12-18	0
+TWY20	KSFO	KTEB	1	2026-12-18	0
+TWY20	KSJC	KPHX	1	2026-11-19	0
+TWY20	KTEB	KTPA	1	2026-11-12	0
+TWY20	KTPA	KDJT	2	2026-11-13	0
+TWY200	KBED	KGYY	1	2026-10-21	0
+TWY200	KCGF	KBED	1	2026-10-18	0
+TWY200	KDAL	KGYY	1	2026-12-09	0
+TWY200	KDJT	KGYY	4	2026-12-17	0
+TWY200	KGYY	KCGF	1	2026-10-18	0
+TWY200	KGYY	KDAL	1	2026-12-08	0
+TWY200	KGYY	KDJT	3	2026-12-15	0
+TWY200	KGYY	KOPF	1	2026-10-28	0
+TWY200	KGYY	KSBA	1	2026-11-04	0
+TWY200	KGYY	KTEB	2	2026-12-07	0
+TWY200	KSBA	KGYY	1	2026-11-09	0
+TWY200	KTEB	KGYY	2	2026-12-08	0
+TWY2000	KCAE	KSJC	1	2026-12-04	0
+TWY2000	KEDC	KSJC	1	2026-12-10	0
+TWY2000	KGMU	KCAE	1	2026-12-03	0
+TWY2000	KRNO	KSJC	1	2026-11-18	0
+TWY2000	KSJC	KEDC	1	2026-12-06	0
+TWY2000	KSJC	KTEB	1	2026-11-30	0
+TWY2000	KTEB	KGMU	1	2026-12-02	0
+TWY201	KCLT	KPDK	1	2026-11-11	0
+TWY201	KGJT	KSNA	1	2026-11-06	0
+TWY201	KONT	KSEA	3	2026-12-11	0
+TWY201	KONT	KSNA	1	2026-12-18	0
+TWY201	KORL	KCLT	1	2026-11-10	0
+TWY201	KPDK	KSLC	1	2026-11-12	0
+TWY201	KSEA	KCMH	1	2026-11-17	0
+TWY201	KSEA	KONT	2	2026-12-12	0
+TWY201	KSEA	KORL	1	2026-11-09	0
+TWY201	KSEA	KSNA	1	2026-12-11	0
+TWY201	KSLC	KSEA	1	2026-11-13	0
+TWY201	KSNA	KONT	2	2026-12-19	0
+TWY201	KSNA	KSEA	1	2026-12-12	0
+TWY201	KSNA	KTIW	1	2026-12-18	0
+TWY201	KTIW	KSNA	1	2026-12-19	0
+TWY201	KTUS	KSNA	1	2026-12-02	0
+TWY201	MMTJ	KONT	1	2026-11-07	0
+TWY202	KACK	KIAD	1	2026-11-29	0
+TWY202	KBED	KIAD	1	2026-12-03	0
+TWY202	KIAD	KACK	2	2026-11-28	0
+TWY202	KIAD	KBED	1	2026-12-03	0
+TWY202	KMDW	KIAD	2	2026-10-16	0
+TWY203	KBDL	KHPN	1	2026-12-02	0
+TWY203	KBED	KBZN	2	2026-12-10	0
+TWY203	KBED	KHPN	1	2026-12-13	0
+TWY203	KBZN	KBED	1	2026-12-13	0
+TWY203	KBZN	KHPN	1	2026-10-18	0
+TWY203	KDJT	KOPF	1	2026-12-05	0
+TWY203	KDJT	KTMB	1	2026-12-06	0
+TWY203	KHPN	KBDL	1	2026-10-19	0
+TWY203	KHPN	KBED	2	2026-12-10	0
+TWY203	KHPN	KRDU	1	2026-12-03	0
+TWY203	KIND	KDJT	1	2026-12-06	0
+TWY203	KOPF	KIND	1	2026-12-06	0
+TWY203	KRDU	KDJT	1	2026-12-05	0
+TWY203	KTMB	KHPN	1	2026-12-06	0
+TWY2057	KAPF	KDAL	1	2026-10-28	0
+TWY2057	KAUS	KDAL	1	2026-11-05	0
+TWY2057	KDAL	KAPF	1	2026-10-27	0
+TWY2057	KDAL	KAUS	1	2026-11-05	0
+TWY2057	KDAL	KDJT	1	2026-12-05	0
+TWY2057	KDAL	KEDC	1	2026-10-24	0
+TWY2057	KDAL	KGSO	1	2026-10-18	0
+TWY2057	KDAL	KPSP	1	2026-11-08	0
+TWY2057	KDAL	KSGR	1	2026-12-25	0
+TWY2057	KDAL	KTEB	1	2026-12-13	0
+TWY2057	KDAL	KTYR	1	2026-11-06	0
+TWY2057	KDJT	KTEB	1	2026-12-07	0
+TWY2057	KEDC	KDAL	1	2026-10-25	0
+TWY2057	KFLL	KDAL	1	2026-10-22	0
+TWY2057	KGSO	KDAL	1	2026-10-18	0
+TWY2057	KHOU	KDAL	1	2026-12-13	0
+TWY2057	KLAS	KDAL	1	2026-11-12	0
+TWY2057	KPSP	KLAS	1	2026-11-10	0
+TWY2057	KTEB	KDAL	1	2026-12-09	0
+TWY2057	KTEB	KHOU	1	2026-12-13	0
+TWY2057	KTYR	KDAL	1	2026-11-06	0
+TWY206	KAUS	KSFO	1	2026-10-26	0
+TWY206	KBZN	KHIO	1	2026-12-19	0
+TWY206	KGLH	KOAK	1	2026-11-19	0
+TWY206	KHIO	KGLH	1	2026-11-18	0
+TWY206	KHIO	KOAK	3	2026-12-19	0
+TWY206	KHIO	KPVU	1	2026-10-26	0
+TWY206	KHIO	KSFO	1	2026-10-21	0
+TWY206	KHOU	KTEB	1	2026-12-10	0
+TWY206	KIAH	KAUS	1	2026-10-22	0
+TWY206	KLEB	KOAK	2	2026-12-16	0
+TWY206	KLFT	KNEW	1	2026-11-24	0
+TWY206	KMSY	KLFT	1	2026-11-24	0
+TWY206	KNEW	KOAK	1	2026-11-29	0
+TWY206	KOAK	KBZN	1	2026-12-19	0
+TWY206	KOAK	KHIO	3	2026-12-16	0
+TWY206	KOAK	KHOU	1	2026-12-06	0
+TWY206	KOAK	KMSY	1	2026-11-22	0
+TWY206	KOAK	KPAE	1	2026-12-01	0
+TWY206	KOAK	KSLC	1	2026-11-20	0
+TWY206	KPAE	KOAK	1	2026-12-02	0
+TWY206	KPVU	KHIO	1	2026-11-17	0
+TWY206	KSFO	KHIO	1	2026-10-26	0
+TWY206	KSFO	KIAH	1	2026-10-21	0
+TWY206	KSTL	KOAK	1	2026-11-21	0
+TWY21	KBUR	KVNY	1	2026-11-11	0
+TWY21	KLAS	KBUR	1	2026-11-11	0
+TWY21	KLAX	KVNY	1	2026-11-15	0
+TWY21	KMRY	KTRM	1	2026-11-02	0
+TWY21	KOAK	KVNY	2	2026-12-12	0
+TWY21	KTRM	KVNY	1	2026-11-02	0
+TWY21	KVNY	KLAS	1	2026-11-11	0
+TWY21	KVNY	KMRY	1	2026-11-01	0
+TWY21	KVNY	KOAK	3	2026-12-11	0
+TWY2100	KBAF	KFRG	1	2026-12-07	0
+TWY2100	KFRG	KBAF	1	2026-11-03	0
+TWY2100	KNUQ	KFRG	1	2026-11-03	0
+TWY211	CYEG	KPWK	1	2026-12-15	0
+TWY211	CYUL	KPWK	1	2026-11-05	0
+TWY211	KFTW	KPWK	2	2026-12-19	0
+TWY211	KLIT	KPWK	1	2026-11-12	0
+TWY211	KMRY	KPWK	1	2026-10-21	0
+TWY211	KPWK	CYEG	1	2026-12-14	0
+TWY211	KPWK	CYUL	1	2026-11-04	0
+TWY211	KPWK	KFTW	2	2026-12-17	0
+TWY211	KPWK	KLIT	1	2026-11-10	0
+TWY211	KPWK	KTEB	4	2026-12-07	0
+TWY211	KPWK	KVRB	4	2026-12-21	0
+TWY211	KTEB	KPWK	5	2026-12-10	0
+TWY211	KVRB	KPWK	3	2026-11-29	0
+TWY212	CYQB	KIAD	1	2026-11-10	0
+TWY212	EDDL	KTEB	1	2026-11-20	0
+TWY212	KFLG	KTEB	1	2026-11-07	0
+TWY212	KHPN	KTEB	1	2026-11-30	0
+TWY212	KIAD	KTEB	1	2026-11-10	0
+TWY212	KOPF	KHPN	1	2026-11-30	0
+TWY212	KOPF	KTEB	1	2026-10-16	0
+TWY212	KPSP	KFLG	1	2026-11-06	0
+TWY212	KTEB	EDDL	1	2026-11-17	0
+TWY212	KTEB	KOPF	3	2026-12-18	0
+TWY212	KTEB	KPSP	1	2026-11-06	0
+TWY212	KTEB	KVNY	1	2026-11-08	0
+TWY212	KVNY	CYQB	1	2026-11-10	0
+TWY2120	CYUL	KTEB	1	2026-12-15	0
+TWY2120	EGGW	ESSA	1	2026-11-12	0
+TWY2120	ESGG	KTEB	1	2026-11-13	0
+TWY2120	ESSA	ESGG	1	2026-11-12	0
+TWY2120	KAUS	KTEB	1	2026-10-26	0
+TWY2120	KMIA	KTEB	1	2026-11-25	0
+TWY2120	KPWK	KTEB	1	2026-12-04	0
+TWY2120	KSAN	LFPB	1	2026-11-04	0
+TWY2120	KSFO	KTEB	1	2026-11-18	0
+TWY2120	KTEB	CYUL	1	2026-12-15	0
+TWY2120	KTEB	EGGW	1	2026-11-10	0
+TWY2120	KTEB	KAUS	1	2026-10-24	0
+TWY2120	KTEB	KMIA	1	2026-11-20	0
+TWY2120	KTEB	KPWK	1	2026-12-04	0
+TWY2120	KTEB	KSAN	1	2026-11-03	0
+TWY2120	KTEB	KSFO	1	2026-11-16	0
+TWY2120	LFPB	KTEB	1	2026-11-06	0
+TWY216	KBOI	KPVU	1	2026-12-20	0
+TWY216	KCHA	KLIT	1	2026-11-20	0
+TWY216	KCLT	KCHA	1	2026-11-20	0
+TWY216	KCOE	KBOI	1	2026-12-20	0
+TWY216	KGEG	KCOE	1	2026-12-21	0
+TWY216	KPSP	KCOE	1	2026-11-22	0
+TWY216	KSNA	KGEG	1	2026-12-21	0
+TWY218	CYYZ	KBED	1	2026-12-20	0
+TWY218	KBCT	KBED	1	2026-11-11	0
+TWY218	KBED	CYYZ	1	2026-12-20	0
+TWY218	KBED	KBCT	1	2026-11-09	0
+TWY218	KBED	KHPN	1	2026-11-04	0
+TWY218	KBED	KOPF	2	2026-12-13	0
+TWY218	KHPN	KTEB	1	2026-11-06	0
+TWY218	KOPF	KBED	2	2026-12-16	0
+TWY218	KTEB	KBED	1	2026-11-06	0
+TWY22	CYVR	KSJC	1	2026-11-17	0
+TWY22	KAUS	KMDW	1	2026-12-01	0
+TWY22	KBCT	KHPN	2	2026-11-29	0
+TWY22	KBCT	KTEB	1	2026-10-18	0
+TWY22	KBYH	KFRG	1	2026-12-11	0
+TWY22	KCLE	KHPN	1	2026-12-16	0
+TWY22	KFRG	KBCT	2	2026-11-26	0
+TWY22	KFRG	KBYH	1	2026-12-10	0
+TWY22	KFRG	KCLE	1	2026-12-15	0
+TWY22	KFRG	KHPN	1	2026-11-13	0
+TWY22	KHPN	CYVR	1	2026-11-16	0
+TWY22	KHPN	KAUS	1	2026-11-30	0
+TWY22	KHPN	KBCT	1	2026-11-13	0
+TWY22	KLAX	KFRG	1	2026-10-16	0
+TWY22	KLGA	KFRG	1	2026-10-20	0
+TWY22	KMDW	KSTL	1	2026-12-02	0
+TWY22	KOAK	KLGA	1	2026-10-19	0
+TWY22	KSJC	KFRG	1	2026-11-19	0
+TWY22	KSTL	KFRG	2	2026-12-03	0
+TWY22	KTEB	KOAK	1	2026-10-19	0
+TWY221	KAUS	KLAS	1	2026-10-24	0
+TWY221	KLAS	KSJC	2	2026-12-04	0
+TWY221	KOLM	KPDX	1	2026-11-12	0
+TWY221	KPDX	KSJC	1	2026-11-13	0
+TWY221	KSJC	KAUS	1	2026-10-23	0
+TWY221	KSJC	KLAS	1	2026-12-03	0
+TWY221	KSJC	KOLM	1	2026-11-12	0
+TWY221	KSJC	KTEB	1	2026-11-09	0
+TWY221	KTEB	KSJC	1	2026-11-11	0
+TWY222	CYVR	KDJT	1	2026-10-28	0
+TWY222	KAGS	KBCT	1	2026-11-07	0
+TWY222	KAGS	KDJT	1	2026-12-11	0
+TWY222	KBCT	KDJT	2	2026-11-09	0
+TWY222	KCRQ	KPSP	1	2026-11-24	0
+TWY222	KDJT	CYVR	1	2026-10-26	0
+TWY222	KDJT	KAGS	2	2026-12-10	0
+TWY222	KDJT	KILM	1	2026-10-22	0
+TWY222	KDJT	KOPF	1	2026-12-12	0
+TWY222	KDJT	KRDU	2	2026-11-10	0
+TWY222	KDJT	KTEB	1	2026-11-15	0
+TWY222	KILM	KBCT	1	2026-10-24	0
+TWY222	KOPF	KBCT	1	2026-12-12	0
+TWY222	KPSP	KCRQ	1	2026-11-23	0
+TWY222	KPSP	KDJT	1	2026-12-08	0
+TWY222	KPSP	KSFO	1	2026-12-07	0
+TWY222	KPSP	KSJC	1	2026-11-16	0
+TWY222	KRDU	KDJT	1	2026-11-03	0
+TWY222	KRDU	KTEB	1	2026-11-11	0
+TWY222	KSFO	KPSP	1	2026-12-08	0
+TWY222	KSJC	KPSP	1	2026-11-20	0
+TWY222	KSJC	RJTT	1	2026-11-16	0
+TWY222	KTEB	KDJT	1	2026-11-13	0
+TWY222	KTEB	KPSP	1	2026-11-15	0
+TWY222	LEBL	KDJT	1	2026-10-16	0
+TWY222	RJTT	KSJC	1	2026-11-19	0
+TWY225	KBFI	KHPN	1	2026-11-28	0
+TWY225	KBFI	KSAT	1	2026-12-19	0
+TWY225	KCEF	KBFI	1	2026-12-18	0
+TWY225	KCMH	KBFI	1	2026-11-28	0
+TWY225	KCMH	KDAL	1	2026-12-22	0
+TWY225	KDAL	KHPN	1	2026-12-23	0
+TWY225	KHPN	KBFI	1	2026-11-24	0
+TWY225	KHPN	KCMH	1	2026-12-23	0
+TWY225	KSAT	KCMH	1	2026-12-20	0
+TWY225	TAPA	KHPN	1	2026-11-21	0
+TWY228	KBCT	KSAT	1	2026-12-03	0
+TWY228	KBZN	KSAT	1	2026-10-16	0
+TWY228	KGRR	KSAT	1	2026-11-04	0
+TWY228	KNEW	KSAT	1	2026-11-08	0
+TWY228	KSAT	KAFW	1	2026-12-18	0
+TWY228	KSAT	KBCT	1	2026-12-03	0
+TWY228	KSAT	KGRR	1	2026-11-02	0
+TWY228	KSAT	KNEW	1	2026-11-07	0
+TWY228	KSAT	KSGR	1	2026-12-15	0
+TWY228	KSAT	MMMY	5	2026-12-16	0
+TWY228	KSGR	KSAT	1	2026-12-15	0
+TWY228	MMMY	KSAT	5	2026-12-17	0
+TWY23	KFXE	KOPF	1	2026-12-17	0
+TWY23	KFXE	KTEB	1	2026-12-13	0
+TWY23	KLAS	KOPF	1	2026-10-26	0
+TWY23	KLAX	KLAS	1	2026-10-25	0
+TWY23	KOPF	KFXE	1	2026-12-11	0
+TWY23	KOPF	KLAX	1	2026-10-22	0
+TWY23	KOPF	KTEB	2	2026-12-07	0
+TWY23	KTEB	KFXE	1	2026-12-13	0
+TWY23	KTEB	KOPF	2	2026-12-09	0
+TWY235	CYYZ	KSFO	1	2026-11-06	0
+TWY235	KBDL	KPIT	1	2026-11-07	0
+TWY235	KDAL	KHPN	1	2026-12-05	0
+TWY235	KDJT	KOPF	1	2026-11-12	0
+TWY235	KDJT	KPIT	3	2026-12-13	0
+TWY235	KERI	KPIT	1	2026-12-17	0
+TWY235	KHPN	KPIT	1	2026-12-05	0
+TWY235	KHYR	KPIT	1	2026-10-25	0
+TWY235	KLGA	KPIT	2	2026-12-10	0
+TWY235	KMDW	KBDL	1	2026-11-07	0
+TWY235	KMIA	KTEB	1	2026-11-10	0
+TWY235	KOPF	KDJT	1	2026-11-15	0
+TWY235	KORD	KPIT	1	2026-12-07	0
+TWY235	KPHX	KMIA	1	2026-11-10	0
+TWY235	KPIT	CYYZ	1	2026-11-05	0
+TWY235	KPIT	KDAL	1	2026-12-05	0
+TWY235	KPIT	KDJT	2	2026-12-10	0
+TWY235	KPIT	KLGA	2	2026-12-08	0
+TWY235	KPIT	KORD	1	2026-12-07	0
+TWY235	KPIT	KSKF	1	2026-12-01	0
+TWY235	KPIT	KSSI	1	2026-10-30	0
+TWY235	KPIT	KTEB	5	2026-12-18	0
+TWY235	KSKF	KPIT	1	2026-12-03	0
+TWY235	KSSI	KPIT	1	2026-11-01	0
+TWY235	KTEB	KDJT	1	2026-11-12	0
+TWY235	KTEB	KPHX	1	2026-11-09	0
+TWY235	KTEB	KPIT	5	2026-12-15	0
+TWY235	KYNG	KERI	1	2026-12-17	0
+TWY24	KBCT	KBDR	1	2026-11-19	0
+TWY24	KBCT	KFXE	1	2026-12-19	0
+TWY24	KBCT	KIAD	8	2026-12-14	0
+TWY24	KBCT	KMCO	1	2026-10-16	0
+TWY24	KBDR	KIAD	1	2026-11-29	0
+TWY24	KIAD	KBCT	7	2026-12-10	0
+TWY24	KIAD	KMCO	1	2026-10-17	0
+TWY24	KIAD	KTEB	1	2026-11-28	0
+TWY24	KJAX	KBCT	1	2026-11-06	0
+TWY24	KMCO	KBCT	2	2026-10-18	0
+TWY24	KTEB	KBDR	1	2026-11-29	0
+TWY244	KBTL	KMMU	1	2026-12-06	0
+TWY244	KMMU	KBTL	1	2026-10-23	0
+TWY244	LEIB	KMMU	1	2026-10-22	0
+TWY247	KAGS	KTPA	1	2026-11-05	0
+TWY247	KAPF	KCAK	1	2026-10-29	0
+TWY247	KAUS	KTEB	1	2026-10-20	0
+TWY247	KBWI	KJQF	1	2026-10-19	0
+TWY247	KCAK	KAPF	1	2026-10-28	0
+TWY247	KCAK	KIAD	1	2026-11-09	0
+TWY247	KCAK	KMMU	1	2026-10-22	0
+TWY247	KCAK	KTEB	4	2026-11-11	0
+TWY247	KDAL	KTEB	1	2026-12-21	0
+TWY247	KFLL	KTEB	1	2026-10-26	0
+TWY247	KIAD	KCAK	2	2026-11-11	0
+TWY247	KILG	KBWI	1	2026-10-19	0
+TWY247	KJQF	KAUS	1	2026-10-19	0
+TWY247	KMLB	KTEB	1	2026-11-19	0
+TWY247	KMMU	KSLC	1	2026-10-22	0
+TWY247	KOAK	KSLC	1	2026-10-21	0
+TWY247	KOAK	KTEB	1	2026-10-23	0
+TWY247	KOPF	KTEB	1	2026-12-04	0
+TWY247	KPHX	KPWK	1	2026-11-30	0
+TWY247	KPWK	KTEB	1	2026-12-01	0
+TWY247	KSFO	KTEB	1	2026-12-10	0
+TWY247	KSLC	KCAK	1	2026-10-21	0
+TWY247	KSLC	KOAK	1	2026-10-23	0
+TWY247	KTEB	KAGS	1	2026-11-05	0
+TWY247	KTEB	KCAK	3	2026-11-09	0
+TWY247	KTEB	KDAL	1	2026-12-21	0
+TWY247	KTEB	KFLL	1	2026-10-26	0
+TWY247	KTEB	KIAD	1	2026-10-18	0
+TWY247	KTEB	KILG	1	2026-10-19	0
+TWY247	KTEB	KOAK	1	2026-10-20	0
+TWY247	KTEB	KOPF	1	2026-12-02	0
+TWY247	KTEB	KPHX	1	2026-11-30	0
+TWY247	KTEB	KSFO	1	2026-12-10	0
+TWY247	KTEB	KYIP	1	2026-11-05	0
+TWY247	KTPA	KTEB	1	2026-11-05	0
+TWY247	KYIP	KTEB	1	2026-11-05	0
+TWY248	CYYZ	KTEB	1	2026-10-27	0
+TWY248	KBGR	KSAT	1	2026-11-28	0
+TWY248	KDFW	KLNK	1	2026-11-06	0
+TWY248	KFTW	KSAT	1	2026-10-23	0
+TWY248	KLNK	KSAT	1	2026-11-19	0
+TWY248	KSAT	CYYZ	1	2026-10-26	0
+TWY248	KSAT	KDFW	1	2026-11-06	0
+TWY248	KSAT	KTEB	1	2026-12-14	0
+TWY248	KTEB	KSAT	2	2026-12-15	0
+TWY249	KDAL	KSAT	1	2026-10-23	0
+TWY249	KHOU	KSAT	2	2026-11-05	0
+TWY249	KLRD	KSAT	1	2026-10-29	0
+TWY249	KOMA	KSAT	1	2026-10-22	0
+TWY249	KOPF	KSAT	1	2026-12-23	0
+TWY249	KSAT	KDAL	1	2026-10-23	0
+TWY249	KSAT	KHOU	2	2026-11-05	0
+TWY249	KSAT	KOMA	1	2026-10-22	0
+TWY249	KSAT	KOPF	1	2026-12-23	0
+TWY249	KSAT	KSUS	1	2026-12-22	0
+TWY249	KSAT	KTLH	1	2026-11-04	0
+TWY249	KSAT	MMSM	1	2026-10-29	0
+TWY249	KSUS	KSAT	1	2026-12-22	0
+TWY249	KTLH	KSAT	1	2026-11-05	0
+TWY25	KAGS	KCHS	1	2026-11-12	0
+TWY25	KAGS	KDJT	1	2026-11-10	0
+TWY25	KAPA	KJAC	1	2026-12-24	0
+TWY25	KBED	EGGW	1	2026-11-18	0
+TWY25	KBED	KAPA	1	2026-12-24	0
+TWY25	KBED	KDJT	1	2026-12-04	0
+TWY25	KBED	KHPN	3	2026-11-22	0
+TWY25	KBED	KIAD	1	2026-12-16	0
+TWY25	KBED	KSAN	1	2026-10-28	0
+TWY25	KCHS	KHPN	1	2026-11-12	0
+TWY25	KDJT	KAGS	2	2026-11-12	0
+TWY25	KDJT	KPSP	1	2026-12-06	0
+TWY25	KHPN	KBED	3	2026-11-29	0
+TWY25	KHPN	KDJT	2	2026-11-22	0
+TWY25	KIAD	KBED	1	2026-12-17	0
+TWY25	KJAC	KPVU	1	2026-12-24	0
+TWY25	KORL	KBED	1	2026-10-30	0
+TWY25	KPSP	KTEB	1	2026-12-11	0
+TWY25	KSAN	KORL	1	2026-10-30	0
+TWY25	KTEB	KBED	1	2026-12-12	0
+TWY250	KBDL	KTEB	1	2026-11-23	0
+TWY250	KLAX	KTEB	1	2026-12-05	0
+TWY250	KSAT	KTEB	1	2026-12-11	0
+TWY250	KTEB	KBDL	1	2026-10-30	0
+TWY250	KTEB	KLAX	1	2026-12-02	0
+TWY250	KTEB	KSAT	1	2026-12-08	0
+TWY26	KCMA	KVNY	1	2026-11-03	0
+TWY26	KIAD	KOPF	4	2026-12-11	0
+TWY26	KIAD	KVNY	1	2026-10-31	0
+TWY26	KOPF	KIAD	3	2026-12-02	0
+TWY26	KOPF	KTMB	1	2026-12-11	0
+TWY26	KSBA	KCMA	1	2026-11-03	0
+TWY26	KSFO	KSTS	1	2026-11-05	0
+TWY26	KTMB	KOPF	1	2026-12-16	0
+TWY26	KVNY	KSBA	1	2026-11-03	0
+TWY262	KIWA	KOPF	1	2026-11-01	0
+TWY262	KOPF	KPHX	1	2026-10-29	0
+TWY262	KOPF	KSJC	1	2026-11-02	0
+TWY262	KPHX	KSJC	1	2026-10-29	0
+TWY262	KSJC	KIWA	1	2026-11-01	0
+TWY262	KSJC	RKSS	1	2026-12-08	0
+TWY262	RKSS	KSJC	1	2026-12-09	0
+TWY267	CYYZ	KTEB	1	2026-10-29	0
+TWY267	KALB	KTEB	1	2026-12-15	0
+TWY267	KAPF	KTEB	2	2026-12-22	0
+TWY267	KCLT	KTEB	1	2026-12-01	0
+TWY267	KCSG	KAPF	1	2026-12-22	0
+TWY267	KIAD	KCSG	1	2026-12-20	0
+TWY267	KIAD	KTEB	1	2026-11-24	0
+TWY267	KLAS	KPHL	1	2026-10-24	0
+TWY267	KPHL	KTEB	1	2026-10-24	0
+TWY267	KRST	KTEB	1	2026-10-26	0
+TWY267	KSJC	KLAS	1	2026-10-23	0
+TWY267	KTEB	CYYZ	1	2026-10-28	0
+TWY267	KTEB	KALB	1	2026-12-15	0
+TWY267	KTEB	KAPF	2	2026-12-25	0
+TWY267	KTEB	KCLT	1	2026-11-30	0
+TWY267	KTEB	KCSG	1	2026-11-19	0
+TWY267	KTEB	KIAD	2	2026-12-20	0
+TWY267	KTEB	KRST	1	2026-10-26	0
+TWY267	KTEB	KSJC	1	2026-10-23	0
+TWY267	KTEB	KVNY	1	2026-12-05	0
+TWY267	KVNY	KTEB	1	2026-12-07	0
+TWY27	KBNA	KIAD	2	2026-10-20	0
+TWY27	KIAD	KBNA	2	2026-10-19	0
+TWY27	KIAD	KJFK	1	2026-11-16	0
+TWY27	KIAD	KOAK	1	2026-12-04	0
+TWY27	KIAD	KTEB	1	2026-11-20	0
+TWY27	KIAD	KTMB	1	2026-12-12	0
+TWY27	KIAD	KTUS	1	2026-10-25	0
+TWY27	KJFK	KIAD	1	2026-11-16	0
+TWY27	KOAK	KSFO	1	2026-12-04	0
+TWY27	KSFO	KIAD	1	2026-12-05	0
+TWY27	KTEB	KIAD	1	2026-11-21	0
+TWY27	KTMB	KIAD	1	2026-12-14	0
+TWY27	KTUS	KIAD	1	2026-11-14	0
+TWY271	KSAT	KBAZ	1	2026-11-25	0
+TWY277	KAFW	KDJT	1	2026-12-10	0
+TWY277	KDJT	KAFW	1	2026-12-09	0
+TWY277	KDJT	KPHX	1	2026-11-10	0
+TWY277	KDJT	KSAV	1	2026-12-04	0
+TWY277	KSAV	KDJT	1	2026-12-04	0
+TWY28	KDAL	KRYY	3	2026-11-29	0
+TWY28	KDJT	KRYY	1	2026-12-12	0
+TWY28	KJAX	KRYY	1	2026-12-02	0
+TWY28	KMRY	KRYY	1	2026-10-29	0
+TWY28	KRYY	KDAL	3	2026-12-14	0
+TWY28	KRYY	KDJT	1	2026-12-11	0
+TWY28	KRYY	KJAX	1	2026-12-02	0
+TWY28	KRYY	KTEB	1	2026-10-20	0
+TWY28	KTEB	KRYY	1	2026-10-22	0
+TWY28	KTEX	KRYY	1	2026-12-17	0
+TWY28	KVNY	KMRY	1	2026-10-26	0
+TWY28	KVNY	KTEX	1	2026-12-17	0
+TWY281	KBOI	KBZN	1	2026-11-17	0
+TWY281	KBZN	KPDX	1	2026-11-17	0
+TWY281	KBZN	KRNO	1	2026-12-25	0
+TWY281	KCMA	KRNO	1	2026-12-12	0
+TWY281	KNUQ	KRNO	1	2026-12-25	0
+TWY281	KPDX	KSTS	1	2026-11-18	0
+TWY281	KRNO	KBOI	1	2026-10-26	0
+TWY281	KRNO	KBZN	1	2026-12-24	0
+TWY281	KRNO	KNUQ	1	2026-12-25	0
+TWY281	KRNO	KSFO	2	2026-12-22	0
+TWY281	KRNO	KSJC	6	2026-12-08	0
+TWY281	KSFO	KRNO	1	2026-12-22	0
+TWY281	KSFO	KSJC	1	2026-10-23	0
+TWY281	KSJC	KCMA	1	2026-12-08	0
+TWY281	KSJC	KRNO	7	2026-11-28	0
+TWY281	KTRK	KSJC	1	2026-10-25	0
+TWY283	KABE	KAPA	1	2026-11-28	0
+TWY283	KAPA	KBZN	1	2026-12-06	0
+TWY283	KAPA	KCXO	2	2026-12-13	0
+TWY283	KBZN	KAPA	1	2026-12-08	0
+TWY283	KCXO	KAPA	3	2026-12-16	0
+TWY290	KHOU	KLNK	1	2026-11-23	0
+TWY290	KIAH	KHOU	1	2026-11-02	0
+TWY290	KIAH	KLAS	1	2026-12-09	0
+TWY290	KLAS	KIAH	1	2026-12-12	0
+TWY290	KLNK	KIAH	1	2026-12-07	0
+TWY3	KAUS	KIAH	1	2026-11-16	0
+TWY3	KAUS	KVNY	1	2026-12-15	0
+TWY3	KBTL	KAUS	1	2026-11-16	0
+TWY3	KIAH	KAUS	1	2026-11-25	0
+TWY3	KLAX	KTEB	1	2026-12-05	0
+TWY3	KTEB	KVNY	1	2026-12-08	0
+TWY3	KVNY	KAUS	2	2026-12-18	0
+TWY30	KABQ	KFTW	1	2026-10-17	0
+TWY30	KAPA	KTPL	1	2026-11-10	0
+TWY30	KAVP	KPNE	1	2026-12-03	0
+TWY30	KDAL	KFTW	2	2026-12-03	0
+TWY30	KDAL	KMEM	1	2026-10-26	0
+TWY30	KEDC	KFTW	1	2026-12-05	0
+TWY30	KFTW	KAPA	1	2026-11-09	0
+TWY30	KFTW	KDAL	2	2026-12-01	0
+TWY30	KFTW	KEDC	1	2026-12-05	0
+TWY30	KFTW	KIAH	1	2026-10-23	0
+TWY30	KFTW	KLBB	3	2026-11-08	0
+TWY30	KFTW	KMAF	2	2026-11-11	0
+TWY30	KFTW	KOKC	1	2026-12-11	0
+TWY30	KFTW	KRST	1	2026-12-08	0
+TWY30	KFTW	KRYY	1	2026-11-23	0
+TWY30	KFTW	KTUS	1	2026-11-25	0
+TWY30	KIAH	KFTW	1	2026-10-25	0
+TWY30	KIAH	KTCL	1	2026-10-24	0
+TWY30	KLBB	KFTW	3	2026-11-08	0
+TWY30	KMAF	KFTW	2	2026-11-11	0
+TWY30	KMEM	KDAL	1	2026-10-27	0
+TWY30	KPNE	KDAL	1	2026-12-03	0
+TWY30	KRYY	KSAT	1	2026-11-23	0
+TWY30	KSAT	KFTW	1	2026-11-23	0
+TWY30	KTCL	KIAH	1	2026-10-25	0
+TWY30	KTPL	KFTW	1	2026-11-10	0
+TWY30	KTUS	KFTW	1	2026-11-25	0
+TWY303	KLOU	KAPF	2	2026-10-17	0
+TWY303	KLOU	KSYR	2	2026-11-25	0
+TWY303	KSYR	KLOU	1	2026-10-29	0
+TWY305	KAPF	KLRD	1	2026-12-15	0
+TWY305	KAPF	KOPF	1	2026-11-18	0
+TWY305	KDJT	KOPF	1	2026-10-19	0
+TWY305	KHOU	KLRD	1	2026-11-24	0
+TWY305	KHPN	KAPF	1	2026-12-13	0
+TWY305	KHPN	KLRD	1	2026-11-20	0
+TWY305	KLAS	KLRD	2	2026-12-17	0
+TWY305	KLRD	KHOU	1	2026-11-20	0
+TWY305	KLRD	KLAS	2	2026-12-15	0
+TWY305	KLRD	KOPF	3	2026-12-06	0
+TWY305	KMSY	KOPF	1	2026-11-01	0
+TWY305	KOPF	KAPF	1	2026-11-18	0
+TWY305	KOPF	KHPN	1	2026-11-19	0
+TWY305	KOPF	KLRD	1	2026-11-11	0
+TWY305	KOPF	KMSY	1	2026-10-30	0
+TWY305	KOPF	KTEB	1	2026-10-23	0
+TWY305	KOPF	KTTN	1	2026-12-11	0
+TWY305	KTEB	KOPF	1	2026-10-27	0
+TWY305	KTTN	KHPN	1	2026-12-11	0
+TWY307	KABI	KRNO	1	2026-12-05	0
+TWY307	KACT	KRNO	1	2026-10-16	0
+TWY307	KAUS	KABI	1	2026-12-04	0
+TWY307	KAUS	KRNO	1	2026-11-12	0
+TWY307	KMDW	KAUS	1	2026-11-12	0
+TWY307	KRNO	KAUS	2	2026-11-13	0
+TWY307	KRNO	KSJC	3	2026-12-18	0
+TWY307	KSJC	KAUS	1	2026-12-03	0
+TWY307	KSJC	KMDW	1	2026-11-10	0
+TWY308	KBED	KPSP	2	2026-12-18	0
+TWY308	KBED	KTEB	1	2026-10-23	0
+TWY308	KDAL	KBED	1	2026-10-16	0
+TWY308	KLBB	KPSP	1	2026-11-07	0
+TWY308	KMSY	KSTS	1	2026-12-16	0
+TWY308	KNUQ	KPSP	1	2026-12-24	0
+TWY308	KOPF	KVNY	1	2026-12-05	0
+TWY308	KORL	KOPF	1	2026-12-04	0
+TWY308	KPSP	KBED	1	2026-12-16	0
+TWY308	KPSP	KLBB	1	2026-11-06	0
+TWY308	KPSP	KNUQ	1	2026-12-19	0
+TWY308	KPSP	KSTS	1	2026-12-11	0
+TWY308	KPSP	KVNY	1	2026-11-29	0
+TWY308	KSTS	KMSY	1	2026-12-12	0
+TWY308	KSTS	KPSP	1	2026-12-16	0
+TWY308	KSTS	KTUS	1	2026-10-25	0
+TWY308	KTCL	KTEB	1	2026-10-25	0
+TWY308	KTEB	KSTS	1	2026-10-25	0
+TWY308	KTEB	KTCL	1	2026-10-24	0
+TWY308	KTUS	KBED	1	2026-10-31	0
+TWY308	KVNY	KORL	1	2026-11-30	0
+TWY308	KVNY	KPSP	1	2026-12-05	0
+TWY31	CYYZ	KTEB	1	2026-11-17	0
+TWY31	KBOS	KOPF	1	2026-12-03	0
+TWY31	KCMA	KOPF	1	2026-11-29	0
+TWY31	KLAX	KTEB	1	2026-11-12	0
+TWY31	KMKC	KOPF	1	2026-11-09	0
+TWY31	KOAK	KLAX	1	2026-11-11	0
+TWY31	KOPF	CYYZ	1	2026-11-17	0
+TWY31	KOPF	KMKC	1	2026-11-08	0
+TWY31	KOPF	KSWF	1	2026-11-22	0
+TWY31	KOPF	KTEB	3	2026-12-07	0
+TWY31	KOPF	PANC	1	2026-12-17	0
+TWY31	KPSP	KOPF	1	2026-11-06	0
+TWY31	KSWF	KCMA	1	2026-11-23	0
+TWY31	KTEB	KBOS	1	2026-12-02	0
+TWY31	KTEB	KOAK	1	2026-11-10	0
+TWY31	KTEB	KOPF	3	2026-12-11	0
+TWY312	KPWK	KORD	2	2026-12-13	0
+TWY312	KPWK	KSAT	1	2026-11-20	0
+TWY312	KPWK	KTMB	1	2026-10-30	0
+TWY312	KSAT	KPWK	1	2026-11-29	0
+TWY312	KTEB	KPWK	1	2026-11-13	0
+TWY312	KTMB	KPWK	2	2026-12-12	0
+TWY312	KTMB	KTEB	1	2026-11-11	0
+TWY312	KTMB	MYEH	0		1
+TWY312	MYEH	KTMB	0		1
+TWY312	PANC	KTMB	1	2026-10-22	0
+TWY313	KALN	KOPF	1	2026-11-16	0
+TWY313	KFLL	KOAK	1	2026-12-14	0
+TWY313	KIAD	KSGR	1	2026-12-07	0
+TWY313	KMDW	KOPF	1	2026-11-25	0
+TWY313	KMIE	KOPF	1	2026-12-01	0
+TWY313	KOAK	KOPF	2	2026-12-18	0
+TWY313	KOPF	KALN	1	2026-10-16	0
+TWY313	KOPF	KFLL	1	2026-12-11	0
+TWY313	KOPF	KIAD	1	2026-12-07	0
+TWY313	KOPF	KMDW	1	2026-11-23	0
+TWY313	KOPF	KOAK	1	2026-11-16	0
+TWY313	KOPF	KTEB	2	2026-12-09	0
+TWY313	KPSM	KOPF	1	2026-12-09	0
+TWY313	KTEB	KPSM	1	2026-12-09	0
+TWY317	CYYZ	KFLL	1	2026-12-23	0
+TWY317	CYYZ	KOPF	1	2026-11-20	0
+TWY317	EGSS	KLAX	1	2026-11-04	0
+TWY317	KOPF	KTEB	2	2026-12-10	0
+TWY317	KTEB	CYYZ	1	2026-11-17	0
+TWY317	KTEB	EGSS	1	2026-10-24	0
+TWY317	KTEB	KOPF	1	2026-12-07	0
+TWY317	KTEB	KVNY	1	2026-12-11	0
+TWY317	KVNY	KFLL	1	2026-12-13	0
+TWY317	RKSS	KTEB	1	2026-10-21	0
+TWY317	TAPA	KOPF	1	2026-12-02	0
+TWY317	VTBD	RKSS	1	2026-10-18	0
+TWY317	VTBU	VTBD	1	2026-10-18	0
+TWY318	KBCT	KHPN	2	2026-11-16	0
+TWY318	KBCT	KOPF	1	2026-12-20	0
+TWY318	KBDL	KHPN	1	2026-12-17	0
+TWY318	KHPN	KBDL	1	2026-12-17	0
+TWY318	KHPN	KSGR	1	2026-12-14	0
+TWY318	KHPN	TJCP	1	2026-12-04	0
+TWY318	KSGR	KHPN	1	2026-12-16	0
+TWY318	TIST	KBCT	1	2026-10-18	0
+TWY32	KATL	KFLL	1	2026-12-07	0
+TWY32	KATL	KPDK	1	2026-10-17	0
+TWY32	KBTR	KORL	1	2026-11-08	0
+TWY32	KBTR	KTEB	1	2026-11-12	0
+TWY32	KCHS	KORL	1	2026-10-25	0
+TWY32	KFLL	KATL	1	2026-12-04	0
+TWY32	KFLL	KBTR	1	2026-11-11	0
+TWY32	KFLL	KPDK	2	2026-12-19	0
+TWY32	KFLL	KVNY	1	2026-11-02	0
+TWY32	KIND	KPDK	1	2026-11-15	0
+TWY32	KJQF	KFLL	1	2026-10-29	0
+TWY32	KLAS	KPDK	1	2026-12-12	0
+TWY32	KORL	KCHS	1	2026-10-25	0
+TWY32	KORL	KFLL	1	2026-11-09	0
+TWY32	KORL	KPDK	1	2026-10-26	0
+TWY32	KPDK	KBTR	1	2026-11-06	0
+TWY32	KPDK	KFLL	2	2026-12-17	0
+TWY32	KPDK	KJQF	1	2026-10-29	0
+TWY32	KPDK	KLAS	1	2026-12-10	0
+TWY32	KPDK	KORL	1	2026-10-24	0
+TWY32	KTEB	KIND	1	2026-11-14	0
+TWY32	KVNY	KPDK	1	2026-11-04	0
+TWY321	EGLF	EGNR	1	2026-11-20	0
+TWY321	EGNR	KTEB	1	2026-11-20	0
+TWY321	KACK	KHPN	1	2026-12-05	0
+TWY321	KACK	KTEB	1	2026-12-06	0
+TWY321	KBDL	KMCO	1	2026-12-11	0
+TWY321	KBDL	KTEB	1	2026-12-13	0
+TWY321	KCMH	KTEB	1	2026-12-02	0
+TWY321	KDJT	EGLF	1	2026-11-18	0
+TWY321	KELM	KTEB	1	2026-11-28	0
+TWY321	KHPN	KACK	1	2026-12-05	0
+TWY321	KHXD	KOPF	1	2026-10-21	0
+TWY321	KMCO	KBDL	1	2026-12-13	0
+TWY321	KOPF	KTEB	1	2026-10-21	0
+TWY321	KSTS	KTEB	1	2026-11-25	0
+TWY321	KTEB	KACK	1	2026-12-04	0
+TWY321	KTEB	KBDL	1	2026-12-11	0
+TWY321	KTEB	KCMH	1	2026-12-02	0
+TWY321	KTEB	KDJT	1	2026-11-15	0
+TWY321	KTEB	TJSJ	1	2026-10-19	0
+TWY321	TJSJ	KHXD	1	2026-10-19	0
+TWY33	EDDF	KBED	1	2026-11-04	0
+TWY33	EGPF	KBED	1	2026-10-27	0
+TWY33	EIDW	KBED	2	2026-11-29	0
+TWY33	KBAF	KBED	1	2026-11-20	0
+TWY33	KBAF	KLGA	1	2026-12-01	0
+TWY33	KBED	EDDF	1	2026-11-02	0
+TWY33	KBED	EGPF	1	2026-10-25	0
+TWY33	KBED	EIDW	2	2026-11-25	0
+TWY33	KBED	KBAF	2	2026-11-30	0
+TWY33	KBED	KFLL	2	2026-11-29	0
+TWY33	KBED	KIAD	1	2026-11-11	0
+TWY33	KBED	KLGA	4	2026-12-23	0
+TWY33	KBED	KOPF	1	2026-12-17	0
+TWY33	KBED	KRDU	2	2026-10-22	0
+TWY33	KBED	KTEB	1	2026-11-06	0
+TWY33	KBED	KTTN	1	2026-12-19	0
+TWY33	KBED	LEVC	1	2026-12-02	0
+TWY33	KBED	LIRA	1	2026-12-10	0
+TWY33	KFLL	KBED	3	2026-11-30	0
+TWY33	KIAD	KBED	1	2026-11-11	0
+TWY33	KIAD	KFLL	1	2026-11-12	0
+TWY33	KLGA	KBED	5	2026-12-25	0
+TWY33	KMFD	KBED	1	2026-10-17	0
+TWY33	KOPF	KTEB	1	2026-12-18	0
+TWY33	KRDU	KBED	2	2026-10-22	0
+TWY33	KTEB	KBED	2	2026-12-18	0
+TWY33	KTTN	KBED	1	2026-12-19	0
+TWY33	LEVC	LIRA	1	2026-12-07	0
+TWY33	LIRA	KBED	2	2026-12-12	0
+TWY330	KMIA	KTEB	2	2026-11-09	0
+TWY330	KSWF	KTEB	1	2026-12-22	0
+TWY330	KTEB	KMIA	2	2026-11-07	0
+TWY330	KTEB	KSWF	1	2026-12-22	0
+TWY330	KTEB	LFPB	1	2026-12-17	0
+TWY330	LFPB	KTEB	1	2026-12-21	0
+TWY34	CYOW	KRNO	1	2026-12-22	0
+TWY34	CYYZ	CYOW	1	2026-12-22	0
+TWY34	KBTL	KMHR	1	2026-10-20	0
+TWY34	KMHR	KSFO	1	2026-12-19	0
+TWY34	KRNO	CYYZ	1	2026-12-21	0
+TWY34	KRNO	KMHR	1	2026-12-22	0
+TWY34	KSFO	KRNO	1	2026-12-20	0
+TWY343	EGLF	KHPN	1	2026-12-04	0
+TWY343	KDJT	KFLL	1	2026-11-20	0
+TWY343	KDJT	KHPN	2	2026-11-13	0
+TWY343	KFLL	EGLF	1	2026-11-30	0
+TWY343	KFLL	KHPN	1	2026-11-28	0
+TWY343	KHPN	KDJT	3	2026-11-20	0
+TWY343	KHPN	KFLL	2	2026-12-20	0
+TWY345	KATL	KPIT	1	2026-11-05	0
+TWY345	KAVL	KPIT	1	2026-11-08	0
+TWY345	KBFI	KGEG	1	2026-11-03	0
+TWY345	KBOI	KILG	1	2026-11-04	0
+TWY345	KBWI	KPHL	1	2026-11-13	0
+TWY345	KDAL	KPIT	1	2026-10-25	0
+TWY345	KDTW	KPIT	1	2026-10-30	0
+TWY345	KGEG	KTWF	1	2026-11-04	0
+TWY345	KHPN	KPIT	1	2026-10-16	0
+TWY345	KILG	KPIT	1	2026-11-05	0
+TWY345	KIND	KPIT	1	2026-11-12	0
+TWY345	KMDT	KPIT	1	2026-10-26	0
+TWY345	KPHL	KPIT	1	2026-11-13	0
+TWY345	KPIT	KATL	1	2026-11-05	0
+TWY345	KPIT	KAVL	1	2026-11-06	0
+TWY345	KPIT	KBFI	1	2026-11-02	0
+TWY345	KPIT	KBWI	1	2026-11-13	0
+TWY345	KPIT	KDTW	1	2026-10-30	0
+TWY345	KPIT	KHPN	1	2026-10-16	0
+TWY345	KPIT	KIND	1	2026-11-12	0
+TWY345	KPIT	KLEX	1	2026-10-26	0
+TWY345	KPIT	KMDT	1	2026-10-25	0
+TWY345	KPIT	KRDU	1	2026-11-11	0
+TWY345	KPIT	KSBN	2	2026-10-28	0
+TWY345	KRDU	KPIT	1	2026-11-11	0
+TWY345	KSAV	KPIT	1	2026-12-04	0
+TWY345	KSBN	KPIT	1	2026-10-28	0
+TWY345	KTWF	KBOI	1	2026-11-04	0
+TWY348	KCMA	KNUQ	1	2026-11-18	0
+TWY348	KCMA	KONT	1	2026-11-08	0
+TWY348	KCMA	KSNA	1	2026-12-18	0
+TWY348	KDJT	KNUQ	1	2026-11-20	0
+TWY348	KMIA	KVNY	1	2026-12-05	0
+TWY348	KMMU	LFPB	1	2026-10-18	0
+TWY348	KMSP	KVNY	1	2026-10-23	0
+TWY348	KNUQ	KDJT	1	2026-11-18	0
+TWY348	KNUQ	KVNY	1	2026-11-20	0
+TWY348	KONT	KCMA	1	2026-11-15	0
+TWY348	KSNA	KCMA	1	2026-12-24	0
+TWY348	KVNY	KCMA	2	2026-12-05	0
+TWY348	KVNY	KMIA	1	2026-12-01	0
+TWY348	KVNY	KMMU	1	2026-10-16	0
+TWY348	LFPB	KMSP	1	2026-10-23	0
+TWY35	KBED	KBDL	1	2026-11-29	0
+TWY35	KBED	KSLC	1	2026-10-29	0
+TWY35	KBED	KTEB	1	2026-10-20	0
+TWY35	KHDN	KBED	1	2026-12-22	0
+TWY35	KSAC	KBED	1	2026-11-21	0
+TWY35	KSCK	KBED	1	2026-10-16	0
+TWY35	KSLC	PHNL	1	2026-10-30	0
+TWY35	KTEB	KBED	1	2026-12-17	0
+TWY35	KTEB	MWCR	1	2026-10-22	0
+TWY35	MWCR	KBED	1	2026-10-23	0
+TWY35	PANC	KSAC	1	2026-11-20	0
+TWY35	RJAA	PANC	1	2026-11-19	0
+TWY35	VHHH	RJAA	1	2026-11-13	0
+TWY35	YMML	VHHH	1	2026-11-11	0
+TWY35	YSSY	YMML	1	2026-11-10	0
+TWY352	KCHS	KPHL	1	2026-11-23	0
+TWY352	KDAL	KPHL	1	2026-11-27	0
+TWY352	KFLL	KPHL	1	2026-11-18	0
+TWY352	KLAS	KPHX	1	2026-12-05	0
+TWY352	KMHR	KLAS	1	2026-12-04	0
+TWY352	KPHL	KCHS	1	2026-11-23	0
+TWY352	KPHL	KDAL	1	2026-11-25	0
+TWY352	KPHL	KFLL	1	2026-11-16	0
+TWY352	KPHL	KMHR	1	2026-12-04	0
+TWY352	KPHX	KPHL	1	2026-12-07	0
+TWY357	KBNA	KSTS	1	2026-11-19	0
+TWY357	KBUF	KSTS	1	2026-11-04	0
+TWY357	KSTS	KAUS	1	2026-11-09	0
+TWY357	KSTS	KSAF	1	2026-12-02	0
+TWY357	KTYR	KSTS	1	2026-12-18	0
+TWY360	CYQL	KPHX	1	2026-11-03	0
+TWY360	KOAK	KTRM	1	2026-11-25	0
+TWY360	KOAK	KVNY	1	2026-11-28	0
+TWY360	KONT	CYYC	1	2026-11-02	0
+TWY360	KPHX	KVNY	1	2026-11-04	0
+TWY360	KSAV	KTRM	1	2026-10-30	0
+TWY360	KSBA	KVNY	1	2026-11-17	0
+TWY360	KTRM	KONT	1	2026-11-02	0
+TWY360	KTRM	KSAV	1	2026-10-29	0
+TWY360	KTRM	KVNY	1	2026-12-20	0
+TWY360	KVNY	KOAK	1	2026-11-25	0
+TWY360	KVNY	KSBA	1	2026-11-14	0
+TWY360	KVNY	KTRM	2	2026-10-28	0
+TWY371	KRDD	KWVI	0		1
+TWY371	KSBA	KSJC	1	2026-11-12	0
+TWY371	KSDM	KSNS	1	2026-10-29	0
+TWY371	KSMX	KCMA	1	2026-12-04	0
+TWY371	KSNS	MMTJ	1	2026-10-27	0
+TWY371	KWVI	KRDD	0		1
+TWY38	KDJT	KTEB	1	2026-12-08	0
+TWY38	KOPF	KHPN	1	2026-11-22	0
+TWY38	KTEB	KDJT	1	2026-12-07	0
+TWY38	KTEB	LFPB	1	2026-10-20	0
+TWY38	LFPB	KTEB	1	2026-10-23	0
+TWY381	KBWI	KDAY	2	2026-10-30	0
+TWY381	KCOS	KDAY	1	2026-10-26	0
+TWY381	KDAY	KBWI	2	2026-10-29	0
+TWY381	KDAY	KCOS	1	2026-10-21	0
+TWY381	KDAY	KIAH	1	2026-11-16	0
+TWY381	KDAY	KPHL	1	2026-11-19	0
+TWY381	KDAY	KSNA	2	2026-12-04	0
+TWY381	KDAY	KTEB	2	2026-11-03	0
+TWY381	KIAH	KDAY	1	2026-11-19	0
+TWY381	KPHL	KDAY	1	2026-11-20	0
+TWY381	KSNA	KDAY	2	2026-12-04	0
+TWY381	KTEB	KDAY	1	2026-11-02	0
+TWY381	KTEB	TJSJ	1	2026-11-04	0
+TWY381	TJSJ	KDAY	2	2026-11-06	0
+TWY40	KAGC	KTEB	1	2026-11-02	0
+TWY40	KALN	KRDU	1	2026-10-25	0
+TWY40	KALN	KTEB	1	2026-10-31	0
+TWY40	KBCT	KFXE	1	2026-12-21	0
+TWY40	KBOS	KFXE	1	2026-11-08	0
+TWY40	KBOS	KMGW	1	2026-12-20	0
+TWY40	KDJT	SAEZ	1	2026-11-21	0
+TWY40	KFXE	KBOS	1	2026-12-20	0
+TWY40	KFXE	KDJT	1	2026-11-21	0
+TWY40	KMGW	KBCT	1	2026-12-21	0
+TWY40	KRDU	KSLC	1	2026-10-25	0
+TWY40	KSLC	KALN	1	2026-10-26	0
+TWY40	KTEB	KAGC	1	2026-11-01	0
+TWY40	KTEB	KBOS	1	2026-11-06	0
+TWY40	SAEZ	KFXE	1	2026-11-29	0
+TWY401	KAPF	KAUS	1	2026-12-13	0
+TWY401	KAUS	KAPF	1	2026-12-11	0
+TWY401	KAUS	KBJC	1	2026-12-21	0
+TWY401	KAUS	KCSG	1	2026-10-29	0
+TWY401	KAUS	KDJT	1	2026-11-23	0
+TWY401	KAUS	KFLL	1	2026-10-19	0
+TWY401	KAUS	KSFO	1	2026-11-05	0
+TWY401	KAUS	KTEB	4	2026-12-17	0
+TWY401	KBJC	KAUS	1	2026-12-22	0
+TWY401	KCSG	KAUS	1	2026-10-30	0
+TWY401	KDJT	KAUS	1	2026-11-23	0
+TWY401	KFLL	KMDW	1	2026-10-21	0
+TWY401	KMDW	KAUS	2	2026-10-21	0
+TWY401	KTEB	KAUS	5	2026-12-20	0
+TWY41	EGSS	KTEB	1	2026-10-24	0
+TWY41	KDAL	EGSS	1	2026-10-16	0
+TWY41	KGRR	KMKE	1	2026-11-17	0
+TWY41	KMHR	KSMF	1	2026-12-12	0
+TWY41	KMIA	KTPA	1	2026-11-16	0
+TWY41	KMKE	KPHX	1	2026-11-18	0
+TWY41	KOAK	KMHR	1	2026-12-12	0
+TWY41	KOAK	KMIA	1	2026-11-15	0
+TWY41	KOAK	KPSP	1	2026-12-15	0
+TWY41	KOAK	KSMF	2	2026-10-28	0
+TWY41	KOAK	KTEB	1	2026-12-10	0
+TWY41	KOAK	KVNY	1	2026-11-19	0
+TWY41	KPHX	KOAK	1	2026-11-18	0
+TWY41	KPSP	KSMF	1	2026-12-16	0
+TWY41	KSMF	KOAK	4	2026-12-15	0
+TWY41	KTEB	KOAK	3	2026-12-12	0
+TWY41	KTPA	KGRR	1	2026-11-16	0
+TWY413	KBNA	KPHL	1	2026-10-27	0
+TWY413	KLAX	KSJC	2	2026-12-07	0
+TWY413	KLEB	KSJC	1	2026-10-30	0
+TWY413	KPSP	KLAX	1	2026-12-02	0
+TWY413	KRNO	KSJC	1	2026-12-23	0
+TWY413	KSFO	KSJC	1	2026-10-19	0
+TWY413	KSJC	KBNA	1	2026-10-26	0
+TWY413	KSJC	KPSP	1	2026-11-30	0
+TWY413	SCEL	SUMU	1	2026-11-12	0
+TWY416	FALA	FACT	1	2026-12-14	0
+TWY416	KBOS	KSJC	1	2026-11-06	0
+TWY416	KEDC	KSJC	1	2026-10-20	0
+TWY416	KMIA	KSJC	1	2026-12-20	0
+TWY416	KMMU	KSJC	1	2026-11-20	0
+TWY416	KSGR	KSJC	2	2026-10-21	0
+TWY416	KSJC	KAUS	1	2026-11-11	0
+TWY416	KSJC	KEDC	1	2026-10-18	0
+TWY416	KSJC	KMMU	1	2026-11-18	0
+TWY416	KSJC	KSGR	1	2026-10-16	0
+TWY416	KSJC	KTEB	2	2026-11-02	0
+TWY416	KSJC	LPFR	1	2026-12-09	0
+TWY416	KTEB	KBOS	1	2026-11-05	0
+TWY416	KTEB	KSJC	1	2026-10-29	0
+TWY416	RJAA	RJBB	1	2026-12-24	0
+TWY42	KAUS	KDJT	1	2026-10-25	0
+TWY42	KAUS	MMMY	1	2026-10-16	0
+TWY42	KDJT	KTEB	2	2026-11-23	0
+TWY42	KEWR	KDJT	1	2026-11-09	0
+TWY42	KTEB	KDJT	2	2026-11-20	0
+TWY42	RCSS	YMML	1	2026-11-03	0
+TWY42	SBGR	SCEL	1	2026-10-20	0
+TWY42	VHHH	RCSS	1	2026-11-03	0
+TWY42	YMML	YSSY	1	2026-11-04	0
+TWY42	YSSY	NZCH	1	2026-11-05	0
+TWY420	EVRA	LKPR	2	2026-11-25	0
+TWY420	LKPR	EVRA	1	2026-11-09	0
+TWY420	LKPR	KMIA	1	2026-10-16	0
+TWY420	LKPR	KPTK	1	2026-11-26	0
+TWY429	KAUS	KBJC	1	2026-10-21	0
+TWY429	KAUS	KBUR	1	2026-12-15	0
+TWY429	KAUS	KSFO	2	2026-11-08	0
+TWY429	KAUS	KSJC	2	2026-12-23	0
+TWY429	KAUS	KTEB	2	2026-11-12	0
+TWY429	KBJC	KAUS	1	2026-10-22	0
+TWY429	KBUR	KAUS	1	2026-12-15	0
+TWY429	KGLS	KAUS	1	2026-10-26	0
+TWY429	KSFO	KAUS	2	2026-12-07	0
+TWY429	KSFO	KVNY	1	2026-11-11	0
+TWY429	KSJC	KAUS	1	2026-12-23	0
+TWY429	KSJC	KSFO	1	2026-12-04	0
+TWY429	KTEB	KAUS	2	2026-11-13	0
+TWY429	KVNY	KAUS	2	2026-12-12	0
+TWY43	EGGD	EGLF	1	2026-11-02	0
+TWY43	EGHH	EGLF	1	2026-11-03	0
+TWY43	EGLF	EGGD	1	2026-11-02	0
+TWY43	EGLF	EGHH	1	2026-11-03	0
+TWY43	EGLF	KLAX	1	2026-11-27	0
+TWY43	EGLF	KOPF	1	2026-12-18	0
+TWY43	KLAX	EGLF	1	2026-10-31	0
+TWY43	KLAX	KTEB	1	2026-12-10	0
+TWY43	KOPF	KFXE	1	2026-12-18	0
+TWY43	KTEB	EGLF	1	2026-12-11	0
+TWY44	EGKB	KBGR	1	2026-11-08	0
+TWY44	KAUS	KBCT	1	2026-12-06	0
+TWY44	KAUS	KMDW	1	2026-12-01	0
+TWY44	KBCT	KAUS	1	2026-12-01	0
+TWY44	KBCT	KPHL	1	2026-10-29	0
+TWY44	KBCT	KTEB	1	2026-11-25	0
+TWY44	KBGR	KBCT	1	2026-11-09	0
+TWY44	KDJT	KBCT	1	2026-11-21	0
+TWY44	KMDW	KSFO	1	2026-12-04	0
+TWY44	KPHL	EGKB	1	2026-10-30	0
+TWY44	KPHL	KBCT	1	2026-11-29	0
+TWY44	KSFO	KAUS	1	2026-12-05	0
+TWY44	KTEB	KPHL	1	2026-11-28	0
+TWY440	KTEB	KVNY	1	2026-10-20	0
+TWY440	KVNY	KCMA	1	2026-10-20	0
+TWY442	CYQB	KEWR	1	2026-11-20	0
+TWY442	CYQB	KHPN	1	2026-12-18	0
+TWY442	CYYZ	KHPN	1	2026-12-10	0
+TWY442	EGAC	LKPR	1	2026-11-28	0
+TWY442	KBCT	EGAC	1	2026-11-28	0
+TWY442	KBCT	KHOU	2	2026-12-22	0
+TWY442	KBCT	KHPN	2	2026-12-24	0
+TWY442	KBDL	KSWF	1	2026-10-20	0
+TWY442	KDJT	KBCT	1	2026-10-30	0
+TWY442	KDJT	KHPN	3	2026-12-14	0
+TWY442	KEWR	KSWF	1	2026-11-20	0
+TWY442	KHOU	KBCT	2	2026-12-22	0
+TWY442	KHPN	CYQB	2	2026-12-17	0
+TWY442	KHPN	CYYZ	1	2026-12-10	0
+TWY442	KHPN	KBCT	2	2026-12-18	0
+TWY442	KHPN	KDJT	2	2026-10-30	0
+TWY442	KHPN	KPWK	1	2026-12-15	0
+TWY442	KHPN	KSWF	4	2026-12-24	0
+TWY442	KPWK	KHPN	1	2026-12-16	0
+TWY442	KSWF	KHPN	5	2026-12-10	0
+TWY442	LKPR	KDJT	1	2026-12-01	0
+TWY468	KBWI	KIAD	1	2026-11-02	0
+TWY468	KIAD	KRST	1	2026-11-02	0
+TWY468	KMDW	KPHL	1	2026-12-12	0
+TWY468	KMEM	KPHL	1	2026-11-21	0
+TWY468	KPHL	KMEM	1	2026-11-23	0
+TWY468	KSBN	KPHL	1	2026-11-08	0
+TWY468	KTEB	KPHL	1	2026-12-24	0
+TWY47	KAPA	KAUS	1	2026-10-30	0
+TWY47	KAUS	KNUQ	1	2026-10-26	0
+TWY47	KBJC	KOAK	1	2026-10-29	0
+TWY47	KCHS	KSFO	1	2026-11-11	0
+TWY47	KINT	KOAK	1	2026-10-22	0
+TWY47	KMDW	KINT	1	2026-10-21	0
+TWY47	KNUQ	KAUS	1	2026-10-23	0
+TWY47	KNUQ	KMDW	1	2026-10-20	0
+TWY47	KOAK	KBJC	1	2026-10-28	0
+TWY47	KOAK	KNUQ	1	2026-10-22	0
+TWY47	MMGL	KSJC	1	2026-11-20	0
+TWY48	CYYZ	KLAS	1	2026-10-23	0
+TWY48	KBRO	KLAS	1	2026-11-14	0
+TWY48	KLAS	CYYZ	1	2026-10-21	0
+TWY48	KLAS	KOAK	2	2026-12-20	0
+TWY48	KLAS	KOPF	1	2026-11-30	0
+TWY48	KLAS	KSJC	1	2026-11-02	0
+TWY48	KLAS	KSLC	2	2026-11-08	0
+TWY48	KLAS	KTEB	1	2026-10-26	0
+TWY48	KLAS	KVNY	1	2026-11-20	0
+TWY48	KLAS	PHNL	1	2026-11-25	0
+TWY48	KLAX	KLAS	1	2026-11-09	0
+TWY48	KLAX	KSLC	1	2026-11-04	0
+TWY48	KOPF	KLAS	1	2026-12-02	0
+TWY48	KSFO	KLAS	3	2026-11-21	0
+TWY48	KSJC	KLAS	1	2026-11-03	0
+TWY48	KSJC	KSLC	1	2026-11-05	0
+TWY48	KSLC	KLAS	1	2026-11-08	0
+TWY48	KSLC	KLAX	2	2026-11-08	0
+TWY48	KSLC	KOAK	2	2026-11-08	0
+TWY48	KSLC	KSJC	1	2026-11-05	0
+TWY48	KTEB	KLAS	1	2026-10-28	0
+TWY50	KATL	KSFO	1	2026-10-25	0
+TWY50	KBDL	KSBA	1	2026-12-04	0
+TWY50	KBED	KSBA	2	2026-12-10	0
+TWY50	KBUR	KSBA	2	2026-12-01	0
+TWY50	KOAK	KONT	1	2026-10-16	0
+TWY50	KONT	KPDK	1	2026-10-21	0
+TWY50	KONT	KSBA	4	2026-12-18	0
+TWY50	KPDK	KATL	1	2026-10-24	0
+TWY50	KPDK	KSFO	1	2026-10-30	0
+TWY50	KSBA	KBDL	2	2026-12-24	0
+TWY50	KSBA	KBED	1	2026-12-08	0
+TWY50	KSBA	KBUR	2	2026-11-30	0
+TWY50	KSBA	KOAK	1	2026-10-16	0
+TWY50	KSBA	KONT	4	2026-12-18	0
+TWY50	KSBA	KPDK	1	2026-10-28	0
+TWY50	KSBA	KSFO	3	2026-10-19	0
+TWY50	KSBA	KTEB	1	2026-11-16	0
+TWY50	KSFO	KSBA	5	2026-11-01	0
+TWY50	KTEB	KBED	1	2026-11-17	0
+TWY501	CYYC	KSJC	1	2026-12-12	0
+TWY501	EHBK	KSJC	1	2026-12-08	0
+TWY501	KAGS	KSJC	2	2026-11-07	0
+TWY501	KDJT	KFLL	1	2026-10-22	0
+TWY501	KFLL	KSJC	2	2026-12-20	0
+TWY501	KPDX	KSJC	9	2026-12-23	0
+TWY501	KSAN	KSJC	1	2026-12-24	0
+TWY501	KSJC	CYYC	1	2026-12-10	0
+TWY501	KSJC	KAGS	1	2026-11-05	0
+TWY501	KSJC	KFLL	1	2026-12-14	0
+TWY501	KSJC	KPDX	9	2026-12-24	0
+TWY501	KSJC	KSAN	1	2026-12-23	0
+TWY501	KSJC	KSRQ	1	2026-10-16	0
+TWY501	KSJC	KTEB	1	2026-10-27	0
+TWY501	KSJC	KTRM	1	2026-11-13	0
+TWY501	KSJC	LEZL	1	2026-12-04	0
+TWY501	KSRQ	KDJT	1	2026-10-17	0
+TWY501	KTEB	KAGS	1	2026-10-28	0
+TWY501	KTRM	KSJC	1	2026-11-15	0
+TWY501	LEMG	LEZL	1	2026-12-06	0
+TWY501	LFPB	EHBK	1	2026-12-08	0
+TWY504	KAPA	KOAK	1	2026-11-15	0
+TWY504	KBTR	KAPA	1	2026-11-15	0
+TWY504	KGJT	KOAK	1	2026-10-31	0
+TWY504	KOAK	KBTR	1	2026-11-15	0
+TWY504	KOAK	KTEB	2	2026-12-02	0
+TWY504	KTEB	KOAK	2	2026-12-04	0
+TWY505	KABQ	KTUS	1	2026-12-23	0
+TWY505	KDSM	KLGB	1	2026-10-23	0
+TWY505	KFXE	KTUS	1	2026-11-11	0
+TWY505	KGYY	KPWK	1	2026-12-09	0
+TWY505	KHOU	KFXE	1	2026-11-10	0
+TWY505	KHOU	KTUS	2	2026-12-17	0
+TWY505	KLAX	KTUS	3	2026-12-06	0
+TWY505	KLGA	KLAX	1	2026-12-06	0
+TWY505	KLGB	KTUS	1	2026-10-23	0
+TWY505	KMDW	KPTK	1	2026-10-22	0
+TWY505	KPTK	KDSM	1	2026-10-22	0
+TWY505	KTUS	KABQ	1	2026-12-22	0
+TWY505	KTUS	KGYY	1	2026-12-09	0
+TWY505	KTUS	KHOU	3	2026-12-15	0
+TWY505	KTUS	KLAX	1	2026-11-13	0
+TWY505	KTUS	KLGA	2	2026-12-02	0
+TWY505	KTUS	KMDW	1	2026-10-21	0
+TWY506	KHPN	KTEB	1	2026-10-29	0
+TWY510	KLAS	KPWK	1	2026-10-21	0
+TWY510	KLWM	KPWK	1	2026-11-12	0
+TWY510	KPTK	KPWK	1	2026-11-19	0
+TWY510	KPWK	EGPH	1	2026-12-20	0
+TWY510	KPWK	KLAS	1	2026-10-18	0
+TWY510	KPWK	KLWM	1	2026-11-12	0
+TWY510	KPWK	KPTK	1	2026-11-19	0
+TWY510	KPWK	KSBN	3	2026-11-21	0
+TWY510	KPWK	KSUS	1	2026-11-30	0
+TWY510	KPWK	KSWO	1	2026-11-14	0
+TWY510	KPWK	TAPA	1	2026-11-23	0
+TWY510	KSBN	KPWK	3	2026-11-22	0
+TWY510	KSUS	KPWK	1	2026-12-04	0
+TWY510	KSWO	KPWK	1	2026-11-15	0
+TWY510	TAPA	KPWK	1	2026-11-28	0
+TWY5150	KFRG	KTEB	2	2026-12-14	0
+TWY5150	KFRG	KVNY	1	2026-11-01	0
+TWY5150	KHPN	KFRG	1	2026-11-15	0
+TWY5150	KMRY	KVNY	1	2026-11-10	0
+TWY5150	KNUQ	KSJC	1	2026-11-10	0
+TWY5150	KOAK	KTEB	1	2026-11-23	0
+TWY5150	KSJC	KMRY	1	2026-11-10	0
+TWY5150	KSTS	KTEB	1	2026-12-15	0
+TWY5150	KTEB	KFRG	2	2026-12-15	0
+TWY5150	KTEB	KOAK	1	2026-11-21	0
+TWY5150	KTEB	KSTS	1	2026-12-14	0
+TWY5150	KVNY	KMRY	1	2026-11-10	0
+TWY5150	KVNY	KNUQ	1	2026-11-01	0
+TWY522	KBUR	KNUQ	1	2026-10-18	0
+TWY522	KCMA	KMIA	1	2026-11-11	0
+TWY522	KCMA	KNUQ	9	2026-12-07	0
+TWY522	KIAD	KNUQ	1	2026-10-21	0
+TWY522	KMIA	KNUQ	1	2026-11-12	0
+TWY522	KNUQ	KCMA	10	2026-12-07	0
+TWY5245	CYYZ	KTEB	1	2026-12-20	0
+TWY5245	KBWI	KJFK	1	2026-12-16	0
+TWY5245	KBWI	KORF	1	2026-12-16	0
+TWY5245	KBWI	PANC	1	2026-10-25	0
+TWY5245	KFLL	KORF	1	2026-12-15	0
+TWY5245	KFTY	KORF	1	2026-12-20	0
+TWY5245	KIAD	KORF	1	2026-11-30	0
+TWY5245	KJFK	CYYZ	1	2026-12-18	0
+TWY5245	KOPF	KORF	1	2026-12-03	0
+TWY5245	KORF	KBWI	4	2026-12-16	0
+TWY5245	KORF	KFLL	1	2026-12-14	0
+TWY5245	KORF	KFTY	1	2026-12-20	0
+TWY5245	KORF	KIAD	1	2026-11-30	0
+TWY5245	KORF	KOPF	1	2026-12-01	0
+TWY5245	KORF	KTEB	3	2026-12-09	0
+TWY5245	KPDK	KORF	1	2026-11-10	0
+TWY5245	KTEB	KORF	6	2026-12-20	0
+TWY5245	PANC	KBWI	1	2026-10-28	0
+TWY5245	PANC	RKSS	1	2026-10-25	0
+TWY5245	RKSS	PANC	1	2026-10-28	0
+TWY525	KAPA	KOPF	1	2026-12-20	0
+TWY525	KBOS	KGRR	1	2026-12-01	0
+TWY525	KCHO	KIAD	1	2026-11-29	0
+TWY525	KDTS	KOPF	1	2026-10-19	0
+TWY525	KECP	KDTS	1	2026-10-19	0
+TWY525	KGSO	KECP	1	2026-10-19	0
+TWY525	KIAD	KPHL	1	2026-11-30	0
+TWY525	KICT	KTUL	1	2026-12-02	0
+TWY525	KMCO	KOPF	1	2026-11-19	0
+TWY525	KMMU	KBOS	1	2026-11-30	0
+TWY525	KMSP	KOMA	1	2026-12-02	0
+TWY525	KOMA	KICT	1	2026-12-02	0
+TWY525	KOPF	KGSO	1	2026-10-19	0
+TWY525	KOPF	KRYY	1	2026-11-29	0
+TWY525	KOPF	KSRQ	1	2026-11-15	0
+TWY525	KPHL	KMMU	1	2026-11-30	0
+TWY525	KRYY	KCHO	1	2026-11-29	0
+TWY525	KSRQ	KMCO	1	2026-11-15	0
+TWY525	KTUL	KOPF	1	2026-12-03	0
+TWY527	EGBB	EGLF	1	2026-10-30	0
+TWY527	EGLF	LIRA	1	2026-10-30	0
+TWY527	EINN	KMMU	1	2026-11-02	0
+TWY527	KHPN	EGBB	1	2026-10-21	0
+TWY527	KIAD	KDJT	1	2026-11-13	0
+TWY527	KMMU	KHPN	1	2026-10-21	0
+TWY527	KMMU	KIAD	1	2026-11-12	0
+TWY527	KMMU	KSWF	1	2026-12-16	0
+TWY527	LIRA	EINN	1	2026-11-02	0
+TWY529	KAUS	KIAH	1	2026-11-21	0
+TWY529	KCOS	KIAH	1	2026-10-25	0
+TWY529	KDAL	KAUS	1	2026-11-21	0
+TWY529	KDAL	KIAH	1	2026-10-16	0
+TWY529	KDAY	KIAH	1	2026-12-05	0
+TWY529	KDAY	KTPA	1	2026-11-05	0
+TWY529	KIAH	KCOS	1	2026-10-22	0
+TWY529	KIAH	KDAL	2	2026-11-21	0
+TWY529	KIAH	KDAY	2	2026-12-04	0
+TWY529	KIAH	KTEB	2	2026-12-15	0
+TWY529	KTEB	KIAH	1	2026-12-03	0
+TWY529	KTPA	KIAH	1	2026-11-07	0
+TWY537	EGGW	EHAM	1	2026-10-27	0
+TWY537	EGGW	KPWK	1	2026-12-13	0
+TWY537	EHAM	KPWK	1	2026-10-30	0
+TWY537	KAPF	KPWK	1	2026-12-20	0
+TWY537	KAUS	KPWK	1	2026-10-16	0
+TWY537	KIAD	KPWK	2	2026-11-28	0
+TWY537	KIAH	KPWK	1	2026-12-16	0
+TWY537	KOPF	KPHX	1	2026-12-03	0
+TWY537	KPHX	KPWK	1	2026-12-04	0
+TWY537	KPSP	KPWK	1	2026-11-20	0
+TWY537	KPWK	KAPF	1	2026-12-18	0
+TWY537	KPWK	KIAD	2	2026-11-28	0
+TWY537	KPWK	KIAH	1	2026-12-15	0
+TWY537	KPWK	KOPF	1	2026-12-02	0
+TWY537	KPWK	KPSP	1	2026-11-18	0
+TWY537	KPWK	KPTK	1	2026-12-08	0
+TWY537	KPWK	KSEA	1	2026-11-02	0
+TWY537	KPWK	KTEB	3	2026-10-21	0
+TWY537	KSEA	KPWK	1	2026-11-03	0
+TWY537	KTEB	KPWK	2	2026-10-22	0
+TWY54	KHPN	KSFO	1	2026-11-06	0
+TWY54	KHPN	KSTS	1	2026-12-21	0
+TWY54	KHPN	KVGC	0		1
+TWY54	KHPN	LFPB	1	2026-11-13	0
+TWY54	KSFO	KHPN	1	2026-11-09	0
+TWY54	KVGC	KHPN	0		1
+TWY540	KHOU	KPHF	3	2026-12-06	0
+TWY540	KIAD	KPHF	3	2026-12-03	0
+TWY540	KOPF	KYIP	1	2026-11-24	0
+TWY540	KPHF	KHOU	3	2026-12-04	0
+TWY540	KPHF	KOKC	1	2026-10-19	0
+TWY540	KPHF	KTMB	1	2026-11-23	0
+TWY540	KPHF	KTUP	1	2026-10-22	0
+TWY540	KPHF	KYIP	1	2026-11-13	0
+TWY540	KTUP	KIAD	1	2026-12-03	0
+TWY540	KYIP	KOPF	1	2026-11-13	0
+TWY540	KYIP	KPHF	1	2026-11-24	0
+TWY541	CYUL	KCEF	1	2026-10-26	0
+TWY541	KBFI	KTEB	1	2026-11-07	0
+TWY541	KBNA	KIND	1	2026-10-22	0
+TWY541	KCEF	KBVY	1	2026-12-23	0
+TWY541	KCEF	KERI	1	2026-11-25	0
+TWY541	KCEF	KFLL	1	2026-12-15	0
+TWY541	KCEF	KHPN	2	2026-12-09	0
+TWY541	KCEF	KTEB	2	2026-11-02	0
+TWY541	KDJT	KCEF	1	2026-12-12	0
+TWY541	KERI	KHPN	1	2026-11-25	0
+TWY541	KFLL	KSWF	1	2026-12-15	0
+TWY541	KHPN	KCEF	2	2026-11-25	0
+TWY541	KHPN	KDJT	1	2026-12-10	0
+TWY541	KHPN	KOPF	1	2026-11-30	0
+TWY541	KIND	KTEB	1	2026-10-24	0
+TWY541	KMDW	KSUS	1	2026-10-17	0
+TWY541	KOPF	KCEF	1	2026-11-30	0
+TWY541	KSEA	KBFI	1	2026-11-06	0
+TWY541	KSJC	KSEA	1	2026-11-05	0
+TWY541	KSUS	KBNA	1	2026-10-18	0
+TWY541	KSWF	KHPN	1	2026-12-16	0
+TWY541	KTEB	CYUL	1	2026-10-26	0
+TWY541	KTEB	KHPN	1	2026-11-07	0
+TWY541	KTEB	KSJC	1	2026-11-03	0
+TWY55	KBDL	TJIG	1	2026-10-20	0
+TWY553	KCOE	KTWF	1	2026-12-16	0
+TWY553	KTWF	KCOE	1	2026-12-04	0
+TWY555	KAUS	KHOU	1	2026-11-05	0
+TWY555	KAUS	KSNA	1	2026-11-03	0
+TWY555	KDAL	KHOU	1	2026-10-16	0
+TWY555	KHOU	KLAS	1	2026-12-07	0
+TWY555	KHOU	KSAT	2	2026-11-21	0
+TWY555	KHOU	KSLC	1	2026-12-18	0
+TWY555	KLAS	KHOU	1	2026-12-09	0
+TWY555	KLRD	KAUS	1	2026-11-02	0
+TWY555	KSAT	KHOU	1	2026-11-16	0
+TWY555	KSBA	KAUS	1	2026-11-05	0
+TWY555	KSJC	KDAL	1	2026-10-16	0
+TWY555	KSLC	KHOU	1	2026-12-18	0
+TWY555	KSNA	KSBA	1	2026-11-03	0
+TWY555	KTEB	KVNY	1	2026-11-30	0
+TWY555	KVNY	KHOU	1	2026-11-30	0
+TWY56	KAUS	KSBN	1	2026-10-19	0
+TWY56	KGSO	KAGS	1	2026-12-17	0
+TWY56	KSBA	KSBN	1	2026-10-23	0
+TWY56	KSBN	KAUS	1	2026-10-19	0
+TWY56	KSBN	KGSO	1	2026-12-17	0
+TWY56	KSBN	KSBA	1	2026-10-21	0
+TWY56	MMIO	KSBN	1	2026-11-04	0
+TWY562	KAPA	KMMU	1	2026-11-30	0
+TWY562	KAPF	KMMU	1	2026-12-20	0
+TWY562	KBCT	KTUL	1	2026-12-20	0
+TWY562	KBFI	KVNY	1	2026-11-20	0
+TWY562	KCMH	KDJT	1	2026-10-28	0
+TWY562	KDJT	KBFI	1	2026-11-20	0
+TWY562	KDJT	KFLL	1	2026-12-07	0
+TWY562	KDJT	KIAD	1	2026-11-02	0
+TWY562	KDJT	KLYH	1	2026-10-23	0
+TWY562	KDJT	KMMU	1	2026-11-22	0
+TWY562	KDJT	KSGR	1	2026-12-10	0
+TWY562	KDJT	KSWF	1	2026-12-17	0
+TWY562	KHPN	KBCT	1	2026-12-19	0
+TWY562	KIAD	KMIA	1	2026-11-02	0
+TWY562	KLYH	KDJT	1	2026-10-25	0
+TWY562	KMIA	KDJT	1	2026-11-02	0
+TWY562	KMMU	KAPF	1	2026-11-23	0
+TWY562	KMMU	KDJT	1	2026-12-01	0
+TWY562	KOPF	KIAD	1	2026-11-27	0
+TWY562	KSGR	KTEB	1	2026-12-10	0
+TWY562	KSWF	KDJT	1	2026-10-20	0
+TWY562	KSWF	KJQF	1	2026-12-17	0
+TWY562	KTEB	KDJT	1	2026-12-10	0
+TWY562	KTEB	KSWF	1	2026-10-18	0
+TWY562	KTEB	KTUS	1	2026-10-16	0
+TWY562	KTTN	KAPA	1	2026-11-30	0
+TWY562	KTUL	KAPF	1	2026-12-20	0
+TWY562	KTUS	KTEB	1	2026-10-18	0
+TWY564	KALB	KBUF	1	2026-12-09	0
+TWY564	KBDL	KPIT	1	2026-11-15	0
+TWY564	KBWI	KALB	1	2026-12-09	0
+TWY564	KCLT	KPIT	1	2026-11-23	0
+TWY564	KDEN	KPIT	1	2026-12-08	0
+TWY564	KDJT	KTPA	1	2026-11-30	0
+TWY564	KHIO	KPIT	1	2026-11-20	0
+TWY564	KPIT	KBDL	1	2026-10-19	0
+TWY564	KPIT	KBWI	1	2026-12-09	0
+TWY564	KPIT	KCLE	1	2026-11-16	0
+TWY564	KPIT	KCLT	1	2026-11-23	0
+TWY564	KPIT	KDEN	1	2026-12-07	0
+TWY564	KPIT	KDJT	1	2026-11-24	0
+TWY564	KPIT	KHIO	1	2026-11-18	0
+TWY564	KTEB	KPIT	1	2026-12-02	0
+TWY564	KTPA	KTEB	1	2026-11-30	0
+TWY57	KIWA	KMRY	1	2026-11-19	0
+TWY57	KMRY	KIWA	1	2026-11-15	0
+TWY57	KMRY	KNUQ	1	2026-10-16	0
+TWY57	KNUQ	KMRY	1	2026-10-18	0
+TWY57	KSNA	KNUQ	1	2026-10-18	0
+TWY58	KAPA	EGLF	1	2026-12-17	0
+TWY58	KBJC	KBUR	1	2026-12-05	0
+TWY58	KBUR	KSJC	1	2026-12-07	0
+TWY58	KCHA	KMDW	1	2026-11-17	0
+TWY58	KCVG	KSJC	1	2026-11-19	0
+TWY58	KMDW	KCVG	1	2026-11-17	0
+TWY58	KRYY	KCHA	1	2026-11-22	0
+TWY58	KSJC	KMDW	1	2026-12-10	0
+TWY58	KSJC	TXKF	1	2026-11-21	0
+TWY58	TXKF	KAPA	1	2026-12-15	0
+TWY58	TXKF	KBJC	1	2026-12-03	0
+TWY58	TXKF	KRYY	1	2026-11-22	0
+TWY59	KSAN	KOAK	1	2026-12-20	0
+TWY59	KTEB	KOAK	1	2026-11-11	0
+TWY590	KABE	KHPN	1	2026-12-19	0
+TWY590	KBNA	KHPN	1	2026-12-16	0
+TWY590	KBUF	KHPN	1	2026-11-19	0
+TWY590	KBWI	KNEW	1	2026-10-16	0
+TWY590	KDJT	KOPF	1	2026-12-02	0
+TWY590	KDTW	KHPN	1	2026-10-28	0
+TWY590	KFLL	KABE	1	2026-12-19	0
+TWY590	KHPN	KDJT	1	2026-12-02	0
+TWY590	KHPN	KDTW	1	2026-10-27	0
+TWY590	KHPN	KIAD	2	2026-12-12	0
+TWY590	KHPN	KOPF	1	2026-11-13	0
+TWY590	KHPN	KSAT	1	2026-10-20	0
+TWY590	KHPN	KSJC	1	2026-10-22	0
+TWY590	KHPN	KTCL	1	2026-11-17	0
+TWY590	KIAD	KHPN	2	2026-10-30	0
+TWY590	KIAD	KVNY	1	2026-12-14	0
+TWY590	KNEW	KIAD	1	2026-10-18	0
+TWY590	KOPF	KFLL	1	2026-12-19	0
+TWY590	KOPF	KHPN	2	2026-12-06	0
+TWY590	KSAT	KHPN	1	2026-10-22	0
+TWY590	KSJC	KSTS	1	2026-10-24	0
+TWY590	KSTS	KVNY	1	2026-10-24	0
+TWY590	KVNY	KBNA	1	2026-12-16	0
+TWY590	KVNY	KHPN	1	2026-10-26	0
+TWY60	EGLF	EGWU	1	2026-10-17	0
+TWY60	EGWU	LFPB	1	2026-10-18	0
+TWY60	KLGA	KMMU	2	2026-11-11	0
+TWY60	KLGA	KSBA	1	2026-11-10	0
+TWY60	KMMU	KLGA	3	2026-12-20	0
+TWY60	KMMU	LFPB	1	2026-11-16	0
+TWY60	KSBA	KLGA	1	2026-11-11	0
+TWY60	LFPB	KLGA	1	2026-10-23	0
+TWY603	KAUS	KICT	1	2026-11-29	0
+TWY603	KCRQ	KSUN	1	2026-12-14	0
+TWY603	KSUN	KBOI	2	2026-12-14	0
+TWY604	EFHK	EGTK	1	2026-11-19	0
+TWY604	EGGW	EFHK	1	2026-11-16	0
+TWY604	EGLF	EGTK	1	2026-11-27	0
+TWY604	EGTK	EINN	1	2026-12-05	0
+TWY604	EINN	KSJC	1	2026-12-06	0
+TWY604	KBGR	LEMD	1	2026-11-11	0
+TWY604	KMCC	KSFO	1	2026-11-09	0
+TWY604	KRNO	KMCC	1	2026-11-09	0
+TWY604	KSFO	KBGR	1	2026-11-11	0
+TWY604	KSJC	KMCC	1	2026-12-06	0
+TWY604	LEMD	EGGW	1	2026-11-12	0
+TWY604	LIRQ	EGLF	1	2026-11-27	0
+TWY605	EGSS	BIKF	1	2026-10-25	0
+TWY605	KBUR	KSFO	1	2026-10-28	0
+TWY605	KLAS	KSJC	1	2026-11-08	0
+TWY605	KLAX	KSJC	1	2026-11-15	0
+TWY605	KSJC	KBUR	1	2026-10-27	0
+TWY605	KSJC	KLAS	2	2026-11-07	0
+TWY605	KSJC	KMMU	0		1
+TWY605	KSJC	KTEB	1	2026-10-20	0
+TWY605	KSJC	KTTN	1	2026-11-25	0
+TWY605	KTEB	EGSS	1	2026-10-23	0
+TWY605	KTTN	KSJC	1	2026-11-28	0
+TWY607	KBCT	KPIT	1	2026-10-20	0
+TWY607	KBWI	KPIT	1	2026-11-19	0
+TWY607	KBWI	KPTK	1	2026-10-30	0
+TWY607	KCMH	KPIT	1	2026-11-30	0
+TWY607	KDAL	KPIT	1	2026-11-18	0
+TWY607	KDPA	KPIT	1	2026-11-16	0
+TWY607	KHLG	KPIT	1	2026-11-04	0
+TWY607	KORD	KPIT	2	2026-11-20	0
+TWY607	KOSU	KBCT	1	2026-10-20	0
+TWY607	KPHL	KBWI	1	2026-10-29	0
+TWY607	KPIT	KBWI	1	2026-11-19	0
+TWY607	KPIT	KDAL	1	2026-11-17	0
+TWY607	KPIT	KDPA	1	2026-11-16	0
+TWY607	KPIT	KORD	2	2026-11-20	0
+TWY607	KPIT	KOSU	1	2026-10-20	0
+TWY607	KPIT	KTEB	5	2026-12-03	0
+TWY607	KPIT	KTMB	1	2026-11-27	0
+TWY607	KPTK	KPIT	1	2026-10-30	0
+TWY607	KTEB	KPHL	1	2026-10-28	0
+TWY607	KTEB	KPIT	3	2026-12-02	0
+TWY607	KTMB	KCMH	1	2026-11-30	0
+TWY61	KBKL	KSFO	1	2026-12-09	0
+TWY61	KBZN	KGRB	1	2026-12-08	0
+TWY61	KGRB	KLUK	1	2026-12-08	0
+TWY61	KIWA	KSFO	1	2026-12-05	0
+TWY61	KLUK	KBKL	1	2026-12-08	0
+TWY61	KMSP	KFWA	1	2026-11-03	0
+TWY61	KPHL	KPIT	1	2026-10-21	0
+TWY61	KPHX	KSFO	1	2026-11-05	0
+TWY61	KPIT	KSFO	1	2026-10-22	0
+TWY61	KPNE	KPHL	1	2026-10-20	0
+TWY61	KSFO	KBZN	1	2026-12-07	0
+TWY61	KSFO	KIWA	1	2026-11-29	0
+TWY61	KSFO	KMSP	1	2026-11-03	0
+TWY61	KSFO	KSGF	1	2026-10-20	0
+TWY61	KSFO	KTEB	1	2026-11-21	0
+TWY61	KSGF	KPNE	1	2026-10-20	0
+TWY61	KTEB	KSFO	1	2026-11-28	0
+TWY612	KIWA	KSMF	1	2026-12-20	0
+TWY612	KOAK	KSBA	2	2026-10-16	0
+TWY612	KOAK	KSMF	3	2026-12-24	0
+TWY612	KSBA	KOAK	2	2026-10-18	0
+TWY612	KSMF	KIWA	1	2026-10-20	0
+TWY612	KSMF	KOAK	3	2026-12-22	0
+TWY622	KAPF	KOPF	1	2026-12-11	0
+TWY622	KDTS	KTPA	1	2026-12-09	0
+TWY622	KJAX	KDTS	1	2026-12-09	0
+TWY622	KSRQ	KTLH	1	2026-12-10	0
+TWY622	KTMB	KAPF	1	2026-12-11	0
+TWY622	KTPA	KSRQ	1	2026-12-09	0
+TWY625	EGGW	LFPB	1	2026-12-21	0
+TWY625	KAUS	KHPN	1	2026-11-09	0
+TWY625	KBCT	KBDL	2	2026-12-23	0
+TWY625	KBCT	KHPN	3	2026-11-29	0
+TWY625	KBCT	KLGA	2	2026-12-14	0
+TWY625	KBCT	KTEB	2	2026-12-17	0
+TWY625	KBDL	KBCT	2	2026-11-30	0
+TWY625	KBDL	KHPN	9	2026-12-17	0
+TWY625	KHPN	EGGW	1	2026-12-18	0
+TWY625	KHPN	KAUS	1	2026-11-07	0
+TWY625	KHPN	KBCT	5	2026-12-23	0
+TWY625	KHPN	KBDL	7	2026-11-29	0
+TWY625	KHPN	KMIA	1	2026-11-19	0
+TWY625	KHPN	KPIE	2	2026-10-28	0
+TWY625	KHPN	KRDU	1	2026-10-23	0
+TWY625	KHPN	KSNA	1	2026-11-16	0
+TWY625	KLGA	KBDL	2	2026-12-14	0
+TWY625	KPIE	KBCT	2	2026-10-29	0
+TWY625	KRDU	KHPN	1	2026-10-24	0
+TWY625	KSNA	KHPN	1	2026-11-17	0
+TWY625	KTEB	KBDL	1	2026-12-17	0
+TWY625	KTEB	KHPN	1	2026-11-23	0
+TWY625	LFPB	KHPN	1	2026-12-22	0
+TWY63	KAUS	KDAL	1	2026-11-30	0
+TWY63	KBCT	KBED	1	2026-11-29	0
+TWY63	KBDL	KBED	1	2026-12-20	0
+TWY63	KBED	KBCT	1	2026-11-25	0
+TWY63	KBED	KBDL	1	2026-12-20	0
+TWY63	KBED	KCSG	1	2026-11-04	0
+TWY63	KBED	KMDW	1	2026-10-27	0
+TWY63	KBED	KSAT	1	2026-11-29	0
+TWY63	KBED	KTEB	1	2026-11-19	0
+TWY63	KCHS	KBED	1	2026-11-06	0
+TWY63	KCSG	KCHS	1	2026-11-06	0
+TWY63	KDAL	KAUS	1	2026-12-01	0
+TWY63	KIAD	KBED	1	2026-12-12	0
+TWY63	KMDW	KBED	1	2026-10-28	0
+TWY63	KSAT	KAUS	1	2026-11-30	0
+TWY63	KSFO	KVNY	1	2026-12-11	0
+TWY63	KTEB	KBED	1	2026-11-20	0
+TWY63	KVNY	KIAD	1	2026-12-12	0
+TWY64	KBED	KCLT	1	2026-11-06	0
+TWY64	KBED	KHPN	2	2026-12-16	0
+TWY64	KBED	KSLC	1	2026-11-14	0
+TWY64	KBED	KTEB	3	2026-12-15	0
+TWY64	KCLT	KBED	1	2026-11-07	0
+TWY64	KDJT	KHPN	2	2026-12-09	0
+TWY64	KHPN	KBED	4	2026-12-16	0
+TWY64	KHPN	KDJT	1	2026-12-07	0
+TWY64	KHPN	KOPF	1	2026-11-03	0
+TWY64	KIAD	KBED	1	2026-11-11	0
+TWY64	KOPF	KDJT	1	2026-11-03	0
+TWY64	KSLC	KBED	1	2026-11-02	0
+TWY64	KSLC	KHPN	1	2026-11-19	0
+TWY64	KTEB	KBED	1	2026-12-15	0
+TWY64	KTEB	KIAD	1	2026-11-10	0
+TWY65	KDJT	KPWK	1	2026-11-15	0
+TWY65	KPHX	KDJT	1	2026-11-12	0
+TWY65	KPWK	KDJT	1	2026-11-16	0
+TWY65	KTEB	KDJT	1	2026-12-16	0
+TWY650	KAFW	KSJC	1	2026-10-22	0
+TWY650	KDJT	KSBN	1	2026-11-18	0
+TWY650	KDJT	KTEB	1	2026-11-12	0
+TWY650	KOAK	KSJC	1	2026-11-30	0
+TWY650	KSBN	KDJT	1	2026-11-19	0
+TWY650	KSJC	KAFW	1	2026-10-21	0
+TWY650	KSJC	KDJT	1	2026-12-02	0
+TWY650	KTEB	KDJT	1	2026-11-14	0
+TWY651	KSWF	KVNY	1	2026-10-24	0
+TWY651	KVNY	KSWF	1	2026-10-18	0
+TWY652	KDJT	KTEB	1	2026-11-09	0
+TWY652	KTEB	KDJT	1	2026-11-10	0
+TWY673	EGSS	KDAL	1	2026-11-29	0
+TWY673	KAFW	KDAL	1	2026-12-16	0
+TWY673	KAUS	KDAL	3	2026-11-07	0
+TWY673	KCOU	KDAL	1	2026-11-08	0
+TWY673	KDAL	EGSS	1	2026-11-23	0
+TWY673	KDAL	KAFW	1	2026-12-07	0
+TWY673	KDAL	KAPA	1	2026-10-20	0
+TWY673	KDAL	KAUS	2	2026-11-06	0
+TWY673	KDAL	KCOU	1	2026-11-07	0
+TWY673	KDAL	KEWR	1	2026-12-03	0
+TWY673	KDAL	KFLL	1	2026-10-27	0
+TWY673	KDAL	KRVS	1	2026-11-04	0
+TWY673	KDAL	KSWO	1	2026-10-24	0
+TWY673	KEWR	KDAL	1	2026-12-04	0
+TWY673	KFLL	KDAL	1	2026-10-29	0
+TWY673	KRVS	KDAL	1	2026-11-04	0
+TWY673	KSWO	KDAL	1	2026-10-25	0
+TWY677	EGGW	LIML	1	2026-11-30	0
+TWY677	EGLF	LIML	1	2026-10-28	0
+TWY677	KAUS	LIPZ	1	2026-10-23	0
+TWY677	KBCT	EGGW	1	2026-11-29	0
+TWY677	KDJT	KBCT	1	2026-11-27	0
+TWY677	KDJT	KTEB	1	2026-10-21	0
+TWY677	KDJT	KVNY	1	2026-11-11	0
+TWY677	KFLL	KDJT	1	2026-12-21	0
+TWY677	KTEB	KAUS	1	2026-10-22	0
+TWY677	KVNY	KDJT	1	2026-11-13	0
+TWY677	LCLK	LLBG	1	2026-12-09	0
+TWY677	LEZL	LIML	1	2026-12-16	0
+TWY677	LFPB	EGLF	1	2026-12-14	0
+TWY677	LIEE	LIMC	1	2026-11-30	0
+TWY677	LIML	KDJT	1	2026-11-02	0
+TWY677	LIML	KFLL	1	2026-12-20	0
+TWY677	LIML	LFPB	1	2026-12-12	0
+TWY677	LIML	LIEE	1	2026-11-30	0
+TWY677	LIPZ	EGLF	1	2026-10-26	0
+TWY677	LLBG	LIML	1	2026-12-09	0
+TWY677	RJAA	OMAA	1	2026-12-05	0
+TWY68	KBED	KDJT	1	2026-11-06	0
+TWY68	KBOS	KDJT	1	2026-10-19	0
+TWY68	KDJT	KBOS	1	2026-10-17	0
+TWY68	KDJT	KTEB	1	2026-11-04	0
+TWY68	KDJT	LIML	1	2026-11-20	0
+TWY68	KTEB	KBED	1	2026-11-05	0
+TWY68	LIML	KDJT	1	2026-11-23	0
+TWY681	KBTL	KFXE	1	2026-11-08	0
+TWY681	KBTL	KPTK	1	2026-11-06	0
+TWY681	KFXE	KICT	1	2026-11-22	0
+TWY681	KFXE	TJIG	2	2026-12-16	0
+TWY681	KICT	KPTK	1	2026-12-04	0
+TWY681	KLAS	KPTK	1	2026-12-09	0
+TWY681	KMDW	TJIG	1	2026-11-13	0
+TWY681	KPTK	KBTL	1	2026-11-06	0
+TWY681	KPTK	KFXE	1	2026-12-10	0
+TWY681	KPTK	KLAS	1	2026-12-07	0
+TWY681	KPTK	KMDW	1	2026-11-12	0
+TWY681	TJIG	KFXE	1	2026-11-13	0
+TWY681	TJIG	KPTK	2	2026-11-12	0
+TWY681	TJIG	KTYS	1	2026-12-19	0
+TWY689	KDJT	KTEB	1	2026-11-16	0
+TWY689	KTEB	KDJT	1	2026-11-17	0
+TWY69	KBFI	KTUS	0		1
+TWY69	KBOS	KHOU	1	2026-11-09	0
+TWY69	KBUF	KPWK	1	2026-12-20	0
+TWY69	KCMI	TJIG	1	2026-12-21	0
+TWY69	KFLL	KDJT	1	2026-12-22	0
+TWY69	KHOU	KBIS	1	2026-11-20	0
+TWY69	KHOU	KPRC	1	2026-10-21	0
+TWY69	KHOU	KTEB	1	2026-11-05	0
+TWY69	KOPF	KFLL	1	2026-12-22	0
+TWY69	KPRC	KVNY	1	2026-10-21	0
+TWY69	KPWK	KBUF	1	2026-12-19	0
+TWY69	KPWK	KCMI	1	2026-12-20	0
+TWY69	KTPA	KBIS	1	2026-12-12	0
+TWY69	KTUS	KBFI	0		1
+TWY69	KVNY	KBOS	1	2026-11-08	0
+TWY69	KVNY	KHOU	1	2026-10-25	0
+TWY69	TJIG	KOPF	1	2026-12-22	0
+TWY69	TJIG	KTPA	1	2026-12-12	0
+TWY7	KCNM	KPSP	1	2026-11-05	0
+TWY7	KCNM	KSAT	1	2026-11-28	0
+TWY7	KLAS	KLAX	1	2026-11-28	0
+TWY7	KLAX	KLAS	1	2026-11-27	0
+TWY7	KLAX	KLGB	1	2026-11-28	0
+TWY7	KLAX	KTEB	1	2026-10-19	0
+TWY7	KLGB	KLAX	1	2026-12-18	0
+TWY7	KPSP	KSAT	1	2026-11-13	0
+TWY7	KSAN	KPSP	1	2026-12-15	0
+TWY7	KSAT	KAUS	1	2026-11-28	0
+TWY7	KTEB	KLAX	1	2026-10-21	0
+TWY70	KBKL	KPWK	1	2026-12-13	0
+TWY70	KGYY	KPWK	6	2026-12-20	0
+TWY70	KLRD	KSRQ	1	2026-11-20	0
+TWY70	KMYR	KPWK	1	2026-11-16	0
+TWY70	KPWK	KBKL	1	2026-12-13	0
+TWY70	KPWK	KBZN	1	2026-12-20	0
+TWY70	KPWK	KGYY	5	2026-12-13	0
+TWY70	KPWK	KOAK	1	2026-10-28	0
+TWY70	KPWK	KSGJ	1	2026-12-08	0
+TWY70	KSGJ	KPWK	1	2026-12-10	0
+TWY700	KBCT	KBNA	1	2026-11-29	0
+TWY700	KBCT	KVNY	1	2026-11-25	0
+TWY700	KBKL	KBCT	1	2026-11-25	0
+TWY700	KBNA	KEWR	1	2026-11-29	0
+TWY700	KBWI	KIAD	1	2026-12-15	0
+TWY700	KDET	KBKL	1	2026-11-22	0
+TWY700	KDJT	KVNY	1	2026-12-03	0
+TWY700	KEWR	KDJT	1	2026-11-30	0
+TWY700	KIAD	KSBA	1	2026-12-17	0
+TWY700	KSBA	KVNY	1	2026-12-20	0
+TWY700	KTEB	KVNY	1	2026-11-05	0
+TWY700	KVNY	KBCT	2	2026-12-25	0
+TWY700	KVNY	KBNA	1	2026-10-26	0
+TWY700	KVNY	KBWI	1	2026-12-13	0
+TWY700	KVNY	KDET	1	2026-11-21	0
+TWY704	CYUL	KDAL	1	2026-11-11	0
+TWY704	CYYZ	CYUL	1	2026-11-09	0
+TWY704	KAUS	KBUR	1	2026-12-11	0
+TWY704	KAUS	KCRQ	2	2026-11-27	0
+TWY704	KAUS	KDFW	2	2026-12-19	0
+TWY704	KAUS	KIAH	1	2026-12-09	0
+TWY704	KAUS	KLAS	1	2026-11-07	0
+TWY704	KAUS	KMIA	2	2026-11-17	0
+TWY704	KAUS	KVNY	2	2026-11-14	0
+TWY704	KBUR	KLAS	1	2026-12-12	0
+TWY704	KCRQ	KAUS	2	2026-11-28	0
+TWY704	KDAL	KAUS	1	2026-11-11	0
+TWY704	KDFW	KAUS	2	2026-12-20	0
+TWY704	KHPN	KAUS	1	2026-10-29	0
+TWY704	KIAH	KAUS	1	2026-12-10	0
+TWY704	KLAS	CYYZ	1	2026-11-09	0
+TWY704	KLAS	KAUS	1	2026-12-12	0
+TWY704	KMIA	KAUS	2	2026-11-26	0
+TWY704	KMIA	KTEB	1	2026-11-04	0
+TWY704	KNUQ	KAUS	1	2026-10-22	0
+TWY704	KONT	KAUS	1	2026-10-16	0
+TWY704	KTEB	KMIA	1	2026-11-04	0
+TWY704	KVNY	KAUS	1	2026-11-16	0
+TWY704	KVNY	KNUQ	1	2026-10-21	0
+TWY707	KCRQ	KSFO	1	2026-12-03	0
+TWY707	KDAL	KOAK	1	2026-11-13	0
+TWY707	KIAD	KSTS	1	2026-12-10	0
+TWY707	KLAS	KIAD	1	2026-12-07	0
+TWY707	KLAX	KOAK	1	2026-12-13	0
+TWY707	KOAK	KCRQ	1	2026-10-18	0
+TWY707	KOAK	KDAL	1	2026-11-12	0
+TWY707	KOAK	KLAX	1	2026-12-11	0
+TWY707	KOAK	KSBN	1	2026-11-23	0
+TWY707	KSBN	KOAK	1	2026-11-29	0
+TWY707	KSDM	KOAK	2	2026-11-03	0
+TWY707	KSTS	KLAS	1	2026-12-05	0
+TWY707	KSTS	KOAK	1	2026-12-10	0
+TWY707	MMTJ	KSNA	1	2026-11-02	0
+TWY71	KHPN	KSJC	1	2026-12-04	0
+TWY71	KIAD	KVNY	1	2026-11-12	0
+TWY71	KSJC	KIAD	2	2026-11-10	0
+TWY71	KVNY	KSJC	1	2026-11-13	0
+TWY711	KACY	KISP	1	2026-11-29	0
+TWY711	KBED	KISP	1	2026-11-01	0
+TWY711	KDJT	KISP	2	2026-11-23	0
+TWY711	KDJT	KMIA	1	2026-10-28	0
+TWY711	KDJT	KPDK	1	2026-11-02	0
+TWY711	KDJT	KTEB	1	2026-11-16	0
+TWY711	KIAD	KISP	1	2026-10-29	0
+TWY711	KIAH	KTEB	1	2026-10-16	0
+TWY711	KISP	KACY	1	2026-11-26	0
+TWY711	KISP	KBED	1	2026-10-30	0
+TWY711	KISP	KDJT	4	2026-11-15	0
+TWY711	KISP	KOPF	1	2026-11-19	0
+TWY711	KMIA	KTEB	1	2026-10-29	0
+TWY711	KOPF	KDJT	1	2026-11-22	0
+TWY711	KPDK	KISP	1	2026-11-02	0
+TWY711	KTEB	KIAD	1	2026-10-29	0
+TWY711	KTEB	KISP	2	2026-11-16	0
+TWY717	KAHN	KTPA	1	2026-11-28	0
+TWY717	KBAF	KOPF	1	2026-11-09	0
+TWY717	KBED	KBAF	1	2026-11-02	0
+TWY717	KCAE	KMMU	1	2026-11-22	0
+TWY717	KDJT	KHPN	1	2026-11-13	0
+TWY717	KDJT	KOPF	1	2026-11-15	0
+TWY717	KFLL	KTEB	1	2026-12-15	0
+TWY717	KHYA	KOPF	3	2026-12-21	0
+TWY717	KHYA	KTEB	1	2026-11-29	0
+TWY717	KMMU	KTEB	1	2026-11-22	0
+TWY717	KOPF	KDJT	1	2026-11-13	0
+TWY717	KOPF	KHYA	1	2026-11-28	0
+TWY717	KOPF	KPHL	1	2026-10-25	0
+TWY717	KOPF	KTEB	12	2026-12-17	1
+TWY717	KOPF	KTPA	2	2026-12-21	0
+TWY717	KPHL	KOPF	1	2026-10-26	0
+TWY717	KPVD	KTEB	1	2026-12-07	0
+TWY717	KSRQ	KTEB	1	2026-12-02	0
+TWY717	KTEB	KAHN	1	2026-11-28	0
+TWY717	KTEB	KBED	1	2026-11-02	0
+TWY717	KTEB	KFLL	1	2026-12-15	0
+TWY717	KTEB	KHYA	3	2026-12-21	0
+TWY717	KTEB	KOPF	9	2026-12-17	1
+TWY717	KTEB	KPVD	1	2026-12-06	0
+TWY717	KTEB	KSRQ	1	2026-11-30	0
+TWY717	KTPA	KCAE	1	2026-11-22	0
+TWY717	KTPA	KOPF	1	2026-11-28	0
+TWY717	KTPA	KTEB	1	2026-12-21	0
+TWY718	KDJT	KIAD	1	2026-10-25	0
+TWY718	KIAD	KTEB	1	2026-10-27	0
+TWY718	KLAS	KTEB	1	2026-11-01	0
+TWY718	KMDW	KTEB	1	2026-10-20	0
+TWY718	KOPF	KTEB	1	2026-11-08	0
+TWY718	KORL	KDJT	1	2026-10-23	0
+TWY718	KORL	KTEB	1	2026-11-19	0
+TWY718	KTEB	KIAD	1	2026-12-08	0
+TWY718	KTEB	KLAS	1	2026-10-29	0
+TWY718	KTEB	KMDW	1	2026-10-18	0
+TWY718	KTEB	KOPF	1	2026-11-07	0
+TWY718	KTEB	KORL	2	2026-11-18	0
+TWY722	KBED	KRST	1	2026-11-29	0
+TWY722	NZCH	PHOG	1	2026-11-02	0
+TWY73	KBED	KSJC	1	2026-10-18	0
+TWY73	KLGB	KSJC	2	2026-12-21	0
+TWY73	KLNK	KMRY	1	2026-11-14	0
+TWY73	KMRY	KLNK	1	2026-10-26	0
+TWY73	KMRY	KSJC	3	2026-12-20	0
+TWY73	KMRY	KVNY	1	2026-11-29	0
+TWY73	KSJC	KLGB	2	2026-12-20	0
+TWY73	KSJC	KMRY	3	2026-12-21	0
+TWY73	KVNY	KMRY	1	2026-12-01	0
+TWY740	CYYZ	KTEB	1	2026-12-20	0
+TWY740	KTEB	LFPB	1	2026-12-21	0
+TWY740	LFPB	KTEB	1	2026-12-23	0
+TWY75	KBED	KMVY	0		1
+TWY75	KMVY	KBED	0		1
+TWY750	KIAD	KTEB	1	2026-11-27	0
+TWY750	KTEB	KIAD	1	2026-11-27	0
+TWY750	KTEB	KSFO	1	2026-11-14	0
+TWY750	KTEB	LFSD	1	2026-12-02	0
+TWY750	KVGT	KTEB	1	2026-11-19	0
+TWY750	LFSD	KTEB	1	2026-12-06	0
+TWY750	LFSD	LIMZ	1	2026-12-03	0
+TWY750	LIMZ	LFSD	1	2026-12-05	0
+TWY76	KBCT	KBED	1	2026-12-25	0
+TWY76	KBCT	KFLL	1	2026-11-27	0
+TWY76	KBED	KBCT	2	2026-12-23	0
+TWY76	KBED	KDJT	5	2026-12-03	0
+TWY76	KBED	KMVY	0		1
+TWY76	KDJT	KBED	6	2026-12-18	0
+TWY76	KDJT	KIAD	1	2026-12-08	0
+TWY76	KDJT	KMVY	1	2026-11-18	0
+TWY76	KDJT	KPNE	2	2026-11-21	0
+TWY76	KFLL	KDJT	1	2026-11-27	0
+TWY76	KIAD	KDJT	1	2026-12-09	0
+TWY76	KMVY	KBED	1	2026-11-18	1
+TWY76	KMVY	KDJT	1	2026-11-13	0
+TWY76	KPNE	KDJT	2	2026-11-22	0
+TWY767	KAPA	KPRB	1	2026-10-21	0
+TWY767	KBJC	KOAK	1	2026-12-06	0
+TWY767	KIAD	KOAK	1	2026-12-10	0
+TWY767	KIWA	KOAK	1	2026-11-30	0
+TWY767	KLAS	KTEB	1	2026-10-21	0
+TWY767	KMSO	KOAK	1	2026-10-20	0
+TWY767	KOAK	KBJC	1	2026-12-06	0
+TWY767	KOAK	KIAD	1	2026-12-08	0
+TWY767	KOAK	KIWA	1	2026-10-25	0
+TWY767	KOAK	KMSO	1	2026-10-19	0
+TWY767	KOAK	KPRB	5	2026-12-22	0
+TWY767	KOAK	KTUS	1	2026-10-23	0
+TWY767	KOAK	KVGT	1	2026-10-19	0
+TWY767	KPRB	KLAS	1	2026-10-20	0
+TWY767	KPRB	KOAK	5	2026-12-22	0
+TWY767	KTEB	KAPA	1	2026-10-21	0
+TWY767	KTUS	KOAK	1	2026-10-25	0
+TWY767	KVGT	KOAK	1	2026-10-19	0
+TWY771	EGGW	KPIT	1	2026-12-04	0
+TWY771	EHAM	KPIT	1	2026-10-27	0
+TWY771	KBOS	KIAD	1	2026-11-18	0
+TWY771	KBOS	KPIT	1	2026-10-21	0
+TWY771	KFRG	KPIT	1	2026-12-04	0
+TWY771	KIAD	KPIT	1	2026-11-18	0
+TWY771	KMIA	KPIT	1	2026-11-06	0
+TWY771	KPDX	KPIT	1	2026-11-05	0
+TWY771	KPIT	EGGW	1	2026-12-01	0
+TWY771	KPIT	KBOS	2	2026-11-18	0
+TWY771	KPIT	KMIA	1	2026-11-06	0
+TWY771	KPIT	KPDX	1	2026-11-03	0
+TWY771	KPIT	KRYY	1	2026-12-04	0
+TWY771	KPIT	KTEB	2	2026-11-12	0
+TWY771	KPIT	LFPB	1	2026-10-22	0
+TWY771	KRYY	KFRG	1	2026-12-04	0
+TWY771	KTEB	KPIT	2	2026-11-12	0
+TWY771	LEMD	EHAM	1	2026-10-26	0
+TWY771	LFPB	LEMD	1	2026-10-26	0
+TWY774	KBTR	KOAK	1	2026-11-08	0
+TWY774	KBTR	KOPF	1	2026-12-07	0
+TWY774	KIAH	KLGB	1	2026-11-14	0
+TWY774	KLEB	KTEB	1	2026-10-18	0
+TWY774	KLGB	KOAK	2	2026-11-18	0
+TWY774	KMDW	KTEB	1	2026-10-20	0
+TWY774	KMRY	KOAK	1	2026-11-01	0
+TWY774	KOAK	KBTR	2	2026-12-07	0
+TWY774	KOAK	KIAH	1	2026-11-13	0
+TWY774	KOAK	KLGB	1	2026-11-09	0
+TWY774	KOAK	KOPF	1	2026-10-26	0
+TWY774	KOPF	KMRY	1	2026-10-30	0
+TWY774	KOPF	KOAK	1	2026-12-08	0
+TWY774	KTEB	KMDW	1	2026-10-19	0
+TWY774	KTEB	KOAK	1	2026-10-22	0
+TWY777	KBED	EDDS	1	2026-11-02	0
+TWY777	KBED	KDJT	1	2026-11-11	0
+TWY777	KBED	KTEB	2	2026-12-16	0
+TWY777	KBED	KTTN	1	2026-10-30	0
+TWY777	KBZN	KBED	1	2026-12-20	0
+TWY777	KDJT	KBED	2	2026-11-18	0
+TWY777	KTEB	KBED	1	2026-10-24	0
+TWY777	KTEB	KBZN	1	2026-12-16	0
+TWY777	KTTN	KBED	2	2026-11-30	0
+TWY78	KBQK	KTRI	1	2026-12-02	0
+TWY78	KTEB	KIAD	1	2026-11-12	0
+TWY78	KTEB	KLBB	1	2026-11-05	0
+TWY79	KBCT	KTMB	1	2026-12-18	0
+TWY79	KBED	KSHV	1	2026-10-19	0
+TWY79	KMSP	KPWK	1	2026-10-26	0
+TWY79	KOPF	KTPA	1	2026-10-29	0
+TWY79	KPWK	KBCT	1	2026-12-17	0
+TWY79	KPWK	KBED	1	2026-10-19	0
+TWY79	KPWK	KMSP	1	2026-10-26	0
+TWY79	KPWK	KOPF	1	2026-10-26	0
+TWY79	KPWK	KTEB	1	2026-11-05	0
+TWY79	KPWK	KTMB	1	2026-12-10	0
+TWY79	KSHV	KBED	1	2026-10-20	0
+TWY79	KTEB	KPWK	1	2026-11-06	0
+TWY79	KTMB	KPWK	2	2026-12-14	0
+TWY79	KTPA	KPWK	1	2026-10-29	0
+TWY80	KACY	KOKC	1	2026-10-16	0
+TWY80	KACY	KRKD	1	2026-10-18	0
+TWY80	KBDL	KPWK	1	2026-12-18	0
+TWY80	KDEN	KBZN	1	2026-11-29	0
+TWY80	KDEN	KMEM	1	2026-11-21	0
+TWY80	KDSM	KPHL	1	2026-10-22	0
+TWY80	KEWR	KPHL	1	2026-10-20	0
+TWY80	KEWR	KRKD	1	2026-10-23	0
+TWY80	KHPN	KRKD	2	2026-12-12	0
+TWY80	KHPN	KTUL	1	2026-12-09	0
+TWY80	KJAX	KDEN	1	2026-11-29	0
+TWY80	KLEX	KPWM	1	2026-11-28	0
+TWY80	KOKC	KACY	1	2026-10-18	0
+TWY80	KPHL	KDSM	1	2026-10-21	0
+TWY80	KPHL	KEWR	1	2026-10-23	0
+TWY80	KPWK	KRKD	1	2026-12-18	0
+TWY80	KPWM	KLEX	1	2026-11-22	0
+TWY80	KRKD	KACY	1	2026-10-16	0
+TWY80	KRKD	KBDL	1	2026-12-18	0
+TWY80	KRKD	KDEN	1	2026-11-20	0
+TWY80	KRKD	KEWR	1	2026-10-20	0
+TWY80	KRKD	KHPN	2	2026-12-08	0
+TWY80	KTUL	KHPN	1	2026-12-12	0
+TWY800	KLAS	KLAX	2	2026-11-18	0
+TWY800	KLAX	KLAS	2	2026-11-17	0
+TWY800	KLAX	KNUQ	1	2026-11-25	0
+TWY800	KLAX	KSFO	2	2026-12-10	0
+TWY800	KLAX	KSJC	1	2026-10-19	0
+TWY800	KLAX	KSLC	2	2026-12-24	0
+TWY800	KLAX	PHLI	1	2026-12-18	0
+TWY800	KNUQ	KLAX	1	2026-11-25	0
+TWY800	KOAK	KLAX	1	2026-10-23	0
+TWY800	KPTK	KLAX	1	2026-10-17	0
+TWY800	KSBP	KLAX	1	2026-11-22	0
+TWY800	KSFO	KLAX	2	2026-12-11	0
+TWY800	KSFO	KTEB	1	2026-10-21	0
+TWY800	KSJC	KSFO	1	2026-10-19	0
+TWY800	KSLC	KLAX	1	2026-12-23	0
+TWY800	KTEB	KOAK	1	2026-10-23	0
+TWY800	PHLI	KLAX	1	2026-12-20	0
+TWY81	KDJT	KVNY	1	2026-11-12	0
+TWY81	KGRR	KGYY	1	2026-10-28	0
+TWY81	KGYY	KLAS	1	2026-10-23	0
+TWY81	KGYY	KVNY	4	2026-12-12	0
+TWY81	KIAD	KOPF	1	2026-12-18	0
+TWY81	KLAS	KVNY	1	2026-10-24	0
+TWY81	KPDX	KLAS	1	2026-11-06	0
+TWY81	KPWK	KGRR	1	2026-10-27	0
+TWY81	KTEB	KDJT	1	2026-11-11	0
+TWY81	KVNY	KGYY	3	2026-12-07	0
+TWY81	KVNY	KIAD	1	2026-12-17	0
+TWY81	KVNY	KPWK	1	2026-10-26	0
+TWY81	KVNY	KTEB	2	2026-11-09	0
+TWY81	KVNY	PHNL	1	2026-11-20	0
+TWY81	PHNL	KVNY	1	2026-11-30	0
+TWY812	KLAX	KOAK	0		1
+TWY812	KOAK	KLAX	0		1
+TWY818	KBJC	KMDW	1	2026-10-29	0
+TWY818	KBJC	KOAK	2	2026-11-16	0
+TWY818	KBJC	KSBN	1	2026-11-21	0
+TWY818	KLIT	KSLC	1	2026-10-26	0
+TWY818	KOAK	KBJC	1	2026-11-12	0
+TWY818	KOAK	KVNY	1	2026-11-18	0
+TWY818	KRNO	KBJC	1	2026-11-19	0
+TWY818	KSLC	KBJC	2	2026-11-11	0
+TWY818	KTEB	KIAD	1	2026-12-09	0
+TWY818	KVNY	KRNO	1	2026-11-19	0
+TWY82	KGRB	KSRQ	1	2026-11-15	0
+TWY82	KSRQ	KGRB	1	2026-11-14	0
+TWY822	KAUS	KDAL	1	2026-11-10	0
+TWY822	KBED	KORD	1	2026-11-18	0
+TWY822	KDAL	KMDW	1	2026-11-10	0
+TWY822	KDAL	KOAK	1	2026-10-23	0
+TWY822	KFLL	KOAK	1	2026-12-14	0
+TWY822	KMDW	KOAK	1	2026-11-12	0
+TWY822	KMSP	KOPF	1	2026-10-20	0
+TWY822	KMSP	KTEB	1	2026-11-17	0
+TWY822	KOAK	KMSP	2	2026-11-17	0
+TWY822	KOAK	KPSP	1	2026-11-14	0
+TWY822	KOAK	KSAT	1	2026-11-09	0
+TWY822	KOAK	KVNY	2	2026-12-06	0
+TWY822	KOPF	KDAL	1	2026-10-22	0
+TWY822	KORD	KOAK	1	2026-11-19	0
+TWY822	KSAT	KAUS	1	2026-11-09	0
+TWY822	KSNA	KOAK	1	2026-11-06	0
+TWY822	KTEB	KBED	1	2026-11-18	0
+TWY822	KTEB	KFLL	1	2026-12-11	0
+TWY822	KTEB	KVNY	1	2026-11-05	0
+TWY822	KVNY	KSNA	1	2026-11-05	0
+TWY822	KVNY	KTEB	2	2026-12-07	0
+TWY823	KOAK	KPHL	1	2026-11-18	0
+TWY823	KOAK	KTEB	1	2026-11-03	0
+TWY823	KOPF	KOAK	2	2026-11-30	0
+TWY823	KTEB	KOAK	1	2026-11-05	0
+TWY823	KVNY	KOAK	1	2026-11-10	0
+TWY825	CYVR	KBED	1	2026-11-20	0
+TWY825	EGSS	LGAV	1	2026-11-12	0
+TWY825	KBDL	KHYA	1	2026-12-23	0
+TWY825	KBED	EGSS	1	2026-11-09	0
+TWY825	KBED	KBDL	1	2026-12-23	0
+TWY825	KBED	KDJT	1	2026-12-04	0
+TWY825	KBED	KGSO	1	2026-10-16	0
+TWY825	KBED	KMMU	1	2026-10-19	0
+TWY825	KBED	KOPF	1	2026-12-11	0
+TWY825	KBED	KRSW	1	2026-11-25	0
+TWY825	KBED	KTEB	1	2026-11-30	0
+TWY825	KBED	LFBZ	1	2026-10-26	0
+TWY825	KDJT	KBED	1	2026-12-06	0
+TWY825	KEWR	KBED	1	2026-10-24	0
+TWY825	KFLL	KBED	1	2026-12-14	0
+TWY825	KGSO	KBED	1	2026-10-16	0
+TWY825	KHYA	KBED	1	2026-12-23	0
+TWY825	KOPF	KFLL	1	2026-12-11	0
+TWY825	KRSW	KBED	1	2026-11-29	0
+TWY825	KTEB	KBED	1	2026-12-02	0
+TWY825	LEBL	LESO	1	2026-10-29	0
+TWY825	LEPA	KBED	1	2026-11-01	0
+TWY825	LESO	LEBL	1	2026-10-26	0
+TWY825	LESO	LEPA	1	2026-10-29	0
+TWY825	LGAV	VOBL	1	2026-11-12	0
+TWY828	KHPN	KOQU	1	2026-10-16	0
+TWY828	KIAD	KLGA	1	2026-12-17	0
+TWY828	KIAD	KRNO	1	2026-10-26	0
+TWY828	KLGA	KIAD	1	2026-12-21	0
+TWY828	KOPF	KIAD	1	2026-11-07	0
+TWY828	KOQU	KIAD	1	2026-10-17	0
+TWY828	KRNO	KTTN	1	2026-11-06	0
+TWY828	KTEB	KOPF	1	2026-11-07	0
+TWY828	KTTN	KTEB	1	2026-11-06	0
+TWY83	KIAD	KTEB	1	2026-11-06	0
+TWY831	CYVR	KBFI	1	2026-10-22	0
+TWY831	CYYZ	CYVR	1	2026-10-22	0
+TWY831	KBFI	KMRY	1	2026-10-22	0
+TWY831	KMCO	KSLC	1	2026-10-16	0
+TWY831	KMRY	CYYZ	1	2026-10-20	0
+TWY831	KMRY	KXNA	1	2026-10-27	0
+TWY831	KPHX	KMRY	1	2026-11-02	0
+TWY831	KSLC	KMRY	1	2026-10-16	0
+TWY831	KXNA	KMRY	1	2026-10-30	0
+TWY84	KBED	KVNY	1	2026-11-08	0
+TWY84	KBFI	KVNY	1	2026-11-03	0
+TWY84	KBZN	KRIC	1	2026-12-15	0
+TWY84	KCMA	KRNO	1	2026-12-13	0
+TWY84	KCMA	KVNY	4	2026-12-25	0
+TWY84	KDEN	KTTN	1	2026-11-21	0
+TWY84	KOAK	KVNY	2	2026-12-03	0
+TWY84	KONT	KCMA	1	2026-12-10	0
+TWY84	KONT	KORL	1	2026-12-03	0
+TWY84	KORL	KONT	1	2026-12-10	0
+TWY84	KRIC	KCMA	1	2026-12-15	0
+TWY84	KRNO	KSGU	1	2026-12-14	0
+TWY84	KSGU	KBZN	1	2026-12-14	0
+TWY84	KTTN	KCMA	1	2026-11-22	0
+TWY84	KVNY	KBED	1	2026-11-05	0
+TWY84	KVNY	KBFI	1	2026-11-02	0
+TWY84	KVNY	KBZN	1	2026-12-25	0
+TWY84	KVNY	KCMA	2	2026-11-08	0
+TWY84	KVNY	KOAK	2	2026-12-02	0
+TWY84	KVNY	KONT	1	2026-12-03	0
+TWY844	KBCT	KHPN	1	2026-11-01	0
+TWY844	KBZN	KHPN	1	2026-10-18	0
+TWY844	KHPN	KBCT	1	2026-10-31	0
+TWY844	KHPN	KLAX	1	2026-11-19	0
+TWY844	KHPN	KORL	2	2026-10-24	0
+TWY844	KHPN	KSJC	1	2026-12-14	0
+TWY844	KIAD	KAPA	1	2026-12-21	0
+TWY844	KLAX	KHPN	1	2026-11-20	0
+TWY844	KORL	KHPN	2	2026-10-24	0
+TWY844	KRDU	KSJC	1	2026-11-06	0
+TWY844	KSJC	KTEB	1	2026-12-16	0
+TWY844	KSJC	KTUS	1	2026-11-06	0
+TWY844	KTUS	KHPN	1	2026-11-06	0
+TWY847	KBED	KBNA	1	2026-12-08	0
+TWY847	KBED	KJFK	2	2026-11-06	0
+TWY847	KBED	KLGA	2	2026-12-02	0
+TWY847	KBED	KMKC	1	2026-11-30	0
+TWY847	KBNA	KMKC	1	2026-12-08	0
+TWY847	KJFK	KBED	2	2026-11-07	0
+TWY847	KLGA	KBED	2	2026-12-02	0
+TWY847	KMKC	KBED	2	2026-12-10	0
+TWY85	KAPA	KOAK	1	2026-10-27	0
+TWY85	KBJC	KOAK	1	2026-11-15	0
+TWY85	KLAS	KOAK	1	2026-11-19	0
+TWY85	KLYH	KVNY	1	2026-10-24	0
+TWY85	KOAK	KAPA	1	2026-10-26	0
+TWY85	KOAK	KBJC	2	2026-11-12	0
+TWY85	KOAK	KGJT	1	2026-12-11	0
+TWY85	KOAK	KLAS	1	2026-11-19	0
+TWY85	KOAK	KPHL	1	2026-11-16	0
+TWY85	KOAK	KSAN	1	2026-11-04	0
+TWY85	KOAK	KSNA	1	2026-10-30	0
+TWY85	KOAK	KSTS	1	2026-11-29	0
+TWY85	KOAK	KVNY	1	2026-10-21	0
+TWY85	KOPF	KSTS	1	2026-12-03	0
+TWY85	KPHL	KSUS	1	2026-11-17	0
+TWY85	KSAN	KOAK	1	2026-11-06	0
+TWY85	KSNA	KUOX	1	2026-10-30	0
+TWY85	KSTS	KOAK	1	2026-12-03	0
+TWY85	KSTS	KTEB	1	2026-11-29	0
+TWY85	KSUS	KOAK	1	2026-11-18	0
+TWY85	KTEB	KOPF	1	2026-12-01	0
+TWY85	KVNY	KOAK	1	2026-10-24	0
+TWY85	KVNY	KPNE	1	2026-10-22	0
+TWY850	KDJT	KHPN	1	2026-12-07	0
+TWY850	KDJT	KSBA	1	2026-12-23	0
+TWY850	KDJT	KTEB	2	2026-11-05	0
+TWY850	KDJT	LFPB	1	2026-12-14	0
+TWY850	KFLL	KDJT	1	2026-12-17	0
+TWY850	KFXE	KDJT	1	2026-11-09	0
+TWY850	KFXE	KFLL	1	2026-12-17	0
+TWY850	KHPN	KDJT	1	2026-12-08	0
+TWY850	KTEB	KDJT	1	2026-10-30	0
+TWY850	KTEB	KFXE	1	2026-11-07	0
+TWY850	LFPB	KFXE	1	2026-12-16	0
+TWY86	KBDR	KFRG	1	2026-12-16	0
+TWY86	KFRG	KBDR	1	2026-12-16	0
+TWY86	KFRG	KIAD	2	2026-12-04	0
+TWY86	KIAD	KFRG	1	2026-10-26	0
+TWY86	KIAD	KTEB	1	2026-12-04	0
+TWY86	KTEB	KFRG	1	2026-12-04	0
+TWY87	KBED	KBOS	1	2026-10-18	0
+TWY87	KBOS	KBED	1	2026-10-16	0
+TWY87	KBOS	KNUQ	1	2026-10-18	0
+TWY87	KMRY	KNUQ	2	2026-12-07	0
+TWY87	KNUQ	KBOS	1	2026-10-16	0
+TWY87	KNUQ	KMRY	3	2026-12-07	0
+TWY882	KCCR	KTEB	1	2026-12-07	0
+TWY882	KCCR	KTRM	1	2026-12-11	0
+TWY882	KLAS	KTRM	1	2026-12-13	0
+TWY882	KSLC	KCCR	1	2026-12-07	0
+TWY882	KTEB	KCCR	1	2026-12-11	0
+TWY882	KTRM	KLAS	1	2026-12-13	0
+TWY882	KTRM	KSLC	1	2026-12-22	0
+TWY882	KYIP	KSLC	1	2026-11-25	0
+TWY887	KAUS	KLAX	1	2026-11-22	0
+TWY887	KAUS	KOAK	6	2026-12-16	0
+TWY887	KAUS	KTEB	1	2026-12-05	0
+TWY887	KOAK	KAUS	6	2026-12-19	0
+TWY887	KTEB	KAUS	1	2026-12-08	0
+TWY888	KABR	KFAR	3	2026-12-03	0
+TWY888	KAEX	KABR	1	2026-12-03	0
+TWY888	KAFW	KAUS	1	2026-10-27	0
+TWY888	KAUS	KDAL	2	2026-10-29	0
+TWY888	KAUS	KNUQ	1	2026-10-28	0
+TWY888	KBHM	KDAL	1	2026-11-21	0
+TWY888	KBHM	KRDU	1	2026-11-17	0
+TWY888	KDAL	KAFW	1	2026-10-27	0
+TWY888	KDAL	KAUS	1	2026-10-25	0
+TWY888	KDAL	KBHM	1	2026-11-17	0
+TWY888	KDAL	KFAR	1	2026-12-03	0
+TWY888	KDAL	KICT	2	2026-12-01	0
+TWY888	KDAL	KTEB	2	2026-11-04	0
+TWY888	KFAR	KABR	1	2026-11-18	0
+TWY888	KFAR	KAEX	1	2026-12-01	0
+TWY888	KFAR	KDAL	2	2026-12-04	0
+TWY888	KFAR	KICT	1	2026-11-13	0
+TWY888	KFAR	KRDU	1	2026-11-20	0
+TWY888	KICT	KABR	1	2026-12-01	0
+TWY888	KICT	KDAL	1	2026-11-13	0
+TWY888	KICT	KFAR	1	2026-11-13	0
+TWY888	KNUQ	KAUS	1	2026-10-29	0
+TWY888	KRDU	KFAR	1	2026-11-18	0
+TWY888	KSAT	KDAL	1	2026-10-17	0
+TWY888	KTEB	KDAL	2	2026-11-05	0
+TWY89	KATW	KLAS	1	2026-10-31	0
+TWY89	KLAS	KMIA	1	2026-11-10	0
+TWY89	KLAS	KNUQ	7	2026-12-14	0
+TWY89	KLAS	KOAK	1	2026-12-13	0
+TWY89	KLAS	KSFO	1	2026-12-04	0
+TWY89	KLAS	KTEB	2	2026-12-22	0
+TWY89	KMIA	KLAS	1	2026-11-13	0
+TWY89	KMRY	KLAS	1	2026-11-06	0
+TWY89	KNUQ	KLAS	7	2026-12-17	0
+TWY89	KNUQ	KMRY	1	2026-11-06	0
+TWY89	KOAK	KLAS	1	2026-12-13	0
+TWY89	KSFO	KLAS	1	2026-12-04	0
+TWY89	KTEB	KLAS	1	2026-12-24	0
+TWY89	KTEB	KNUQ	1	2026-12-03	0
+TWY898	KLAS	KSTS	2	2026-11-10	0
+TWY898	KSTS	KLAS	2	2026-11-06	0
+TWY898	KSTS	KTRK	1	2026-11-02	0
+TWY898	KSTS	KWJF	1	2026-12-22	0
+TWY898	KTRK	KSTS	1	2026-10-17	0
+TWY90	KAPF	KBNA	1	2026-11-08	0
+TWY90	KBNA	KAPF	1	2026-11-07	0
+TWY90	KBNA	KCMI	2	2026-10-22	0
+TWY90	KBNA	KDTW	1	2026-11-14	0
+TWY90	KBNA	KPHX	1	2026-11-18	0
+TWY90	KBNA	KRDG	1	2026-12-23	0
+TWY90	KCMI	KBNA	2	2026-11-20	0
+TWY90	KCMI	KLAS	1	2026-10-22	0
+TWY90	KDTW	KHOU	1	2026-11-14	0
+TWY90	KHOU	MMGL	1	2026-11-14	0
+TWY90	KJAC	KBNA	1	2026-10-18	0
+TWY90	KLAS	KMDW	1	2026-10-23	0
+TWY90	KLAS	KSJC	1	2026-10-23	0
+TWY90	KMDW	KBNA	2	2026-12-06	0
+TWY90	KPHX	KCMI	1	2026-11-20	0
+TWY90	KRDG	KBNA	1	2026-12-23	0
+TWY90	KSJC	KLAS	1	2026-10-23	0
+TWY90	MMGL	KBNA	1	2026-11-15	0
+TWY90	TJSJ	KBNA	1	2026-12-03	0
+TWY901	KMIA	KSJC	1	2026-10-29	0
+TWY901	KMOD	KSJC	1	2026-10-24	0
+TWY901	KSJC	KMIA	1	2026-10-25	0
+TWY901	KSJC	KMOD	2	2026-10-29	0
+TWY917	KPGV	KBAF	1	2026-10-26	0
+TWY917	KRDU	KPGV	1	2026-10-22	0
+TWY92	KAPA	KVNY	1	2026-10-27	0
+TWY92	KCMA	KAPA	1	2026-10-24	0
+TWY92	KMRY	KVNY	1	2026-12-09	0
+TWY92	KTEB	KBKL	1	2026-11-29	0
+TWY92	KTEB	KMDW	1	2026-11-13	0
+TWY92	KVNY	KMRY	1	2026-12-07	0
+TWY925	EGSS	KBED	1	2026-11-12	0
+TWY925	KBDL	KBED	1	2026-12-25	0
+TWY925	KBED	EGSS	1	2026-11-10	0
+TWY925	KBED	KFTY	1	2026-10-27	0
+TWY925	KBED	KGSO	1	2026-10-18	0
+TWY925	KBED	KHYA	1	2026-12-25	0
+TWY925	KBED	KOPF	1	2026-12-01	0
+TWY925	KBED	KSGJ	1	2026-11-15	0
+TWY925	KBED	KTEB	1	2026-11-05	0
+TWY925	KFTY	KTEB	1	2026-10-28	0
+TWY925	KGSO	KBED	1	2026-10-19	0
+TWY925	KHYA	KBDL	1	2026-12-25	0
+TWY925	KJAC	KBED	1	2026-12-19	0
+TWY925	KOPF	KBED	1	2026-12-01	0
+TWY925	KSGJ	KBED	1	2026-11-18	0
+TWY925	KSWF	KTEB	1	2026-11-05	0
+TWY925	KTEB	KBED	2	2026-11-06	0
+TWY925	KTEB	KSWF	1	2026-11-05	0
+TWY928	EDDF	EDDL	1	2026-12-16	0
+TWY928	EDDL	EGGW	1	2026-12-16	0
+TWY928	EGGW	KBED	3	2026-12-20	0
+TWY928	EKCH	LFST	1	2026-12-15	0
+TWY928	KBDL	KBED	1	2026-11-05	0
+TWY928	KBED	EGGW	1	2026-10-21	0
+TWY928	KBED	EKCH	1	2026-12-14	0
+TWY928	KBED	KBDL	1	2026-11-05	0
+TWY928	KBED	KBWI	1	2026-11-25	0
+TWY928	KBED	KCVG	1	2026-11-03	0
+TWY928	KBED	KDJT	1	2026-11-12	0
+TWY928	KBED	KIAD	1	2026-11-10	0
+TWY928	KBED	KLGA	3	2026-11-09	0
+TWY928	KBED	KSBA	1	2026-12-06	0
+TWY928	KBWI	KBED	1	2026-11-27	0
+TWY928	KCHO	KBED	1	2026-10-16	0
+TWY928	KCVG	KMKC	1	2026-11-04	0
+TWY928	KIAD	KBED	1	2026-11-11	0
+TWY928	KLGA	KBED	4	2026-11-30	0
+TWY928	KMKC	KBED	1	2026-11-05	0
+TWY928	KMVY	KBED	1	2026-10-31	0
+TWY928	KSBA	KBED	1	2026-12-12	0
+TWY928	LFST	EDDF	1	2026-12-15	0
+TWY930	KABE	KMMU	1	2026-12-04	0
+TWY930	KMMU	KABE	1	2026-12-04	0
+TWY930	KMMU	KLGA	1	2026-12-23	0
+TWY94	KBDL	KTEB	1	2026-12-09	0
+TWY94	KBED	KTEB	1	2026-12-14	0
+TWY94	KFLL	KTEB	1	2026-12-14	0
+TWY94	KTEB	KBDL	2	2026-12-14	0
+TWY94	KTEB	KBED	1	2026-12-14	0
+TWY94	KTEB	KFLL	1	2026-12-10	0
+TWY943	KBUR	KSJC	1	2026-11-19	0
+TWY943	KBUR	KTEB	1	2026-11-16	0
+TWY943	KLAX	KSJC	3	2026-11-29	0
+TWY943	KMRY	KLAX	1	2026-10-29	0
+TWY943	KSJC	KBUR	1	2026-11-16	0
+TWY943	KSJC	KLAX	2	2026-11-28	0
+TWY943	KSJC	KMRY	2	2026-10-29	0
+TWY943	KSJC	KTEB	2	2026-12-08	0
+TWY943	KTEB	KBUR	1	2026-11-19	0
+TWY943	KTEB	KSJC	2	2026-12-10	0
+TWY944	EGLF	EGTK	1	2026-10-28	0
+TWY944	EGTK	LEMD	1	2026-11-11	0
+TWY944	EINN	KOAK	1	2026-11-16	0
+TWY944	KBFI	EGLF	1	2026-10-28	0
+TWY944	KBFI	KSJC	2	2026-10-18	0
+TWY944	KMCC	KSFO	2	2026-12-19	0
+TWY944	KMCC	KSJC	1	2026-10-26	0
+TWY944	KOAK	KMCC	1	2026-11-16	0
+TWY944	KRNO	KBFI	1	2026-10-18	0
+TWY944	KSFO	KMCC	1	2026-11-30	0
+TWY944	KSJC	KBFI	1	2026-10-27	0
+TWY944	KSJC	KMCC	1	2026-10-18	0
+TWY944	LIRQ	EINN	1	2026-11-15	0
+TWY95	KDJT	KOPF	1	2026-10-28	0
+TWY95	KMRY	KSJC	1	2026-10-29	0
+TWY95	KOPF	KMRY	1	2026-10-29	0
+TWY95	KSEA	KSJC	1	2026-12-06	0
+TWY95	KSGJ	KDJT	1	2026-10-28	0
+TWY95	KSJC	EDDM	1	2026-11-20	0
+TWY95	KSJC	KAGS	1	2026-12-17	0
+TWY95	KSJC	KSGJ	1	2026-10-28	0
+TWY95	KSJC	KSLC	1	2026-11-06	0
+TWY95	KSJC	KYIP	1	2026-10-22	0
+TWY95	KSLC	KSJC	1	2026-11-06	0
+TWY95	KYIP	KSJC	1	2026-10-23	0
+TWY95	LEMG	LEZL	1	2026-12-05	0
+TWY96	EGCC	EGGW	1	2026-11-24	0
+TWY96	EHAM	KBWI	1	2026-11-26	0
+TWY96	KAGS	KBWI	1	2026-11-10	0
+TWY96	KAZO	KBWI	1	2026-12-09	0
+TWY96	KBAF	KBWI	2	2026-12-15	0
+TWY96	KBWI	KAZO	1	2026-12-09	0
+TWY96	KBWI	KBAF	2	2026-12-13	0
+TWY96	KBWI	KDJT	1	2026-11-18	0
+TWY96	KBWI	KLAS	1	2026-12-08	0
+TWY96	KBWI	KOPF	1	2026-12-18	0
+TWY96	KBWI	KPHL	1	2026-11-08	0
+TWY96	KBWI	KSBN	1	2026-11-07	0
+TWY96	KBWI	KTEB	4	2026-12-12	0
+TWY96	KDJT	KBWI	1	2026-11-20	0
+TWY96	KLAS	KBWI	1	2026-12-09	0
+TWY96	KMMU	KBWI	1	2026-11-07	0
+TWY96	KOPF	KBWI	1	2026-12-22	0
+TWY96	KPHL	KAGS	1	2026-11-08	0
+TWY96	KSBN	KBWI	1	2026-11-08	0
+TWY96	KTEB	KBWI	5	2026-12-13	0
+TWY967	KCYS	KSFO	1	2026-10-22	0
+TWY967	KICT	KSAF	1	2026-12-14	0
+TWY967	KLNK	KMDW	1	2026-10-25	0
+TWY967	KMDW	KCYS	1	2026-10-22	0
+TWY967	KMDW	KICT	1	2026-10-26	0
+TWY967	KRNO	KMDW	1	2026-10-21	0
+TWY967	KSFO	KLNK	1	2026-10-25	0
+TWY983	KBNA	KDPA	1	2026-12-17	0
+TWY983	KBNA	KMDW	4	2026-12-21	0
+TWY983	KCMI	KSTS	1	2026-11-06	0
+TWY983	KCMI	MMHO	1	2026-11-23	0
+TWY983	KDPA	KCMI	1	2026-10-21	0
+TWY983	KHYR	KCMI	2	2026-11-14	0
+TWY983	KMDW	KBNA	5	2026-12-21	0
+TWY983	KSLC	KCMI	1	2026-11-11	0
+TWY983	KSTS	KCMI	1	2026-11-08	0
+TWY989	EDDB	KHPN	1	2026-10-21	0
+TWY989	EINN	OTBD	1	2026-10-26	0
+TWY989	KAPF	KRSW	1	2026-10-18	0
+TWY989	KFRG	KTEB	3	2026-11-30	0
+TWY989	KHPN	KFRG	1	2026-10-21	0
+TWY989	KIAD	KFRG	1	2026-12-01	0
+TWY989	KRSW	EDDB	1	2026-10-19	0
+TWY989	KSFO	KTEB	1	2026-10-16	0
+TWY989	KTEB	EINN	1	2026-10-25	0
+TWY989	KTEB	KAPF	1	2026-10-17	0
+TWY989	KTEB	KFRG	1	2026-11-05	0
+TWY989	KTEB	KIAD	1	2026-11-30	0
+TWY989	OKKK	OMAD	1	2026-10-28	0
+TWY989	OMAD	VHHH	1	2026-10-30	0
+TWY989	OTBD	OKKK	1	2026-10-27	0
+TWY99	KAPA	KFNL	1	2026-12-17	0
+TWY99	KAPA	KTEB	1	2026-11-18	0
+TWY99	KBED	KOPF	1	2026-11-22	0
+TWY99	KFNL	KAPA	1	2026-12-25	0
+TWY99	KFNL	PHOG	1	2026-12-17	0
+TWY99	KOPF	KTEB	1	2026-11-29	0
+TWY99	KSPI	KAPA	1	2026-11-14	0
+TWY99	KTEB	KBED	1	2026-11-20	0

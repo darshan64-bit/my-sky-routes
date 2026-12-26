@@ -1,0 +1,43 @@
+airport	iata	latitude	longitude	country	city	name
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+OIAW	AWZ	31.3364	48.7638	IR	Ahwaz	Qasem Soleimani International Airport
+OIBK	KIH	26.5254	53.9805	IR	Kish Island	Kish International Airport
+OIFM	IFN	32.7551	51.8839	IR	Isfahan	Isfahan Shahid Beheshti International Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OIII	THR	35.6892	51.3144	IR	Tehran	Mehrabad International Airport
+OIKB	BND	27.2183	56.3778	IR	Bandar Abbas	Bandar Abbas International Airport
+OIKK	KER	30.2713	56.9497	IR	Kerman	Ayatollah Hashemi Rafsanjani International Airport
+OIKQ	GSM	26.7546	55.9024	IR	Dayrestan	Qeshm International Airport
+OIMM	MHD	36.2348	59.6429	IR	Mashhad	Mashhad International Airport
+OIZH	ZAH	29.4757	60.9062	IR	Zahedan	Zahedan International Airport
+ORNI	NJF	31.9911	44.4050	IQ	Najaf	Al Najaf International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+UZTT	TAS	41.2579	69.2812	UZ	Tashkent	Tashkent International Airport
+
+flight	from	to	days	last	listed
+IZG3001	OIIE	LTBA	0		1
+IZG3005	OIIE	LTBA	0		1
+IZG3020	OIIE	ORNI	0		1
+IZG3021	ORNI	OIIE	0		1
+IZG3022	OIIE	ORNI	0		1
+IZG3042	ORNI	OIKK	0		1
+IZG3051	UZTT	OIIE	0		1
+IZG3084	UGTB	OIIE	0		1
+IZG3096	ORNI	OIIE	0		1
+IZG3098	ORNI	OIIE	0		1
+IZG3099	OIIE	ORNI	0		1
+IZG4002	OIBK	OIII	0		1
+IZG4004	OIFM	OIBK	0		1
+IZG4014	OIBK	OIII	0		1
+IZG4018	OIKB	OIII	0		1
+IZG4019	OIII	OIKB	0		1
+IZG4020	OIAW	OIII	0		1
+IZG4021	OIII	OIAW	0		1
+IZG4034	OIKQ	OIII	0		1
+IZG4035	OIII	OIKQ	0		1
+IZG4040	OIMM	OIII	0		1
+IZG4049	OIII	OIZH	0		1
+IZG4050	OIBK	OIII	0		1
+IZG4051	OIII	OIBK	0		1
+IZG4070	OIBK	OIII	0		1
+IZG4071	OIII	OIBK	0		1

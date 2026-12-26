@@ -1,0 +1,56 @@
+airport	iata	latitude	longitude	country	city	name
+CYUL	YUL	45.4678	-73.7423	CA	Montréal	Montreal / Pierre Elliott Trudeau International Airport
+DTMB	MIR	35.7581	10.7547	TN	Monastir	Monastir Habib Bourguiba International Airport
+DTNH	NBE	36.0758	10.4386	TN	Enfidha	Enfidha - Hammamet International Airport
+DTTA	TUN	36.8510	10.2272	TN	Tunis	Tunis Carthage International Airport
+DTTJ	DJE	33.8737	10.7773	TN	Djerba	Djerba Zarzis International Airport
+DTTX	SFA	34.7180	10.6910	TN	Sfax	Sfax Thyna International Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EGNT	NCL	55.0380	-1.6896	GB	Newcastle	Newcastle International Airport
+EPLL	LCJ	51.7219	19.3981	PL	Łódź	Łódź Władysław Reymont Airport
+EPWR	WRO	51.1037	16.8821	PL	Wrocław	Copernicus Wrocław Airport
+HLLT	TIP	32.6635	13.1590	LY	Tripoli	Tripoli International Airport
+LFBO	TLS	43.6291	1.3638	FR	Toulouse	Toulouse-Blagnac Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LFPO	ORY	48.7295	2.3590	FR	Paris	Paris-Orly Airport
+LFRS	NTE	47.1532	-1.6107	FR	Nantes	Nantes Atlantique Airport
+LJLJ	LJU	46.2237	14.4576	SI	Ljubljana	Ljubljana Jože Pučnik Airport
+
+flight	from	to	days	last	listed
+SYA100	DTTX	LFPG	0		1
+SYA101	LFPG	DTTX	0		1
+SYA104	DTTA	LFPG	0		1
+SYA105	LFPG	DTTA	0		1
+SYA108	DTTA	LFPG	0		1
+SYA109	LFPG	DTMB	0		1
+SYA110	DTTJ	LFPG	0		1
+SYA111	LFPG	DTTJ	0		1
+SYA1123	LFPG	DTTJ	0		1
+SYA250	DTTX	HLLT	0		1
+SYA251	HLLT	DTTX	0		1
+SYA3110	DTTJ	LFPG	0		1
+SYA3111	LFPG	DTTJ	0		1
+SYA3112	DTMB	LFPG	0		1
+SYA3450	DTMB	EPWR	0		1
+SYA3461	DTMB	EPLL	0		1
+SYA3597	LJLJ	DTTJ	0		1
+SYA3700	DTTJ	LFPG	0		1
+SYA3702	DTTJ	LFPG	0		1
+SYA3703	DTTJ	LFPG	0		1
+SYA6112	DTMB	LFPG	0		1
+SYA6113	LFPG	DTMB	0		1
+SYA6126	DTMB	LFRS	0		1
+SYA6198	DTTA	LFPG	0		1
+SYA6199	LFPG	DTTJ	0		1
+SYA6442	DTMB	LFRS	0		1
+SYA6458	DTNH	EGNT	0		1
+SYA699	CYUL	DTTA	0		1
+SYA7080	DTTJ	LFBO	0		1
+SYA7081	LFBO	DTTJ	0		1
+SYA7126	DTTJ	LFRS	0		1
+SYA7127	LFRS	DTTJ	0		1
+SYA7133	LFRS	DTTJ	0		1
+SYA810	DTTA	LFPO	0		1
+SYA8440	DTTA	LFPG	0		1
+SYA900	HLLT	LFPG	0		1
+SYA913	EGKK	HLLT	0		1

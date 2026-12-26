@@ -1,0 +1,35 @@
+airport	iata	latitude	longitude	country	city	name
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SCEL	SCL	-33.3930	-70.7858	CL	Santiago	Comodoro Arturo Merino Benítez International Airport
+SVMC	MAR	10.5575	-71.7293	VE	Maracaibo	La Chinita International Airport
+SVMG	PMV	10.9126	-63.9666	VE	Isla Margarita	Del Caribe Santiago Mariño International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+SVPR	PZO	8.2885	-62.7604	VE	Puerto Ordaz-Ciudad Guayana	General Manuel Carlos Piar International Airport
+SVSO	STD	7.5654	-72.0351	VE	Santo Domingo	Mayor Buenaventura Vivas International Airport
+SVVA	VLN	10.1497	-67.9284	VE	Valencia	Arturo Michelena International Airport
+
+flight	from	to	days	last	listed
+ETR8013	SVMI	SVMG	0		1
+ETR8014	SVMG	SVMI	0		1
+ETR8215	SVMI	SVPR	0		1
+ETR8216	SVPR	SVMI	0		1
+ETR823	SVMI	SVPR	0		1
+ETR824	SVPR	SVMI	0		1
+ETR8314	SVMG	SVMI	0		1
+ETR8357	SVMI	SVMC	0		1
+ETR8361	SVMI	SVSO	0		1
+ETR8362	SVSO	SVMI	0		1
+ETR8479	SVMI	MPTO	0		1
+ETR8568	SAEZ	SVMI	0		1
+ETR8569	SVMI	SAEZ	0		1
+ETR8594	LEMD	SVMI	0		1
+ETR8595	SVMI	LEMD	0		1
+ETR8619	SVMI	SVPR	0		1
+ETR870	SCEL	SVMI	0		1
+ETR871	SVMI	SCEL	0		1
+ETR8810	SVMC	SVMI	0		1
+ETR894	LEMD	SVMI	0		1
+ETR895	SVVA	LEMD	0		1
+ETR896	SVMI	LEMD	0		1

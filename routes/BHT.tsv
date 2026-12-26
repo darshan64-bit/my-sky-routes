@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EGPH	EDI	55.9501	-3.3723	GB	Edinburgh	Edinburgh Airport
+
+flight	from	to	days	last	listed
+BHT18V	EGLL	EGPH	0		1

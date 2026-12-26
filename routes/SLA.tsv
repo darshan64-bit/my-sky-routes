@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+RKNY	YNY	38.0605	128.6698	KR	Sokcho / Gangneung	Yangyang International Airport
+RKSI	ICN	37.4691	126.4510	KR	Seoul	Incheon International Airport
+RPLC	CRK	15.1860	120.5600	PH	Angeles City	Clark International Airport / Clark Air Base
+RPVM	CEB	10.3093	123.9797	PH	Lapu-Lapu City	Mactan Cebu International Airport
+ZYHB	HRB	45.6234	126.2500	CN	Harbin	Harbin Taiping International Airport
+
+flight	from	to	days	last	listed
+SLA10	RPVM	RKSI	0		1
+SLA4	RPLC	RKSI	0		1
+SLA826	ZYHB	RKNY	0		1
+SLA9	RKSI	RPVM	0		1

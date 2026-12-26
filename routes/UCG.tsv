@@ -1,0 +1,34 @@
+airport	iata	latitude	longitude	country	city	name
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+MDSD	SDQ	18.4297	-69.6689	DO	Santo Domingo	Las Américas International Airport
+MMSM	NLU	19.7438	-99.0151	MX	Reyes Acozac	Felipe Ángeles International Airport
+MMVR	VER	19.1396	-96.1886	MX	Veracruz	General Heriberto Jara International Airport
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+MROC	SJO	9.9939	-84.2088	CR	San Jose	Juan Santamaría International Airport
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SCEL	SCL	-33.3930	-70.7858	CL	Santiago	Comodoro Arturo Merino Benítez International Airport
+SEGU	GYE	-2.1574	-79.8836	EC	Guayaquil	José Joaquín de Olmedo International Airport
+SEQM	UIO	-0.1254	-78.3543	EC	Quito	Mariscal Sucre International Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+TNCC	CUR	12.1889	-68.9598	CW	Willemstad	Hato International Airport
+
+flight	from	to	days	last	listed
+UCG210	MPTO	SKBO	1	2026-10-24	0
+UCG211	SKBO	MPTO	6	2026-11-15	1
+UCG246	SKBO	SVMI	0		1
+UCG247	SVMI	SKBO	0		1
+UCG253	SKBO	MDPC	0		1
+UCG280	SKBO	SPJC	1	2026-11-28	0
+UCG301	SPJC	MPTO	0		1
+UCG320	MPTO	SEGU	0		1
+UCG330	SCEL	SAEZ	1	2026-11-28	0
+UCG335	SEQM	SPJC	1	2026-11-25	0
+UCG598	MMSM	MMVR	1	2026-11-04	0
+UCG808	TNCC	MDSD	0		1
+UCG812	SKBO	MDSD	0		1
+UCG813	MDSD	TNCC	0		1
+UCG842	MROC	MPTO	0		1
+UCG970	MPTO	TNCC	0		1
+UCG972	TNCC	MPTO	0		1

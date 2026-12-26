@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+EPGD	GDN	54.3776	18.4662	PL	Gdańsk	Gdańsk Lech Wałęsa Airport
+EPWR	WRO	51.1037	16.8821	PL	Wrocław	Copernicus Wrocław Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+LDDU	DBV	42.5622	18.2655	HR	Dubrovnik	Dubrovnik Ruđer Bošković Airport
+
+flight	from	to	days	last	listed
+BGY1936	HESH	EPGD	0		1
+BGY2202	LDDU	EPWR	0		1

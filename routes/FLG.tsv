@@ -1,0 +1,43 @@
+airport	iata	latitude	longitude	country	city	name
+VAGD	GDB	21.5268	80.2903	IN	Gondia	Gondia Airport
+VAID	IDR	22.7214	75.8005	IN	Indore	Devi Ahilya Bai Holkar International Airport
+VEAT	IXA	23.8870	91.2404	IN	Agartala	Agartala - Maharaja Bir Bikram Airport
+VECC	CCU	22.6540	88.4476	IN	Kolkata	Netaji Subhash Chandra Bose International Airport
+VEGT	GAU	26.1067	91.5852	IN	Guwahati	Lokpriya Gopinath Bordoloi International Airport
+VEMN	DIB	27.4839	95.0169	IN	Dibrugarh	Dibrugarh Airport
+VEPT	PAT	25.5913	85.0880	IN	Patna	Jay Prakash Narayan Airport
+VERU	RUP	26.1419	89.9079	IN	Kokrajhar	Rupsi Airport
+VIBT	BUP	30.2701	74.7558	IN	Bathinda	Bhatinda Air Force Station
+VIDX	HDO	28.7077	77.3589	IN	Ghaziabad	Hindon Airport / Hindon Air Force Station
+VILD	LUH	30.8547	75.9526	IN	Ludhiana	Ludhiana Airport
+VOHS	HYD	17.2313	78.4299	IN	Hyderabad	Rajiv Gandhi International Airport
+
+flight	from	to	days	last	listed
+FLG209	VEGT	VECC	0		1
+FLG210	VECC	VEGT	0		1
+FLG211	VEGT	VERU	0		1
+FLG211	VERU	VECC	0		1
+FLG212	VERU	VECC	0		1
+FLG214	VEAT	VEMN	0		1
+FLG214	VEGT	VEAT	0		1
+FLG215	VEAT	VECC	0		1
+FLG215	VEMN	VEAT	0		1
+FLG216	VEAT	VEGT	0		1
+FLG216	VECC	VEAT	0		1
+FLG217	VEAT	VECC	0		1
+FLG217	VEGT	VEAT	0		1
+FLG218	VEAT	VEGT	0		1
+FLG218	VECC	VEAT	0		1
+FLG229	VECC	VEPT	0		1
+FLG230	VEPT	VECC	0		1
+FLG231	VECC	VERU	0		1
+FLG306	VIDX	VILD	0		1
+FLG307	VILD	VIDX	0		1
+FLG308	VIDX	VIBT	0		1
+FLG309	VIBT	VIDX	0		1
+FLG319	VIDX	VIBT	0		1
+FLG320	VIBT	VIDX	0		1
+FLG401	VAGD	VAID	0		1
+FLG401	VOHS	VAGD	0		1
+FLG402	VAGD	VOHS	0		1
+FLG402	VAID	VAGD	0		1

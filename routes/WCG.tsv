@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+EPKT	KTW	50.4760	19.0807	PL	Katowice	Katowice Wojciech Korfanty International Airport
+
+flight	from	to	days	last	listed
+WCG5914	EDDP	EPKT	0		1
+WCG5916	EDDP	EPKT	0		1
+WCG5917	EPKT	EDDP	0		1
+WCG5919	EPKT	EDDP	0		1

@@ -1,0 +1,103 @@
+airport	iata	latitude	longitude	country	city	name
+CYUL	YUL	45.4678	-73.7423	CA	Montréal	Montreal / Pierre Elliott Trudeau International Airport
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KSWF	SWF	41.5042	-74.1089	US	Newburgh	New York Stewart International Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LFPO	ORY	48.7295	2.3590	FR	Paris	Paris-Orly Airport
+MDSD	SDQ	18.4297	-69.6689	DO	Santo Domingo	Las Américas International Airport
+MMMX	MEX	19.4358	-99.0703	MX	Mexico City	Mexico City Benito Juárez International Airport
+MUCC	CCC	22.4610	-78.3284	CU	Cayo Coco	Jardines Del Rey Airport
+MUCF	CFG	22.1500	-80.4142	CU	Cienfuegos	Jaime Gonzalez Airport
+MUCL	CYO	21.6165	-81.5460	CU	Cayo Largo del Sur	Vilo Acuña International Airport
+MUCM	CMW	21.4199	-77.8480	CU	Camaguey	Ignacio Agramonte International Airport
+MUCU	SCU	19.9747	-75.8355	CU	Santiago	Antonio Maceo International Airport
+MUHA	HAV	22.9892	-82.4091	CU	Havana	José Martí International Airport
+MUHG	HOG	20.7851	-76.3155	CU	Holguin	Frank Pais International Airport
+MUOC		22.5132	-78.5110	CU	Cayo Coco	Cayo Coco Airport
+MUSC	SNU	22.4922	-79.9431	CU	Santa Clara	Abel Santamaria International Airport
+MUVR	VRA	23.0344	-81.4353	CU	Varadero	Juan Gualberto Gomez International Airport
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SBBR	BSB	-15.8692	-47.9208	BR	Brasília	Presidente Juscelino Kubitschek International Airport
+SBEG	MAO	-3.0386	-60.0497	BR	Manaus	Eduardo Gomes International Airport
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+TFFF	FDF	14.5910	-61.0032	MQ	Fort-de-France	Martinique Aimé Césaire International Airport
+
+flight	from	to	days	last	listed
+CUB106	KJFK	KSWF	0		1
+CUB106	MUHA	KJFK	0		1
+CUB1170	MUHA	CYUL	0		1
+CUB1171	CYUL	MUHA	0		1
+CUB130	MUHA	MMMX	0		1
+CUB131	MMMX	MUHA	0		1
+CUB1351	SBBR	MUHA	0		1
+CUB1352	MUHA	SBEG	0		1
+CUB1352	SBEG	SBGR	0		1
+CUB1470	MUHA	LEMD	0		1
+CUB1471	LEMD	MUHA	0		1
+CUB161	CYUL	MUCM	0		1
+CUB161	MUCM	MUCU	0		1
+CUB161	MUCU	CYUL	0		1
+CUB162	MUCF	CYUL	0		1
+CUB164	MUVR	CYUL	0		1
+CUB165	CYUL	MUCL	0		1
+CUB166	MUOC	CYUL	0		1
+CUB168	MUSC	CYUL	0		1
+CUB169	CYUL	MUSC	0		1
+CUB170	MUHA	CYUL	0		1
+CUB171	CYUL	MUHA	0		1
+CUB172	MUVR	CYUL	0		1
+CUB173	CYUL	MUVR	0		1
+CUB174	MUSC	CYUL	0		1
+CUB175	CYUL	MUSC	0		1
+CUB176	MUSC	CYUL	0		1
+CUB177	CYUL	MUCL	0		1
+CUB177	MUCC	CYUL	0		1
+CUB177	MUCL	MUCC	0		1
+CUB178	MUHG	CYUL	0		1
+CUB179	CYUL	MUHG	0		1
+CUB179	MUHG	MUOC	0		1
+CUB179	MUOC	CYUL	0		1
+CUB180	MUCM	CYYZ	0		1
+CUB180	MUHA	MUCM	0		1
+CUB181	CYYZ	MUCF	0		1
+CUB182	MUVR	CYYZ	0		1
+CUB183	CYYZ	MUVR	0		1
+CUB184	MUSC	CYYZ	0		1
+CUB186	MUCM	CYYZ	0		1
+CUB186	MUHA	MUCM	0		1
+CUB187	CYYZ	MUCM	0		1
+CUB187	MUCM	MUHA	0		1
+CUB188	MUHG	CYYZ	0		1
+CUB192	MUCF	CYYZ	0		1
+CUB200	MUHA	MDSD	0		1
+CUB201	MDSD	MUHA	0		1
+CUB2170	MUHA	CYUL	0		1
+CUB265	TFFF	MUHA	0		1
+CUB310	MUHA	SVMI	0		1
+CUB311	SVMI	MUHA	0		1
+CUB312	MUHA	SVMI	0		1
+CUB314	MUHA	SVMI	0		1
+CUB316	MUHA	SVMI	0		1
+CUB317	SVMI	MUHA	0		1
+CUB3312	MUCM	SVMI	0		1
+CUB3313	SVMI	MUHA	0		1
+CUB348	SKBO	MUHA	0		1
+CUB349	SKBO	MUHA	0		1
+CUB360	MUHA	SAEZ	0		1
+CUB361	MUCC	MUHA	0		1
+CUB361	SAEZ	MUCC	0		1
+CUB400	MUHA	EGKK	0		1
+CUB401	EGKK	MUHG	0		1
+CUB401	MUHG	MUHA	0		1
+CUB440	MUHA	LFPO	0		1
+CUB441	LFPO	MUHA	0		1
+CUB444	MUHA	LFPO	0		1
+CUB445	LFPO	MUCU	0		1
+CUB445	MUCU	MUHA	0		1
+CUB470	MUHA	LEMD	0		1
+CUB471	LEMD	MUCU	0		1
+CUB471	MUCU	MUHA	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+MUCF	CFG	22.1500	-80.4142	CU	Cienfuegos	Jaime Gonzalez Airport
+
+flight	from	to	days	last	listed
+EAH1149	LFPG	MUCF	0		1

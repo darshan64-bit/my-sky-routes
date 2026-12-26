@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+VNKT	KTM	27.6966	85.3591	NP	Kathmandu	Tribhuvan International Airport
+VNLK	LUA	27.6868	86.7295	NP	Lukla	Tenzing-Hillary Airport
+VNPL	PPL	27.5178	86.5850	NP	Phaplu	Phaplu Airport
+
+flight	from	to	days	last	listed
+STA601	VNKT	VNLK	0		1
+STA621	VNKT	VNPL	0		1
+STA621D	VNKT	VNPL	0		1

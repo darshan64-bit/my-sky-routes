@@ -1,0 +1,37 @@
+airport	iata	latitude	longitude	country	city	name
+FMCH	HAH	-11.5337	43.2719	KM	Moroni	Prince Said Ibrahim International Airport
+FMCV	AJN	-12.1310	44.4300	KM	Ouani	Ouani Airport
+FMCZ	DZA	-12.8093	45.2818	YT	Dzaoudzi	Dzaoudzi Pamandzi International Airport
+FMEE	RUN	-20.8901	55.5189	RE	St Denis	Roland Garros Airport
+FMMI	TNR	-18.7969	47.4788	MG	Antananarivo	Ivato International Airport
+FMNA	DIE	-12.3494	49.2917	MG	Antsiranana	Arrachart Airport
+FMNM	MJN	-15.6668	46.3512	MG	Mahajanga	Amborovy Airport
+FMNN	NOS	-13.3121	48.3148	MG	Nosy Be	Nosy Be International Airport
+HTDA	DAR	-6.8735	39.2073	TZ	Dar es Salaam	Julius Nyerere International Airport
+
+flight	from	to	days	last	listed
+EWR206	FMCZ	FMNN	0		1
+EWR207	FMNN	FMCZ	0		1
+EWR210	FMCZ	FMMI	0		1
+EWR211	FMMI	FMCZ	0		1
+EWR244	FMCZ	FMNM	0		1
+EWR245	FMNM	FMCZ	0		1
+EWR250	FMCZ	FMNA	0		1
+EWR250	FMNA	FMNN	0		1
+EWR250	FMNN	FMCZ	0		1
+EWR260	FMCZ	FMNA	0		1
+EWR260	FMNA	FMNN	0		1
+EWR260	FMNN	FMCZ	0		1
+EWR270	FMCZ	FMNA	0		1
+EWR271	FMNA	FMCZ	0		1
+EWR272	FMCZ	FMNN	0		1
+EWR273	FMNA	FMNN	0		1
+EWR273	FMNN	FMCZ	0		1
+EWR280	FMCZ	HTDA	0		1
+EWR281	HTDA	FMCZ	0		1
+EWR288	FMCZ	FMCV	0		1
+EWR289	FMCV	FMCZ	0		1
+EWR302	FMCZ	FMCH	0		1
+EWR303	FMCH	FMCZ	0		1
+EWR401	FMCZ	FMEE	0		1
+EWR402	FMEE	FMCZ	0		1

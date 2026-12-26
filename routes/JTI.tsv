@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+LFLB	CMF	45.6381	5.8802	FR	Chambéry	Chambéry Aix les Bains airport
+
+flight	from	to	days	last	listed
+JTI189	LFLB	EDDL	0		1

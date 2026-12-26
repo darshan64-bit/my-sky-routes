@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+USTR	TJM	57.1790	65.3277	RU	Tyumen	Roshchino International Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+
+flight	from	to	days	last	listed
+PLG9004	USTR	UUDD	0		1

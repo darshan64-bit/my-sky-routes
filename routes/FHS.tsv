@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+WAHH	JOG	-7.7882	110.4320	ID	Yogyakarta	Adisutjipto International Airport
+WIHH	HLP	-6.2670	106.8903	ID	Jakarta	Halim Perdanakusuma International Airport
+WIOK	KTG	-1.8172	109.9635	ID	Ketapang-Borneo Island	Rahadi Osman Airport
+
+flight	from	to	days	last	listed
+FHS101	WAHH	WIHH	1	2026-12-07	1
+FHS102	WIHH	WAHH	42	2026-12-25	1
+FHS103	WAHH	WIHH	8	2026-12-13	1
+FHS103	WIHH	WAHH	1	2026-12-13	0
+FHS104	WIHH	WAHH	13	2026-12-23	1
+FHS105	WAHH	WIHH	16	2026-12-18	1
+FHS106	WIHH	WAHH	15	2026-12-24	1
+FHS141	WIHH	WIOK	0		1
+FHS144	WIOK	WIHH	0		1

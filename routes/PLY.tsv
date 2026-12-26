@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+SBBE	BEL	-1.3793	-48.4762	BR	Belém	Val de Cans/Júlio Cezar Ribeiro International Airport
+SBFZ	FOR	-3.7758	-38.5322	BR	Fortaleza	Pinto Martins International Airport
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SBMQ	MCP	0.0507	-51.0722	BR	Macapá	Macapá - Alberto Alcolumbre International Airport
+
+flight	from	to	days	last	listed
+PLY4902	SBBE	SBGR	0		1
+PLY4902	SBMQ	SBBE	0		1
+PLY4903	SBBE	SBMQ	0		1
+PLY4903	SBGR	SBBE	0		1
+PLY4904	SBMQ	SBBE	0		1
+PLY4905	SBBE	SBMQ	0		1
+PLY4922	SBBE	SBFZ	0		1
+PLY4923	SBFZ	SBBE	0		1

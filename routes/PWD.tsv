@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+MDSD	SDQ	18.4297	-69.6689	DO	Santo Domingo	Las Américas International Airport
+MUHA	HAV	22.9892	-82.4091	CU	Havana	José Martí International Airport
+
+flight	from	to	days	last	listed
+PWD734	MUHA	MDSD	0		1

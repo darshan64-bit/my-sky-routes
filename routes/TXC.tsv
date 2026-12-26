@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+LTAC	ESB	40.1281	32.9951	TR	Ankara	Esenboğa International Airport
+LYBE	BEG	44.8184	20.3091	RS	Belgrad	Belgrade Nikola Tesla Airport
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+UMMS	MSQ	53.8881	28.0400	BY	Minsk	Minsk National Airport
+
+flight	from	to	days	last	listed
+TXC2164	EGCC	HESH	0		1
+TXC9702	LTAC	LYBE	0		1
+TXC9704	OMAA	UMMS	0		1
+TXC9743	UMMS	LTAC	0		1

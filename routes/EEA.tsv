@@ -1,0 +1,30 @@
+airport	iata	latitude	longitude	country	city	name
+ZGGG	CAN	23.3924	113.2990	CN	Guangzhou	Guangzhou Baiyun International Airport
+ZGNN	NNG	22.5981	108.1819	CN	Nanning	Nanning Wuxu International Airport
+ZHHH	WUH	30.7748	114.2137	CN	Wuhan	Wuhan Tianhe International Airport
+ZJSY	SYX	18.3029	109.4120	CN	Sanya	Sanya Phoenix International Airport
+ZLXY	XIY	34.4422	108.7624	CN	Xi'an	Xi'an Xianyang International Airport
+ZSAM	XMN	24.5439	118.1275	CN	Xiamen	Xiamen Gaoqi International Airport
+ZSLG	LYG	34.4141	119.1790	CN	Lianyungang	Lianyungang Huaguoshan International Airport
+ZSNB	NGB	29.8267	121.4620	CN	Ningbo	Ningbo Lishe International Airport
+ZSNJ	NKG	31.7350	118.8659	CN	Nanjing	Nanjing Lukou International Airport
+ZSWZ	WNZ	27.9106	120.8535	CN	Wenzhou	Wenzhou Longwan International Airport
+ZUUU	CTU	30.5583	103.9460	CN	Chengdu	Chengdu Shuangliu International Airport
+ZYTX	SHE	41.6398	123.4837	CN	Shenyang	Shenyang Taoxian International Airport
+
+flight	from	to	days	last	listed
+EEA2207	ZUUU	ZJSY	0		1
+EEA2226	ZHHH	ZGNN	0		1
+EEA2226	ZSNB	ZHHH	0		1
+EEA2236	ZGGG	ZUUU	0		1
+EEA2713	ZUUU	ZLXY	0		1
+EEA2736	ZSAM	ZUUU	0		1
+EEA2748	ZHHH	ZUUU	0		1
+EEA2748	ZSLG	ZHHH	0		1
+EEA2755	ZSLG	ZYTX	0		1
+EEA2755	ZUUU	ZSLG	0		1
+EEA2756	ZSLG	ZUUU	0		1
+EEA2756	ZYTX	ZSLG	0		1
+EEA2759	ZUUU	ZSNJ	0		1
+EEA2760	ZSNJ	ZUUU	0		1
+EEA2767	ZUUU	ZSWZ	0		1

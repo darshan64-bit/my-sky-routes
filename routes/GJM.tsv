@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+EVRA	RIX	56.9208	23.9707	LV	Riga	Riga International Airport
+EYVI	VNO	54.6341	25.2858	LT	Vilnius	Vilnius International Airport
+LPMA	FNC	32.6978	-16.7746	PT	Funchal	Cristiano Ronaldo International Airport
+
+flight	from	to	days	last	listed
+GJM3311	EYVI	LPMA	0		1
+GJM3312	LPMA	EYVI	0		1
+GJM3328	EVRA	EYVI	1	2026-10-16	0

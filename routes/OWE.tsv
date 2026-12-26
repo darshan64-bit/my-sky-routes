@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+FALA	HLA	-25.9390	27.9266	ZA	Johannesburg	Lanseria International Airport
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+
+flight	from	to	days	last	listed
+OWE891	FALA	HKJK	0		1

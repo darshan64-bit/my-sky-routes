@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LEIB	IBZ	38.8729	1.3731	ES	Ibiza	Ibiza Airport
+
+flight	from	to	days	last	listed
+VLL35CX	LEIB	LEBL	0		1

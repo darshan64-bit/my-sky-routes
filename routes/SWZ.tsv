@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+FACT	CPT	-33.9740	18.6043	ZA	Cape Town	Cape Town International Airport
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+
+flight	from	to	days	last	listed
+SWZ104	FACT	FAOR	0		1
+SWZ107	FAOR	FACT	0		1
+SWZ111	FACT	FAOR	0		1
+SWZ114	FACT	FAOR	0		1
+SWZ116	FACT	FAOR	0		1

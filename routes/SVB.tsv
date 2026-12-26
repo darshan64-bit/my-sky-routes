@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+LFRB	BES	48.4479	-4.4185	FR	Brest/Guipavas	Brest Bretagne airport
+LFST	SXB	48.5383	7.6282	FR	Strasbourg	Strasbourg Airport
+
+flight	from	to	days	last	listed
+SVB782	LFRB	EGGW	0		1
+SVB783	LFRB	LFST	0		1

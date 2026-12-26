@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+EGDM		51.1522	-1.7474	GB	Amesbury	MoD Boscombe Down
+EGUB	BEX	51.6144	-1.0960	GB	Benson	RAF Benson
+KGSO	GSO	36.0994	-79.9373	US	Greensboro	Piedmont Triad International Airport
+KONT	ONT	34.0560	-117.6010	US	Ontario	Ontario International Airport
+
+flight	from	to	days	last	listed
+AAC710	KONT	KGSO	0		1
+AAC821	EGDM	EGUB	2	2026-12-11	0
+AAC821	EGUB	EGDM	2	2026-12-09	0
+AAC822	EGDM	EGUB	1	2026-12-07	0
+AAC822	EGUB	EGDM	1	2026-12-08	0
+AAC825	EGDM	EGUB	2	2026-11-23	0

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+KBGR	BGR	44.8064	-68.8267	US	Bangor	Bangor International Airport
+KSAT	SAT	29.5337	-98.4698	US	San Antonio	San Antonio International Airport
+
+flight	from	to	days	last	listed
+SXA1052	KBGR	KSAT	0		1

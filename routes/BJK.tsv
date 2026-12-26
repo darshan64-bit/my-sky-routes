@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGPH	EDI	55.9501	-3.3723	GB	Edinburgh	Edinburgh Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LSGG	GVA	46.2381	6.1090	CH	Geneva	Geneva International Airport
+
+flight	from	to	days	last	listed
+BJK58	EGCC	LEPA	0		1
+BJK74Z	LEPA	EGPH	0		1
+BJK779	EGPH	LSGG	0		1

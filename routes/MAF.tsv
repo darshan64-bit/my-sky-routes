@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EDDS	STR	48.6899	9.2220	DE	Stuttgart	Stuttgart Airport
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+
+flight	from	to	days	last	listed
+MAF3001	LBSF	EDDS	0		1

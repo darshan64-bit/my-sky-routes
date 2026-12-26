@@ -1,0 +1,43 @@
+airport	iata	latitude	longitude	country	city	name
+EYKA	KUN	54.9640	24.0858	LT	Kaunas	Kaunas International Airport
+EYVI	VNO	54.6341	25.2858	LT	Vilnius	Vilnius International Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LCPH	PFO	34.7180	32.4857	CY	Paphos	Paphos International Airport
+LGRP	RHO	36.4054	28.0862	GR	Rodes Island	Rhodes International Airport "Diagoras"
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LRBM	BAY	47.6584	23.4644	RO	Baia Mare	Maramureș International Airport
+LRCL	CLJ	46.7860	23.6857	RO	Cluj-Napoca	Avram Iancu Cluj International Airport
+LRCV	CRA	44.3181	23.8886	RO	Craiova	Craiova International Airport
+LROD	OMR	47.0253	21.9025	RO	Oradea	Oradea International Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+LRTR	TSR	45.8099	21.3379	RO	Timişoara	Timișoara Traian Vuia International Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+
+flight	from	to	days	last	listed
+DIR152	LCPH	LLBG	0		1
+DIR2012	LHBP	LLBG	0		1
+DIR2043	LLBG	EYVI	0		1
+DIR2074	EYKA	LLBG	0		1
+DIR2078	LGRP	LLBG	0		1
+DIR2115	LLBG	LGRP	0		1
+DIR2312	OMDW	LLBG	1	2026-11-05	0
+DIR235	LTAI	LRBM	0		1
+DIR236	LRBM	LTAI	0		1
+DIR2411	LLBG	OMDW	1	2026-11-09	0
+DIR2412	OMDW	LCLK	1	2026-11-09	0
+DIR246	LRCL	LTAI	0		1
+DIR247	LTAI	LROD	0		1
+DIR248	LROD	LTAI	0		1
+DIR2511	LRCV	LRTR	2	2026-10-23	0
+DIR2512	LRTR	LRCV	2	2026-10-25	0
+DIR255	LTAI	LRCV	0		1
+DIR256	LRCV	LTAI	0		1
+DIR2611	LRTR	LRCL	1	2026-10-17	0
+DIR2612	LRCL	LRTR	1	2026-10-17	0
+DIR2621	LRTR	LRCL	1	2026-10-24	0
+DIR2622	LRCL	LRTR	1	2026-10-24	0
+DIR265	LTAI	LROP	0		1
+DIR579	LTAI	LROP	0		1
+DIR580	LROP	LTAI	0		1

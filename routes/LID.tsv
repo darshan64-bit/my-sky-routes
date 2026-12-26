@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+EBAW	ANR	51.1907	4.4632	BE	Antwerp	Antwerp International Airport (Deurne)
+EHBK	MST	50.9111	5.7694	NL	Maastricht	Maastricht Aachen Airport
+LICB	CIY	36.9958	14.6089	IT	Comiso	Comiso Airport
+LICC	CTA	37.4668	15.0664	IT	Catania	Catania-Fontanarossa Airport
+LICZ		37.4017	14.9224	IT	Sigonella	Sigonella Navy Air Base
+
+flight	from	to	days	last	listed
+LID108	EHBK	EBAW	0		1
+LID661	LICB	LICZ	1	2026-11-02	0
+LID661	LICC	LICB	1	2026-11-02	0
+LID661	LICZ	LICB	2	2026-10-27	0

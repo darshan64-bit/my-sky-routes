@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+USSS	SVX	56.7431	60.8027	RU	Yekaterinburg	Koltsovo Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+UWWW	KUF	53.5049	50.1643	RU	Samara	Kurumoch International Airport
+
+flight	from	to	days	last	listed
+MMM9601	USSS	UUWW	0		1
+MMM9601	UUWW	USSS	0		1
+MMM9602	UUWW	USSS	0		1
+MMM9602	UWWW	UUWW	0		1
+MMM9641	UUWW	OMDW	1	2026-11-29	0
+MMM9657	UUWW	USSS	0		1

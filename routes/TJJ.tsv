@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+VRMM	MLE	4.1918	73.5291	MV	Malé	Velana International Airport
+
+flight	from	to	days	last	listed
+TJJ805	LBSF	LROP	0		1
+TJJ805	LROP	VRMM	0		1
+TJJ806	LROP	LBSF	0		1
+TJJ806	VRMM	LROP	0		1
+TJJ902	MDPC	LROP	0		1

@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+EGNM	LBA	53.8659	-1.6606	GB	Leeds	Leeds Bradford Airport
+EGTK	OXF	51.8369	-1.3200	GB	Kidlington	London Oxford Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+
+flight	from	to	days	last	listed
+MCD54	EGTK	LEPA	0		1
+MCD54	LEPA	EGNM	0		1

@@ -1,0 +1,29 @@
+airport	iata	latitude	longitude	country	city	name
+EGAC	BHD	54.6181	-5.8725	GB	Belfast	George Best Belfast City Airport
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KMCO	MCO	28.4294	-81.3090	US	Orlando	Orlando International Airport
+TBPB	BGI	13.0747	-59.4910	BB	Bridgetown	Grantley Adams International Airport
+
+flight	from	to	days	last	listed
+EUK45	EGCC	KJFK	0		1
+EUK930	TBPB	EGCC	0		1
+EUK931	EGCC	TBPB	0		1
+EUK934	EGAC	EGLL	0		1
+EUK935	EGCC	KMCO	0		1
+EUK93C	EGLL	EGAC	0		1
+EUK93D	EGAC	EGLL	0		1
+EUK93H	KMCO	EGCC	0		1
+EUK93X	EGLL	EGAC	0		1
+EUK94R	KJFK	EGCC	0		1
+EUK980	EIDW	EGCC	0		1
+EUK981	EGCC	EIDW	0		1
+EUK986	TBPB	EGCC	0		1
+EUK9HR	EGCC	KJFK	0		1
+EUK9KN	EGLL	EGAC	0		1
+EUK9MC	EGCC	KJFK	0		1
+EUK9RE	EGAC	EGLL	0		1
+EUK9VK	EGCC	KJFK	0		1
+EUK9YG	KMCO	EGCC	0		1

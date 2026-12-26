@@ -1,0 +1,45 @@
+airport	iata	latitude	longitude	country	city	name
+LBBG	BOJ	42.5699	27.5152	BG	Burgas	Burgas Airport
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+LGTS	SKG	40.5193	22.9700	GR	Thessaloniki	Thessaloniki Macedonia International Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+LYTV	TIV	42.4047	18.7233	ME	Tivat	Tivat Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+UKBB	KBP	50.3450	30.8947	UA	Kiev	Boryspil International Airport
+UKDD	DNK	48.3572	35.1006	UA	Dnipropetrovsk	Dnipro International Airport
+UKHH	HRK	49.9269	36.2908	UA	Kharkiv	Kharkiv International Airport
+UKLI	IFO	48.8842	24.6861	UA	Ivano-Frankivsk	Ivano-Frankivsk International Airport
+UKLL	LWO	49.8125	23.9561	UA	Lviv	Lviv International Airport
+UMMS	MSQ	53.8881	28.0400	BY	Minsk	Minsk National Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+
+flight	from	to	days	last	listed
+UDN1	UKBB	UKDD	0		1
+UDN203	UKDD	UKLL	0		1
+UDN204	UKLL	UKDD	0		1
+UDN3	UKBB	UKDD	0		1
+UDN3015	UKLL	LYTV	0		1
+UDN3021	UKBB	LGTS	0		1
+UDN3022	LGTS	UKBB	0		1
+UDN376	UKHH	UKLI	0		1
+UDN4	UKDD	UKBB	0		1
+UDN5	UKBB	UKDD	0		1
+UDN501	UKDD	UUDD	0		1
+UDN504	UUDD	UKDD	0		1
+UDN507	UKDD	LTBA	0		1
+UDN508	LTBA	UKDD	0		1
+UDN51	UKBB	UKLI	0		1
+UDN513	UKDD	UGTB	0		1
+UDN515	UKDD	LBBG	0		1
+UDN516	LBBG	UKDD	0		1
+UDN555	UKBB	LBSF	0		1
+UDN556	LBSF	UKBB	0		1
+UDN557	UKBB	LBSF	0		1
+UDN558	LBSF	UKBB	0		1
+UDN560	UKBB	LROP	0		1
+UDN561	LROP	UKBB	0		1
+UDN670	UMMS	UKLI	0		1
+UDN704	UDYZ	UKHH	0		1
+UDN8	UKDD	UKBB	0		1

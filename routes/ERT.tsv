@@ -1,0 +1,20 @@
+airport	iata	latitude	longitude	country	city	name
+HHAS	ASM	15.2919	38.9107	ER	Asmara	Asmara International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+OPKC	KHI	24.9065	67.1608	PK	Karachi	Jinnah International Airport
+OPLA	LHE	31.5216	74.4036	PK	Lahore	Allama Iqbal International Airport
+WSSL	XSP	1.4156	103.8667	SG	Seletar	Seletar Airport
+YBCG	OOL	-28.1660	153.5066	AU	Gold Coast	Gold Coast Airport
+YMML	MEL	-37.6707	144.8379	AU	Melbourne	Melbourne Airport
+
+flight	from	to	days	last	listed
+ERT202	YBCG	YMML	0		1
+ERT202	YMML	WSSL	0		1
+ERT356	HHAS	OMDB	0		1
+ERT356	OMDB	OPKC	0		1
+ERT357	OMDB	HHAS	0		1
+ERT357	OPKC	OMDB	0		1
+ERT374	HHAS	OMDB	0		1
+ERT374	OMDB	OPLA	0		1
+ERT375	OMDB	HHAS	0		1
+ERT375	OPLA	OMDB	0		1

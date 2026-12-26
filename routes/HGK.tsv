@@ -1,0 +1,31 @@
+airport	iata	latitude	longitude	country	city	name
+CYYR	YYR	53.3192	-60.4258	CA	Goose Bay	Goose Bay Airport
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EGPK	PIK	55.5015	-4.5772	GB	Glasgow	Glasgow Prestwick Airport
+ETAR	RMS	49.4369	7.6003	DE	Ramstein	Ramstein Air Base
+GVAC	SID	16.7414	-22.9494	CV	Espargos	Amílcar Cabral International Airport
+KATL	ATL	33.6367	-84.4281	US	Atlanta	Hartsfield Jackson Atlanta International Airport
+KDOV	DOV	39.1295	-75.4660	US	Dover	Dover Civil Air Terminal/Dover Air Force Base
+KEWR	EWR	40.6894	-74.1705	US	Newark	Newark Liberty International Airport
+KGSP	GSP	34.8957	-82.2189	US	Greenville	Greenville-Spartanburg International Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+KSUU	SUU	38.2627	-121.9270	US	Fairfield	Travis Air Force Base
+KWRI	WRI	40.0156	-74.5917	US	Wrightstown	Mc Guire Air Force Base
+LLNV	VTM	31.2083	35.0123	IL	Beersheba	Nevatim Air Base
+OKKK	KWI	29.2245	47.9698	KW	Kuwait City	Kuwait International Airport
+TJBQ	BQN	18.4949	-67.1294	PR	Aguadilla	Rafael Hernández International Airport
+UCFM	BSZ	43.0613	74.4776	KG	Bishkek	Manas International Airport
+
+flight	from	to	days	last	listed
+HGK1DM	CYYR	EDDB	0		1
+HGK301	KDOV	LLNV	0		1
+HGK329	KGSP	KEWR	0		1
+HGK500	OKKK	UCFM	0		1
+HGK501	KEWR	KATL	0		1
+HGK502	KDOV	ETAR	0		1
+HGK514	OKKK	UCFM	0		1
+HGK601	KWRI	KGSP	0		1
+HGK701	TJBQ	GVAC	0		1
+HGK900	KLAX	KSUU	0		1
+HGK920	KDOV	EGPK	0		1
+HGK949	KEWR	KDOV	0		1

@@ -1,0 +1,18 @@
+airport	iata	latitude	longitude	country	city	name
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+EPLL	LCJ	51.7219	19.3981	PL	Łódź	Łódź Władysław Reymont Airport
+LEZL	SVQ	37.4180	-5.8931	ES	Sevilla	Seville Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+
+flight	from	to	days	last	listed
+GIP5068	LEZL	LLBG	0		1
+GIP5151	EDDF	EDDL	0		1
+GIP5151	LLBG	EDDF	0		1
+GIP5289	LLBG	LFPG	0		1
+GIP5385	LLBG	LIRF	0		1
+GIP5616	UUDD	LLBG	0		1
+GIP5653	LLBG	EPLL	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EGPF	GLA	55.8719	-4.4331	GB	Glasgow	Glasgow Airport
+
+flight	from	to	days	last	listed
+BAB956	EGKK	EGPF	0		1

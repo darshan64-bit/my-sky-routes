@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LFLL	LYS	45.7260	5.0901	FR	Lyon	Lyon Saint-Exupéry Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+
+flight	from	to	days	last	listed
+FAO843T	LFPG	LFLL	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EGPF	GLA	55.8719	-4.4331	GB	Glasgow	Glasgow Airport
+
+flight	from	to	days	last	listed
+BIH6M	EGLL	EGPF	0		1

@@ -1,0 +1,92 @@
+airport	iata	latitude	longitude	country	city	name
+CYBG	YBG	48.3301	-70.9920	CA	Bagotville	Saguenay-Bagotville Airport
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+ETAR	RMS	49.4369	7.6003	DE	Ramstein	Ramstein Air Base
+KADW	ADW	38.8108	-76.8670	US	Camp Springs	Joint Base Andrews
+KAEX	AEX	31.3258	-92.5467	US	Alexandria	Alexandria International Airport
+KAUS	AUS	30.1975	-97.6620	US	Austin	Austin Bergstrom International Airport
+KBFM	BFM	30.6268	-88.0681	US	Mobile	Mobile Downtown Airport
+KBGR	BGR	44.8064	-68.8267	US	Bangor	Bangor International Airport
+KBIF	BIF	31.8495	-106.3800	US	Fort Bliss/El Paso	Biggs Army Air Field (Fort Bliss)
+KCHS	CHS	32.8962	-80.0382	US	Charleston	Charleston International Airport
+KELP	ELP	31.8099	-106.3756	US	El Paso	El Paso International Airport
+KFAR	FAR	46.9207	-96.8158	US	Fargo	Hector International Airport
+KGRK	GRK	31.0672	-97.8289	US	Fort Hood/Killeen	Killeen Regional Airport / Robert Gray Army Airfield
+KGSB	GSB	35.3394	-77.9606	US	Goldsboro	Seymour Johnson Air Force Base
+KGTB		44.0556	-75.7195	US	Fort Drum	Wheeler Sack Army Air Field
+KHRL	HRL	26.2285	-97.6544	US	Harlingen	Valley International Airport
+KIAD	IAD	38.9445	-77.4558	US	Washington	Washington Dulles International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KLAN	LAN	42.7776	-84.5857	US	Lansing	Capital Region International Airport
+KMCI	MCI	39.3017	-94.7139	US	Kansas City	Kansas City International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+KNBC		32.4774	-80.7232	US	Beaufort	Beaufort MCAS - Merritt Field
+KPAM	PAM	30.0696	-85.5754	US	Panama City	Tyndall Air Force Base
+KTCM	TCM	47.1377	-122.4760	US	Tacoma	McChord Air Force Base
+MMSM	NLU	19.7438	-99.0151	MX	Reyes Acozac	Felipe Ángeles International Airport
+MNMG	MGA	12.1415	-86.1682	NI	Managua	Augusto C. Sandino (Managua) International Airport
+PAEI	EIL	64.6657	-147.1020	US	Fairbanks	Eielson Air Force Base
+PANC	ANC	61.1790	-149.9926	US	Anchorage	Ted Stevens Anchorage International Airport
+PHNL	HNL	21.3184	-157.9257	US	Honolulu	Daniel K. Inouye International Airport
+RKSI	ICN	37.4691	126.4510	KR	Seoul	Incheon International Airport
+SBCF	CNF	-19.6357	-43.9669	BR	Belo Horizonte	Tancredo Neves International Airport
+SEGU	GYE	-2.1574	-79.8836	EC	Guayaquil	José Joaquín de Olmedo International Airport
+SGAS	ASU	-25.2402	-57.5192	PY	Asunción	Silvio Pettirossi International Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SUMU	MVD	-34.8356	-56.0265	UY	Montevideo	Carrasco General Cesáreo L. Berisso International Airport
+SYCJ	GEO	6.4985	-58.2541	GY	Georgetown	Cheddi Jagan International Airport
+TJSJ	SJU	18.4394	-66.0018	PR	San Juan	Luis Munoz Marin International Airport
+
+flight	from	to	days	last	listed
+EAL155	SUMU	KMIA	0		1
+EAL161	SGAS	KMIA	0		1
+EAL162	KMIA	SGAS	0		1
+EAL191	KMIA	MNMG	0		1
+EAL231	SYCJ	KJFK	0		1
+EAL232	KJFK	SYCJ	0		1
+EAL3068	KPAM	PAEI	1	2026-11-06	0
+EAL3070	TJSJ	KGRK	1	2026-12-07	0
+EAL3072	KELP	KMCI	1	2026-12-11	0
+EAL3109	KTCM	KAUS	1	2026-11-23	0
+EAL3110	KAUS	KBGR	1	2026-11-23	0
+EAL3110	KBIF	ETAR	1	2026-11-17	0
+EAL3111	KBGR	ETAR	1	2026-11-23	0
+EAL3112	KTCM	ETAR	1	2026-11-30	0
+EAL3150	ETAR	KGTB	1	2026-11-18	0
+EAL3151	ETAR	KBGR	1	2026-11-25	0
+EAL3151	ETAR	KGSB	1	2026-12-20	0
+EAL3151	KBGR	KAUS	1	2026-12-02	0
+EAL3152	KBGR	KAUS	1	2026-11-26	0
+EAL322	KJFK	SEGU	0		1
+EAL323	SEGU	KJFK	0		1
+EAL3501	KLAN	KBFM	1	2026-12-24	0
+EAL3502	PHNL	KFAR	1	2026-11-15	0
+EAL3577	KNBC	CYBG	1	2026-10-27	0
+EAL5275	KELP	KMCI	1	2026-11-08	0
+EAL7002	EDDF	KIAD	0		1
+EAL771	KMCI	KADW	1	2026-12-18	0
+EAL8259	KMCI	KELP	2	2026-12-13	0
+EAL8260	KAEX	KCHS	1	2026-12-24	0
+EAL8261	KHRL	MMSM	1	2026-11-03	0
+EAL8270	KBIF	KAEX	2	2026-12-04	0
+EAL8273	SBCF	SKBO	1	2026-12-05	0
+EAL8277	KAEX	KELP	1	2026-11-22	0
+EAL8279	KBIF	KAEX	1	2026-10-27	0
+EAL8282	TJSJ	KAEX	1	2026-10-22	0
+EAL8282	TJSJ	KELP	0		1
+EAL8290	KHRL	PANC	1	2026-11-12	0
+EAL8291	KAEX	PHNL	1	2026-10-28	0
+EAL8291	PANC	RKSI	1	2026-11-12	0
+EAL8294	RKSI	PANC	1	2026-11-14	0
+EAL8296	KAEX	KBIF	1	2026-11-01	0
+EAL9067	PAEI	PANC	1	2026-11-07	0
+EAL9069	KAEX	TJSJ	1	2026-12-06	0
+EAL9070	KGRK	KMCI	1	2026-12-07	0
+EAL9110	KELP	KTCM	1	2026-11-22	0
+EAL9150	KADW	ETAR	1	2026-12-19	0
+EAL9151	KAUS	KAEX	1	2026-12-03	0
+EAL9152	KAUS	KBIF	1	2026-11-26	0
+EAL9500	KBIF	KFAR	1	2026-11-13	0
+EAL9501	KBIF	KLAN	1	2026-12-24	0
+EAL9576	KMCI	KNBC	1	2026-10-26	0
+EAL9810	KELP	KMCI	1	2026-12-09	0

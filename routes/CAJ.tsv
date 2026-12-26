@@ -1,0 +1,21 @@
+airport	iata	latitude	longitude	country	city	name
+EGVN	BZZ	51.7500	-1.5836	GB	Brize Norton	RAF Brize Norton
+LFBD	BOD	44.8287	-0.7154	FR	Bordeaux	Bordeaux–Mérignac Airport
+LFMI		43.5227	4.9238	FR	Istres/Le Tubé	Istres-Le Tubé Air Base
+LFPO	ORY	48.7295	2.3590	FR	Paris	Paris-Orly Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+SOCA	CAY	4.8200	-52.3613	GF	Cayenne / Rochambeau	Cayenne – Félix Eboué Airport
+TFFF	FDF	14.5910	-61.0032	MQ	Fort-de-France	Martinique Aimé Césaire International Airport
+
+flight	from	to	days	last	listed
+CAJ1520	LGAV	LFMI	1	2026-10-18	0
+CAJ1523	LGAV	LFMI	1	2026-10-29	0
+CAJ1618	LFPO	LFMI	1	2026-10-16	0
+CAJ1619	LFMI	LFPO	1	2026-10-18	0
+CAJ1620	LFPO	LFMI	1	2026-10-27	0
+CAJ1621	LFMI	LFPO	1	2026-10-29	0
+CAJ1623	EGVN	LFPO	0		1
+CAJ1640	LFPO	LFBD	1	2026-11-15	1
+CAJ1641	LFBD	LFPO	2	2026-10-16	0
+CAJ5619	TFFF	LFPO	0		1
+CAJ5671	SOCA	LFPO	0		1

@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+FKKD	DLA	4.0061	9.7195	CM	Douala	Douala International Airport
+FKYS	NSI	3.7226	11.5533	CM	Yaoundé	Yaoundé Nsimalen International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+
+flight	from	to	days	last	listed
+CRD101	FKYS	FKKD	0		1
+CRD101	LFPG	FKYS	0		1
+CRD102	FKKD	FKYS	0		1
+CRD102	FKYS	LFPG	0		1
+CRD110	FKYS	LFPG	0		1
+CRD111	FKYS	FKKD	0		1
+CRD111	LFPG	FKYS	0		1
+CRD121	LFPG	FKKD	0		1
+CRD122	FKKD	LFPG	0		1

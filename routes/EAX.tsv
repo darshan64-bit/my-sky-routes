@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LECH	CDT	40.2139	0.0733	ES	Castellón de la Plana	Castellón-Costa Azahar Airport
+LELL	QSA	41.5209	2.1051	ES	Sabadell	Sabadell Airport
+
+flight	from	to	days	last	listed
+EAX3N	LECH	LELL	0		1

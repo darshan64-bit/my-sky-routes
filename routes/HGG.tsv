@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+RKPS	HIN	35.0886	128.0717	KR	Sacheon	Sacheon Airport / Sacheon Air Base
+RKSS	GMP	37.5583	126.7910	KR	Seoul	Seoul Gimpo International Airport
+
+flight	from	to	days	last	listed
+HGG1347	RKSS	RKPS	0		1

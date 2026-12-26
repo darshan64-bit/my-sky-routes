@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LDDU	DBV	42.5622	18.2655	HR	Dubrovnik	Dubrovnik Ruđer Bošković Airport
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+
+flight	from	to	days	last	listed
+DBK510	LKPR	LDDU	0		1

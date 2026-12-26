@@ -1,0 +1,94 @@
+airport	iata	latitude	longitude	country	city	name
+CYUL	YUL	45.4678	-73.7423	CA	Montréal	Montreal / Pierre Elliott Trudeau International Airport
+KABE	ABE	40.6518	-75.4428	US	Allentown	Lehigh Valley International Airport
+KAEX	AEX	31.3258	-92.5467	US	Alexandria	Alexandria International Airport
+KAUS	AUS	30.1975	-97.6620	US	Austin	Austin Bergstrom International Airport
+KBGR	BGR	44.8064	-68.8267	US	Bangor	Bangor International Airport
+KBHM	BHM	33.5629	-86.7507	US	Birmingham	Birmingham-Shuttlesworth International Airport
+KBMI	BMI	40.4771	-88.9159	US	Bloomington-Normal	Central Illinois Regional Airport at Bloomington-Normal
+KBUF	BUF	42.9405	-78.7322	US	Buffalo	Buffalo Niagara International Airport
+KCHS	CHS	32.8962	-80.0382	US	Charleston	Charleston International Airport
+KCLE	CLE	41.4117	-81.8498	US	Cleveland	Cleveland Hopkins International Airport
+KCMI	CMI	40.0398	-88.2762	US	Champaign/Urbana	University of Illinois Willard Airport
+KCVG	CVG	39.0488	-84.6678	US	Cincinnati	Cincinnati Northern Kentucky International Airport
+KDCA	DCA	38.8521	-77.0377	US	Washington	Ronald Reagan Washington National Airport
+KDSM	DSM	41.5340	-93.6567	US	Des Moines	Des Moines International Airport
+KDTW	DTW	42.2138	-83.3538	US	Detroit	Detroit Metropolitan Wayne County Airport
+KEAU	EAU	44.8658	-91.4843	US	Eau Claire	Chippewa Valley Regional Airport
+KEVV	EVV	38.0370	-87.5324	US	Evansville	Evansville Regional Airport
+KFSD	FSD	43.5855	-96.7412	US	Sioux Falls	Sioux Falls Regional Airport
+KGFK	GFK	47.9493	-97.1761	US	Grand Forks	Grand Forks International Airport
+KHPN	HPN	41.0670	-73.7076	US	White Plains	Westchester County Airport
+KINL	INL	48.5662	-93.4031	US	International Falls	Falls International Airport
+KLEX	LEX	38.0351	-84.6067	US	Lexington	Blue Grass Airport
+KLSE	LSE	43.8790	-91.2567	US	La Crosse	La Crosse Regional Airport
+KMDT	MDT	40.1928	-76.7623	US	Harrisburg	Harrisburg International Airport
+KMEM	MEM	35.0438	-89.9763	US	Memphis	Frederick W. Smith International Airport
+KMLI	MLI	41.4485	-90.5075	US	Moline	Quad City International Airport
+KMSL	MSL	34.7451	-87.6130	US	Muscle Shoals	Northwest Alabama Regional Airport
+KMSP	MSP	44.8801	-93.2217	US	Minneapolis	Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field
+KOKC	OKC	35.3934	-97.5982	US	Oklahoma City	OKC Will Rogers World Airport
+KOMA	OMA	41.3032	-95.8941	US	Omaha	Eppley Airfield
+KPIB	PIB	31.4671	-89.3371	US	Hattiesburg/Laurel	Hattiesburg Laurel Regional Airport
+KPIT	PIT	40.4915	-80.2329	US	Pittsburgh	Pittsburgh International Airport
+KRDU	RDU	35.8787	-78.7873	US	Raleigh/Durham	Raleigh-Durham International Airport
+KRIC	RIC	37.5052	-77.3197	US	Richmond	Richmond International Airport
+KROC	ROC	43.1189	-77.6724	US	Rochester	Frederick Douglass Greater Rochester International Airport
+KSAW	MQT	46.3515	-87.3959	US	Marquette	Marquette Sawyer Regional Airport
+KSDF	SDF	38.1706	-85.7351	US	Louisville	Louisville Muhammad Ali International Airport
+KSTL	STL	38.7487	-90.3700	US	St Louis	St. Louis Lambert International Airport
+
+flight	from	to	days	last	listed
+MES3017	KLEX	KMEM	0		1
+MES3017	KMEM	KAEX	0		1
+MES3267	KEAU	KMSP	0		1
+MES3274	KEVV	KMEM	0		1
+MES3275	KMEM	KEVV	0		1
+MES3275	KMSL	KMEM	0		1
+MES3276	KFSD	KMSP	0		1
+MES3276	KMSP	KLSE	0		1
+MES3277	KMSP	KFSD	0		1
+MES3282	KMEM	KPIB	0		1
+MES3287	KINL	KMSP	0		1
+MES3295	KDTW	KBMI	0		1
+MES3303	KDTW	KMDT	0		1
+MES3327	KROC	KDTW	0		1
+MES3329	KCLE	KDTW	0		1
+MES3333	KSDF	KMSP	0		1
+MES3340	KDSM	KDTW	0		1
+MES3340	KDTW	KHPN	0		1
+MES3341	KDTW	KRIC	0		1
+MES3347	KDTW	KRIC	0		1
+MES3349	KRIC	KDTW	0		1
+MES3356	KSAW	KDTW	0		1
+MES3359	KGFK	KMSP	0		1
+MES3368	KDTW	KHPN	0		1
+MES3376	KDSM	KDTW	0		1
+MES3376	KDTW	KHPN	0		1
+MES3377	KMSP	KDSM	0		1
+MES3382	KMSP	KLSE	0		1
+MES3397	KDTW	KMLI	0		1
+MES3397	KHPN	KDTW	0		1
+MES3401	KDTW	KDSM	0		1
+MES3401	KHPN	KDTW	0		1
+MES3405	KDSM	KMSP	0		1
+MES3408	KCMI	KDTW	0		1
+MES3412	KMSP	KAUS	0		1
+MES3417	KHPN	KDTW	0		1
+MES3448	KDTW	KSTL	0		1
+MES3448	KROC	KDTW	0		1
+MES3453	KDCA	KDTW	0		1
+MES3460	KDTW	CYUL	0		1
+MES3470	KMEM	KBHM	0		1
+MES3491	KPIT	KMSP	0		1
+MES3506	KCVG	KDTW	0		1
+MES3506	KDTW	KBGR	0		1
+MES3519	KROC	KDTW	0		1
+MES3554	KMEM	KRDU	0		1
+MES3554	KOKC	KMEM	0		1
+MES3556	KDTW	KBUF	0		1
+MES3557	KDTW	KMLI	0		1
+MES3559	KMEM	KOKC	0		1
+MES3598	KABE	KDTW	0		1
+MES3598	KDTW	KCHS	0		1
+MES3640	KOMA	KDTW	0		1

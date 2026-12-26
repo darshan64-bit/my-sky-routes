@@ -1,0 +1,33 @@
+airport	iata	latitude	longitude	country	city	name
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+ESSA	ARN	59.6485	17.9288	SE	Stockholm	Stockholm-Arlanda Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+HELX	LXR	25.6710	32.7064	EG	Luxor	Luxor International Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+HESN	ASW	23.9611	32.8204	EG	Aswan	Aswan International Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LHDC	DEB	47.4895	21.6163	HU	Debrecen	Debrecen International Airport
+LICJ	PMO	38.1760	13.0910	IT	Palermo	Falcone–Borsellino Airport
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+LRCL	CLJ	46.7860	23.6857	RO	Cluj-Napoca	Avram Iancu Cluj International Airport
+LZIB	BTS	48.1702	17.2127	SK	Bratislava	M. R. Štefánik Airport
+
+flight	from	to	days	last	listed
+AMV1583	HECA	LEMD	0		1
+AMV232	HECA	HESH	0		1
+AMV3617	HEGN	LRCL	0		1
+AMV3618	LRCL	HEGN	0		1
+AMV3743	HEGN	LZIB	0		1
+AMV4311	LZIB	HEGN	0		1
+AMV4642	HESH	EIDW	0		1
+AMV4643	EIDW	HESH	0		1
+AMV5368	LEMD	HESN	0		1
+AMV5412	LHDC	HEGN	0		1
+AMV6183	HECA	LEMD	0		1
+AMV6184	LEMD	HELX	0		1
+AMV7264	LKPR	HEGN	0		1
+AMV7425	HESH	LICJ	0		1
+AMV7426	LICJ	HESH	0		1
+AMV7612	HESH	ESSA	0		1
+AMV7613	ESSA	HESH	0		1

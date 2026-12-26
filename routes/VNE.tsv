@@ -1,0 +1,48 @@
+airport	iata	latitude	longitude	country	city	name
+MDSD	SDQ	18.4297	-69.6689	DO	Santo Domingo	Las Américas International Airport
+MPMG	PAC	8.9733	-79.5556	PA	Albrook	Marcos A. Gelabert International Airport
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+SKCG	CTG	10.4424	-75.5130	CO	Cartagena	Rafael Nuñez International Airport
+SKRG	MDE	6.1645	-75.4231	CO	Rionegro	Jose Maria Córdova International Airport
+SVMC	MAR	10.5575	-71.7293	VE	Maracaibo	La Chinita International Airport
+SVMG	PMV	10.9126	-63.9666	VE	Isla Margarita	Del Caribe Santiago Mariño International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+SVMT	MUN	9.7490	-63.1533	VE	Maturin	José Tadeo Monagas International Airport
+TNCA	AUA	12.5011	-70.0143	AW	Oranjestad	Queen Beatrix International Airport
+TTPP	POS	10.5953	-61.3376	TT	Port of Spain	Piarco International Airport
+
+flight	from	to	days	last	listed
+VNE1300	SVMC	SVMT	0		1
+VNE1301	SVMT	TTPP	0		1
+VNE1304	TTPP	SVMT	0		1
+VNE1305	SVMT	SVMC	0		1
+VNE1351	SVMT	SVMI	0		1
+VNE1352	SVMI	SVMT	0		1
+VNE220	SVMC	SVMI	0		1
+VNE221	SVMI	SVMC	0		1
+VNE222	SVMC	SVMI	0		1
+VNE223	SVMI	SVMC	0		1
+VNE224	SVMC	SVMI	0		1
+VNE225	SVMI	SVMC	0		1
+VNE226	SVMC	SVMI	0		1
+VNE227	SVMI	SVMC	0		1
+VNE228	SVMC	SVMI	0		1
+VNE242	SVMC	SVMG	0		1
+VNE243	SVMG	SVMC	0		1
+VNE331	SVMG	SVMI	0		1
+VNE332	SVMI	SVMG	0		1
+VNE412	MPMG	MPTO	1	2026-11-07	0
+VNE412	SVMC	MPTO	0		1
+VNE413	MPTO	SVMC	0		1
+VNE512	SVMI	MDSD	0		1
+VNE513	MDSD	SVMI	0		1
+VNE522	SVMC	TNCA	0		1
+VNE523	TNCA	SVMC	0		1
+VNE602	SVMC	SKRG	0		1
+VNE603	SKRG	SVMC	0		1
+VNE612	SVMC	SKCG	0		1
+VNE613	SKCG	SVMC	0		1
+VNE622	SVMC	SKRG	0		1
+VNE623	SKRG	SVMC	0		1
+VNE700	SVMC	MDSD	0		1
+VNE701	MDSD	SVMC	0		1

@@ -1,0 +1,31 @@
+airport	iata	latitude	longitude	country	city	name
+DTTA	TUN	36.8510	10.2272	TN	Tunis	Tunis Carthage International Airport
+HEAX	HBE	30.9325	29.6964	EG	Alexandria	Alexandria International Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+HLLB	BEN	32.0968	20.2695	LY	Benghazi	Benina International Airport
+HLLM	MJI	32.8918	13.2879	LY	Tripoli	Mitiga International Airport
+HLLS	SEB	26.9925	14.4662	LY	Sabha	Sabha Airport
+HLMS	MRA	32.3250	15.0610	LY	Misratah	Misrata International Airport
+LMML	MLA	35.8459	14.4915	MT	Luqa	Malta International Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+
+flight	from	to	days	last	listed
+OYA1851	HLLM	LMML	1	2026-11-14	0
+OYA300	LMML	HLLM	0		1
+OYA500	HLLM	LTFM	0		1
+OYA501	LTFM	HLLM	0		1
+OYA5011	LTFM	HLLM	0		1
+OYA503	LTFM	HLLM	0		1
+OYA507	LTFM	HLMS	0		1
+OYA511	HLLS	HLLM	0		1
+OYA5571	OEJN	HLLM	0		1
+OYA561	HLLB	HLLM	0		1
+OYA570	HLLM	OMDB	0		1
+OYA571	OMDB	HLLM	1	2026-11-14	1
+OYA581	DTTA	HLLM	0		1
+OYA590	HLLM	HEAX	0		1
+OYA591	HEAX	HLLM	0		1
+OYA592	HLLM	HECA	0		1
+OYA593	HECA	HLLM	0		1

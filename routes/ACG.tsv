@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+EGKB	BQH	51.3308	0.0325	GB	London	London Biggin Hill Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+LFPB	LBG	48.9623	2.4365	FR	Paris	Paris-Le Bourget International Airport
+
+flight	from	to	days	last	listed
+ACG50A	EGKB	EIDW	0		1
+ACG51B	EGLL	EIDW	0		1
+ACG66B	LFPB	EGKB	0		1

@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+DNAA	ABV	9.0068	7.2632	NG	Abuja	Nnamdi Azikiwe International Airport
+DNKA	KAD	10.6960	7.3201	NG	Kaduna	Kaduna International Airport
+DNKN	KAN	12.0456	8.5236	NG	Kano	Mallam Aminu Kano International Airport
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+DNSO	SKO	12.9157	5.2075	NG	Sokoto	Sadiq Abubakar III International Airport
+DNSU	QRW	5.5982	5.8187	NG	Osubi	Warri Airport
+
+flight	from	to	days	last	listed
+RAN2007	DNSU	DNAA	0		1
+RAN2014	DNKN	DNMM	0		1
+RAN2024	DNAA	DNSO	0		1
+RAN2032	DNMM	DNKA	0		1
+RAN2040	DNSU	DNMM	0		1

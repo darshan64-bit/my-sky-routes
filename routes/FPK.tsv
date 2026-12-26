@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+OPKC	KHI	24.9065	67.1608	PK	Karachi	Jinnah International Airport
+OPLA	LHE	31.5216	74.4036	PK	Lahore	Allama Iqbal International Airport
+
+flight	from	to	days	last	listed
+FPK786	OPKC	OPLA	0		1

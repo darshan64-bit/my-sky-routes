@@ -1,0 +1,43 @@
+airport	iata	latitude	longitude	country	city	name
+EBOS	OST	51.1998	2.8747	BE	Ostend	Ostend-Bruges International Airport
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+EHBK	MST	50.9111	5.7694	NL	Maastricht	Maastricht Aachen Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+LFLX	CHR	46.8602	1.7283	FR	Châteauroux/Déols	Châteauroux Déols airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LTAF	ADA	36.9822	35.2804	TR	Adana	Adana Şakirpaşa Airport
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+LYBE	BEG	44.8184	20.3091	RS	Belgrad	Belgrade Nikola Tesla Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+
+flight	from	to	days	last	listed
+MSX505	OMSJ	HECA	0		1
+MSX518	HECA	EBOS	0		1
+MSX520	HECA	EBOS	0		1
+MSX521	EBOS	HECA	0		1
+MSX522	HECA	EBOS	0		1
+MSX523	EBOS	HECA	0		1
+MSX528	HECA	EBOS	0		1
+MSX529	EBOS	HECA	0		1
+MSX531	EGSS	LFLX	0		1
+MSX532	EBOS	LIMC	0		1
+MSX536	EBOS	EDDK	0		1
+MSX537	EDDK	HECA	0		1
+MSX538	HECA	EDDK	0		1
+MSX539	HECA	EBOS	0		1
+MSX540	EBOS	EDDK	0		1
+MSX540	HECA	EBOS	0		1
+MSX541	EDDK	HECA	0		1
+MSX542	EBOS	LTBA	0		1
+MSX548	HECA	LFLX	0		1
+MSX5521	EBOS	LTAF	0		1
+MSX5525	HECA	LYBE	0		1
+MSX5526	HECA	EBOS	0		1
+MSX5527	EBOS	LYBE	0		1
+MSX5530	HECA	EHBK	0		1
+MSX5531	EHBK	HECA	0		1
+MSX5536	HECA	EDDK	0		1
+MSX5550	HESH	EGGW	0		1

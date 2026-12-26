@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EGVN	BZZ	51.7500	-1.5836	GB	Brize Norton	RAF Brize Norton
+ENGM	OSL	60.1939	11.1004	NO	Oslo	Oslo-Gardermoen International Airport
+
+flight	from	to	days	last	listed
+HYR85A	ENGM	EGVN	0		1

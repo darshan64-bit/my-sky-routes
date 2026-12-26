@@ -1,0 +1,44 @@
+airport	iata	latitude	longitude	country	city	name
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+ESGG	GOT	57.6628	12.2798	SE	Gothenburg	Göteborg Landvetter Airport
+ESMS	MMX	55.5356	13.3763	SE	Malmö	Malmö Sturup Airport
+ESSA	ARN	59.6485	17.9288	SE	Stockholm	Stockholm-Arlanda Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+LDDU	DBV	42.5622	18.2655	HR	Dubrovnik	Dubrovnik Ruđer Bošković Airport
+LGMK	JMK	37.4351	25.3481	GR	Mykonos Island	Mykonos Island National Airport
+LGSR	JTR	36.4000	25.4786	GR	Santorini Island	Santorini International Airport
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+LTAF	ADA	36.9822	35.2804	TR	Adana	Adana Şakirpaşa Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+LTBJ	ADB	38.2924	27.1570	TR	İzmir	Adnan Menderes International Airport
+LTBS	DLM	36.7131	28.7925	TR	Dalaman	Dalaman International Airport
+LTFE	BJV	37.2493	27.6640	TR	Bodrum	Milas Bodrum International Airport
+LTFJ	SAW	40.8986	29.3092	TR	Istanbul	Istanbul Sabiha Gökçen International Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+
+flight	from	to	days	last	listed
+WLB4102	LTBS	OLBA	0		1
+WLB4103	OLBA	LTAI	0		1
+WLB4106	LTFE	OLBA	0		1
+WLB4113	LTFJ	OLBA	0		1
+WLB4201	OLBA	LGMK	0		1
+WLB4204	LGSR	OLBA	0		1
+WLB4403	OLBA	LTAF	0		1
+WLB4601	OLBA	HESH	0		1
+WLB4602	HESH	OLBA	0		1
+WLB4701	OLBA	LDDU	0		1
+WLB4803	LTBJ	LKPR	0		1
+WLB4804	LKPR	LTBJ	0		1
+WLB5402	UGTB	OLBA	0		1
+WLB5503	OLBA	ESSA	0		1
+WLB5504	ESSA	OLBA	0		1
+WLB5505	OLBA	ESMS	0		1
+WLB5506	ESMS	OLBA	0		1
+WLB5507	OLBA	ESGG	0		1
+WLB5508	ESGG	OLBA	0		1
+WLB5509	OLBA	EDDB	0		1
+WLB5510	EDDB	OLBA	0		1
+WLB5511	OLBA	EDDL	0		1
+WLB5512	EDDL	OLBA	0		1

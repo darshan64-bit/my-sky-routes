@@ -1,0 +1,16 @@
+airport	iata	latitude	longitude	country	city	name
+RCTP	TPE	25.0777	121.2330	TW	Taipei	Taiwan Taoyuan International Airport
+RJCC	CTS	42.7748	141.6904	JP	Sapporo	New Chitose Airport
+RJGG	NGO	34.8584	136.8050	JP	Tokoname	Chubu Centrair International Airport
+RJSS	SDJ	38.1397	140.9170	JP	Sendai	Sendai Airport
+
+flight	from	to	days	last	listed
+WAJ1	RJGG	RJCC	0		1
+WAJ10	RJCC	RJGG	0		1
+WAJ2	RJCC	RJGG	0		1
+WAJ25	RJGG	RJSS	0		1
+WAJ3	RJGG	RJCC	0		1
+WAJ4	RJCC	RJGG	0		1
+WAJ803	RJGG	RCTP	0		1
+WAJ804	RCTP	RJGG	0		1
+WAJ9	RJGG	RJCC	0		1

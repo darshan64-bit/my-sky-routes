@@ -1,0 +1,20 @@
+airport	iata	latitude	longitude	country	city	name
+EGNT	NCL	55.0380	-1.6896	GB	Newcastle	Newcastle International Airport
+LFBP	PUF	43.3800	-0.4186	FR	Pau/Pyrénées (Uzein)	Pau Pyrénées Airport
+LFBZ	BIQ	43.4684	-1.5232	FR	Biarritz/Anglet/Bayonne	Biarritz Pays Basque airport
+LFLL	LYS	45.7260	5.0901	FR	Lyon	Lyon Saint-Exupéry Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LFPO	ORY	48.7295	2.3590	FR	Paris	Paris-Orly Airport
+LFTH	TLN	43.0973	6.1460	FR	Toulon	Toulon-Hyères Airport
+
+flight	from	to	days	last	listed
+BZH5850	EGNT	LFPG	0		1
+BZH5851	LFPG	EGNT	0		1
+BZH5854	EGNT	LFPG	0		1
+BZH7415	LFLL	LFPO	0		1
+BZH7462	LFPO	LFBP	0		1
+BZH7498	LFPO	LFBZ	0		1
+BZH7503	LFTH	LFPO	0		1
+BZH852	EGNT	LFPG	0		1
+BZH853	LFPG	EGNT	0		1
+BZH855	LFPG	EGNT	0		1

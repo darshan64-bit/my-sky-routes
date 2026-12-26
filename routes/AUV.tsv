@@ -1,0 +1,26 @@
+airport	iata	latitude	longitude	country	city	name
+EVRA	RIX	56.9208	23.9707	LV	Riga	Riga International Airport
+LTCG	TZX	40.9951	39.7897	TR	Trabzon	Trabzon International Airport
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+OEMA	MED	24.5534	39.7051	SA	Medina	Prince Mohammad Bin Abdulaziz Airport
+UZFA	AZN	40.7277	72.2940	UZ	Andijan	Andijan International Airport
+UZFF	FEG	40.3588	71.7450	UZ	Fergana	Fergana International Airport
+UZFN	NMA	40.9846	71.5578	UZ	Namangan	Namangan International Airport
+UZTT	TAS	41.2579	69.2812	UZ	Tashkent	Tashkent International Airport
+
+flight	from	to	days	last	listed
+AUV141	UZTT	OEMA	0		1
+AUV1911	UZTT	EVRA	0		1
+AUV2242	OEJN	UZFF	0		1
+AUV2262	OEJN	UZFA	0		1
+AUV3301	UZTT	OEJN	0		1
+AUV341	UZTT	OEMA	0		1
+AUV342	LTCG	UZTT	0		1
+AUV4442	LTCG	UZFF	0		1
+AUV4442	OEMA	LTCG	0		1
+AUV4452	LTCG	UZFN	0		1
+AUV4452	OEMA	LTCG	0		1
+AUV551	UZFN	OEJN	0		1
+AUV552	OEJN	UZFN	0		1
+AUV7741	UZTT	OEMA	0		1
+AUV7742	OEMA	UZTT	0		1

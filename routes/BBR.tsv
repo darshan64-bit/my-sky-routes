@@ -1,0 +1,18 @@
+airport	iata	latitude	longitude	country	city	name
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+MMMX	MEX	19.4358	-99.0703	MX	Mexico City	Mexico City Benito Juárez International Airport
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+
+flight	from	to	days	last	listed
+BBR1332	SVMI	LEMD	0		1
+BBR1340	SVMI	MPTO	0		1
+BBR1341	MPTO	SVMI	0		1
+BBR1515	SVMI	KMIA	0		1
+BBR1516	KMIA	SVMI	0		1
+BBR1518	KMIA	SVMI	0		1
+BBR1520	KMIA	SVMI	0		1
+BBR1521	SVMI	KMIA	0		1
+BBR1525	SVMI	KMIA	0		1
+BBR612	SVMI	MMMX	0		1

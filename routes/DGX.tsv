@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+ESNN	SDL	62.5281	17.4439	SE	Sundsvall/ Härnösand	Sundsvall-Härnösand Airport
+KOAK	OAK	37.7201	-122.2212	US	Oakland	Oakland San Francisco Bay Airport
+LSGG	GVA	46.2381	6.1090	CH	Geneva	Geneva International Airport
+LSMP	VIP	46.8432	6.9151	CH	Payerne	Payerne Air Base
+LSZB	BRN	46.9127	7.4988	CH	Bern	Bern Airport
+
+flight	from	to	days	last	listed
+DGX802	KOAK	LSGG	1	2026-11-05	0
+DGX802	LSGG	ESNN	0		1
+DGX802	LSGG	LSMP	1	2026-10-18	0
+DGX802	LSMP	LSGG	1	2026-12-18	0
+DGX802	LSZB	LSMP	1	2026-11-17	0

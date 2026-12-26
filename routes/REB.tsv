@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+FZAA	FIH	-4.3857	15.4446	CD	Kinshasa	Ndjili International Airport
+FZQA	FBM	-11.5915	27.5308	CD	Lubumbashi	Lubumbashi International Airport
+
+flight	from	to	days	last	listed
+REB361	FZAA	FZQA	0		1

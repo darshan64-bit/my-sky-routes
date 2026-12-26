@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EGCN	DSA	53.4805	-1.0107	GB	Doncaster	Robin Hood Doncaster Sheffield Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+
+flight	from	to	days	last	listed
+SXY2603	HKJK	EBLG	0		1
+SXY2604	HKJK	EBLG	0		1
+SXY2606	HKJK	EBLG	0		1
+SXY321P	EBLG	HKJK	0		1
+SXY332	HKJK	EBLG	0		1
+SXY333	HKJK	EBLG	0		1
+SXY334	HKJK	EGSS	0		1
+SXY335	HKJK	EGCN	0		1
+SXY336	HKJK	EBBR	0		1

@@ -1,0 +1,34 @@
+airport	iata	latitude	longitude	country	city	name
+SBBR	BSB	-15.8692	-47.9208	BR	Brasília	Presidente Juscelino Kubitschek International Airport
+SBCF	CNF	-19.6357	-43.9669	BR	Belo Horizonte	Tancredo Neves International Airport
+SBFL	FLN	-27.6703	-48.5525	BR	Florianópolis	Hercílio Luz International Airport
+SBFZ	FOR	-3.7758	-38.5322	BR	Fortaleza	Pinto Martins International Airport
+SBGL	GIG	-22.8100	-43.2506	BR	Rio De Janeiro	Rio de Janeiro Galeão – Tom Jobim International Airport
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SBPA	POA	-29.9940	-51.1675	BR	Porto Alegre	Porto Alegre-Salgado Filho International Airport
+SBRF	REC	-8.1275	-34.9230	BR	Recife	Recife/Guararapes - Gilberto Freyre International Airport
+SBSP	CGH	-23.6277	-46.6546	BR	São Paulo	Congonhas–Deputado Freitas Nobre Airport
+SBSV	SSA	-12.9086	-38.3225	BR	Salvador	Deputado Luiz Eduardo Magalhães International Airport
+
+flight	from	to	days	last	listed
+IPM5303	SBGR	SBFL	0		1
+IPM5338	SBBR	SBSV	0		1
+IPM5338	SBGR	SBBR	0		1
+IPM5339	SBSV	SBGR	0		1
+IPM5344	SBCF	SBRF	0		1
+IPM5344	SBGR	SBCF	0		1
+IPM5607	SBGL	SBGR	0		1
+IPM5616	SBGR	SBPA	0		1
+IPM5634	SBGL	SBFZ	0		1
+IPM5634	SBGR	SBGL	0		1
+IPM5657	SBBR	SBGL	0		1
+IPM5657	SBGL	SBSP	0		1
+IPM5657	SBRF	SBBR	0		1
+IPM5665	SBBR	SBGR	0		1
+IPM5671	SBPA	SBGR	0		1
+IPM5684	SBGR	SBPA	0		1
+IPM5701	SBBR	SBSV	0		1
+IPM5701	SBCF	SBBR	0		1
+IPM5701	SBGL	SBCF	0		1
+IPM5702	SBGL	SBBR	0		1
+IPM5702	SBGR	SBGL	0		1

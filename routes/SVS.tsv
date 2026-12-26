@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+ENBR	BGO	60.2934	5.2181	NO	Bergen	Bergen Airport, Flesland
+
+flight	from	to	days	last	listed
+SVS9221	EKCH	ENBR	0		1

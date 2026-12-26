@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+KLAS	LAS	36.0834	-115.1518	US	Las Vegas	Harry Reid International Airport
+KPHL	PHL	39.8719	-75.2411	US	Philadelphia	Philadelphia International Airport
+
+flight	from	to	days	last	listed
+NCN99WR	KPHL	KLAS	0		1

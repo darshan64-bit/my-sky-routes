@@ -1,0 +1,143 @@
+airport	iata	latitude	longitude	country	city	name
+KELP	ELP	31.8099	-106.3756	US	El Paso	El Paso International Airport
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+MMAA	ACA	16.7571	-99.7531	MX	Acapulco	General Juan N. Álvarez International Airport
+MMAS	AGU	21.6996	-102.3184	MX	Aguascalientes	Aguascalientes International Airport
+MMCE	CME	18.6515	-91.7994	MX	Ciudad del Carmen	Ciudad del Carmen International Airport
+MMCL	CUL	24.7650	-107.4752	MX	Culiacán	Bachigualato Federal International Airport
+MMCP	CPE	19.8160	-90.5001	MX	Campeche	Ingeniero Alberto Acuña Ongay International Airport
+MMCS	CJS	31.6367	-106.4285	MX	Ciudad Juárez	Abraham González International Airport
+MMCU	CUU	28.7026	-105.9638	MX	Chihuahua	General Roberto Fierro Villalobos International Airport
+MMCV	CVM	23.7033	-98.9565	MX	Ciudad Victoria	General Pedro Jose Mendez International Airport
+MMDO	DGO	24.1255	-104.5279	MX	Durango	General Guadalupe Victoria International Airport
+MMGL	GDL	20.5233	-103.3101	MX	Guadalajara	Guadalajara International Airport
+MMHO	HMO	29.0928	-111.0530	MX	Hermosillo	General Ignacio L. Pesqueira International Airport
+MMIT	IZT	16.4460	-95.0937	MX	Ixtepec Oaxaca	General Antonio Cárdenas Rodríguez National Airport / Ixtepec Air Base
+MMLP	LAP	24.0723	-110.3627	MX	La Paz	Manuel Márquez de León International Airport
+MMMD	MID	20.9305	-89.6455	MX	Mérida	Manuel Crescencio Rejón International Airport
+MMMX	MEX	19.4358	-99.0703	MX	Mexico City	Mexico City Benito Juárez International Airport
+MMMY	MTY	25.7785	-100.1070	MX	Monterrey	Monterrey International Airport
+MMMZ	MZT	23.1628	-106.2645	MX	Mazatlán	General Rafael Buelna International Airport
+MMNL	NLD	27.4439	-99.5705	MX	Nuevo Laredo	Quetzalcóatl International Airport
+MMOX	OAX	16.9988	-96.7261	MX	Oaxaca	Xoxocotlán International Airport
+MMPQ	PQM	17.5332	-92.0155	MX	Palenque, Chiapas	Palenque International Airport
+MMPR	PVR	20.6799	-105.2544	MX	Puerto Vallarta	Puerto Vallarta International Airport
+MMQT	QRO	20.6188	-100.1864	MX	Querétaro	Querétaro Intercontinental Airport
+MMSM	NLU	19.7438	-99.0151	MX	Reyes Acozac	Felipe Ángeles International Airport
+MMSP	SLP	22.2620	-100.9357	MX	San Luis Potosí	Ponciano Arriaga International Airport
+MMTC	TRC	25.5623	-103.4046	MX	Torreón	Francisco Sarabia Tinoco International Airport
+MMTG	TGZ	16.5616	-93.0257	MX	Tuxtla Gutiérrez	Angel Albino Corzo International Airport
+MMTM	TAM	22.2926	-97.8671	MX	Tampico	General Francisco Javier Mina International Airport
+MMTO	TLC	19.3369	-99.5658	MX	Toluca	Adolfo López Mateos International Airport
+MMVA	VSA	17.9943	-92.8182	MX	Villahermosa	Carlos Rovirosa Pérez International Airport
+MMVR	VER	19.1396	-96.1886	MX	Veracruz	General Heriberto Jara International Airport
+MMZH	ZIH	17.6018	-101.4606	MX	Ixtapa	Ixtapa-Zihuatanejo International Airport
+MNCI	RNI	12.1748	-83.0594	NI	Corn Island	Corn Island Airport
+MNMG	MGA	12.1415	-86.1682	NI	Managua	Augusto C. Sandino (Managua) International Airport
+MROC	SJO	9.9939	-84.2088	CR	San Jose	Juan Santamaría International Airport
+
+flight	from	to	days	last	listed
+LCT142A	MNMG	MNCI	0		1
+LCT143	MNCI	MNMG	0		1
+LCT143A	MNCI	MNMG	0		1
+LCT1505	MNMG	MROC	0		1
+LCT1506	MROC	MNMG	0		1
+LCT214	MMMD	MMMX	0		1
+LCT2505	MNMG	MROC	0		1
+LCT2506	MROC	MNMG	0		1
+LCT306	MROC	MNMG	0		1
+LCT3814	MMTC	KELP	1	2026-12-22	0
+LCT3814	MMTC	MMCS	1	2026-10-31	0
+LCT3815	MMCS	MMTC	2	2026-12-22	0
+LCT3815	MMHO	MMCS	1	2026-12-19	0
+LCT3825	MMCU	MMHO	1	2026-12-04	0
+LCT445	MMAS	MMPR	0		1
+LCT445	MMMY	MMAS	0		1
+LCT446	MMPR	MMMY	0		1
+LCT472	MMTG	MMTO	0		1
+LCT472	MMTO	MMGL	0		1
+LCT480	MMPR	MMSP	0		1
+LCT481	MMSP	MMPR	0		1
+LCT505	MNMG	MROC	0		1
+LCT506	MROC	MNMG	0		1
+LCT600	MMMD	MMVR	0		1
+LCT6001	KIAH	MMCE	0		1
+LCT6002	MMCE	KIAH	0		1
+LCT601	MMVR	MMMD	0		1
+LCT610	MMCE	MMVR	0		1
+LCT610	MMMY	MMTM	0		1
+LCT610	MMTM	MMCE	0		1
+LCT611	MMCE	MMTM	0		1
+LCT611	MMTM	MMMY	0		1
+LCT611	MMVR	MMCE	0		1
+LCT612	MMTM	MMCE	0		1
+LCT613	MMCE	MMTM	0		1
+LCT614	MMCE	MMVR	0		1
+LCT615	MMVR	MMCE	0		1
+LCT616	MMMD	MMQT	0		1
+LCT617	MMQT	MMMD	0		1
+LCT624	MMMD	MMVA	0		1
+LCT624	MMOX	MMTG	0		1
+LCT624	MMVA	MMOX	0		1
+LCT702	MMMZ	MMLP	0		1
+LCT702	MMQT	MMMZ	0		1
+LCT703	MMLP	MMMZ	0		1
+LCT703	MMMZ	MMQT	0		1
+LCT764	MMQT	MMMY	0		1
+LCT765	MMMY	MMQT	0		1
+LCT766	MMQT	MMMY	0		1
+LCT8000	MMSM	MMAA	0		1
+LCT8001	MMAA	MMSM	0		1
+LCT8007	MMGL	MMSM	0		1
+LCT8013	MMPR	MMSM	0		1
+LCT8020	MMSM	MMCP	0		1
+LCT8021	MMCP	MMSM	0		1
+LCT803	MMHO	MMCS	0		1
+LCT804	MMCS	MMHO	0		1
+LCT804	MMHO	MMLP	0		1
+LCT8042	MMSM	MMVA	0		1
+LCT8043	MMVA	MMSM	0		1
+LCT805	MMHO	MMCS	0		1
+LCT805	MMLP	MMHO	0		1
+LCT8050	MMSM	MMZH	0		1
+LCT8051	MMZH	MMSM	0		1
+LCT8053	MMCV	MMSM	0		1
+LCT8053	MMNL	MMCV	0		1
+LCT8058	MMSM	MMPQ	0		1
+LCT8059	MMPQ	MMSM	0		1
+LCT806	MMHO	MMLP	0		1
+LCT807	MMLP	MMHO	0		1
+LCT8081	MMSM	MMIT	0		1
+LCT810	MMCS	MMDO	0		1
+LCT810	MMDO	MMGL	0		1
+LCT811	MMDO	MMCS	0		1
+LCT811	MMGL	MMDO	0		1
+LCT8120	MMSM	MMQT	0		1
+LCT8121	MMQT	MMSM	0		1
+LCT8123	MMQT	MMSM	0		1
+LCT814	KELP	MMHO	9	2026-11-24	0
+LCT814	MMCS	MMHO	6	2026-12-24	0
+LCT814	MMQT	MMTC	0		1
+LCT814	MMTC	KELP	1	2026-11-21	0
+LCT814	MMTC	MMCS	1	2026-10-24	1
+LCT815	KELP	MMTC	1	2026-11-27	0
+LCT815	MMCS	MMTC	10	2026-12-25	1
+LCT815	MMHO	KELP	1	2026-11-29	0
+LCT815	MMHO	MMCS	6	2026-11-27	0
+LCT815	MMHO	MMTC	1	2026-10-16	0
+LCT815	MMTC	MMQT	0		1
+LCT824	MMCS	MMHO	1	2026-12-12	0
+LCT824	MMCU	MMTC	25	2026-12-21	0
+LCT824	MMHO	MMCU	2	2026-12-24	0
+LCT824	MMTC	MMCS	1	2026-12-12	0
+LCT825	MMCU	MMHO	12	2026-12-23	1
+LCT825	MMQT	MMTC	0		1
+LCT825	MMTC	MMCU	16	2026-12-23	1
+LCT835	MMCU	MMHO	16	2026-12-17	0
+LCT836	MMHO	MMCU	10	2026-12-14	1
+LCT837	MMCU	MMHO	0		1
+LCT839	MMCL	MMCU	0		1
+LCT839	MMCU	MMHO	1	2026-10-29	0
+LCT839	MMHO	MMCL	0		1
+LCT840	MMCL	MMHO	0		1
+LCT840	MMCU	MMCL	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+UKKK	IEV	50.4019	30.4519	UA	Kiev	Igor Sikorsky Kyiv International Airport (Zhuliany)
+UKLL	LWO	49.8125	23.9561	UA	Lviv	Lviv International Airport
+
+flight	from	to	days	last	listed
+URG411	UKKK	UKLL	0		1

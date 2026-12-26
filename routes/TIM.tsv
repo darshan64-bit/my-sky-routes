@@ -1,0 +1,16 @@
+airport	iata	latitude	longitude	country	city	name
+SBCP	CAW	-21.6983	-41.3017	BR	Campos Dos Goytacazes	Bartolomeu Lisandro Airport
+SBME	MEA	-22.3430	-41.7660	BR	Macaé	Macaé Benedito Lacerda Airport
+SBRJ	SDU	-22.9104	-43.1628	BR	Rio De Janeiro	Santos Dumont Airport
+
+flight	from	to	days	last	listed
+TIM6860	SBRJ	SBME	0		1
+TIM6861	SBME	SBRJ	0		1
+TIM6862	SBRJ	SBCP	0		1
+TIM6863	SBCP	SBRJ	0		1
+TIM6864	SBRJ	SBME	0		1
+TIM6865	SBME	SBCP	0		1
+TIM6868	SBCP	SBME	0		1
+TIM6869	SBME	SBRJ	0		1
+TIM6870	SBRJ	SBME	0		1
+TIM6871	SBME	SBRJ	0		1

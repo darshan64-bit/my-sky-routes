@@ -1,0 +1,96 @@
+airport	iata	latitude	longitude	country	city	name
+EBOS	OST	51.1998	2.8747	BE	Ostend	Ostend-Bruges International Airport
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDDH	HAM	53.6304	9.9882	DE	Hamburg	Hamburg Helmut Schmidt Airport
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EDDN	NUE	49.4987	11.0781	DE	Nürnberg	Nuremberg Airport
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+EHBK	MST	50.9111	5.7694	NL	Maastricht	Maastricht Aachen Airport
+ELLX	LUX	49.6268	6.2121	LU	Luxembourg	Luxembourg-Findel International Airport
+EPGD	GDN	54.3776	18.4662	PL	Gdańsk	Gdańsk Lech Wałęsa Airport
+EPKT	KTW	50.4760	19.0807	PL	Katowice	Katowice Wojciech Korfanty International Airport
+EPPO	POZ	52.4216	16.8234	PL	Poznań	Poznań-Ławica Airport
+EPWA	WAW	52.1657	20.9671	PL	Warsaw	Warsaw Chopin Airport
+EYVI	VNO	54.6341	25.2858	LT	Vilnius	Vilnius International Airport
+FTTJ	NDJ	12.1337	15.0340	TD	N'Djamena	N'Djamena International Airport
+HEAL	DBB	30.9243	28.4616	EG	El Alamein	El Alamein International Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+HELX	LXR	25.6710	32.7064	EG	Luxor	Luxor International Airport
+HEMA	RMF	25.5555	34.5924	EG	Marsa Alam	Marsa Alam International Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+HLLB	BEN	32.0968	20.2695	LY	Benghazi	Benina International Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LFOK	XCR	48.7733	4.2061	FR	Châlons/Vatry	Chalons Vatry airport
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LMML	MLA	35.8459	14.4915	MT	Luqa	Malta International Airport
+LOWW	VIE	48.1103	16.5697	AT	Vienna	Vienna International Airport
+LSZH	ZRH	47.4581	8.5481	CH	Zürich	Zürich Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+LUKK	RMO	46.9277	28.9317	MD	Chişinău	Chişinău International Airport
+OEDF	DMM	26.4691	49.7982	SA	Ad Dammam	King Fahd International Airport
+OJAI	AMM	31.7226	35.9932	JO	Amman	Queen Alia International Airport
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+OMRK	RKT	25.6135	55.9388	AE	Ras Al Khaimah	Ras Al Khaimah International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+OOMS	MCT	23.6002	58.2853	OM	Muscat	Muscat International Airport
+VABB	BOM	19.0887	72.8679	IN	Mumbai	Chhatrapati Shivaji Maharaj International Airport
+VNKT	KTM	27.6966	85.3591	NP	Kathmandu	Tribhuvan International Airport
+VOHS	HYD	17.2313	78.4299	IN	Hyderabad	Rajiv Gandhi International Airport
+
+flight	from	to	days	last	listed
+SVI1002	OMAA	OMSJ	1	2026-11-13	0
+SVI1101	EHBK	LEMD	1	2026-11-11	0
+SVI1502	EBOS	LFOK	1	2026-12-03	0
+SVI1502	EBOS	LTFM	1	2026-11-29	0
+SVI1504	EBOS	ELLX	1	2026-12-01	0
+SVI1525	HESH	EPGD	0		1
+SVI2128	HKJK	OMSJ	1	2026-12-02	0
+SVI2301	LIMC	OMAA	1	2026-10-23	0
+SVI2502	OEDF	OMSJ	1	2026-10-27	0
+SVI2749	HEAL	OMAA	1	2026-12-24	0
+SVI3300	OMRK	VABB	2	2026-10-24	1
+SVI3301	VABB	OMRK	0		1
+SVI4400	OMRK	VABB	1	2026-10-25	0
+SVI4414	OOMS	VNKT	1	2026-11-22	0
+SVI4602	VOHS	OMSJ	1	2026-12-12	0
+SVI4604	OMRK	VOHS	1	2026-12-13	0
+SVI4605	OJAI	OMSJ	1	2026-12-13	0
+SVI4605	VOHS	OMRK	1	2026-12-13	0
+SVI4607	HECA	HLLB	0		1
+SVI4608	HLLB	OMRK	0		1
+SVI5461	LHBP	HESH	0		1
+SVI5613	LMML	LTFM	1	2026-10-28	0
+SVI5701	LTFM	HELX	0		1
+SVI5702	HELX	FTTJ	0		1
+SVI5703	FTTJ	HECA	0		1
+SVI6319	EDDF	EDDB	1	2026-10-17	0
+SVI6327	EDDL	EDDM	1	2026-10-31	0
+SVI6329	EDDB	EDDN	1	2026-10-31	0
+SVI6621	LSZH	HEGN	0		1
+SVI6651	EPKT	HEMA	0		1
+SVI7131	EYVI	HESH	0		1
+SVI7227	EPGD	HESH	0		1
+SVI7228	HESH	EPGD	0		1
+SVI7323	EDDP	EDDH	1	2026-10-18	0
+SVI7325	EDDV	EDDK	1	2026-10-19	0
+SVI7329	EDDK	EDDN	1	2026-11-02	0
+SVI7335	EPPO	HESH	0		1
+SVI7347	EPWA	HESH	0		1
+SVI7348	HESH	EPWA	0		1
+SVI7436	EDDF	EDDL	1	2026-10-18	0
+SVI7504	HESH	LUKK	0		1
+SVI7505	LUKK	HESH	0		1
+SVI7507	LUKK	HESH	0		1
+SVI7556	EDDV	LOWW	1	2026-10-23	0
+SVI7557	LOWW	OJAI	1	2026-11-01	0
+SVI7566	EDDH	LOWW	1	2026-10-23	0
+SVI8223	EDDB	EDDM	1	2026-11-01	0
+SVI8309	HEGN	LUKK	0		1
+SVI9993	OMRK	OMSJ	5	2026-11-27	0

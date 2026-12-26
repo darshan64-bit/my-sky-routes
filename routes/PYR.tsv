@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+DTMB	MIR	35.7581	10.7547	TN	Monastir	Monastir Habib Bourguiba International Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+
+flight	from	to	days	last	listed
+PYR13	UUEE	DTMB	0		1
+PYR14	DTMB	UUEE	0		1
+PYR5	ULLI	DTMB	0		1
+PYR6	DTMB	ULLI	0		1

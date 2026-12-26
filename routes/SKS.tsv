@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+EKYT	AAL	57.0948	9.8499	DK	Aalborg	Aalborg Airport
+LSGG	GVA	46.2381	6.1090	CH	Geneva	Geneva International Airport
+
+flight	from	to	days	last	listed
+SKS122	EKCH	EKYT	0		1
+SKS618	LSGG	EKCH	0		1

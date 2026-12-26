@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+DGAA	ACC	5.6052	-0.1668	GH	Accra	Kotoka International Airport
+DNAA	ABV	9.0068	7.2632	NG	Abuja	Nnamdi Azikiwe International Airport
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+GLRB	ROB	6.2338	-10.3623	LR	Monrovia	Roberts International Airport
+
+flight	from	to	days	last	listed
+FYH101	DNMM	EGLL	0		1
+FYH106	EGLL	DNAA	0		1
+FYH88	DGAA	DNMM	0		1
+FYH88	GLRB	DGAA	0		1

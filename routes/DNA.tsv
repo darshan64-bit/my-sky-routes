@@ -1,0 +1,77 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LEVC	VLC	39.4892	-0.4810	ES	Valencia	Valencia Airport
+LIME	BGY	45.6694	9.7089	IT	Bergamo	Il Caravaggio International Airport
+LIMF	TRN	45.2008	7.6496	IT	Torino	Turin Airport
+LIPE	BLQ	44.5354	11.2887	IT	Bologna	Bologna Guglielmo Marconi Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LRBC	BCM	46.5219	26.9103	RO	Bacău	Bacău George Enescu International Airport
+LRBS	BBU	44.5031	26.1029	RO	Bucharest	Bucharest Băneasa Aurel Vlaicu International Airport
+LRBV	GHV	45.7056	25.5229	RO	Brașov	Brașov-Ghimbav International Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+OJAI	AMM	31.7226	35.9932	JO	Amman	Queen Alia International Airport
+OSAP	ALP	36.1813	37.2269	SY	Aleppo	Aleppo International Airport
+OSDI	DAM	33.4115	36.5156	SY	Damascus	Damascus International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+
+flight	from	to	days	last	listed
+DNA221	EBBR	LRBC	0		1
+DNA221	EDDM	EBBR	0		1
+DNA221	LRBC	EDDM	0		1
+DNA257	LRBV	EGKK	0		1
+DNA257	LROP	LRBV	0		1
+DNA314	LROP	LEMD	0		1
+DNA315	LEMD	LRBV	0		1
+DNA316	LRBV	LEBL	0		1
+DNA317	LEBL	LROP	0		1
+DNA321	EBBR	LRBV	0		1
+DNA321	EDDM	EBBR	0		1
+DNA321	LRBV	EDDM	0		1
+DNA324	LRBV	EGKK	0		1
+DNA325	EGKK	LRBV	0		1
+DNA326	LRBV	LIRF	0		1
+DNA401	LRBC	EGGW	0		1
+DNA402	EGGW	LRBC	0		1
+DNA403	LRBC	EBBR	0		1
+DNA404	EBBR	LRBC	0		1
+DNA405	LRBC	LIMF	0		1
+DNA406	LIMF	LRBC	0		1
+DNA407	LRBC	EIDW	0		1
+DNA408	EIDW	LRBC	0		1
+DNA408	EIDW	LROP	1	2026-11-05	0
+DNA409	LRBC	LIRF	0		1
+DNA410	LIRF	LRBC	0		1
+DNA411	LRBC	LEBL	0		1
+DNA412	LEBL	LRBC	0		1
+DNA417	LRBC	LEMD	0		1
+DNA418	LEMD	LRBC	0		1
+DNA419	LRBC	LIPE	0		1
+DNA420	LIPE	LRBC	0		1
+DNA421	LRBC	LIME	0		1
+DNA422	LIME	LRBC	0		1
+DNA501	LROP	EGGW	0		1
+DNA502	EGGW	LROP	0		1
+DNA507	LROP	EIDW	8	2026-11-04	1
+DNA508	EIDW	LROP	8	2026-11-04	1
+DNA527	LROP	LEVC	0		1
+DNA528	LEVC	LROP	0		1
+DNA531	LROP	LCLK	0		1
+DNA532	LCLK	LROP	0		1
+DNA541	LROP	OSDI	2	2026-10-28	0
+DNA542	OSDI	LROP	0		1
+DNA545	LROP	EDDB	0		1
+DNA551	LROP	OSAP	0		1
+DNA552	OSAP	LROP	0		1
+DNA558	UGTB	LROP	0		1
+DNA563	LROP	OJAI	0		1
+DNA564	OJAI	LROP	0		1
+DNA613	LLBG	LRBS	0		1

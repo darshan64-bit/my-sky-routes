@@ -1,0 +1,53 @@
+airport	iata	latitude	longitude	country	city	name
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+FNLU	LAD	-8.8584	13.2312	AO	Luanda	Quatro de Fevereiro International Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+LBBG	BOJ	42.5699	27.5152	BG	Burgas	Burgas Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LCPH	PFO	34.7180	32.4857	CY	Paphos	Paphos International Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+LYTV	TIV	42.4047	18.7233	ME	Tivat	Tivat Airport
+UGSB	BUS	41.6094	41.6003	GE	Batumi	Alexander Kartveli Batumi International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+UKBB	KBP	50.3450	30.8947	UA	Kiev	Boryspil International Airport
+UKDD	DNK	48.3572	35.1006	UA	Dnipropetrovsk	Dnipro International Airport
+UKHH	HRK	49.9269	36.2908	UA	Kharkiv	Kharkiv International Airport
+UKKK	IEV	50.4019	30.4519	UA	Kiev	Igor Sikorsky Kyiv International Airport (Zhuliany)
+UKLL	LWO	49.8125	23.9561	UA	Lviv	Lviv International Airport
+UKOO	ODS	46.4272	30.6726	UA	Odessa	Odesa International Airport
+
+flight	from	to	days	last	listed
+ANR11	UKKK	UKOO	0		1
+ANR1215	UKBB	UGSB	0		1
+ANR1218	UGSB	UKBB	0		1
+ANR211	UKKK	UGTB	0		1
+ANR212	UGTB	UKKK	0		1
+ANR214	UGTB	UKOO	0		1
+ANR215	UKKK	UGSB	0		1
+ANR216	UGSB	UKKK	0		1
+ANR362	LCPH	UKKK	0		1
+ANR363	UKKK	LCLK	0		1
+ANR364	LCLK	UKKK	0		1
+ANR5003	FNLU	EDDL	0		1
+ANR5011	UKBB	HESH	0		1
+ANR5012	HESH	UKBB	0		1
+ANR5013	LYTV	UKKK	0		1
+ANR5019	UKBB	HESH	0		1
+ANR5116	HESH	UKBB	0		1
+ANR5211	UKKK	LLBG	0		1
+ANR5212	UGTB	UKKK	0		1
+ANR5214	LLBG	UKKK	0		1
+ANR5216	UGSB	UKKK	0		1
+ANR5231	LLBG	UKKK	0		1
+ANR5235	UKKK	LLBG	0		1
+ANR5622	LTAI	UKLL	0		1
+ANR5641	UKKK	LYTV	0		1
+ANR5642	LYTV	UKKK	0		1
+ANR5643	UKHH	LYTV	0		1
+ANR5644	LYTV	UKHH	0		1
+ANR5741	UKKK	LYTV	0		1
+ANR5761	UKKK	LBBG	0		1
+ANR5762	LBBG	UKKK	0		1
+ANR8012	HESH	UKOO	0		1
+ANR8101	UKKK	UKDD	0		1

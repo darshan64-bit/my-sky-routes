@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+EGNM	LBA	53.8659	-1.6606	GB	Leeds	Leeds Bradford Airport
+MMMX	MEX	19.4358	-99.0703	MX	Mexico City	Mexico City Benito Juárez International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+
+flight	from	to	days	last	listed
+VIB3149	MMUN	MMMX	0		1
+VIB436R	EGNM	UUWW	0		1

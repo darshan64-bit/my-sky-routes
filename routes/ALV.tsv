@@ -1,0 +1,47 @@
+airport	iata	latitude	longitude	country	city	name
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+SVBM	BRM	10.0427	-69.3586	VE	Barquisimeto	Jacinto Lara International Airport
+SVCU	CUM	10.4503	-64.1305	VE	Cumaná	Antonio José de Sucre Airport
+SVMC	MAR	10.5575	-71.7293	VE	Maracaibo	La Chinita International Airport
+SVMG	PMV	10.9126	-63.9666	VE	Isla Margarita	Del Caribe Santiago Mariño International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+SVMT	MUN	9.7490	-63.1533	VE	Maturin	José Tadeo Monagas International Airport
+SVPR	PZO	8.2885	-62.7604	VE	Puerto Ordaz-Ciudad Guayana	General Manuel Carlos Piar International Airport
+SVVA	VLN	10.1497	-67.9284	VE	Valencia	Arturo Michelena International Airport
+
+flight	from	to	days	last	listed
+ALV101	SVMC	SVMI	0		1
+ALV102	SVMI	SVMC	0		1
+ALV104	SVMI	SVMC	0		1
+ALV105	SVMC	SVMI	0		1
+ALV106	SVMI	SVMC	0		1
+ALV109	SVMC	SVMI	0		1
+ALV114	SVMI	SVMC	0		1
+ALV117	SVMC	SVMI	0		1
+ALV150	SVMI	SVBM	0		1
+ALV152	SVMI	SVBM	0		1
+ALV153	SVBM	SVMI	0		1
+ALV155	SVBM	SVMI	0		1
+ALV204	SVMG	SVVA	0		1
+ALV205	SVVA	SVMG	0		1
+ALV206	SVMG	SVVA	0		1
+ALV207	SVVA	SVMG	0		1
+ALV300	SVMI	SVMG	0		1
+ALV301	SVMG	SVMI	0		1
+ALV302	SVMI	SVMG	0		1
+ALV304	SVMI	SVMG	0		1
+ALV306	SVMI	SVMG	0		1
+ALV307	SVMG	SVMI	0		1
+ALV309	SVMG	SVMI	0		1
+ALV312	SVMI	SVMG	0		1
+ALV313	SVMG	SVMI	0		1
+ALV334	SVMI	SVCU	0		1
+ALV335	SVCU	SVMI	0		1
+ALV342	SVMI	SVPR	0		1
+ALV345	SVPR	SVMI	0		1
+ALV348	SVMI	SVPR	0		1
+ALV351	SVPR	SVMI	0		1
+ALV362	SVMI	SVMT	0		1
+ALV363	SVMT	SVMI	0		1
+ALV8002	SVMC	MPTO	0		1
+ALV8003	MPTO	SVMC	0		1

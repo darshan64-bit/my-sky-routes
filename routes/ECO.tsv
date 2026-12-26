@@ -1,0 +1,25 @@
+airport	iata	latitude	longitude	country	city	name
+SCEL	SCL	-33.3930	-70.7858	CL	Santiago	Comodoro Arturo Merino Benítez International Airport
+SLCB	CBB	-17.4211	-66.1771	BO	Cochabamba	Jorge Wilsterman International Airport
+SLGM	GYA	-10.8886	-65.3810	BO	Guayaramerín	Guayaramerín Airport
+SLLP	LPB	-16.5103	-68.1894	BO	La Paz / El Alto	El Alto International Airport
+SLRI	RIB	-11.0094	-66.0755	BO	Riberalta	Capitán Av. Selin Zeitun Lopez Airport
+SLTR	TDD	-14.8187	-64.9180	BO	Trinidad	Teniente Av. Jorge Henrich Arauz Airport
+SLVR	VVI	-17.6448	-63.1354	BO	Santa Cruz	Viru Viru International Airport
+
+flight	from	to	days	last	listed
+ECO100	SLVR	SLLP	0		1
+ECO105	SLLP	SLVR	0		1
+ECO128	SLVR	SLLP	0		1
+ECO133	SLLP	SLVR	0		1
+ECO1704	SCEL	SLVR	0		1
+ECO303	SLGM	SLVR	0		1
+ECO303	SLVR	SLCB	0		1
+ECO310	SLCB	SLRI	0		1
+ECO871	SLVR	SLCB	0		1
+ECO878	SLVR	SLCB	0		1
+ECO890	SLVR	SLLP	0		1
+ECO898	SLVR	SLLP	0		1
+ECO942	SLLP	SLTR	0		1
+ECO981	SLCB	SLVR	0		1
+ECO983	SLLP	SLVR	0		1

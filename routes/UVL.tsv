@@ -1,0 +1,21 @@
+airport	iata	latitude	longitude	country	city	name
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+HLMS	MRA	32.3250	15.0610	LY	Misratah	Misrata International Airport
+LEAM	LEI	36.8439	-2.3701	ES	Almería	Almería Airport
+LEMG	AGP	36.6749	-4.4991	ES	Málaga	Málaga-Costa del Sol Airport
+LHDC	DEB	47.4895	21.6163	HU	Debrecen	Debrecen International Airport
+LICJ	PMO	38.1760	13.0910	IT	Palermo	Falcone–Borsellino Airport
+LMML	MLA	35.8459	14.4915	MT	Luqa	Malta International Airport
+LXGB	GIB	36.1517	-5.3498	GI	Gibraltar	Gibraltar Airport
+
+flight	from	to	days	last	listed
+UVL5QQ	LMML	LICJ	0		1
+UVL712	HLMS	LMML	0		1
+UVL712F	LMML	HLMS	0		1
+UVL713	LMML	LEAM	1	2026-11-14	0
+UVL714P	LXGB	LEMG	1	2026-11-14	0
+UVL717	LEMG	LMML	1	2026-11-17	0
+UVL7RJ	LICJ	LMML	0		1
+UVL864	LMML	LHDC	0		1
+UVL865	LHDC	EDDP	0		1
+UVL866	EDDP	LHDC	0		1

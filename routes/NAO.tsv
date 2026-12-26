@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+ETAR	RMS	49.4369	7.6003	DE	Ramstein	Ramstein Air Base
+KADW	ADW	38.8108	-76.8670	US	Camp Springs	Joint Base Andrews
+KBWI	BWI	39.1754	-76.6683	US	Baltimore	Baltimore/Washington International Thurgood Marshall Airport
+KTPA	TPA	27.9755	-82.5332	US	Tampa	Tampa International Airport
+
+flight	from	to	days	last	listed
+NAO30	KBWI	ETAR	0		1
+NAO40	ETAR	KBWI	0		1
+NAO931	KADW	KTPA	0		1

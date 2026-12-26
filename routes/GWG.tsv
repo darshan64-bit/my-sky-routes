@@ -1,0 +1,20 @@
+airport	iata	latitude	longitude	country	city	name
+DNAA	ABV	9.0068	7.2632	NG	Abuja	Nnamdi Azikiwe International Airport
+DNAK	AKR	7.2467	5.3010	NG	Akure	Akure Airport
+DNBE	BNI	6.3170	5.5995	NG	Benin	Benin Airport
+DNIL	ILR	8.4402	4.4939	NG	Ilorin	General Tunde Idiagbon International Airport
+DNIM	QOW	5.4271	7.2060	NG	Owerri	Sam Mbakwe International Cargo Airport
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+
+flight	from	to	days	last	listed
+GWG313	DNBE	DNAA	0		1
+GWG314	DNAA	DNBE	0		1
+GWG315	DNAK	DNAA	0		1
+GWG316	DNAA	DNAK	0		1
+GWG31A	DNAA	DNMM	0		1
+GWG31B	DNAA	DNMM	0		1
+GWG324	DNMM	DNIM	0		1
+GWG330	DNMM	DNBE	0		1
+GWG331	DNBE	DNMM	0		1
+GWG36D	DNMM	DNIL	0		1
+GWG45A	DNBE	DNAA	0		1

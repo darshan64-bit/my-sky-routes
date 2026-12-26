@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+LTFE	BJV	37.2493	27.6640	TR	Bodrum	Milas Bodrum International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+
+flight	from	to	days	last	listed
+TUL9004	LTFE	UUWW	0		1
+TUL9717	UUEE	LTBA	0		1

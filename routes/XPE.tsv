@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+LEIB	IBZ	38.8729	1.3731	ES	Ibiza	Ibiza Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LOWW	VIE	48.1103	16.5697	AT	Vienna	Vienna International Airport
+
+flight	from	to	days	last	listed
+XPE10	LEIB	LOWW	0		1
+XPE18	LEPA	LOWW	0		1

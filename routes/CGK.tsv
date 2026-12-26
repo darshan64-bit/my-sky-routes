@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+WADD	DPS	-8.7484	115.1671	ID	Denpasar-Bali Island	Denpasar I Gusti Ngurah Rai International Airport
+WARR	SUB	-7.3798	112.7870	ID	Surabaya	Juanda International Airport
+
+flight	from	to	days	last	listed
+CGK642	WARR	WADD	0		1

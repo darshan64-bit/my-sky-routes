@@ -1,0 +1,39 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EBOS	OST	51.1998	2.8747	BE	Ostend	Ostend-Bruges International Airport
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+EGLF	FAB	51.2758	-0.7763	GB	Farnborough	Farnborough Airport
+EGPD	ABZ	57.2019	-2.1978	GB	Aberdeen	Aberdeen International Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+ENGM	OSL	60.1939	11.1004	NO	Oslo	Oslo-Gardermoen International Airport
+FCPP	PNR	-4.8160	11.8866	CG	Pointe Noire	Antonio Agostinho-Neto International Airport
+FGSL	SSG	3.7553	8.7087	GQ	Malabo	Malabo International Airport
+FLKK	LUN	-15.3308	28.4527	ZM	Lusaka	Kenneth Kaunda International Airport
+FOOL	LBV	0.4590	9.4121	GA	Libreville	Libreville Leon M'ba International Airport
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+HUEN	EBB	0.0424	32.4435	UG	Kampala	Entebbe International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+
+flight	from	to	days	last	listed
+NGB100	EGSS	ENGM	0		1
+NGB2601	EGSS	EBLG	0		1
+NGB2602	HKJK	EBOS	0		1
+NGB2605	HKJK	EGSS	0		1
+NGB2616	EBOS	FOOL	0		1
+NGB2616	FOOL	FGSL	0		1
+NGB2626	EBOS	FCPP	0		1
+NGB2627	FGSL	EBOS	0		1
+NGB3WP	EGLF	EGPD	0		1
+NGB4425	HUEN	EBLG	0		1
+NGB611	EFHK	VHHH	0		1
+NGB637	EFHK	VHHH	0		1
+NGB637	VHHH	VVNB	0		1
+NGB641	EFHK	EBBR	0		1
+NGB721	EFHK	KJFK	0		1
+NGB722	KJFK	EFHK	0		1
+NGB825	EBLG	FLKK	0		1
+NGB8856	EGSS	EBLG	0		1
+NGB951	EGSS	EFHK	0		1

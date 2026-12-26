@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+GCLP	LPA	27.9319	-15.3866	ES	Gran Canaria Island	Gran Canaria Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LEMG	AGP	36.6749	-4.4991	ES	Málaga	Málaga-Costa del Sol Airport
+RJBB	KIX	34.4273	135.2440	JP	Osaka	Kansai International Airport
+ZBTJ	TSN	39.1244	117.3460	CN	Tianjin	Tianjin Binhai International Airport
+
+flight	from	to	days	last	listed
+PDC3026	RJBB	ZBTJ	0		1
+PDC5750	LEBL	GCLP	0		1
+PDC57F	LEMG	EKCH	0		1
+PDC9JY	EGCC	LEBL	0		1

@@ -1,0 +1,88 @@
+airport	iata	latitude	longitude	country	city	name
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDFH	HHN	49.9464	7.2617	DE	Hahn	Frankfurt-Hahn Airport
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EGPH	EDI	55.9501	-3.3723	GB	Edinburgh	Edinburgh Airport
+EGPK	PIK	55.5015	-4.5772	GB	Glasgow	Glasgow Prestwick Airport
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+ETAR	RMS	49.4369	7.6003	DE	Ramstein	Ramstein Air Base
+KCHS	CHS	32.8962	-80.0382	US	Charleston	Charleston International Airport
+KIAB	IAB	37.6219	-97.2682	US	Wichita	McConnell Air Force Base
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KORD	ORD	41.9786	-87.9048	US	Chicago	Chicago O'Hare International Airport
+KPAE	PAE	47.9063	-122.2820	US	Everett	Seattle Paine Field International Airport
+KWRI	WRI	40.0156	-74.5917	US	Wrightstown	Mc Guire Air Force Base
+LEAS	OVD	43.5636	-6.0346	ES	Ranón	Asturias Airport
+LEBB	BIO	43.3011	-2.9106	ES	Bilbao	Bilbao Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LEMG	AGP	36.6749	-4.4991	ES	Málaga	Málaga-Costa del Sol Airport
+LEST	SCQ	42.8963	-8.4151	ES	Santiago de Compostela	Santiago-Rosalía de Castro Airport
+LFSB	BSL	47.6007	7.5211	FR	Saint-Louis	EuroAirport Basel–Mulhouse–Freiburg
+LIBG	TAR	40.5175	17.4032	IT	Grottaglie	Taranto-Grottaglie Marcello Arlotta Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LPLA	TER	38.7618	-27.0908	PT	Lajes	Lajes Airport
+LPPR	OPO	41.2481	-8.6814	PT	Porto	Francisco de Sá Carneiro Airport
+LPPT	LIS	38.7813	-9.1359	PT	Lisbon	Lisbon Humberto Delgado Airport
+LSGG	GVA	46.2381	6.1090	CH	Geneva	Geneva International Airport
+PANC	ANC	61.1790	-149.9926	US	Anchorage	Ted Stevens Anchorage International Airport
+RJGG	NGO	34.8584	136.8050	JP	Tokoname	Chubu Centrair International Airport
+ZSPD	PVG	31.1434	121.8050	CN	Shanghai	Shanghai Pudong International Airport
+
+flight	from	to	days	last	listed
+EIA1	ETAR	LPLA	0		1
+EIA1066	LEMG	LFSB	0		1
+EIA1092	LPPT	LFSB	0		1
+EIA1094	LPPT	LFSB	0		1
+EIA1284	KJFK	KWRI	0		1
+EIA1284	KWRI	ETAR	0		1
+EIA1338	LEST	LSGG	0		1
+EIA1340	LEST	LSGG	0		1
+EIA141F	LEMD	LSGG	0		1
+EIA142A	LEMD	LSGG	0		1
+EIA1434	LEMG	LSGG	0		1
+EIA1439	LSGG	LEBB	0		1
+EIA1440	LEBB	LSGG	0		1
+EIA1449	LSGG	LPPT	0		1
+EIA144C	LSGG	LPPT	0		1
+EIA173C	LEMD	LSGG	0		1
+EIA34TZ	LIMC	EGPH	0		1
+EIA406	KCHS	KPAE	0		1
+EIA41LE	LEMD	LSGG	0		1
+EIA420B	LEMD	LSGG	0		1
+EIA42D	LEBB	LSGG	0		1
+EIA433H	LSGG	LEMG	0		1
+EIA439X	LSGG	LEBB	0		1
+EIA457A	LSGG	LPPR	0		1
+EIA472E	LPPR	LFSB	0		1
+EIA49BE	EDDB	LEBL	0		1
+EIA5102	KCHS	KPAE	0		1
+EIA5109	KCHS	LIBG	0		1
+EIA5121	EGPK	KCHS	0		1
+EIA5121	LIBG	EGPK	0		1
+EIA5127	EGPK	KCHS	0		1
+EIA5127	LIBG	EGPK	0		1
+EIA5142	KPAE	KIAB	0		1
+EIA5161	KCHS	KPAE	0		1
+EIA5180	RJGG	PANC	0		1
+EIA5186	KPAE	KCHS	0		1
+EIA5186	RJGG	KPAE	0		1
+EIA54RT	LPPR	LSGG	0		1
+EIA567F	LSGG	LEAS	0		1
+EIA56LH	LEAS	LSGG	0		1
+EIA65VP	LFSB	LEMG	0		1
+EIA6LH	LEAS	LSGG	0		1
+EIA6UM	LFSB	LEMG	0		1
+EIA72V	EIDW	EGBB	1	2026-12-23	0
+EIA815	KORD	KJFK	0		1
+EIA821	KJFK	EDFH	0		1
+EIA838	KORD	KJFK	0		1
+EIA838	PANC	KORD	0		1
+EIA838	ZSPD	PANC	0		1
+EIA875	KJFK	EDFH	0		1
+EIA878	KORD	KJFK	0		1
+EIA91DV	LEMD	EGGW	0		1
+EIA93RB	EHAM	EGKK	0		1

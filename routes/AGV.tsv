@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+LFKC	CLY	42.5304	8.7930	FR	Calvi/Sainte-Catherine	Calvi Sainte Catherine Airport
+LFTZ	LTT	43.2054	6.4820	FR	La Môle	La Môle Airport
+LIRJ	EBA	42.7609	10.2398	IT	Marina Di Campo	Marina di Campo Airport
+LSGC		47.0839	6.7928	CH	La Chaux-de-Fonds	Les Eplatures Airport
+LSGG	GVA	46.2381	6.1090	CH	Geneva	Geneva International Airport
+LSGS	SIR	46.2192	7.3269	CH	Sion	Sion Airport
+
+flight	from	to	days	last	listed
+AGV10T	LSGS	LFKC	0		1
+AGV11T	LFKC	LSGS	0		1
+AGV12T	LSGC	LFKC	0		1
+AGV13T	LFKC	LSGS	0		1
+AGV21Q	LIRJ	LSGC	0		1
+AGV31L	LFTZ	LSGG	0		1

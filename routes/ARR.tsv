@@ -1,0 +1,50 @@
+airport	iata	latitude	longitude	country	city	name
+KACT	ACT	31.6113	-97.2305	US	Waco	Waco Regional Airport
+KAUS	AUS	30.1975	-97.6620	US	Austin	Austin Bergstrom International Airport
+KDAL	DAL	32.8448	-96.8477	US	Dallas	Dallas Love Field
+KDFW	DFW	32.8968	-97.0380	US	Dallas-Fort Worth	Dallas Fort Worth International Airport
+KDRT	DRT	29.3742	-100.9270	US	Del Rio	Del Rio International Airport
+KDTW	DTW	42.2138	-83.3538	US	Detroit	Detroit Metropolitan Wayne County Airport
+KEDC		30.3980	-97.5669	US	Austin	Austin Executive Airport
+KFTW	FTW	32.8199	-97.3608	US	Fort Worth	Fort Worth Meacham International Airport
+KHOU	HOU	29.6453	-95.2768	US	Houston	William P. Hobby Airport
+KHYS	HYS	38.8445	-99.2731	US	Hays	Hays Regional Airport
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+KLRD	LRD	27.5438	-99.4616	US	Laredo	Laredo International Airport
+KPIR	PIR	44.3827	-100.2860	US	Pierre	Pierre Regional Airport
+KSAT	SAT	29.5337	-98.4698	US	San Antonio	San Antonio International Airport
+KSGR	SGR	29.6223	-95.6565	US	Houston	Sugar Land Regional Airport
+KSKX	TSM	36.4525	-105.6775	US	Taos	Taos Regional Airport
+KTYS	TYS	35.8110	-83.9940	US	Knoxville	McGhee Tyson Airport
+KXWA	XWA	48.2609	-103.7512	US	Williston, North Dakota	Williston Basin International Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+RKSI	ICN	37.4691	126.4510	KR	Seoul	Incheon International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+UWWW	KUF	53.5049	50.1643	RU	Samara	Kurumoch International Airport
+
+flight	from	to	days	last	listed
+ARR223	KFTW	KDAL	1	2026-12-14	0
+ARR223	KSAT	KDRT	1	2026-11-05	0
+ARR352	KACT	KPIR	1	2026-11-08	0
+ARR352	KHYS	KTYS	1	2026-11-23	0
+ARR352	KPIR	KEDC	1	2026-11-11	0
+ARR352	KSKX	KHOU	1	2026-10-21	0
+ARR673	KAUS	KLRD	1	2026-12-20	0
+ARR680	KDFW	KDTW	1	2026-10-31	0
+ARR680	KDTW	KSAT	1	2026-11-01	0
+ARR680	KIAH	KSAT	1	2026-11-23	0
+ARR680	KPIR	KXWA	1	2026-11-19	0
+ARR680	KSAT	KDFW	1	2026-10-31	0
+ARR680	KXWA	KPIR	1	2026-11-16	0
+ARR788	LIMC	RKSI	0		1
+ARR909	UUWW	UDYZ	0		1
+ARR910	UDYZ	UUWW	0		1
+ARR911	UUWW	UDYZ	0		1
+ARR912	UDYZ	UUWW	0		1
+ARR915	UUWW	UDYZ	0		1
+ARR921	UDYZ	ULLI	0		1
+ARR922	ULLI	UDYZ	0		1
+ARR950	KHOU	KSGR	1	2026-11-02	0
+ARR952	UWWW	UDYZ	0		1

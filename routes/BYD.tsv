@@ -1,0 +1,33 @@
+airport	iata	latitude	longitude	country	city	name
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LSZH	ZRH	47.4581	8.5481	CH	Zürich	Zürich Airport
+OMAD	AZI	24.4271	54.4599	AE	Abu Dhabi	Al Bateen Executive Airport
+OMAL	AAN	24.2617	55.6092	AE	Al Ain	Al Ain International Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+VECC	CCU	22.6540	88.4476	IN	Kolkata	Netaji Subhash Chandra Bose International Airport
+VNKT	KTM	27.6966	85.3591	NP	Kathmandu	Tribhuvan International Airport
+VOCI	COK	10.1510	76.4008	IN	Kochi	Cochin International Airport
+VRMM	MLE	4.1918	73.5291	MV	Malé	Velana International Airport
+VTBD	DMK	13.9126	100.6070	TH	Bangkok	Don Mueang International Airport
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+
+flight	from	to	days	last	listed
+BYD5331	OMDW	OMAD	1	2026-11-24	0
+BYD5332	OMAD	OMDW	1	2026-11-25	0
+BYD5333	OMAL	OMDW	1	2026-12-09	0
+BYD5440	VNKT	OMDW	1	2026-11-10	0
+BYD5442	OMDW	VNKT	1	2026-10-27	0
+BYD72	OMDW	EDDM	0		1
+BYD72	VRMM	OMDW	0		1
+BYD7442	VECC	VOCI	1	2026-11-02	0
+BYD7800	VVNB	RJAA	1	2026-10-17	0
+BYD7801	RJAA	VTBD	1	2026-10-21	0
+BYD7801	VTBD	OMDW	1	2026-10-22	0
+BYD80	OMDW	LIMC	0		1
+BYD80	VRMM	OMDW	0		1
+BYD90	OMDW	LSZH	0		1
+BYD90	VRMM	OMDW	0		1
+BYD91	LSZH	OMDW	0		1
+BYD91	OMDW	VRMM	0		1

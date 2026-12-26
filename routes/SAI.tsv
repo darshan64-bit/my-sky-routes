@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+LIPR	RMI	44.0200	12.6122	IT	Rimini	Federico Fellini International Airport
+OOMS	MCT	23.6002	58.2853	OM	Muscat	Muscat International Airport
+OPRN		33.6167	73.0992	PK	Islamabad	PAF Base Nur Khan (Benazir Bhutto International Airport)
+OPST	SKT	32.5359	74.3646	PK	Sialkot	Sialkot International Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+
+flight	from	to	days	last	listed
+SAI669	OPST	OOMS	0		1
+SAI736	LIPR	ULLI	0		1
+SAI737	ULLI	LIPR	0		1
+SAI901	OPRN	EGCC	0		1
+SAI902	EGCC	OPRN	0		1

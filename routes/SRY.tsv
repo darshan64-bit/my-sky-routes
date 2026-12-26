@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+PAHO	HOM	59.6445	-151.4792	US	Homer	Homer Airport
+PANC	ANC	61.1790	-149.9926	US	Anchorage	Ted Stevens Anchorage International Airport
+PASN	SNP	57.1663	-170.2226	US	St Paul Island	St Paul Island Airport
+
+flight	from	to	days	last	listed
+SRY1401	PANC	PAHO	0		1
+SRY1402	PAHO	PANC	0		1
+SRY1403	PANC	PAHO	0		1
+SRY1404	PAHO	PANC	0		1
+SRY1801	PANC	PASN	0		1

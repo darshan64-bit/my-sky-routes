@@ -1,0 +1,60 @@
+airport	iata	latitude	longitude	country	city	name
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDDG	FMO	52.1338	7.6885	DE	Münster	Münster Osnabrück Airport
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+EETN	TLL	59.4132	24.8326	EE	Tallinn	Lennart Meri Tallinn Airport
+EYVI	VNO	54.6341	25.2858	LT	Vilnius	Vilnius International Airport
+GCFV	FUE	28.4527	-13.8638	ES	Fuerteventura Island	Fuerteventura Airport
+GCLP	LPA	27.9319	-15.3866	ES	Gran Canaria Island	Gran Canaria Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+HEMA	RMF	25.5555	34.5924	EG	Marsa Alam	Marsa Alam International Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+LGIR	HER	35.3397	25.1803	GR	Heraklion	Heraklion International Nikos Kazantzakis Airport
+LGKR	CFU	39.6014	19.9122	GR	Kerkyra Island	Corfu Ioannis Kapodistrias International Airport
+LGRP	RHO	36.4054	28.0862	GR	Rodes Island	Rhodes International Airport "Diagoras"
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+
+flight	from	to	days	last	listed
+HES2115	EDDL	GCLP	0		1
+HES2116	GCLP	EDDL	0		1
+HES2215	EDDL	GCFV	0		1
+HES2353	EDDL	LGKR	0		1
+HES2354	LGKR	EDDL	0		1
+HES2456	LGIR	EDDL	0		1
+HES2654	LGRP	EDDM	0		1
+HES2715	EDDL	GCFV	0		1
+HES2716	GCFV	EDDL	0		1
+HES3003	EDDL	GCFV	0		1
+HES3004	GCFV	EDDL	0		1
+HES3007	LTAI	EDDB	0		1
+HES3121	EDDF	GCFV	0		1
+HES3126	GCFV	EDDF	0		1
+HES3725	EDDP	GCLP	0		1
+HES3726	GCLP	EDDP	0		1
+HES4003	EDDF	GCFV	0		1
+HES4104	EDDF	LTAI	0		1
+HES4133	EDDM	GCLP	0		1
+HES4134	EDDM	EDDL	0		1
+HES4134	GCLP	EDDM	0		1
+HES4803	HEMA	EDDB	0		1
+HES5003	EDDM	GCFV	0		1
+HES5815	HESH	EDDL	0		1
+HES6003	EDDM	GCFV	0		1
+HES6526	EYVI	HEGN	0		1
+HES6530	EETN	HEGN	0		1
+HES6803	HEGN	EDDB	0		1
+HES6804	EDDB	HEGN	0		1
+HES6805	HEGN	EDDK	0		1
+HES6806	EDDK	HEGN	0		1
+HES6811	HEGN	EDDP	0		1
+HES6812	EDDP	HEGN	0		1
+HES6816	EDDL	HEGN	0		1
+HES6828	EDDV	HEGN	0		1
+HES6829	HEGN	EDDF	0		1
+HES6838	EDDG	HEGN	0		1
+HES7827	HEMA	EDDV	0		1

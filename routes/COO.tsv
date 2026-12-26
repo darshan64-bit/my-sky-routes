@@ -1,0 +1,20 @@
+airport	iata	latitude	longitude	country	city	name
+KBOS	BOS	42.3620	-71.0079	US	Boston	Boston Logan International Airport
+KDJT	DJT	26.6832	-80.0956	US	West Palm Beach	President Donald J. Trump International Airport
+KHEF	MNZ	38.7230	-77.5154	US	Manassas	Washington Manassas Harry P. Davis Field
+KISP	ISP	40.7963	-73.1017	US	Islip	Long Island MacArthur Airport
+KTEB	TEB	40.8501	-74.0608	US	Teterboro	Teterboro Airport
+KVNY	VNY	34.2098	-118.4900	US	Van Nuys	Van Nuys Airport
+LFPB	LBG	48.9623	2.4365	FR	Paris	Paris-Le Bourget International Airport
+
+flight	from	to	days	last	listed
+COO46	KBOS	KTEB	1	2026-12-08	0
+COO46	KHEF	KVNY	1	2026-12-04	0
+COO46	KISP	KTEB	1	2026-10-24	0
+COO46	KISP	KVNY	1	2026-11-30	0
+COO46	KTEB	KDJT	1	2026-10-25	0
+COO46	KTEB	KVNY	3	2026-12-16	0
+COO46	KVNY	KBOS	1	2026-12-07	0
+COO46	KVNY	KHEF	1	2026-12-02	0
+COO46	KVNY	KTEB	3	2026-12-11	0
+COO78	LFPB	KTEB	0		1

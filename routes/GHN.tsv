@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+DGAA	ACC	5.6052	-0.1668	GH	Accra	Kotoka International Airport
+DIAP	ABJ	5.2614	-3.9263	CI	Abidjan	Félix-Houphouët-Boigny International Airport
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+FOOL	LBV	0.4590	9.4121	GA	Libreville	Libreville Leon M'ba International Airport
+
+flight	from	to	days	last	listed
+GHN110	DGAA	DNMM	0		1
+GHN110	DIAP	DGAA	0		1
+GHN111	DGAA	DIAP	0		1
+GHN111	DNMM	DGAA	0		1
+GHN132	DNMM	FOOL	0		1

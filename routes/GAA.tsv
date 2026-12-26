@@ -1,0 +1,16 @@
+airport	iata	latitude	longitude	country	city	name
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+DTTJ	DJE	33.8737	10.7773	TN	Djerba	Djerba Zarzis International Airport
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+GUCY	CKY	9.5769	-13.6120	GN	Conakry	Ahmed Sékou Touré International Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+ORBI	BGW	33.2625	44.2346	IQ	Baghdad	Baghdad International Airport / New Al Muthana Air Base
+VVTS	SGN	10.8188	106.6520	VN	Ho Chi Minh City	Tan Son Nhat International Airport
+
+flight	from	to	days	last	listed
+GAA134	DTTJ	EBLG	0		1
+GAA3067	VVTS	OMDW	0		1
+GAA5822	EBLG	OMDW	0		1
+GAA8001	EBLG	DNMM	0		1
+GAA800P	GUCY	EBLG	0		1
+GAA822	ORBI	EBLG	0		1

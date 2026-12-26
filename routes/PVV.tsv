@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+OMFJ	FJR	25.1084	56.3281	AE	Fujeirah	Fujairah International Airport
+ZSPD	PVG	31.1434	121.8050	CN	Shanghai	Shanghai Pudong International Airport
+
+flight	from	to	days	last	listed
+PVV7321	OMFJ	ZSPD	0		1
+PVV7322	ZSPD	OMFJ	0		1
+PVV7325	OMFJ	ZSPD	0		1
+PVV7326	ZSPD	OMAA	0		1

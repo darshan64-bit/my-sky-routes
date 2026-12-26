@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EGAA	BFS	54.6575	-6.2158	GB	Belfast	Belfast International Airport
+EGNX	EMA	52.8311	-1.3281	GB	Nottingham	East Midlands Airport
+EGPH	EDI	55.9501	-3.3723	GB	Edinburgh	Edinburgh Airport
+
+flight	from	to	days	last	listed
+MUK6565	EGNX	EDDK	0		1
+MUK6565	EGPH	EGNX	0		1
+MUK6566	EDDK	EGNX	0		1
+MUK6566	EGNX	EGPH	0		1
+MUK6977	EGAA	EGNX	0		1
+MUK6977	EGNX	EDDK	0		1
+MUK6978	EDDK	EGNX	0		1
+MUK6978	EGNX	EGAA	0		1

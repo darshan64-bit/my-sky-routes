@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+EDHL	LBC	53.8054	10.7192	DE	Lübeck	Lübeck Blankensee Airport
+ETNL	RLG	53.9182	12.2783	DE	Rostock	Rostock-Laage Airport
+
+flight	from	to	days	last	listed
+PTO3357	EDHL	ETNL	0		1
+PTO3357	ETNL	EDHL	0		1

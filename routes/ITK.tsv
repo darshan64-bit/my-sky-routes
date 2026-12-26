@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+EHHV		52.1919	5.1469	NL	Hilversum	Hilversum Airport
+EHWO	WOE	51.4491	4.3420	NL	Bergen Op Zoom	Woensdrecht Air Base
+WAMM	MDC	1.5486	124.9262	ID	Manado-Celebes Island	Sam Ratulangi International Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+
+flight	from	to	days	last	listed
+ITK57	EHHV	EHWO	0		1
+ITK6270	WIII	WAMM	0		1

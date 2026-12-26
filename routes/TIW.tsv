@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+MDSD	SDQ	18.4297	-69.6689	DO	Santo Domingo	Las Américas International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SVMC	MAR	10.5575	-71.7293	VE	Maracaibo	La Chinita International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+
+flight	from	to	days	last	listed
+TIW522	SVMI	KMIA	0		1
+TIW523	KMIA	MDSD	0		1
+TIW523	MDSD	SVMI	0		1
+TIW523	SVMI	SVMC	0		1
+TIW525	SVMI	SVMC	0		1
+TIW527	KMIA	SVMI	0		1
+TIW528	SVMC	KMIA	0		1
+TIW529	KMIA	SVMI	0		1
+TIW530	SPJC	SVMI	0		1

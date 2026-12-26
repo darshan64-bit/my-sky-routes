@@ -1,0 +1,83 @@
+airport	iata	latitude	longitude	country	city	name
+DTMB	MIR	35.7581	10.7547	TN	Monastir	Monastir Habib Bourguiba International Airport
+DTNH	NBE	36.0758	10.4386	TN	Enfidha	Enfidha - Hammamet International Airport
+DTTA	TUN	36.8510	10.2272	TN	Tunis	Tunis Carthage International Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+HKMO	MBA	-4.0348	39.5942	KE	Mombasa	Moi International Airport
+LATI	TIA	41.4147	19.7206	AL	Tirana	Tirana International Airport Mother Teresa
+LBBG	BOJ	42.5699	27.5152	BG	Burgas	Burgas Airport
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+LEAL	ALC	38.2822	-0.5582	ES	Alicante	Alicante-Elche Miguel Hernández Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LMML	MLA	35.8459	14.4915	MT	Luqa	Malta International Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+LTBS	DLM	36.7131	28.7925	TR	Dalaman	Dalaman International Airport
+LTFE	BJV	37.2493	27.6640	TR	Bodrum	Milas Bodrum International Airport
+LYPG	TGD	42.3594	19.2519	ME	Podgorica	Podgorica Airport / Podgorica Golubovci Airbase
+LYTV	TIV	42.4047	18.7233	ME	Tivat	Tivat Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+UKBB	KBP	50.3450	30.8947	UA	Kiev	Boryspil International Airport
+UKDR	KWG	48.0433	33.2100	UA	Kryvyi Rih	Kryvyi Rih International Airport
+UKHH	HRK	49.9269	36.2908	UA	Kharkiv	Kharkiv International Airport
+UKKK	IEV	50.4019	30.4519	UA	Kiev	Igor Sikorsky Kyiv International Airport (Zhuliany)
+UKLL	LWO	49.8125	23.9561	UA	Lviv	Lviv International Airport
+UKLN	CWC	48.2593	25.9808	UA	Chernivtsi	Chernivtsi International Airport
+UKOO	ODS	46.4272	30.6726	UA	Odessa	Odesa International Airport
+UKWW	VIN	49.2425	28.6138	UA	Vinnitsa	Vinnytsia/Gavyryshivka International Airport
+
+flight	from	to	days	last	listed
+BAY1015	UKKK	LBSF	0		1
+BAY1016	LBSF	UKKK	0		1
+BAY1222	LEAL	UKLN	0		1
+BAY202	OLBA	UKBB	0		1
+BAY2041	UKBB	HESH	0		1
+BAY2042	HESH	UKKK	0		1
+BAY207	UKBB	OIIE	0		1
+BAY221	UKKK	UKOO	0		1
+BAY222	UKOO	UKKK	0		1
+BAY223	UKKK	UKOO	0		1
+BAY224	UKOO	UKKK	0		1
+BAY2701	UKKK	LBBG	0		1
+BAY2702	LBBG	UKKK	0		1
+BAY2703	LBBG	UKLL	0		1
+BAY2771	UKKK	LATI	0		1
+BAY2772	LATI	UKKK	0		1
+BAY311	LGAV	UKKK	0		1
+BAY3607	UKKK	LBBG	0		1
+BAY3608	LBBG	UKKK	0		1
+BAY4252	HESH	UKWW	0		1
+BAY4356	HEGN	UKKK	0		1
+BAY4405	UKKK	LTAI	0		1
+BAY4406	LTAI	UKKK	0		1
+BAY4407	UKKK	LTFE	0		1
+BAY4408	LTFE	UKKK	0		1
+BAY4409	UKKK	LMML	0		1
+BAY4410	LMML	UKKK	0		1
+BAY4415	UKKK	LATI	0		1
+BAY4417	UKKK	LBBG	0		1
+BAY4418	LBBG	UKKK	0		1
+BAY4423	UKKK	LTBS	0		1
+BAY4424	LTBS	UKKK	0		1
+BAY4431	UKKK	LYTV	0		1
+BAY4433	UKHH	LYTV	0		1
+BAY4434	LYTV	UKHH	0		1
+BAY4437	UKKK	LYPG	0		1
+BAY4441	HESH	UKBB	0		1
+BAY4456	HESH	UKKK	0		1
+BAY4457	UKKK	HESH	0		1
+BAY4458	HESH	UKKK	0		1
+BAY4460	HESH	UKOO	0		1
+BAY4465	UKHH	LYTV	0		1
+BAY4467	UKKK	HESH	0		1
+BAY4468	HESH	UKDR	0		1
+BAY4529	UKLN	LTAI	0		1
+BAY4530	LTAI	UKLN	0		1
+BAY4949	UKHH	LTAI	0		1
+BAY5432	LTAI	UKBB	0		1
+BAY7301	UKBB	DTNH	0		1
+BAY7302	DTNH	UKBB	0		1
+BAY7303	UKKK	DTTA	0		1
+BAY7373	UKHH	DTMB	0		1
+BAY7492	HKMO	UKKK	0		1

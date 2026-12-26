@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+KATL	ATL	33.6367	-84.4281	US	Atlanta	Hartsfield Jackson Atlanta International Airport
+KDCA	DCA	38.8521	-77.0377	US	Washington	Ronald Reagan Washington National Airport
+
+flight	from	to	days	last	listed
+NWO151	KDCA	KATL	0		1

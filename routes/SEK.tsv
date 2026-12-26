@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+EDDH	HAM	53.6304	9.9882	DE	Hamburg	Hamburg Helmut Schmidt Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+EDDS	STR	48.6899	9.2220	DE	Stuttgart	Stuttgart Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+LRSV	SCV	47.6875	26.3541	RO	Suceava	Suceava Ștefan cel Mare International Airport
+
+flight	from	to	days	last	listed
+SEK3490	HEGN	EDDL	0		1
+SEK4400	HEGN	LRSV	0		1
+SEK5492	HEGN	EDDS	0		1
+SEK7493	EDDS	HEGN	0		1
+SEK7498	HEGN	EDDH	0		1

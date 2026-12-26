@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+MMMD	MID	20.9305	-89.6455	MX	Mérida	Manuel Crescencio Rejón International Airport
+MMTO	TLC	19.3369	-99.5658	MX	Toluca	Adolfo López Mateos International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+MMVA	VSA	17.9943	-92.8182	MX	Villahermosa	Carlos Rovirosa Pérez International Airport
+
+flight	from	to	days	last	listed
+MCS3000	MMMD	MMUN	0		1
+MCS3000	MMTO	MMVA	0		1
+MCS3000	MMVA	MMMD	0		1
+MCS3001	MMVA	MMTO	0		1

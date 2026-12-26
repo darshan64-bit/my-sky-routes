@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+HSOB	EBD	13.1532	30.2327	SD	Al-Ubayyid	El-Obeid Airport
+HSPN	PZU	19.4346	37.2341	SD	Port Sudan	Port Sudan New International Airport
+HSSK	KRT	15.5895	32.5532	SD	Khartoum	Khartoum International Airport
+
+flight	from	to	days	last	listed
+NOV210	HSSK	HSPN	0		1
+NOV401	HSOB	HSSK	0		1
+NOV461	HSSK	HSOB	0		1

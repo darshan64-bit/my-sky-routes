@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+KMEM	MEM	35.0438	-89.9763	US	Memphis	Frederick W. Smith International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+SBSV	SSA	-12.9086	-38.3225	BR	Salvador	Deputado Luiz Eduardo Magalhães International Airport
+
+flight	from	to	days	last	listed
+FWL115	KJFK	KMIA	0		1
+FWL261	KMEM	KMIA	0		1
+FWL772	MPTO	KLAX	0		1
+FWL7751	KMIA	SBSV	0		1

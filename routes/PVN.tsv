@@ -1,0 +1,39 @@
+airport	iata	latitude	longitude	country	city	name
+SLLP	LPB	-16.5103	-68.1894	BO	La Paz / El Alto	El Alto International Airport
+SPCL	PCL	-8.3781	-74.5745	PE	Pucallpa	Cap FAP David Abenzur Rengifo International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SPQT	IQT	-3.7847	-73.3088	PE	Iquitos	Coronel FAP Francisco Secada Vignetta International Airport
+SPQU	AQP	-16.3408	-71.5695	PE	Arequipa	Rodríguez Ballón International Airport
+SPST	TPP	-6.5087	-76.3732	PE	Tarapoto	Cadete FAP Guillermo Del Castillo Paredes Airport
+SPTN	TCQ	-18.0533	-70.2758	PE	Tacna	Coronel FAP Carlos Ciriani Santa Rosa International Airport
+SPUR	PIU	-5.2058	-80.6164	PE	Piura	PAF Captain Guillermo Concha Iberico International Airport
+SPZO	CUZ	-13.5357	-71.9388	PE	Cusco	Alejandro Velasco Astete International Airport
+
+flight	from	to	days	last	listed
+PVN120	SPJC	SPQT	0		1
+PVN121	SPQT	SPJC	0		1
+PVN122	SPJC	SPQT	0		1
+PVN123	SPQT	SPJC	0		1
+PVN124	SPJC	SPCL	0		1
+PVN125	SPCL	SPJC	0		1
+PVN125	SPQT	SPCL	0		1
+PVN126	SPJC	SPST	0		1
+PVN127	SPST	SPJC	0		1
+PVN128	SPJC	SPST	0		1
+PVN129	SPST	SPJC	0		1
+PVN211	SPJC	SPZO	0		1
+PVN212	SPJC	SPZO	0		1
+PVN216	SPJC	SPZO	0		1
+PVN222	SPQU	SPZO	0		1
+PVN222	SPZO	SPJC	0		1
+PVN223	SPZO	SPQU	0		1
+PVN225	SPJC	SPQU	0		1
+PVN225	SPQU	SPZO	0		1
+PVN230	SPJC	SPQU	0		1
+PVN232	SPJC	SPQU	0		1
+PVN2711	SPJC	SPTN	0		1
+PVN330	SLLP	SPZO	0		1
+PVN410	SPJC	SPUR	0		1
+PVN411	SPUR	SPJC	0		1
+PVN416	SPJC	SPUR	0		1
+PVN417	SPUR	SPJC	0		1

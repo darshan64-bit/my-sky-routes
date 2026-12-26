@@ -1,0 +1,21 @@
+airport	iata	latitude	longitude	country	city	name
+RPLC	CRK	15.1860	120.5600	PH	Angeles City	Clark International Airport / Clark Air Base
+RPLL	MNL	14.5086	121.0200	PH	Manila	Ninoy Aquino International Airport
+RPNS	IAO	9.8591	126.0140	PH	Del Carmen	Siargao Airport
+RPVE	MPH	11.9245	121.9540	PH	Malay	Godofredo P. Ramos Airport
+RPVM	CEB	10.3093	123.9797	PH	Lapu-Lapu City	Mactan Cebu International Airport
+RPVV	USU	12.1219	120.1008	PH	Coron	Francisco B. Reyes (Busuanga) Airport
+
+flight	from	to	days	last	listed
+RLB601	RPLC	RPVV	0		1
+RLB602	RPVV	RPLC	0		1
+RLB603	RPLC	RPVV	0		1
+RLB604	RPVV	RPLC	0		1
+RLB833	RPLC	RPVE	0		1
+RLB834	RPVE	RPLC	0		1
+RLB852	RPVV	RPVM	0		1
+RLB854	RPVM	RPLL	0		1
+RLB857	RPVM	RPNS	0		1
+RLB858	RPNS	RPVM	0		1
+RLB989	RPLC	RPNS	0		1
+RLB990	RPNS	RPLC	0		1

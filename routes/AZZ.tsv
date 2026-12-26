@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+DTTA	TUN	36.8510	10.2272	TN	Tunis	Tunis Carthage International Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+LFPO	ORY	48.7295	2.3590	FR	Paris	Paris-Orly Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LIML	LIN	45.4451	9.2767	IT	Milan	Milano Linate Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+
+flight	from	to	days	last	listed
+AZZ209	LIRF	EGLL	0		1
+AZZ357	LIML	LFPO	0		1
+AZZ862	LIMC	DTTA	0		1

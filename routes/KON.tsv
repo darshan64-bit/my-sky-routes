@@ -1,0 +1,26 @@
+airport	iata	latitude	longitude	country	city	name
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+LRBM	BAY	47.6584	23.4644	RO	Baia Mare	Maramureș International Airport
+LRCK	CND	44.3622	28.4883	RO	Constanţa	Mihail Kogălniceanu International Airport
+LRCL	CLJ	46.7860	23.6857	RO	Cluj-Napoca	Avram Iancu Cluj International Airport
+LRCV	CRA	44.3181	23.8886	RO	Craiova	Craiova International Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+LRSB	SBZ	45.7858	24.0867	RO	Sibiu	Sibiu International Airport
+LRTM	TGM	46.4677	24.4125	RO	Târgu Mureş	Târgu Mureş Transilvania International Airport
+LRTR	TSR	45.8099	21.3379	RO	Timişoara	Timișoara Traian Vuia International Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+
+flight	from	to	days	last	listed
+KON1104	LRBM	LROP	0		1
+KON1105	LROP	LRSB	0		1
+KON1107	LROP	LRTM	0		1
+KON1108	LRTM	LROP	0		1
+KON1117	LROP	LRTM	0		1
+KON1154	LRTR	LRCK	0		1
+KON1155	LRCK	LRCL	0		1
+KON1156	LRCL	LRCK	0		1
+KON1201	LROP	LHBP	0		1
+KON1202	LHBP	LROP	0		1
+KON8151	LRCV	LTFM	0		1
+KON8152	LTFM	LRCV	0		1
+KON9101	LTFM	LROP	0		1

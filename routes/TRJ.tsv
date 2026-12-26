@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+VOHS	HYD	17.2313	78.4299	IN	Hyderabad	Rajiv Gandhi International Airport
+VOMM	MAA	12.9900	80.1693	IN	Chennai	Chennai International Airport
+VOMY	MYQ	12.2298	76.6537	IN	Mysore	Mysore Airport
+VOTP	TIR	13.6320	79.5399	IN	Tirupati	Tirupati International Airport
+
+flight	from	to	days	last	listed
+TRJ108	VOTP	VOHS	0		1
+TRJ537	VOMM	VOMY	0		1
+TRJ538	VOMY	VOMM	0		1

@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+EGMC	SEN	51.5706	0.6936	GB	Southend	London Southend Airport
+LEAM	LEI	36.8439	-2.3701	ES	Almería	Almería Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+
+flight	from	to	days	last	listed
+OVA3	LEMD	LEAM	3	2026-12-14	0
+OVA5	LEAM	LEMD	3	2026-12-14	0
+OVA51H	EGMC	EGBB	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+OIII	THR	35.6892	51.3144	IR	Tehran	Mehrabad International Airport
+OIKB	BND	27.2183	56.3778	IR	Bandar Abbas	Bandar Abbas International Airport
+
+flight	from	to	days	last	listed
+ATS6139	OIKB	OIII	0		1

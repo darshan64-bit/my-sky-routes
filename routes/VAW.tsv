@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+LUKK	RMO	46.9277	28.9317	MD	Chişinău	Chişinău International Airport
+
+flight	from	to	days	last	listed
+VAW784	EGSS	LUKK	0		1

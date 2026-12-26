@@ -1,0 +1,19 @@
+airport	iata	latitude	longitude	country	city	name
+EFIV	IVL	68.6073	27.4053	FI	Ivalo	Ivalo Airport
+EFKT	KTT	67.7010	24.8468	FI	Kittila	Kittilä International Airport
+EFRO	RVN	66.5633	25.8298	FI	Rovaniemi	Rovaniemi Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LIML	LIN	45.4451	9.2767	IT	Milan	Milano Linate Airport
+
+flight	from	to	days	last	listed
+XMS1	EGKK	EFRO	0		1
+XMS10	EGLL	EFKT	0		1
+XMS11	EFKT	EGLL	0		1
+XMS2	EFRO	EGKK	0		1
+XMS25	EGKK	EFIV	0		1
+XMS32	EGKK	EFRO	0		1
+XMS33	EFRO	EGKK	0		1
+XMS599	LFPG	LIML	0		1
+XMS9	EGKK	EFRO	0		1

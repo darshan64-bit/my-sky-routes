@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+GBYD	BJL	13.3380	-16.6522	GM	Banjul	Banjul International Airport
+GFLL	FNA	8.6164	-13.1955	SL	Freetown	Lungi International Airport
+
+flight	from	to	days	last	listed
+GBQ1311	EGKK	GBYD	0		1
+GBQ1601	EGKK	GBYD	0		1
+GBQ2310	GBYD	EGKK	0		1
+GBQ2311	EGKK	GFLL	0		1
+GBQ2311	GFLL	GBYD	0		1
+GBQ2521	EGKK	GBYD	0		1
+GBQ3521	EGKK	GFLL	0		1

@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+EGBE	CVT	52.3697	-1.4797	GB	Coventry	Coventry Airport
+EGFF	CWL	51.3967	-3.3433	GB	Cardiff	Cardiff International Airport
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+
+flight	from	to	days	last	listed
+EXT111	EDDF	EGBB	0		1
+EXT112	EGBE	EDDF	0		1
+EXT115	EGBB	EIDW	0		1
+EXT1997	EDDB	EDDK	0		1
+EXT551	EDDF	EGFF	0		1

@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+RKSI	ICN	37.4691	126.4510	KR	Seoul	Incheon International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+VTSP	HKT	8.1133	98.3174	TH	Phuket	Phuket International Airport
+ZUCK	CKG	29.7123	106.6519	CN	Chongqing	Chongqing Jiangbei International Airport
+
+flight	from	to	days	last	listed
+BCC808	VTSP	ZUCK	0		1
+BCC809	ZUCK	VTSP	0		1
+BCC867	RKSI	VTBS	0		1

@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+KCLT	CLT	35.2140	-80.9431	US	Charlotte	Charlotte Douglas International Airport
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+KTYS	TYS	35.8110	-83.9940	US	Knoxville	McGhee Tyson Airport
+
+flight	from	to	days	last	listed
+ANH6291	KIAH	KTYS	1	2026-10-19	0
+ANH6292	KCLT	KIAH	0		1

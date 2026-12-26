@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+UAAA	ALA	43.3543	77.0428	KZ	Almaty	Almaty International Airport
+UCFL	IKU	42.5856	76.7012	KG	Tamchy	Issyk-Kul International Airport
+UCFM	BSZ	43.0613	74.4776	KG	Bishkek	Manas International Airport
+UCFO	OSS	40.6090	72.7933	KG	Osh	Osh International Airport
+
+flight	from	to	days	last	listed
+KGN1	UCFM	UCFO	0		1
+KGN15	UCFM	UCFO	0		1
+KGN16	UCFO	UCFM	0		1
+KGN2	UCFO	UCFM	0		1
+KGN777	UCFL	UAAA	0		1
+KGN778	UAAA	UCFL	0		1

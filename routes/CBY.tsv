@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+VTBD	DMK	13.9126	100.6070	TH	Bangkok	Don Mueang International Airport
+VTCC	CNX	18.7668	98.9626	TH	Chiang Mai	Chiang Mai International Airport
+
+flight	from	to	days	last	listed
+CBY101	VTBD	VTCC	0		1
+CBY101	VTCC	VTBD	0		1
+CBY21	VTBD	VTCC	0		1
+CBY21	VTCC	VTBD	0		1

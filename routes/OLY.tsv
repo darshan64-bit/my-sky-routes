@@ -1,0 +1,31 @@
+airport	iata	latitude	longitude	country	city	name
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDH	HAM	53.6304	9.9882	DE	Hamburg	Hamburg Helmut Schmidt Airport
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+EYVI	VNO	54.6341	25.2858	LT	Vilnius	Vilnius International Airport
+GCFV	FUE	28.4527	-13.8638	ES	Fuerteventura Island	Fuerteventura Airport
+GCLP	LPA	27.9319	-15.3866	ES	Gran Canaria Island	Gran Canaria Airport
+GCTS	TFS	28.0445	-16.5725	ES	Tenerife Island	Tenerife Sur Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+HEMA	RMF	25.5555	34.5924	EG	Marsa Alam	Marsa Alam International Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LRCV	CRA	44.3181	23.8886	RO	Craiova	Craiova International Airport
+LSZH	ZRH	47.4581	8.5481	CH	Zürich	Zürich Airport
+
+flight	from	to	days	last	listed
+OLY123F	LRCV	LGAV	0		1
+OLY201F	LGAV	LRCV	0		1
+OLY4613	HEMA	EDDM	0		1
+OLY504F	EYVI	LGAV	0		1
+OLY528	EDDH	GCFV	0		1
+OLY547	GCTS	EDDK	0		1
+OLY603	GCLP	LSZH	0		1
+OLY627	GCFV	EDDV	0		1
+OLY647	GCTS	EDDK	0		1
+OLY6803	HEGN	EDDB	0		1
+OLY69F	LGAV	LRCV	0		1
+OLY727	GCFV	LSZH	0		1
+OLY745	GCTS	EDDK	0		1
+OLY746	LSZH	GCTS	0		1

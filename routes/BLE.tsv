@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+
+flight	from	to	days	last	listed
+BLE423	LFPG	LTAI	0		1
+BLE423	LTAI	LFPG	0		1

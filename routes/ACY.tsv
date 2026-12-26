@@ -1,0 +1,23 @@
+airport	iata	latitude	longitude	country	city	name
+OKKK	KWI	29.2245	47.9698	KW	Kuwait City	Kuwait International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+
+flight	from	to	days	last	listed
+ACY324	OKKK	UDYZ	0		1
+ACY396	UUWW	UDYZ	0		1
+ACY403	UDYZ	UUDD	0		1
+ACY404	UUDD	UDYZ	0		1
+ACY405	UDYZ	UUDD	0		1
+ACY406	UUDD	UDYZ	0		1
+ACY407	UDYZ	UUDD	0		1
+ACY408	UUDD	UDYZ	0		1
+ACY413	UUEE	UDYZ	0		1
+ACY426	UDYZ	ULLI	0		1
+ACY427	ULLI	UDYZ	0		1
+ACY603	UDYZ	UGTB	0		1
+ACY604	UGTB	UDYZ	0		1

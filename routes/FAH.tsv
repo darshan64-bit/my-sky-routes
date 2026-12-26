@@ -1,0 +1,57 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+EETN	TLL	59.4132	24.8326	EE	Tallinn	Lennart Meri Tallinn Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+EKBI	BLL	55.7403	9.1570	DK	Billund	Billund Airport
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+EPGD	GDN	54.3776	18.4662	PL	Gdańsk	Gdańsk Lech Wałęsa Airport
+EPKT	KTW	50.4760	19.0807	PL	Katowice	Katowice Wojciech Korfanty International Airport
+EPRZ	RZE	50.1098	22.0242	PL	Rzeszów	Rzeszów-Jasionka Airport
+ESSA	ARN	59.6485	17.9288	SE	Stockholm	Stockholm-Arlanda Airport
+LCPH	PFO	34.7180	32.4857	CY	Paphos	Paphos International Airport
+LFLL	LYS	45.7260	5.0901	FR	Lyon	Lyon Saint-Exupéry Airport
+LFRN	RNS	48.0695	-1.7348	FR	Rennes	Rennes-Saint-Jacques Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+LIPE	BLQ	44.5354	11.2887	IT	Bologna	Bologna Guglielmo Marconi Airport
+LIPZ	VCE	45.5053	12.3519	IT	Venezia	Venice Marco Polo Airport
+LKMT	OSR	49.6963	18.1111	CZ	Ostrava	Leoš Janáček Airport Ostrava
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+UZSS	SKD	39.7018	66.9815	UZ	Samarkand	Samarkand International Airport
+
+flight	from	to	days	last	listed
+FAH1909	LFLL	EDDK	0		1
+FAH222F	EBLG	LCPH	0		1
+FAH363	LIPE	EBBR	0		1
+FAH3789	EETN	EDDP	0		1
+FAH3844	EDDP	EKBI	0		1
+FAH3845	EKBI	EDDP	0		1
+FAH387	EKCH	EDDK	0		1
+FAH388	EDDK	EKCH	0		1
+FAH405	EBLG	LROP	0		1
+FAH405	LROP	UZSS	0		1
+FAH406F	LROP	EBLG	0		1
+FAH406F	UZSS	LROP	0		1
+FAH5101	EPGD	EDDP	0		1
+FAH5102	EDDP	EPGD	0		1
+FAH5571	LKMT	EDDP	0		1
+FAH5572	EDDP	LKMT	0		1
+FAH5916	EDDP	EPKT	0		1
+FAH5926	EDDP	EPKT	0		1
+FAH6AB	EDDB	EDDK	0		1
+FAH733P	EBLG	LHBP	0		1
+FAH7390	EDDK	EGSS	0		1
+FAH7552	EDDP	LGAV	0		1
+FAH7553	LGAV	LIPZ	0		1
+FAH771	EDDP	EPRZ	0		1
+FAH7738	EDDK	LFRN	0		1
+FAH7809	LIPZ	EDDP	0		1
+FAH7882	EDDK	ESSA	0		1
+FAH7XF	EDDB	EDDK	0		1
+FAH842	EDDP	EDDK	0		1
+FAH862P	LGAV	LHBP	0		1
+FAH8XF	EDDK	EDDB	0		1

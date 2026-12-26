@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+DTTA	TUN	36.8510	10.2272	TN	Tunis	Tunis Carthage International Airport
+LMML	MLA	35.8459	14.4915	MT	Luqa	Malta International Airport
+
+flight	from	to	days	last	listed
+MDM301	LMML	DTTA	0		1
+MDM302	DTTA	LMML	0		1

@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+OIAA	ABD	30.3679	48.2301	IR	Abadan	Abadan Ayatollah Jami International Airport
+OIBK	KIH	26.5254	53.9805	IR	Kish Island	Kish International Airport
+OIII	THR	35.6892	51.3144	IR	Tehran	Mehrabad International Airport
+OIMM	MHD	36.2348	59.6429	IR	Mashhad	Mashhad International Airport
+OISS	SYZ	29.5392	52.5898	IR	Shiraz	Shiraz Shahid Dastghaib International Airport
+
+flight	from	to	days	last	listed
+PRS4407	OISS	OIII	0		1
+PRS4427	OISS	OIII	0		1
+PRS4459	OIBK	OIII	0		1
+PRS4494	OIII	OIAA	0		1
+PRS5446	OIBK	OIMM	0		1
+PRS5455	OIBK	OIII	0		1

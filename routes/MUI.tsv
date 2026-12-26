@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+PHLI	LIH	21.9744	-159.3371	US	Lihue	Lihue Airport
+PHNL	HNL	21.3184	-157.9257	US	Honolulu	Daniel K. Inouye International Airport
+
+flight	from	to	days	last	listed
+MUI5	PHLI	PHNL	0		1
+MUI5	PHNL	PHLI	0		1

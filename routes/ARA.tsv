@@ -1,0 +1,38 @@
+airport	iata	latitude	longitude	country	city	name
+DNAA	ABV	9.0068	7.2632	NG	Abuja	Nnamdi Azikiwe International Airport
+DNBE	BNI	6.3170	5.5995	NG	Benin	Benin Airport
+DNIL	ILR	8.4402	4.4939	NG	Ilorin	General Tunde Idiagbon International Airport
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+DNPO	PHC	5.0155	6.9496	NG	Port Harcourt	Port Harcourt International Airport
+DNYO	YOL	9.2576	12.4304	NG	Yola	Yola Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+FNLU	LAD	-8.8584	13.2312	AO	Luanda	Quatro de Fevereiro International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+LPPT	LIS	38.7813	-9.1359	PT	Lisbon	Lisbon Humberto Delgado Airport
+
+flight	from	to	days	last	listed
+ARA101	DNMM	EGLL	0		1
+ARA102	EGLL	DNMM	0		1
+ARA103	DNMM	FAOR	0		1
+ARA104	FAOR	DNMM	0		1
+ARA107	DNMM	KJFK	0		1
+ARA108	KJFK	DNMM	0		1
+ARA362	DNMM	FNLU	0		1
+ARA403	DNIL	DNAA	0		1
+ARA409	DNYO	DNAA	0		1
+ARA421	DNBE	DNAA	0		1
+ARA6101	DNMM	EGLL	0		1
+ARA621	DNBE	DNMM	0		1
+ARA710	DNMM	DNAA	0		1
+ARA7102	EGLL	DNMM	0		1
+ARA720	DNMM	DNAA	0		1
+ARA721	DNAA	DNMM	0		1
+ARA723	DNAA	DNMM	0		1
+ARA726	DNMM	DNAA	0		1
+ARA733	DNMM	DNAA	0		1
+ARA734	DNAA	DNMM	0		1
+ARA735	DNMM	DNAA	0		1
+ARA742	DNMM	DNPO	0		1
+ARA777	EGLL	LPPT	0		1
+ARA901	DNMM	EGLL	0		1

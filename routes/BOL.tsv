@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+SLCB	CBB	-17.4211	-66.1771	BO	Cochabamba	Jorge Wilsterman International Airport
+SLVR	VVI	-17.6448	-63.1354	BO	Santa Cruz	Viru Viru International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+
+flight	from	to	days	last	listed
+BOL751	KMIA	MPTO	1	2026-12-23	0
+BOL751	KMIA	SLVR	0		1
+BOL751	KMIA	SPJC	2	2026-12-16	0
+BOL752	MPTO	KMIA	1	2026-12-19	0
+BOL752	SLCB	KMIA	0		1
+BOL754	SLVR	SLCB	0		1

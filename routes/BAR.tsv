@@ -1,0 +1,19 @@
+airport	iata	latitude	longitude	country	city	name
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+OMAS		25.1462	52.8737	AE	Das Island	Das Island Airport
+OMDL	ZDY	24.5100	52.3352	AE	Dalma Island	Delma Airport
+OMRK	RKT	25.6135	55.9388	AE	Ras Al Khaimah	Ras Al Khaimah International Airport
+OTBD	DIA	25.2594	51.5655	QA	Doha	Doha International Airport
+
+flight	from	to	days	last	listed
+BAR202	OTBD	OMAA	0		1
+BAR254	OMRK	OMAA	0		1
+BAR301	OMAA	OMDL	0		1
+BAR302	OMDL	OMAA	0		1
+BAR303	OMAA	OMDL	0		1
+BAR304	OMDL	OMAA	0		1
+BAR711	OMAA	OMRK	0		1
+BAR712	OMRK	OMAS	0		1
+BAR713	OMAS	OMRK	0		1
+BAR714	OMRK	OMAA	0		1
+BAR751	OMAA	OMRK	0		1

@@ -1,0 +1,29 @@
+airport	iata	latitude	longitude	country	city	name
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+GMMH	VIL	23.7183	-15.9320	EH	Dakhla	Dakhla Airport
+GMMX	RAK	31.6048	-8.0358	MA	Marrakech	Marrakesh Menara Airport
+GOOY	DKR	14.7423	-17.4792	SN	Dakar	Léopold Sédar Senghor International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+UHWW	VVO	43.3963	132.1482	RU	Vladivostok	Vladivostok International Airport
+UIII	IKT	52.2667	104.3956	RU	Irkutsk	Irkutsk International Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+ULMM	MMK	68.7817	32.7508	RU	Murmansk	Emperor Nicholas II Murmansk Airport
+UNKL	KJA	56.1757	92.4858	RU	Krasnoyarsk	Krasnoyarsk International Airport
+UNOO	OMS	54.9631	73.3124	RU	Omsk	Omsk Central Airport
+URMM	MRV	44.2251	43.0819	RU	Mineralnyye Vody	Mineralnye Vody Airport
+URSS	AER	43.4499	39.9566	RU	Sochi	Sochi International Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+
+flight	from	to	days	last	listed
+MVD6338	UDYZ	URMM	0		1
+MVD6371	URMM	ULLI	0		1
+MVD9018	UHWW	UNKL	0		1
+MVD9018	UNKL	UNOO	0		1
+MVD9019	UIII	UHWW	0		1
+MVD9019	UNOO	UIII	0		1
+MVD9043	EDDV	LFPG	0		1
+MVD9043	URSS	EDDV	0		1
+MVD9071	ULMM	GMMH	0		1
+MVD9077	UUDD	GMMX	0		1
+MVD9171	ULMM	GOOY	0		1

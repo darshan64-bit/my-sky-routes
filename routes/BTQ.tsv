@@ -1,0 +1,98 @@
+airport	iata	latitude	longitude	country	city	name
+CYCC	YCC	45.0926	-74.5677	CA	Cornwall	Cornwall Regional Airport
+FACT	CPT	-33.9740	18.6043	ZA	Cape Town	Cape Town International Airport
+FALA	HLA	-25.9390	27.9266	ZA	Johannesburg	Lanseria International Airport
+KABQ	ABQ	35.0400	-106.6089	US	Albuquerque	Albuquerque International Sunport
+KATL	ATL	33.6367	-84.4281	US	Atlanta	Hartsfield Jackson Atlanta International Airport
+KBED	BED	42.4700	-71.2890	US	Bedford	Laurence G Hanscom Field
+KBNA	BNA	36.1245	-86.6782	US	Nashville	Nashville International Airport
+KBOS	BOS	42.3620	-71.0079	US	Boston	Boston Logan International Airport
+KBTV	BTV	44.4719	-73.1533	US	Burlington	Patrick Leahy Burlington International Airport
+KBUR	BUR	34.2028	-118.3581	US	Burbank	Hollywood Burbank/Bob Hope Airport
+KBVU	BLD	35.9472	-114.8588	US	Boulder City	Boulder City Municipal Airport
+KBWI	BWI	39.1754	-76.6683	US	Baltimore	Baltimore/Washington International Thurgood Marshall Airport
+KCNM	CNM	32.3375	-104.2630	US	Carlsbad	Cavern City Air Terminal
+KDAL	DAL	32.8448	-96.8477	US	Dallas	Dallas Love Field
+KDFW	DFW	32.8968	-97.0380	US	Dallas-Fort Worth	Dallas Fort Worth International Airport
+KEEN	EEN	42.8984	-72.2708	US	Keene	Dillant Hopkins Airport
+KGLH	GLH	33.4829	-90.9856	US	Greenville	Mid Delta Regional Airport
+KHOT	HOT	34.4788	-93.0963	US	Hot Springs	Memorial Field Airport
+KJST	JST	40.3161	-78.8339	US	Johnstown	John Murtha Johnstown Cambria County Airport
+KLEX	LEX	38.0351	-84.6067	US	Lexington	Blue Grass Airport
+KMSL	MSL	34.7451	-87.6130	US	Muscle Shoals	Northwest Alabama Regional Airport
+KMSP	MSP	44.8801	-93.2217	US	Minneapolis	Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field
+KMSS	MSS	44.9362	-74.8443	US	Massena	Massena International Airport Richards Field
+KMVY	MVY	41.3931	-70.6143	US	Martha's Vineyard	Martha's Vineyard Airport
+KMWL	MWL	32.7816	-98.0602	US	Mineral Wells	Mineral Wells Regional Airport
+KOAK	OAK	37.7201	-122.2212	US	Oakland	Oakland San Francisco Bay Airport
+KOTH	OTH	43.4171	-124.2460	US	North Bend	Southwest Oregon Regional Airport
+KOWD	OWD	42.1905	-71.1729	US	Norwood	Norwood Memorial Airport
+KPDT	PDT	45.6951	-118.8410	US	Pendleton	Eastern Oregon Regional Airport at Pendleton
+KPDX	PDX	45.5887	-122.5980	US	Portland	Portland International Airport
+KPIT	PIT	40.4915	-80.2329	US	Pittsburgh	Pittsburgh International Airport
+KSCK	SCK	37.8933	-121.2381	US	Stockton	Stockton Metropolitan Airport
+KSGU	SGU	37.0364	-113.5103	US	St George	St George Regional Airport
+KSJC	SJC	37.3625	-121.9292	US	San Jose	Mineta San Jose International Airport
+KSNA	SNA	33.6751	-117.8693	US	Santa Ana	John Wayne Orange County International Airport
+KTVF	TVF	48.0657	-96.1850	US	Thief River Falls	Thief River Falls Regional Airport
+KVCT	VCT	28.8526	-96.9185	US	Victoria	Victoria Regional Airport
+KVIS	VIS	36.3187	-119.3930	US	Visalia	Visalia Municipal Airport
+
+flight	from	to	days	last	listed
+BTQ101	KPDX	KSJC	1	2026-11-25	0
+BTQ102	KOTH	KPDX	1	2026-12-13	0
+BTQ102	KSJC	KPDX	1	2026-11-25	0
+BTQ102	KSNA	KSGU	1	2026-10-16	0
+BTQ351	KPDT	KPDX	70	2026-12-24	1
+BTQ352	KPDX	KPDT	62	2026-12-23	1
+BTQ353	KPDT	KPDX	71	2026-12-24	1
+BTQ354	KPDX	KPDT	48	2026-12-24	1
+BTQ355	KPDT	KPDX	61	2026-12-25	1
+BTQ356	KPDX	KPDT	53	2026-12-24	1
+BTQ357	KPDT	KPDX	12	2026-12-24	0
+BTQ358	KPDX	KPDT	9	2026-12-24	1
+BTQ432	KATL	KMSL	0		1
+BTQ435	KMSL	KATL	0		1
+BTQ436	KATL	KMSL	0		1
+BTQ459	KVCT	KDFW	0		1
+BTQ463	KVCT	KDFW	0		1
+BTQ481	KGLH	KBNA	0		1
+BTQ491	KGLH	KDFW	0		1
+BTQ492	KDFW	KGLH	0		1
+BTQ496	KDFW	KGLH	0		1
+BTQ554	KCNM	KDFW	0		1
+BTQ651	KCNM	KABQ	0		1
+BTQ7	KVIS	KBUR	1	2026-11-21	0
+BTQ801	KBOS	KBTV	0		1
+BTQ802	KBTV	KBOS	0		1
+BTQ821	KTVF	KMSP	0		1
+BTQ823	FACT	FALA	0		1
+BTQ853	KMSS	KBWI	0		1
+BTQ854	KBWI	KMSS	0		1
+BTQ861	KMSS	KBOS	38	2026-12-24	1
+BTQ862	KBOS	CYCC	1	2026-11-11	0
+BTQ862	KBOS	KMSS	2	2026-12-14	1
+BTQ863	KMSS	KBOS	35	2026-12-25	1
+BTQ864	KBOS	KMSS	3	2026-12-25	1
+BTQ865	KMSS	KBOS	34	2026-12-25	1
+BTQ866	KBOS	KMSS	1	2026-12-21	1
+BTQ874	KJST	KPIT	0		1
+BTQ876	KJST	KBWI	0		1
+BTQ877	KBWI	KJST	0		1
+BTQ878	KJST	KPIT	0		1
+BTQ901	KLEX	KOWD	1	2026-11-03	0
+BTQ901	KOWD	KBOS	1	2026-11-13	0
+BTQ901	KPDT	KBVU	2	2026-12-03	0
+BTQ901	KPDT	KPDX	2	2026-12-22	0
+BTQ903	KBED	KBOS	1	2026-10-25	0
+BTQ903	KBOS	KOWD	1	2026-11-13	0
+BTQ905	KBOS	KOWD	1	2026-12-13	0
+BTQ913	KBOS	KHOT	1	2026-10-26	0
+BTQ913	KBUR	KPDX	1	2026-11-23	0
+BTQ913	KOAK	KSCK	0		1
+BTQ913	KSCK	KOAK	0		1
+BTQ930	KEEN	KOWD	1	2026-10-17	0
+BTQ930	KMWL	KDAL	1	2026-12-07	0
+BTQ965	KMVY	KOWD	1	2026-11-12	0
+BTQ966	KOWD	KMVY	1	2026-11-12	0
+BTQ987	KDFW	KMWL	1	2026-12-10	0

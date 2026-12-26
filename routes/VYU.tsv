@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+OMRK	RKT	25.6135	55.9388	AE	Ras Al Khaimah	Ras Al Khaimah International Airport
+VAOZ	ISK	20.1191	73.9129	IN	Nashik	Nashik International Airport
+
+flight	from	to	days	last	listed
+VYU111	OMRK	OMDW	0		1
+VYU121	OMRK	VAOZ	0		1
+VYU122	VAOZ	OMRK	0		1
+VYU123	OMRK	VAOZ	0		1
+VYU124	VAOZ	OMRK	0		1
+VYU131	OMRK	VAOZ	0		1
+VYU132	VAOZ	OMRK	0		1

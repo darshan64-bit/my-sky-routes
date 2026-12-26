@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+LOWW	VIE	48.1103	16.5697	AT	Vienna	Vienna International Airport
+
+flight	from	to	days	last	listed
+NSR797	HECA	LOWW	0		1

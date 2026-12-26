@@ -1,0 +1,27 @@
+airport	iata	latitude	longitude	country	city	name
+BIKF	KEF	63.9850	-22.6056	IS	Reykjavík	Keflavik International Airport
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EKBI	BLL	55.7403	9.1570	DK	Billund	Billund Airport
+ESSA	ARN	59.6485	17.9288	SE	Stockholm	Stockholm-Arlanda Airport
+LFBD	BOD	44.8287	-0.7154	FR	Bordeaux	Bordeaux–Mérignac Airport
+LGKR	CFU	39.6014	19.9122	GR	Kerkyra Island	Corfu Ioannis Kapodistrias International Airport
+LGRP	RHO	36.4054	28.0862	GR	Rodes Island	Rhodes International Airport "Diagoras"
+LGTS	SKG	40.5193	22.9700	GR	Thessaloniki	Thessaloniki Macedonia International Airport
+LZIB	BTS	48.1702	17.2127	SK	Bratislava	M. R. Štefánik Airport
+UAKK	KGF	49.6708	73.3344	KZ	Karaganda	Sary-Arka Airport
+VGHS	DAC	23.8433	90.3978	BD	Dhaka	Hazrat Shahjalal International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+
+flight	from	to	days	last	listed
+AXE3021	LGTS	LZIB	0		1
+AXE3024	LZIB	LGTS	0		1
+AXE3040	LZIB	LGRP	0		1
+AXE3060	LZIB	LGKR	0		1
+AXE4611	ESSA	LZIB	0		1
+AXE6809	BIKF	EKBI	0		1
+AXE6809	EKBI	EDDK	0		1
+AXE6810	EDDK	EKBI	0		1
+AXE6810	EKBI	BIKF	0		1
+AXE7639	LFBD	EDDK	0		1
+AXE7836	VGHS	UAKK	0		1
+AXE7836	VHHH	VGHS	0		1

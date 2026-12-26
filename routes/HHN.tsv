@@ -1,0 +1,69 @@
+airport	iata	latitude	longitude	country	city	name
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EDJA	FMM	47.9881	10.2382	DE	Memmingen	Memmingen Allgau Airport
+EDXW	GWT	54.9132	8.3405	DE	Westerland	Westerland Sylt Airport
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+EGKB	BQH	51.3308	0.0325	GB	London	London Biggin Hill Airport
+EGLF	FAB	51.2758	-0.7763	GB	Farnborough	Farnborough Airport
+ELLX	LUX	49.6268	6.2121	LU	Luxembourg	Luxembourg-Findel International Airport
+ESGG	GOT	57.6628	12.2798	SE	Gothenburg	Göteborg Landvetter Airport
+GCLP	LPA	27.9319	-15.3866	ES	Gran Canaria Island	Gran Canaria Airport
+LEIB	IBZ	38.8729	1.3731	ES	Ibiza	Ibiza Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LFBD	BOD	44.8287	-0.7154	FR	Bordeaux	Bordeaux–Mérignac Airport
+LFLL	LYS	45.7260	5.0901	FR	Lyon	Lyon Saint-Exupéry Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LFRS	NTE	47.1532	-1.6107	FR	Nantes	Nantes Atlantique Airport
+LGIR	HER	35.3397	25.1803	GR	Heraklion	Heraklion International Nikos Kazantzakis Airport
+LGKO	KGS	36.7945	27.0911	GR	Kos Island	Kos International Airport "Ippokratis"
+LGKR	CFU	39.6014	19.9122	GR	Kerkyra Island	Corfu Ioannis Kapodistrias International Airport
+LGRP	RHO	36.4054	28.0862	GR	Rodes Island	Rhodes International Airport "Diagoras"
+LIPE	BLQ	44.5354	11.2887	IT	Bologna	Bologna Guglielmo Marconi Airport
+LIPX	VRN	45.3950	10.8873	IT	Verona	Verona Villafranca Valerio Catullo Airport
+LSME	EML	47.0924	8.3052	CH	Emmen	Emmen Air Base
+LSZH	ZRH	47.4581	8.5481	CH	Zürich	Zürich Airport
+ORER	EBL	36.2360	43.9466	IQ	Arbil	Erbil International Airport
+
+flight	from	to	days	last	listed
+HHN2011	ESGG	ORER	0		1
+HHN220	EDDL	LEPA	1	2026-10-16	0
+HHN221	LEPA	EDDL	1	2026-10-18	0
+HHN2322	LEIB	LFBD	0		1
+HHN2875	LFLL	EGCC	0		1
+HHN306	EDJA	EGGW	1	2026-12-09	0
+HHN306	EGGW	LIPE	2	2026-12-12	0
+HHN306	LIPE	EDDL	1	2026-12-12	0
+HHN306	LSME	LSZH	1	2026-12-11	0
+HHN306	LSZH	EGGW	1	2026-12-11	0
+HHN3299	LGRP	LFRS	0		1
+HHN330	EDDL	ELLX	0		1
+HHN331	ELLX	EDDL	0		1
+HHN3760	LFPG	LGKO	0		1
+HHN3873	LGKO	LFPG	0		1
+HHN4650	LFPG	LGIR	0		1
+HHN5231	LGIR	LFPG	0		1
+HHN6312	LGIR	LFBD	0		1
+HHN6321	LGKR	LFRS	0		1
+HHN6424	LFPG	LGIR	0		1
+HHN6425	LGIR	LFPG	0		1
+HHN6666	LFBD	LEPA	0		1
+HHN6904	LFRS	LGIR	0		1
+HHN6905	LGIR	LFRS	0		1
+HHN808	EDXW	EDDL	0		1
+HHN808	LEPA	LSZH	1	2026-10-17	0
+HHN909	LIPE	LIPX	1	2026-12-09	0
+HHN909	LIPX	GCLP	1	2026-12-10	0
+HHN910	EDDL	EDDM	1	2026-12-14	0
+HHN910	EDDL	LSZH	1	2026-11-01	0
+HHN910	EDDM	EDJA	1	2026-12-14	0
+HHN910	GCLP	LSME	1	2026-12-11	0
+HHN910	LSZH	EDDL	1	2026-11-01	0
+HHN921	EDDL	EDJA	1	2026-12-09	0
+HHN921	EDDL	LSZH	1	2026-10-28	0
+HHN921	EDJA	EDDL	1	2026-12-15	0
+HHN921	EGLF	EDDL	1	2026-10-28	0
+HHN921	LSZH	EGLF	1	2026-10-28	0
+HHN948	EDDL	EGKB	1	2026-11-19	0
+HHN948	EGKB	EDDL	1	2026-11-19	0

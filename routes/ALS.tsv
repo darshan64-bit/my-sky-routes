@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+LYBE	BEG	44.8184	20.3091	RS	Belgrad	Belgrade Nikola Tesla Airport
+
+flight	from	to	days	last	listed
+ALS365	EHAM	LYBE	0		1
+ALS37J	LTBA	LYBE	0		1

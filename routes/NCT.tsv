@@ -1,0 +1,36 @@
+airport	iata	latitude	longitude	country	city	name
+RCTP	TPE	25.0777	121.2330	TW	Taipei	Taiwan Taoyuan International Airport
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+RJBB	KIX	34.4273	135.2440	JP	Osaka	Kansai International Airport
+VIDP	DEL	28.5556	77.0952	IN	New Delhi	Indira Gandhi International Airport
+VTBD	DMK	13.9126	100.6070	TH	Bangkok	Don Mueang International Airport
+ZBTJ	TSN	39.1244	117.3460	CN	Tianjin	Tianjin Binhai International Airport
+ZLXY	XIY	34.4422	108.7624	CN	Xi'an	Xi'an Xianyang International Airport
+ZSNJ	NKG	31.7350	118.8659	CN	Nanjing	Nanjing Lukou International Airport
+ZSPD	PVG	31.1434	121.8050	CN	Shanghai	Shanghai Pudong International Airport
+ZSQD	TAO	36.3620	120.0882	CN	Qingdao	Qingdao Jiaodong International Airport
+ZYTL	DLC	38.9657	121.5385	CN	Dalian	Dalian Zhoushuizi International Airport
+
+flight	from	to	days	last	listed
+NCT101	RJAA	VTBD	0		1
+NCT102	VTBD	RJAA	0		1
+NCT105	RJAA	VTBD	0		1
+NCT111	RJBB	VTBD	0		1
+NCT112	VTBD	RJBB	0		1
+NCT181	RCTP	VTBD	0		1
+NCT182	VTBD	RCTP	0		1
+NCT185	RCTP	VTBD	0		1
+NCT186	VTBD	RCTP	0		1
+NCT305	VIDP	VTBD	0		1
+NCT306	VTBD	VIDP	0		1
+NCT857	ZSPD	VTBD	0		1
+NCT858	VTBD	ZSPD	0		1
+NCT871	ZYTL	VTBD	0		1
+NCT872	VTBD	ZYTL	0		1
+NCT879	ZBTJ	VTBD	0		1
+NCT880	VTBD	ZBTJ	0		1
+NCT886	VTBD	ZSQD	0		1
+NCT887	ZSNJ	VTBD	0		1
+NCT888	VTBD	ZSNJ	0		1
+NCT890	VTBD	ZLXY	0		1
+NCT9306	VTBD	VIDP	0		1

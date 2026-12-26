@@ -1,0 +1,32 @@
+airport	iata	latitude	longitude	country	city	name
+TAPA	ANU	17.1367	-61.7927	AG	St. George	V. C. Bird International Airport
+TFFG	SFG	18.1001	-63.0474	MF	Grand Case	Grand Case-l'Espérance Airport
+TFFJ	SBH	17.9044	-62.8433	BL	Gustavia	St. Jean Airport
+TFFR	PTP	16.2654	-61.5328	GP	Pointe-à-Pitre Le Raizet	Maryse Condé International Airport
+TJSJ	SJU	18.4394	-66.0018	PR	San Juan	Luis Munoz Marin International Airport
+TNCM	SXM	18.0410	-63.1089	SX	Saint Martin	Princess Juliana International Airport
+
+flight	from	to	days	last	listed
+SBU1231	TFFG	TFFJ	0		1
+SBU127	TFFG	TFFJ	0		1
+SBU206	TNCM	TFFJ	0		1
+SBU223	TFFJ	TNCM	0		1
+SBU228	TNCM	TFFJ	0		1
+SBU232	TNCM	TFFJ	0		1
+SBU246	TNCM	TFFJ	0		1
+SBU254	TNCM	TFFJ	0		1
+SBU258	TNCM	TFFJ	0		1
+SBU262	TNCM	TFFJ	0		1
+SBU266	TNCM	TFFJ	0		1
+SBU41	TFFJ	TAPA	0		1
+SBU41	TFFR	TAPA	1	2026-12-04	0
+SBU441	TFFJ	TFFR	0		1
+SBU462	TFFR	TFFJ	0		1
+SBU491	TFFJ	TFFR	0		1
+SBU492	TFFR	TFFJ	0		1
+SBU53	TFFJ	TFFR	0		1
+SBU54	TFFR	TFFJ	0		1
+SBU55	TFFJ	TFFR	0		1
+SBU56	TFFR	TFFJ	0		1
+SBU62	TJSJ	TAPA	1	2026-11-27	0
+SBU62	TJSJ	TNCM	0		1

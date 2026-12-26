@@ -1,0 +1,37 @@
+airport	iata	latitude	longitude	country	city	name
+ANYN	INU	-0.5479	166.9195	NR	Yaren District	Nauru International Airport
+AYPY	POM	-9.4434	147.2200	PG	Port Moresby	Port Moresby Jacksons International Airport
+NFFN	NAN	-17.7618	177.4378	FJ	Nadi	Nadi International Airport
+NZAA	AKL	-37.0120	174.7863	NZ	Auckland	Auckland International Airport
+YBBN	BNE	-27.3842	153.1170	AU	Brisbane	Brisbane International Airport
+YMHB	HBA	-42.8370	147.5130	AU	Hobart	Hobart International Airport
+YMML	MEL	-37.6707	144.8379	AU	Melbourne	Melbourne Airport
+YPPH	PER	-31.9403	115.9670	AU	Perth	Perth International Airport
+YPXM	XCH	-10.4504	105.6911	CX	Christmas Island	Christmas Island International Airport
+YSSY	SYD	-33.9461	151.1770	AU	Sydney	Sydney Kingsford Smith International Airport
+
+flight	from	to	days	last	listed
+RON1	ANYN	YBBN	0		1
+RON2	YBBN	ANYN	0		1
+RON3	ANYN	YBBN	0		1
+RON320	YBBN	YSSY	1	2026-12-14	0
+RON321	YSSY	NZAA	1	2026-12-15	0
+RON322	NZAA	YBBN	1	2026-12-15	0
+RON347	YBBN	YSSY	4	2026-12-18	0
+RON4	YBBN	ANYN	0		1
+RON400	YBBN	ANYN	0		1
+RON401	ANYN	YBBN	0		1
+RON402	YBBN	ANYN	0		1
+RON403	NFFN	YBBN	0		1
+RON405	ANYN	YBBN	0		1
+RON501	ANYN	YBBN	0		1
+RON534	YBBN	AYPY	0		1
+RON535	YBBN	AYPY	0		1
+RON800	YBBN	YMHB	1	2026-12-08	0
+RON803	NFFN	YBBN	0		1
+RON900	YBBN	YSSY	0		1
+RON900	YMML	YPPH	0		1
+RON900	YPPH	YPXM	0		1
+RON900	YSSY	YMML	0		1
+RON921	ANYN	YBBN	0		1
+RON922	YBBN	ANYN	0		1

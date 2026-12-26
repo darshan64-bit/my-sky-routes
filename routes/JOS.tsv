@@ -1,0 +1,42 @@
+airport	iata	latitude	longitude	country	city	name
+MGGT	GUA	14.5829	-90.5275	GT	Guatemala City	La Aurora International Airport
+MHTG	TGU	14.0609	-87.2172	HN	Tegucigalpa	Toncontín Airport
+MMMX	MEX	19.4358	-99.0703	MX	Mexico City	Mexico City Benito Juárez International Airport
+MMSM	NLU	19.7438	-99.0151	MX	Reyes Acozac	Felipe Ángeles International Airport
+MNMG	MGA	12.1415	-86.1682	NI	Managua	Augusto C. Sandino (Managua) International Airport
+MPMG	PAC	8.9733	-79.5556	PA	Albrook	Marcos A. Gelabert International Airport
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+MROC	SJO	9.9939	-84.2088	CR	San Jose	Juan Santamaría International Airport
+MSLP	SAL	13.4445	-89.0558	SV	Santa Clara	El Salvador International Airport Saint Óscar Arnulfo Romero y Galdámez
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+
+flight	from	to	days	last	listed
+JOS1214	MPTO	MROC	0		1
+JOS1216	MROC	MGGT	0		1
+JOS1305	MPMG	SKBO	1	2026-10-27	0
+JOS1305	MPTO	SKBO	12	2026-11-27	1
+JOS1306	SKBO	MPTO	38	2026-12-23	0
+JOS1980	SVMI	SKBO	0		1
+JOS1981	SKBO	SVMI	0		1
+JOS212	MPTO	MGGT	0		1
+JOS214	MPTO	MROC	0		1
+JOS215	MGGT	MPTO	0		1
+JOS216	MROC	MGGT	0		1
+JOS222	MPTO	MSLP	0		1
+JOS224	MSLP	MGGT	0		1
+JOS306	SKBO	MPTO	7	2026-12-06	0
+JOS4940	MHTG	MGGT	0		1
+JOS505	MNMG	MROC	0		1
+JOS506	MROC	MNMG	0		1
+JOS5215	MGGT	MPTO	0		1
+JOS5217	MMSM	MGGT	0		1
+JOS5218	MGGT	MMSM	0		1
+JOS5939	MGGT	MHTG	0		1
+JOS6217	MMMX	MGGT	0		1
+JOS6218	MGGT	MMMX	0		1
+JOS7211	MGGT	MROC	0		1
+JOS7216	MROC	MGGT	0		1
+JOS931	MGGT	MSLP	0		1
+JOS932	MSLP	MGGT	0		1
+JOS939	MGGT	MHTG	0		1

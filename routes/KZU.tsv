@@ -1,0 +1,31 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDDH	HAM	53.6304	9.9882	DE	Hamburg	Hamburg Helmut Schmidt Airport
+EETN	TLL	59.4132	24.8326	EE	Tallinn	Lennart Meri Tallinn Airport
+HLLM	MJI	32.8918	13.2879	LY	Tripoli	Mitiga International Airport
+HLMS	MRA	32.3250	15.0610	LY	Misratah	Misrata International Airport
+LFOK	XCR	48.7733	4.2061	FR	Châlons/Vatry	Chalons Vatry airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+LTFJ	SAW	40.8986	29.3092	TR	Istanbul	Istanbul Sabiha Gökçen International Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+ORBI	BGW	33.2625	44.2346	IQ	Baghdad	Baghdad International Airport / New Al Muthana Air Base
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+
+flight	from	to	days	last	listed
+KZU1301	LTFJ	EETN	0		1
+KZU1502	EETN	LTFJ	0		1
+KZU1702	EETN	LTFJ	0		1
+KZU1908	LTBA	LTFM	1	2026-11-23	0
+KZU201	LTFM	LFPG	1	2026-11-05	0
+KZU303	LTFM	LTBA	1	2026-11-08	0
+KZU441	LTBA	HLMS	0		1
+KZU461	LTFM	HLLM	1	2026-11-12	1
+KZU462	HLLM	LTFM	1	2026-11-12	0
+KZU674	EDDF	LTFM	0		1
+KZU6794	LTFM	VVNB	0		1
+KZU921	LFOK	LTBA	0		1
+KZU922	LTBA	EBBR	0		1
+KZU923	EBBR	ORBI	0		1
+KZU927	EDDH	LTFJ	0		1

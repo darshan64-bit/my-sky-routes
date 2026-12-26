@@ -1,0 +1,68 @@
+airport	iata	latitude	longitude	country	city	name
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+GCTS	TFS	28.0445	-16.5725	ES	Tenerife Island	Tenerife Sur Airport
+KADW	ADW	38.8108	-76.8670	US	Camp Springs	Joint Base Andrews
+KATL	ATL	33.6367	-84.4281	US	Atlanta	Hartsfield Jackson Atlanta International Airport
+KBED	BED	42.4700	-71.2890	US	Bedford	Laurence G Hanscom Field
+KBMI	BMI	40.4771	-88.9159	US	Bloomington-Normal	Central Illinois Regional Airport at Bloomington-Normal
+KBOI	BOI	43.5644	-116.2230	US	Boise	Boise Air Terminal/Gowen Field
+KBTR	BTR	30.5332	-91.1496	US	Baton Rouge	Baton Rouge Metropolitan Airport
+KBWI	BWI	39.1754	-76.6683	US	Baltimore	Baltimore/Washington International Thurgood Marshall Airport
+KCLT	CLT	35.2140	-80.9431	US	Charlotte	Charlotte Douglas International Airport
+KCRP	CRP	27.7704	-97.5012	US	Corpus Christi	Corpus Christi International Airport
+KDAB	DAB	29.1825	-81.0595	US	Daytona Beach	Daytona Beach International Airport
+KDTW	DTW	42.2138	-83.3538	US	Detroit	Detroit Metropolitan Wayne County Airport
+KGPT	GPT	30.4056	-89.0698	US	Gulfport	Gulfport Biloxi International Airport
+KGSP	GSP	34.8957	-82.2189	US	Greenville	Greenville-Spartanburg International Airport
+KIAD	IAD	38.9445	-77.4558	US	Washington	Washington Dulles International Airport
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+KIND	IND	39.7173	-86.2944	US	Indianapolis	Indianapolis International Airport
+KJQF	USA	35.3878	-80.7091	US	Concord	Concord-Padgett Regional Airport
+KMDW	MDW	41.7860	-87.7524	US	Chicago	Chicago Midway International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+KSBN	SBN	41.7083	-86.3169	US	South Bend	South Bend International Airport
+KSFB	SFB	28.7743	-81.2346	US	Orlando	Orlando Sanford International Airport
+KSKF	SKF	29.3842	-98.5811	US	San Antonio	Lackland Air Force Base
+KWRI	WRI	40.0156	-74.5917	US	Wrightstown	Mc Guire Air Force Base
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+MMTM	TAM	22.2926	-97.8671	MX	Tampico	General Francisco Javier Mina International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+MUHA	HAV	22.9892	-82.4091	CU	Havana	José Martí International Airport
+MWCR	GCM	19.2928	-81.3577	KY	Georgetown	Owen Roberts International Airport
+UCFM	BSZ	43.0613	74.4776	KG	Bishkek	Manas International Airport
+UCFO	OSS	40.6090	72.7933	KG	Osh	Osh International Airport
+UNKL	KJA	56.1757	92.4858	RU	Krasnoyarsk	Krasnoyarsk International Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+ZWWW	URC	43.9136	87.4794	CN	Ürümqi	Ürümqi Tianshan International Airport
+
+flight	from	to	days	last	listed
+IKA119	KSBN	KWRI	0		1
+IKA122	KGSP	KSKF	0		1
+IKA219	KWRI	KBOI	0		1
+IKA222	KSKF	KGPT	0		1
+IKA3000	KMIA	KADW	0		1
+IKA506	KBTR	KBWI	0		1
+IKA513	KMIA	MDPC	0		1
+IKA542	MMUN	KIAD	0		1
+IKA547	KJQF	KIAD	0		1
+IKA549	KGPT	MMTM	0		1
+IKA562	KBED	KBMI	0		1
+IKA568	KMDW	KCLT	0		1
+IKA577	MWCR	KSFB	0		1
+IKA581	KIND	KDTW	0		1
+IKA582	KATL	KMIA	0		1
+IKA610	KDTW	KIND	0		1
+IKA612	KIAH	KIND	0		1
+IKA621	UCFM	ZWWW	0		1
+IKA622	ZWWW	UCFM	0		1
+IKA631	MDPC	KMIA	0		1
+IKA632	UUDD	UCFM	0		1
+IKA633	UCFO	UNKL	0		1
+IKA634	UNKL	UCFO	0		1
+IKA643	KIAD	KGSP	0		1
+IKA645	KBMI	MMUN	0		1
+IKA651	GCTS	EDDK	0		1
+IKA653	MMTM	KCRP	0		1
+IKA8404	MUHA	KMIA	0		1
+IKA8602	KCLT	KDAB	0		1
+IKA8829	KMIA	KJQF	0		1

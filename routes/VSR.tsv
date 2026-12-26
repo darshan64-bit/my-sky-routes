@@ -1,0 +1,29 @@
+airport	iata	latitude	longitude	country	city	name
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+LBPD	PDV	42.0678	24.8508	BG	Plovdiv	Plovdiv International Airport
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+LFMN	NCE	43.6584	7.2159	FR	Nice	Nice-Côte d'Azur Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LGTS	SKG	40.5193	22.9700	GR	Thessaloniki	Thessaloniki Macedonia International Airport
+LJLJ	LJU	46.2237	14.4576	SI	Ljubljana	Ljubljana Jože Pučnik Airport
+LRBS	BBU	44.5031	26.1029	RO	Bucharest	Bucharest Băneasa Aurel Vlaicu International Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+
+flight	from	to	days	last	listed
+VSR362	LFMN	LBSF	0		1
+VSR801	LBPD	LBSF	1	2026-12-18	0
+VSR801	LBSF	LGAV	3	2026-12-23	0
+VSR801	LBSF	LJLJ	1	2026-12-10	0
+VSR801	LBSF	LRBS	3	2026-12-17	0
+VSR801	LBSF	LROP	1	2026-10-28	0
+VSR802	LBSF	LGAV	1	2026-10-30	0
+VSR802	LGAV	LBSF	2	2026-11-02	0
+VSR802	LGAV	LGTS	1	2026-12-23	0
+VSR802	LJLJ	LBSF	1	2026-12-10	0
+VSR802	LRBS	LBPD	1	2026-12-17	0
+VSR802	LRBS	LBSF	2	2026-11-05	0
+VSR802	LROP	LBSF	1	2026-10-28	0
+VSR803	LBSF	EDDF	1	2026-12-10	0
+VSR803	LGAV	LBSF	1	2026-10-30	0
+VSR803	LGTS	LBSF	1	2026-12-23	0
+VSR804	EDDF	LBSF	1	2026-12-13	0

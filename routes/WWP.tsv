@@ -1,0 +1,25 @@
+airport	iata	latitude	longitude	country	city	name
+MDSD	SDQ	18.4297	-69.6689	DO	Santo Domingo	Las Américas International Airport
+MGGT	GUA	14.5829	-90.5275	GT	Guatemala City	La Aurora International Airport
+MMSM	NLU	19.7438	-99.0151	MX	Reyes Acozac	Felipe Ángeles International Airport
+MNMG	MGA	12.1415	-86.1682	NI	Managua	Augusto C. Sandino (Managua) International Airport
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+MROC	SJO	9.9939	-84.2088	CR	San Jose	Juan Santamaría International Airport
+MSLP	SAL	13.4445	-89.0558	SV	Santa Clara	El Salvador International Airport Saint Óscar Arnulfo Romero y Galdámez
+SEQM	UIO	-0.1254	-78.3543	EC	Quito	Mariscal Sucre International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+
+flight	from	to	days	last	listed
+WWP8803	MMSM	MPTO	1	2026-12-22	0
+WWP8837	SEQM	MPTO	1	2026-12-03	0
+WWP8837	SPJC	MPTO	1	2026-12-23	0
+WWP902	MPTO	MMSM	0		1
+WWP903	MMSM	MPTO	0		1
+WWP914	MPTO	MROC	0		1
+WWP916	MPTO	MSLP	0		1
+WWP916	MSLP	MNMG	0		1
+WWP917	MGGT	MPTO	0		1
+WWP918	MPTO	MGGT	0		1
+WWP937	SEQM	MPTO	8	2026-11-29	0
+WWP937	SPJC	MPTO	0		1
+WWP941	MDSD	MPTO	0		1

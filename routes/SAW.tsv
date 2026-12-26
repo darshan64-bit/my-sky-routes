@@ -1,0 +1,75 @@
+airport	iata	latitude	longitude	country	city	name
+GMTT	TNG	35.7317	-5.9215	MA	Tangier	Tangier Ibn Battuta Airport
+HLLB	BEN	32.0968	20.2695	LY	Benghazi	Benina International Airport
+HSSK	KRT	15.5895	32.5532	SD	Khartoum	Khartoum International Airport
+LEMG	AGP	36.6749	-4.4991	ES	Málaga	Málaga-Costa del Sol Airport
+LIPR	RMI	44.0200	12.6122	IT	Rimini	Federico Fellini International Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OKKK	KWI	29.2245	47.9698	KW	Kuwait City	Kuwait International Airport
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+OMAD	AZI	24.4271	54.4599	AE	Abu Dhabi	Al Bateen Executive Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+OOMS	MCT	23.6002	58.2853	OM	Muscat	Muscat International Airport
+OPKC	KHI	24.9065	67.1608	PK	Karachi	Jinnah International Airport
+ORBI	BGW	33.2625	44.2346	IQ	Baghdad	Baghdad International Airport / New Al Muthana Air Base
+ORER	EBL	36.2360	43.9466	IQ	Arbil	Erbil International Airport
+ORNI	NJF	31.9911	44.4050	IQ	Najaf	Al Najaf International Airport
+OSAP	ALP	36.1813	37.2269	SY	Aleppo	Aleppo International Airport
+OSDI	DAM	33.4115	36.5156	SY	Damascus	Damascus International Airport
+OSLK	LTK	35.4011	35.9487	SY	Latakia	Latakia International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+UKHH	HRK	49.9269	36.2908	UA	Kharkiv	Kharkiv International Airport
+URRR	RVI	47.2582	39.8181	RU	Rostov-on-Don	Rostov-na-Donu Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+
+flight	from	to	days	last	listed
+SAW2991	LIPR	OMAD	1	2026-10-17	0
+SAW2991	OMAD	OMDW	1	2026-10-19	0
+SAW3031	LEMG	GMTT	1	2026-11-21	0
+SAW352	HLLB	OSDI	0		1
+SAW4002	UKHH	OSDI	0		1
+SAW421	OSDI	UUEE	0		1
+SAW422	UUEE	OSDI	0		1
+SAW4331	OSLK	URRR	0		1
+SAW4332	URRR	OSDI	0		1
+SAW451	OSDI	UDYZ	0		1
+SAW455	OSAP	UDYZ	0		1
+SAW455	OSDI	OSAP	0		1
+SAW456	OSAP	OSDI	0		1
+SAW456	UDYZ	OSAP	0		1
+SAW501	OSDI	ORBI	0		1
+SAW502	ORBI	OSDI	0		1
+SAW511	OSDI	ORNI	0		1
+SAW512	ORNI	OSDI	0		1
+SAW521	OSDI	ORER	0		1
+SAW522	ORER	OSDI	0		1
+SAW561	OSDI	OIIE	0		1
+SAW562	OIIE	OSDI	0		1
+SAW651	OSDI	HSSK	0		1
+SAW652	HSSK	OSDI	0		1
+SAW662	OPKC	OSDI	0		1
+SAW701	OSDI	OKKK	0		1
+SAW702	OKKK	OSDI	0		1
+SAW703	OSDI	OKKK	0		1
+SAW704	OKKK	OSDI	0		1
+SAW705	OSDI	OKKK	0		1
+SAW706	OKKK	OSDI	0		1
+SAW708	OKKK	OSDI	0		1
+SAW710	OKKK	OSAP	0		1
+SAW732	OMAA	OSDI	0		1
+SAW733	OSDI	OMAA	0		1
+SAW741	OSDI	OMSJ	0		1
+SAW742	OMSJ	OSDI	0		1
+SAW743	OSDI	OMSJ	0		1
+SAW744	OMSJ	OSDI	0		1
+SAW745	OSDI	OMSJ	0		1
+SAW746	OMSJ	OSDI	0		1
+SAW747	OSDI	OMSJ	0		1
+SAW748	OMSJ	OSDI	0		1
+SAW749	OSLK	OMSJ	0		1
+SAW750	OMSJ	OSLK	0		1
+SAW761	OSAP	OMSJ	0		1
+SAW762	OMSJ	OSAP	0		1
+SAW781	OSDI	OOMS	0		1
+SAW782	OOMS	OSDI	0		1

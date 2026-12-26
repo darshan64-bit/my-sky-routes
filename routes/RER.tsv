@@ -1,0 +1,34 @@
+airport	iata	latitude	longitude	country	city	name
+MMMX	MEX	19.4358	-99.0703	MX	Mexico City	Mexico City Benito Juárez International Airport
+MTPP	PAP	18.5800	-72.2926	HT	Port-au-Prince	Toussaint Louverture International Airport
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SBKP	VCP	-23.0074	-47.1345	BR	Campinas	Viracopos International Airport
+SCEL	SCL	-33.3930	-70.7858	CL	Santiago	Comodoro Arturo Merino Benítez International Airport
+SECA	LOH	-3.9956	-79.3719	EC	La Toma	Ciudad de Catamayo Airport
+SECO	OCC	-0.4629	-76.9868	EC	Coca	Francisco De Orellana Airport
+SELT	LTX	-0.9068	-78.6158	EC	Latacunga	Cotopaxi International Airport
+SEQM	UIO	-0.1254	-78.3543	EC	Quito	Mariscal Sucre International Airport
+SERO	ETR	-3.4420	-79.9970	EC	Santa Rosa	Santa Rosa - Artillery Colonel Victor Larrea International Airport
+SETN	ESM	0.9785	-79.6266	EC	Tachina	Carlos Concha Torres International Airport
+SPSO	PIO	-13.7449	-76.2203	PE	Pisco	Captain Renán Elías Olivera International Airport
+
+flight	from	to	days	last	listed
+RER6815	SELT	MMMX	0		1
+RER6816	MMMX	SEQM	0		1
+RER810	SETN	SEQM	0		1
+RER811	SEQM	SETN	0		1
+RER841	SEQM	SECO	0		1
+RER850	SERO	SEQM	0		1
+RER851	SEQM	SERO	0		1
+RER853	SEQM	SERO	0		1
+RER8611	MTPP	SEQM	0		1
+RER8611	SEQM	SPSO	0		1
+RER8611	SPSO	SCEL	0		1
+RER870	SECA	SEQM	0		1
+RER871	SEQM	SECA	0		1
+RER872	SECA	SEQM	0		1
+RER873	SEQM	SECA	0		1
+RER875	SEQM	SECA	0		1
+RER9511	SEQM	SPSO	0		1
+RER9511	SPSO	SBKP	0		1
+RER9711	SEQM	SAEZ	1	2026-11-20	0

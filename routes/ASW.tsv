@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EPKT	KTW	50.4760	19.0807	PL	Katowice	Katowice Wojciech Korfanty International Airport
+LBPD	PDV	42.0678	24.8508	BG	Plovdiv	Plovdiv International Airport
+
+flight	from	to	days	last	listed
+ASW3250	EPKT	LBPD	0		1

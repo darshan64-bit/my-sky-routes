@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+KIAD	IAD	38.9445	-77.4558	US	Washington	Washington Dulles International Airport
+MSLP	SAL	13.4445	-89.0558	SV	Santa Clara	El Salvador International Airport Saint Óscar Arnulfo Romero y Galdámez
+
+flight	from	to	days	last	listed
+TAJ590	MSLP	KIAD	0		1

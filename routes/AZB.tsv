@@ -1,0 +1,16 @@
+airport	iata	latitude	longitude	country	city	name
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+FLKK	LUN	-15.3308	28.4527	ZM	Lusaka	Kenneth Kaunda International Airport
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+HTDA	DAR	-6.8735	39.2073	TZ	Dar es Salaam	Julius Nyerere International Airport
+
+flight	from	to	days	last	listed
+AZB304	FAOR	FLKK	0		1
+AZB305	FLKK	FAOR	0		1
+AZB306	FAOR	FLKK	0		1
+AZB504	FLKK	HKJK	0		1
+AZB504	HKJK	HTDA	0		1
+AZB504	HTDA	FLKK	0		1
+AZB524	FLKK	HTDA	0		1
+AZB524	HKJK	FLKK	0		1
+AZB524	HTDA	HKJK	0		1

@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+GCLP	LPA	27.9319	-15.3866	ES	Gran Canaria Island	Gran Canaria Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+
+flight	from	to	days	last	listed
+TQM5LX	EGCC	GCLP	0		1
+TQM85Y	EGKK	LEPA	0		1

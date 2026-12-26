@@ -1,0 +1,35 @@
+airport	iata	latitude	longitude	country	city	name
+YBBN	BNE	-27.3842	153.1170	AU	Brisbane	Brisbane International Airport
+YBCS	CNS	-16.8789	145.7495	AU	Cairns	Cairns International Airport
+YMLT	LST	-41.5449	147.2108	AU	Launceston	Launceston Airport
+YMML	MEL	-37.6707	144.8379	AU	Melbourne	Melbourne Airport
+YPAD	ADL	-34.9475	138.5334	AU	Adelaide	Adelaide International Airport
+YPCC	CCK	-12.1922	96.8341	CC	Cocos (Keeling) Islands	Cocos (Keeling) Islands Airport
+YPDN	DRW	-12.4150	130.8818	AU	Darwin	Darwin International Airport / RAAF Darwin
+YPPH	PER	-31.9403	115.9670	AU	Perth	Perth International Airport
+YPXM	XCH	-10.4504	105.6911	CX	Christmas Island	Christmas Island International Airport
+YSSY	SYD	-33.9461	151.1770	AU	Sydney	Sydney Kingsford Smith International Airport
+
+flight	from	to	days	last	listed
+TFR11	YPPH	YMML	0		1
+TFR12	YMML	YPPH	0		1
+TFR13	YPPH	YPXM	0		1
+TFR15	YPCC	YPPH	0		1
+TFR21	YBBN	YSSY	0		1
+TFR22	YSSY	YMML	0		1
+TFR23	YMML	YBBN	0		1
+TFR34	YPAD	YSSY	0		1
+TFR36	YMML	YPAD	0		1
+TFR37	YPAD	YPPH	0		1
+TFR38	YPAD	YPPH	0		1
+TFR41	YSSY	YBBN	0		1
+TFR42	YBBN	YMML	0		1
+TFR47	YBBN	YSSY	0		1
+TFR48	YSSY	YBBN	0		1
+TFR51	YPDN	YBBN	0		1
+TFR52	YBBN	YBCS	0		1
+TFR53	YBCS	YPDN	0		1
+TFR54	YBBN	YPDN	0		1
+TFR57	YPDN	YMML	0		1
+TFR93	YMML	YMLT	0		1
+TFR94	YMLT	YMML	0		1

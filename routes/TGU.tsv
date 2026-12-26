@@ -1,0 +1,34 @@
+airport	iata	latitude	longitude	country	city	name
+MGGT	GUA	14.5829	-90.5275	GT	Guatemala City	La Aurora International Airport
+MGMM	FRS	16.9137	-89.8661	GT	Melchor de Mencos	Mundo Maya International Airport
+MGPB	PBR	15.7309	-88.5838	GT	Puerto Barrios	Puerto Barrios Airport
+MHLM	SAP	15.4526	-87.9236	HN	La Mesa	Ramón Villeda Morales International Airport
+MHRO	RTB	16.3168	-86.5230	HN	Roatan Island	Juan Manuel Gálvez International Airport
+MHTG	TGU	14.0609	-87.2172	HN	Tegucigalpa	Toncontín Airport
+MMMD	MID	20.9305	-89.6455	MX	Mérida	Manuel Crescencio Rejón International Airport
+MZBZ	BZE	17.5400	-88.3036	BZ	Belize City	Philip S. W. Goldson International Airport
+
+flight	from	to	days	last	listed
+TGU110	MGGT	MGMM	0		1
+TGU111	MGMM	MGGT	0		1
+TGU120	MGGT	MGMM	0		1
+TGU121	MGMM	MGGT	0		1
+TGU124	MGGT	MMMD	0		1
+TGU125	MMMD	MGGT	0		1
+TGU140	MGGT	MGMM	0		1
+TGU141	MGMM	MGGT	0		1
+TGU150	MGGT	MGMM	0		1
+TGU151	MGMM	MGGT	0		1
+TGU160	MGGT	MGMM	0		1
+TGU161	MGMM	MGGT	0		1
+TGU319	MHLM	MGGT	0		1
+TGU320	MGGT	MHLM	0		1
+TGU321	MHLM	MGGT	0		1
+TGU322	MGGT	MHLM	0		1
+TGU413	MGGT	MHRO	0		1
+TGU414	MHRO	MGGT	0		1
+TGU701	MGPB	MGGT	0		1
+TGU702	MGGT	MGPB	0		1
+TGU803	MZBZ	MGGT	0		1
+TGU804	MGGT	MZBZ	0		1
+TGU8453	MGGT	MHTG	0		1

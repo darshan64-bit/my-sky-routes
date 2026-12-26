@@ -1,0 +1,18 @@
+airport	iata	latitude	longitude	country	city	name
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+WADD	DPS	-8.7484	115.1671	ID	Denpasar-Bali Island	Denpasar I Gusti Ngurah Rai International Airport
+WAHH	JOG	-7.7882	110.4320	ID	Yogyakarta	Adisutjipto International Airport
+WIBB	PKU	0.4586	101.4443	ID	Pekanbaru-Sumatra Island	Sultan Syarif Kasim II International Airport / Roesmin Nurjadin AFB
+WIEE	PDG	-0.7860	100.2804	ID	Padang-Sumatra Island	Minangkabau International Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+WSSS	SIN	1.3502	103.9940	SG	Singapore	Singapore Changi Airport
+
+flight	from	to	days	last	listed
+MDL172	WIBB	WAHH	0		1
+MDL594	WIII	WADD	0		1
+MDL801	WSSS	WIII	0		1
+MDL81	WIEE	WIII	0		1
+MDL834	WADD	WSSS	0		1
+MDL835	WSSS	WADD	0		1
+MDL900	WIII	VTBS	0		1
+MDL903	VTBS	WIII	0		1

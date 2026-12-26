@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+CYVR	YVR	49.1939	-123.1840	CA	Vancouver	Vancouver International Airport
+CYXS	YXS	53.8843	-122.6666	CA	Prince George	Prince George (International) Airport
+
+flight	from	to	days	last	listed
+CRN222	CYVR	CYXS	0		1
+CRN222	CYXS	CYVR	0		1
+CRN333	CYVR	CYXS	0		1
+CRN333	CYXS	CYVR	0		1
+CRN611	CYVR	CYXS	0		1
+CRN611	CYXS	CYVR	0		1

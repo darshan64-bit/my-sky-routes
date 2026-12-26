@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SKCG	CTG	10.4424	-75.5130	CO	Cartagena	Rafael Nuñez International Airport
+SKRG	MDE	6.1645	-75.4231	CO	Rionegro	Jose Maria Córdova International Airport
+SKSP	ADZ	12.5836	-81.7112	CO	San Andrés	Gustavo Rojas Pinilla International Airport
+
+flight	from	to	days	last	listed
+ULS5110	SKBO	SKRG	0		1
+ULS5116	SKRG	SKBO	0		1
+ULS5140	SKBO	SKCG	0		1
+ULS5166	SKBO	SKSP	0		1

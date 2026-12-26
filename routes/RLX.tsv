@@ -1,0 +1,32 @@
+airport	iata	latitude	longitude	country	city	name
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EFRO	RVN	66.5633	25.8298	FI	Rovaniemi	Rovaniemi Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+EKBI	BLL	55.7403	9.1570	DK	Billund	Billund Airport
+ENZV	SVG	58.8767	5.6378	NO	Stavanger	Stavanger Airport, Sola
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LFLL	LYS	45.7260	5.0901	FR	Lyon	Lyon Saint-Exupéry Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LGTS	SKG	40.5193	22.9700	GR	Thessaloniki	Thessaloniki Macedonia International Airport
+LIMF	TRN	45.2008	7.6496	IT	Torino	Turin Airport
+LIRN	NAP	40.8860	14.2908	IT	Napoli	Naples International Airport
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+LZIB	BTS	48.1702	17.2127	SK	Bratislava	M. R. Štefánik Airport
+
+flight	from	to	days	last	listed
+RLX1300	LZIB	LGAV	0		1
+RLX1301	LGAV	LZIB	0		1
+RLX1304	LZIB	LGAV	0		1
+RLX1311	LGTS	LZIB	0		1
+RLX1424	EGSS	LZIB	0		1
+RLX4301	LGAV	LKPR	0		1
+RLX5357	EFRO	LEMD	0		1
+RLX5392	EKBI	LIMF	0		1
+RLX5407	LROP	EDDM	0		1
+RLX5443	EGSS	LFLL	0		1
+RLX5477	ENZV	LIRN	0		1
+RLX900P	LZIB	LKPR	1	2026-11-15	0
+RLX901P	LKPR	LZIB	1	2026-11-22	0
+RLX991P	LTBA	LZIB	0		1

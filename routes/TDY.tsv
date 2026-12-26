@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+KBFI	BFI	47.5270	-122.2999	US	Seattle	King County International Airport - Boeing Field
+KPDX	PDX	45.5887	-122.5980	US	Portland	Portland International Airport
+KSFF	SFF	47.6829	-117.3219	US	Spokane	Felts Field
+
+flight	from	to	days	last	listed
+TDY1288	KBFI	KPDX	0		1
+TDY1288	KPDX	KBFI	0		1
+TDY1738	KBFI	KSFF	0		1
+TDY1738	KSFF	KBFI	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EYVI	VNO	54.6341	25.2858	LT	Vilnius	Vilnius International Airport
+GCTS	TFS	28.0445	-16.5725	ES	Tenerife Island	Tenerife Sur Airport
+
+flight	from	to	days	last	listed
+TSX3302	GCTS	EYVI	0		1

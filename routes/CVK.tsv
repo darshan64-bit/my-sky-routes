@@ -1,0 +1,68 @@
+airport	iata	latitude	longitude	country	city	name
+BIKF	KEF	63.9850	-22.6056	IS	Reykjavík	Keflavik International Airport
+CYMX	YMX	45.6795	-74.0387	CA	Montréal	Montreal Mirabel International Airport
+CYYT	YYT	47.6186	-52.7519	CA	St. John's	St. John's International Airport
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EBOS	OST	51.1998	2.8747	BE	Ostend	Ostend-Bruges International Airport
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+EDFH	HHN	49.9464	7.2617	DE	Hahn	Frankfurt-Hahn Airport
+EINN	SNN	52.7020	-8.9248	IE	Shannon	Shannon Airport
+EKBI	BLL	55.7403	9.1570	DK	Billund	Billund Airport
+EKKA	KRP	56.2971	9.1043	DK	Karup	Midtjyllands Airport / Air Base Karup
+ELLX	LUX	49.6268	6.2121	LU	Luxembourg	Luxembourg-Findel International Airport
+ENZV	SVG	58.8767	5.6378	NO	Stavanger	Stavanger Airport, Sola
+GCLP	LPA	27.9319	-15.3866	ES	Gran Canaria Island	Gran Canaria Airport
+GMMN	CMN	33.3675	-7.5900	MA	Casablanca	Mohammed V International Airport
+GVAC	SID	16.7414	-22.9494	CV	Espargos	Amílcar Cabral International Airport
+KBFM	BFM	30.6268	-88.0681	US	Mobile	Mobile Downtown Airport
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+KLRD	LRD	27.5438	-99.4616	US	Laredo	Laredo International Airport
+KMSP	MSP	44.8801	-93.2217	US	Minneapolis	Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field
+LCPH	PFO	34.7180	32.4857	CY	Paphos	Paphos International Airport
+LEMG	AGP	36.6749	-4.4991	ES	Málaga	Málaga-Costa del Sol Airport
+LEVX	VGO	42.2318	-8.6268	ES	Vigo	Vigo Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+LPPR	OPO	41.2481	-8.6814	PT	Porto	Francisco de Sá Carneiro Airport
+LTFJ	SAW	40.8986	29.3092	TR	Istanbul	Istanbul Sabiha Gökçen International Airport
+LZIB	BTS	48.1702	17.2127	SK	Bratislava	M. R. Štefánik Airport
+LZPP	PZY	48.6252	17.8284	SK	Piešťany	Piešťany Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+
+flight	from	to	days	last	listed
+CVK7001	LZIB	LZPP	1	2026-11-13	0
+CVK7016	ELLX	EINN	1	2026-12-23	0
+CVK7017	LZPP	EDDV	1	2026-11-17	0
+CVK7018	CYYT	KMSP	1	2026-11-19	0
+CVK7018	EDDV	EINN	1	2026-11-17	0
+CVK7018	EINN	CYYT	1	2026-11-18	0
+CVK7019	LZIB	ELLX	1	2026-11-06	0
+CVK7020	ELLX	LPPR	1	2026-11-07	0
+CVK7021	GVAC	LEMG	1	2026-12-22	0
+CVK7029	LZIB	EBOS	1	2026-10-28	0
+CVK7030	EBOS	LZIB	1	2026-10-29	0
+CVK7030	LZIB	LCPH	1	2026-10-29	0
+CVK7031	ENZV	LEVX	1	2026-10-28	0
+CVK7041	LZIB	EBLG	1	2026-11-10	0
+CVK7042	EBLG	LPPR	1	2026-11-11	0
+CVK7043	LTFJ	EDFH	1	2026-12-05	0
+CVK7043	LZIB	EBLG	1	2026-11-02	0
+CVK7044	EBLG	GCLP	1	2026-11-03	0
+CVK7044	EDFH	EINN	1	2026-12-05	0
+CVK7045	KBFM	KIAH	1	2026-12-09	0
+CVK7046	BIKF	CYMX	1	2026-12-18	0
+CVK7047	CYMX	KLRD	1	2026-12-25	0
+CVK7055	EKBI	EDFH	1	2026-12-22	0
+CVK7055	LZIB	LZPP	1	2026-10-22	0
+CVK7056	EDFH	BIKF	1	2026-12-22	0
+CVK7060	EBLG	BIKF	1	2026-11-13	0
+CVK7062	LIMC	EKKA	1	2026-12-17	0
+CVK7063	EKKA	EKBI	1	2026-12-17	0
+CVK7071	LZIB	LTFJ	1	2026-11-16	0
+CVK7072	LTFJ	UGTB	1	2026-11-17	0
+CVK7074	EBLG	LPPR	1	2026-11-10	0
+CVK7074	UGTB	LTFJ	1	2026-11-21	0
+CVK7081	EDFH	GMMN	0		1
+CVK7101	CYYT	LKPR	1	2026-12-09	0
+CVK7103	LZPP	LKPR	1	2026-12-14	0
+CVK7119	KMSP	KIAH	1	2026-11-23	0

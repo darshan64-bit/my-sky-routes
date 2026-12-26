@@ -1,0 +1,51 @@
+airport	iata	latitude	longitude	country	city	name
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+ESSA	ARN	59.6485	17.9288	SE	Stockholm	Stockholm-Arlanda Airport
+ETNL	RLG	53.9182	12.2783	DE	Rostock	Rostock-Laage Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LIBD	BRI	41.1389	16.7606	IT	Bari	Bari Karol Wojtyła International Airport
+LICC	CTA	37.4668	15.0664	IT	Catania	Catania-Fontanarossa Airport
+LICD	LMP	35.4979	12.6181	IT	Lampedusa	Lampedusa Airport
+LICT	TPS	37.9114	12.4880	IT	Trapani	Vincenzo Florio Airport Trapani-Birgi
+LIEE	CAG	39.2515	9.0543	IT	Cagliari	Cagliari Elmas Airport
+LIEO	OLB	40.8990	9.5185	IT	Olbia	Olbia Costa Smeralda Airport
+LIME	BGY	45.6694	9.7089	IT	Bergamo	Il Caravaggio International Airport
+LIPK	FRL	44.1948	12.0701	IT	Forlì	Forlì-Luigi Ridolfi International Airport
+LIPX	VRN	45.3950	10.8873	IT	Verona	Verona Villafranca Valerio Catullo Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+LOWS	SZG	47.7933	13.0043	AT	Salzburg	Salzburg Airport
+LOWW	VIE	48.1103	16.5697	AT	Vienna	Vienna International Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+OSDI	DAM	33.4115	36.5156	SY	Damascus	Damascus International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+
+flight	from	to	days	last	listed
+MAR1180	LIPK	LICC	0		1
+MAR1181	LICC	LIPK	0		1
+MAR1491	LIEE	LIPK	0		1
+MAR1492	LIPK	LIEO	0		1
+MAR1493	LIEO	LIPK	0		1
+MAR1688	LIPK	LICD	0		1
+MAR1689	LICD	LIPK	0		1
+MAR1707	LICT	LIPK	0		1
+MAR1807	LIPX	LICT	0		1
+MAR2111	LIPK	LGAV	0		1
+MAR5109	LIME	LIRF	4	2026-11-02	0
+MAR5109	LIRF	LIME	1	2026-11-09	0
+MAR520	LGAV	ESSA	0		1
+MAR5211	UDYZ	LOWS	1	2026-11-24	0
+MAR5217	LCLK	UDYZ	1	2026-11-10	0
+MAR5219	LROP	LCLK	1	2026-11-10	0
+MAR540	LGAV	EDDL	0		1
+MAR541	EDDL	LGAV	0		1
+MAR5510	LOWS	UDYZ	1	2026-11-27	0
+MAR5518	UDYZ	LCLK	1	2026-11-13	0
+MAR5559	UDYZ	LOWW	1	2026-11-11	0
+MAR5562	UGTB	LOWW	1	2026-11-12	0
+MAR5606	LIBD	LROP	1	2026-11-28	0
+MAR566	LOWW	ETNL	0		1
+MAR577	ETNL	LOWW	0		1
+MAR901	OSDI	LGAV	0		1
+MAR969	LIPK	LOWW	0		1

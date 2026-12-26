@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+SABE	AEP	-34.5594	-58.4155	AR	Buenos Aires	Aeroparque Jorge Newbery
+SUMU	MVD	-34.8356	-56.0265	UY	Montevideo	Carrasco General Cesáreo L. Berisso International Airport
+
+flight	from	to	days	last	listed
+AUZ751	SABE	SUMU	0		1
+AUZ758	SUMU	SABE	0		1

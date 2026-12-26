@@ -1,0 +1,43 @@
+airport	iata	latitude	longitude	country	city	name
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+FACT	CPT	-33.9740	18.6043	ZA	Cape Town	Cape Town International Airport
+LFSB	BSL	47.6007	7.5211	FR	Saint-Louis	EuroAirport Basel–Mulhouse–Freiburg
+NZAA	AKL	-37.0120	174.7863	NZ	Auckland	Auckland International Airport
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+RJBB	KIX	34.4273	135.2440	JP	Osaka	Kansai International Airport
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+UZTT	TAS	41.2579	69.2812	UZ	Tashkent	Tashkent International Airport
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+WMKP	PEN	5.2963	100.2762	MY	Penang	Penang International Airport
+YMAV	AVV	-38.0403	144.4672	AU	Melbourne	Melbourne Avalon International Airport
+YMML	MEL	-37.6707	144.8379	AU	Melbourne	Melbourne Airport
+YSSY	SYD	-33.9461	151.1770	AU	Sydney	Sydney Kingsford Smith International Airport
+
+flight	from	to	days	last	listed
+MHS1	EGLL	WMKK	0		1
+MHS12	YSSY	WMKK	0		1
+MHS122	YSSY	WMKK	0		1
+MHS123	WMKK	YSSY	0		1
+MHS150	WMKK	OEJN	0		1
+MHS151	WMKK	OEJN	0		1
+MHS17	EHAM	WMKK	0		1
+MHS2	WMKK	EGLL	0		1
+MHS202	SAEZ	FACT	0		1
+MHS3	EGLL	WMKK	0		1
+MHS4	WMKK	EGLL	0		1
+MHS612	OMSJ	EHAM	0		1
+MHS614	OMSJ	EDDF	0		1
+MHS615	EHAM	LFSB	0		1
+MHS617	EHAM	UZTT	0		1
+MHS619	RJAA	WMKP	0		1
+MHS620	WMKK	YMML	0		1
+MHS640	YMAV	NZAA	0		1
+MHS642	WMKK	YMAV	0		1
+MHS647	EDDM	UZTT	0		1
+MHS648	YMAV	WMKK	0		1
+MHS850	WMKK	RJBB	0		1

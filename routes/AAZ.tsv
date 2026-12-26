@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+RKSI	ICN	37.4691	126.4510	KR	Seoul	Incheon International Airport
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+
+flight	from	to	days	last	listed
+AAZ311	RJAA	RKSI	0		1
+AAZ312	RKSI	RJAA	0		1
+AAZ511	RKSI	VVNB	0		1

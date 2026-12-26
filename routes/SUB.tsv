@@ -1,0 +1,80 @@
+airport	iata	latitude	longitude	country	city	name
+CYOW	YOW	45.3225	-75.6692	CA	Ottawa	Ottawa Macdonald-Cartier International Airport
+CYUL	YUL	45.4678	-73.7423	CA	Montréal	Montreal / Pierre Elliott Trudeau International Airport
+KATL	ATL	33.6367	-84.4281	US	Atlanta	Hartsfield Jackson Atlanta International Airport
+KBUF	BUF	42.9405	-78.7322	US	Buffalo	Buffalo Niagara International Airport
+KCCO		33.3116	-84.7698	US	Atlanta	Newnan Coweta County Airport
+KCHS	CHS	32.8962	-80.0382	US	Charleston	Charleston International Airport
+KCLT	CLT	35.2140	-80.9431	US	Charlotte	Charlotte Douglas International Airport
+KDEN	DEN	39.8600	-104.6738	US	Denver	Denver International Airport
+KDTW	DTW	42.2138	-83.3538	US	Detroit	Detroit Metropolitan Wayne County Airport
+KEAR	EAR	40.7270	-99.0068	US	Kearney	Kearney Regional Airport
+KFSD	FSD	43.5855	-96.7412	US	Sioux Falls	Sioux Falls Regional Airport
+KFTY	FTY	33.7791	-84.5214	US	Atlanta	Fulton County Airport Brown Field
+KGRI	GRI	40.9675	-98.3096	US	Grand Island	Central Nebraska Regional Airport
+KICT	ICT	37.6503	-97.4286	US	Wichita	Wichita Dwight D. Eisenhower National Airport
+KJAX	JAX	30.4925	-81.6878	US	Jacksonville	Jacksonville International Airport
+KLCK	LCK	39.8138	-82.9278	US	Columbus	Rickenbacker International Airport
+KMCO	MCO	28.4294	-81.3090	US	Orlando	Orlando International Airport
+KOMA	OMA	41.3032	-95.8941	US	Omaha	Eppley Airfield
+KORL	ORL	28.5455	-81.3329	US	Orlando	Orlando Executive Airport
+KPNE	PNE	40.0824	-75.0106	US	Philadelphia	Northeast Philadelphia Airport
+KPNS	PNS	30.4727	-87.1866	US	Pensacola	Pensacola International Airport
+KRAP	RAP	44.0453	-103.0570	US	Rapid City	Rapid City Regional Airport
+KRIC	RIC	37.5052	-77.3197	US	Richmond	Richmond International Airport
+KSAV	SAV	32.1266	-81.2000	US	Savannah	Savannah Hilton Head International Airport
+KSDF	SDF	38.1706	-85.7351	US	Louisville	Louisville Muhammad Ali International Airport
+KSLC	SLC	40.7889	-111.9799	US	Salt Lake City	Salt Lake City International Airport
+KSUS	SUS	38.6621	-90.6520	US	St Louis	Spirit of St Louis Airport
+KTUL	TUL	36.1971	-95.8862	US	Tulsa	Tulsa International Airport
+
+flight	from	to	days	last	listed
+SUB1017	KICT	KTUL	0		1
+SUB1018	KCHS	KATL	0		1
+SUB1041	KJAX	KATL	0		1
+SUB1049	KSAV	KMCO	0		1
+SUB1291	KJAX	KATL	0		1
+SUB1311	KATL	KPNS	0		1
+SUB1317	KTUL	KICT	0		1
+SUB1318	KATL	KCHS	0		1
+SUB1341	KATL	KJAX	0		1
+SUB1349	KATL	KSAV	0		1
+SUB1402	KDEN	KSLC	0		1
+SUB1402	KSLC	KDEN	0		1
+SUB1591	KATL	KJAX	0		1
+SUB1603	KGRI	KOMA	0		1
+SUB1612	KOMA	KEAR	0		1
+SUB35	KFSD	KRAP	0		1
+SUB35	KOMA	KFSD	0		1
+SUB35	KOMA	KSUS	6	2026-12-05	0
+SUB35	KRAP	KOMA	0		1
+SUB35	KRIC	KOMA	1	2026-11-17	0
+SUB35	KSUS	KOMA	5	2026-12-06	0
+SUB45	KCCO	KSUS	0		1
+SUB45	KOMA	KSUS	1	2026-12-20	0
+SUB47	KJAX	KSUS	11	2026-12-20	0
+SUB47	KLCK	KSUS	15	2026-12-23	1
+SUB47	KMCO	KSUS	3	2026-12-14	0
+SUB47	KORL	KJAX	4	2026-12-24	0
+SUB47	KORL	KSUS	6	2026-12-21	0
+SUB61	KCHS	KFTY	1	2026-11-30	0
+SUB61	KFTY	KSUS	2	2026-12-06	0
+SUB61	KSDF	CYOW	5	2026-10-20	0
+SUB8901	CYUL	CYOW	2	2026-10-18	0
+SUB8901	CYUL	KBUF	8	2026-12-20	0
+SUB8901	KBUF	CYUL	11	2026-12-20	0
+SUB8901	KBUF	KCHS	1	2026-11-30	0
+SUB8901	KBUF	KSUS	1	2026-12-07	0
+SUB8901	KSUS	KBUF	11	2026-12-20	0
+SUB8902	KLCK	KPNE	22	2026-12-23	1
+SUB8902	KPNE	KRIC	23	2026-12-24	1
+SUB8902	KSUS	KLCK	23	2026-12-23	1
+SUB8903	KCLT	KMCO	1	2026-12-14	0
+SUB8903	KCLT	KORL	21	2026-12-24	1
+SUB8903	KFTY	KCLT	19	2026-12-24	1
+SUB8903	KORL	KSUS	1	2026-11-16	0
+SUB8903	KSUS	KFTY	23	2026-12-23	1
+SUB8904	KFTY	KLCK	13	2026-12-22	1
+SUB8904	KSUS	KFTY	20	2026-12-22	1
+SUB8922	CYOW	KDTW	7	2026-10-20	1
+SUB8922	KDTW	KSDF	8	2026-10-21	1

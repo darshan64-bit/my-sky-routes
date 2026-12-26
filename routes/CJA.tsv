@@ -1,0 +1,52 @@
+airport	iata	latitude	longitude	country	city	name
+BIKF	KEF	63.9850	-22.6056	IS	Reykjavík	Keflavik International Airport
+CYHM	YHM	43.1713	-79.9294	CA	Hamilton	John C. Munro Hamilton International Airport
+CYQB	YQB	46.7911	-71.3933	CA	Quebec	Quebec Jean Lesage International Airport
+CYUL	YUL	45.4678	-73.7423	CA	Montréal	Montreal / Pierre Elliott Trudeau International Airport
+CYVR	YVR	49.1939	-123.1840	CA	Vancouver	Vancouver International Airport
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+EPKT	KTW	50.4760	19.0807	PL	Katowice	Katowice Wojciech Korfanty International Airport
+KFLL	FLL	26.0726	-80.1527	US	Fort Lauderdale	Fort Lauderdale Hollywood International Airport
+KMCO	MCO	28.4294	-81.3090	US	Orlando	Orlando International Airport
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+MDPP	POP	19.7579	-70.5700	DO	Puerto Plata	Gregorio Luperon International Airport
+MKJS	MBJ	18.5034	-77.9132	JM	Montego Bay	Sangster International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+MUCL	CYO	21.6165	-81.5460	CU	Cayo Largo del Sur	Vilo Acuña International Airport
+MUHG	HOG	20.7851	-76.3155	CU	Holguin	Frank Pais International Airport
+MUSC	SNU	22.4922	-79.9431	CU	Santa Clara	Abel Santamaria International Airport
+MUVR	VRA	23.0344	-81.4353	CU	Varadero	Juan Gualberto Gomez International Airport
+MYSM	ZSA	24.0630	-74.5232	BS	San Salvador	San Salvador International Airport
+TFFF	FDF	14.5910	-61.0032	MQ	Fort-de-France	Martinique Aimé Césaire International Airport
+TLPL	UVF	13.7332	-60.9526	LC	Vieux Fort	Hewanorra International Airport
+
+flight	from	to	days	last	listed
+CJA600	CYQB	MMUN	0		1
+CJA612	CYQB	MUHG	0		1
+CJA760	CYYZ	TLPL	0		1
+CJA784	CYYZ	MDPC	0		1
+CJA817	MMUN	CYVR	0		1
+CJA900	CYUL	MUVR	0		1
+CJA902	CYUL	MUHG	0		1
+CJA904	CYUL	MUHG	0		1
+CJA910	CYUL	MYSM	0		1
+CJA912	CYUL	MUVR	0		1
+CJA917	MUSC	CYUL	0		1
+CJA918	CYUL	MUCL	0		1
+CJA920	CYUL	MUSC	0		1
+CJA924	CYUL	MUVR	0		1
+CJA931	KMCO	CYUL	0		1
+CJA934	CYUL	KMCO	0		1
+CJA942	CYUL	KFLL	0		1
+CJA960	CYUL	MKJS	0		1
+CJA961	MKJS	CYUL	0		1
+CJA964	CYUL	TFFF	0		1
+CJA975	MDPC	CYUL	0		1
+CJA976	CYUL	MDPC	0		1
+CJA978	CYUL	MDPP	0		1
+CJA9801	EPKT	BIKF	0		1
+CJA9821	CYHM	EDDV	0		1
+CJA986	CYUL	MMUN	0		1
+CJA988	CYUL	MDPC	0		1
+CJA990	CYUL	MMUN	0		1

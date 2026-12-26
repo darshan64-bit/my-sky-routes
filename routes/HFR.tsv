@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LIPE	BLQ	44.5354	11.2887	IT	Bologna	Bologna Guglielmo Marconi Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+
+flight	from	to	days	last	listed
+HFR422	LIPE	LIRF	0		1

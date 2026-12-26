@@ -1,0 +1,35 @@
+airport	iata	latitude	longitude	country	city	name
+VMMC	MFM	22.1496	113.5920	MO	Taipa	Macau International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+WBGG	KCH	1.4874	110.3529	MY	Kuching	Kuching International Airport
+WBGR	MYY	4.3220	113.9870	MY	Miri	Miri Airport
+WBKK	BKI	5.9327	116.0493	MY	Kota Kinabalu	Kota Kinabalu International Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+WMKP	PEN	5.2963	100.2762	MY	Penang	Penang International Airport
+WSSS	SIN	1.3502	103.9940	SG	Singapore	Singapore Changi Airport
+
+flight	from	to	days	last	listed
+NEP109	WSSS	WMKP	0		1
+NEP110	WMKP	WSSS	0		1
+NEP202	WMKP	WMKK	0		1
+NEP220	WSSS	WMKP	0		1
+NEP221	WMKP	WSSS	0		1
+NEP223	WSSS	WMKP	0		1
+NEP224	WMKK	WSSS	0		1
+NEP227	WMKP	WSSS	0		1
+NEP273	VVNB	WMKK	0		1
+NEP274	WMKK	VTBS	0		1
+NEP341	WMKK	WBGG	0		1
+NEP344	WBGR	WMKK	0		1
+NEP345	WMKK	WBGG	0		1
+NEP351	WMKK	WBKK	0		1
+NEP353	WMKK	WBKK	0		1
+NEP358	WBKK	WMKP	0		1
+NEP359	WBKK	WMKK	0		1
+NEP360	WBGG	WBKK	0		1
+NEP365	WMKK	WBGR	0		1
+NEP512	WMKK	WIII	0		1
+NEP513	WIII	WMKK	0		1
+NEP871	WMKK	VMMC	0		1

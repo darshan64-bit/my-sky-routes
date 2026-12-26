@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+
+flight	from	to	days	last	listed
+SGA2565	OMDW	VHHH	0		1

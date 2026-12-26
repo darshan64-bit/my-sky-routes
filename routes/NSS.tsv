@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EDLN	MGL	51.2303	6.5044	DE	Mönchengladbach	Mönchengladbach Airport
+LTBU	TEQ	41.1382	27.9191	TR	Çorlu	Tekirdağ Çorlu Airport
+
+flight	from	to	days	last	listed
+NSS9002	LTBU	EDLN	0		1

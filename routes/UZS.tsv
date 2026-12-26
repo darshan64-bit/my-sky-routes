@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+UZSS	SKD	39.7018	66.9815	UZ	Samarkand	Samarkand International Airport
+UZTT	TAS	41.2579	69.2812	UZ	Tashkent	Tashkent International Airport
+VVPQ	PQC	10.1698	103.9935	VN	Duong Dong	Phú Quốc International Airport
+
+flight	from	to	days	last	listed
+UZS1021	UZTT	VVPQ	0		1
+UZS201	UZSS	LTFM	0		1
+UZS202	LTFM	UZSS	0		1
+UZS2408	OEJN	UZSS	0		1
+UZS3306	OEJN	UZTT	0		1
+UZS401	UZSS	OEJN	0		1
+UZS501	UZSS	LLBG	0		1
+UZS502	LLBG	UZSS	0		1

@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+UKBB	KBP	50.3450	30.8947	UA	Kiev	Boryspil International Airport
+UKHH	HRK	49.9269	36.2908	UA	Kharkiv	Kharkiv International Airport
+
+flight	from	to	days	last	listed
+KHK1101	UKHH	LTAI	0		1
+KHK3102	LTAI	UKBB	0		1

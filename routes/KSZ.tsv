@@ -1,0 +1,40 @@
+airport	iata	latitude	longitude	country	city	name
+MBPV	PLS	21.7737	-72.2683	TC	Providenciales Island	Providenciales International Airport
+MDSD	SDQ	18.4297	-69.6689	DO	Santo Domingo	Las Américas International Airport
+MNMG	MGA	12.1415	-86.1682	NI	Managua	Augusto C. Sandino (Managua) International Airport
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+MTCH	CAP	19.7255	-72.2007	HT	Cap Haitien	Cap Haitien International Airport
+MTPP	PAP	18.5800	-72.2926	HT	Port-au-Prince	Toussaint Louverture International Airport
+SCEL	SCL	-33.3930	-70.7858	CL	Santiago	Comodoro Arturo Merino Benítez International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+TAPA	ANU	17.1367	-61.7927	AG	St. George	V. C. Bird International Airport
+TFFR	PTP	16.2654	-61.5328	GP	Pointe-à-Pitre Le Raizet	Maryse Condé International Airport
+TNCM	SXM	18.0410	-63.1089	SX	Saint Martin	Princess Juliana International Airport
+
+flight	from	to	days	last	listed
+KSZ1237	MNMG	MTPP	0		1
+KSZ217	TAPA	TFFR	1	2026-11-21	0
+KSZ230	MTCH	MBPV	0		1
+KSZ231	MBPV	MTCH	0		1
+KSZ236	MTPP	MNMG	0		1
+KSZ237	MNMG	MTPP	0		1
+KSZ241	TAPA	TFFR	1	2026-12-05	0
+KSZ3220	MTCH	TFFR	0		1
+KSZ3221	TFFR	MTCH	0		1
+KSZ3221	TFFR	TAPA	3	2026-11-30	0
+KSZ3222	TAPA	TFFR	5	2026-12-25	0
+KSZ3408	MTCH	MPTO	0		1
+KSZ3409	MPTO	MTCH	0		1
+KSZ3423	MTCH	TNCM	0		1
+KSZ3424	TNCM	MTCH	0		1
+KSZ408	MTPP	MPTO	0		1
+KSZ409	MPTO	MTPP	0		1
+KSZ4216	MTPP	MDSD	0		1
+KSZ5217	MDSD	MTPP	0		1
+KSZ5236	MTPP	MNMG	0		1
+KSZ5237	MNMG	MTPP	0		1
+KSZ6012	SCEL	SPJC	0		1
+KSZ6012	SPJC	MTCH	0		1
+KSZ651	MTCH	TFFR	0		1
+KSZ652	TFFR	MTCH	0		1
+KSZ7236	MTPP	MNMG	0		1

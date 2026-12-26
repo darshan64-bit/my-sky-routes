@@ -1,0 +1,32 @@
+airport	iata	latitude	longitude	country	city	name
+KCOS	COS	38.8058	-104.7010	US	Colorado Springs	City of Colorado Springs Municipal Airport
+KELP	ELP	31.8099	-106.3756	US	El Paso	El Paso International Airport
+KHYI		29.8927	-97.8630	US	San Marcos	San Marcos Regional Airport
+KIWA	AZA	33.3078	-111.6550	US	Phoenix	Mesa Gateway Airport
+KLRD	LRD	27.5438	-99.4616	US	Laredo	Laredo International Airport
+KONT	ONT	34.0560	-117.6010	US	Ontario	Ontario International Airport
+KPHX	PHX	33.4353	-112.0059	US	Phoenix	Phoenix Sky Harbor International Airport
+KRAL	RAL	33.9519	-117.4450	US	Riverside	Riverside Municipal Airport
+KRNO	RNO	39.4991	-119.7680	US	Reno	Reno Tahoe International Airport
+KSGU	SGU	37.0364	-113.5103	US	St George	St George Regional Airport
+KSLC	SLC	40.7889	-111.9799	US	Salt Lake City	Salt Lake City International Airport
+KTUS	TUS	32.1150	-110.9381	US	Tucson	Tucson International Airport
+KYIP	YIP	42.2379	-83.5304	US	Detroit	Willow Run Airport
+LICJ	PMO	38.1760	13.0910	IT	Palermo	Falcone–Borsellino Airport
+LIML	LIN	45.4451	9.2767	IT	Milan	Milano Linate Airport
+
+flight	from	to	days	last	listed
+CTA306	KIWA	KRNO	1	2026-10-20	0
+CTA306	KPHX	KSGU	0		1
+CTA306	KRNO	KSLC	52	2026-12-25	0
+CTA306	KSLC	KPHX	0		1
+CTA420	KELP	KHYI	1	2026-12-17	0
+CTA420	KELP	KLRD	1	2026-11-25	0
+CTA420	KELP	KTUS	2	2026-12-15	0
+CTA420	KELP	KYIP	1	2026-12-05	0
+CTA420	KLRD	KYIP	1	2026-12-10	0
+CTA420	KONT	KLRD	1	2026-12-18	0
+CTA420	KRAL	KELP	1	2026-11-24	0
+CTA420	KTUS	KPHX	2	2026-12-15	0
+CTA420	KYIP	KCOS	1	2026-12-06	0
+CTA500	LIML	LICJ	0		1

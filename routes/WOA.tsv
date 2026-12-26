@@ -1,0 +1,50 @@
+airport	iata	latitude	longitude	country	city	name
+EBOS	OST	51.1998	2.8747	BE	Ostend	Ostend-Bruges International Airport
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+EDFH	HHN	49.9464	7.2617	DE	Hahn	Frankfurt-Hahn Airport
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+EGVN	BZZ	51.7500	-1.5836	GB	Brize Norton	RAF Brize Norton
+ETAR	RMS	49.4369	7.6003	DE	Ramstein	Ramstein Air Base
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+KAEX	AEX	31.3258	-92.5467	US	Alexandria	Alexandria International Airport
+KATL	ATL	33.6367	-84.4281	US	Atlanta	Hartsfield Jackson Atlanta International Airport
+KBGR	BGR	44.8064	-68.8267	US	Bangor	Bangor International Airport
+KBWI	BWI	39.1754	-76.6683	US	Baltimore	Baltimore/Washington International Thurgood Marshall Airport
+KGRK	GRK	31.0672	-97.8289	US	Fort Hood/Killeen	Killeen Regional Airport / Robert Gray Army Airfield
+KIND	IND	39.7173	-86.2944	US	Indianapolis	Indianapolis International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+KNKT		34.9009	-76.8807	US	Cherry Point	Cherry Point MCAS / Cunningham Field/
+KPOB	POB	35.1709	-79.0145	US	Fayetteville	Pope Field
+KWRI	WRI	40.0156	-74.5917	US	Wrightstown	Mc Guire Air Force Base
+PANC	ANC	61.1790	-149.9926	US	Anchorage	Ted Stevens Anchorage International Airport
+ROAH	OKA	26.1924	127.6398	JP	Naha	Naha International Airport
+
+flight	from	to	days	last	listed
+WOA5040	PANC	KJFK	0		1
+WOA5040	ROAH	PANC	0		1
+WOA5828	KJFK	EDDP	0		1
+WOA7605	EFHK	EDDF	0		1
+WOA7606	EDDF	EFHK	0		1
+WOA8005	ETAR	KBWI	0		1
+WOA8015	ETAR	KBWI	0		1
+WOA8129	EDDP	KATL	0		1
+WOA8500	KAEX	KBGR	0		1
+WOA8500	KBGR	EDDP	0		1
+WOA8509	EDDP	KBGR	0		1
+WOA8509	KBGR	KGRK	0		1
+WOA8519	EDDP	KNKT	0		1
+WOA8540	KNKT	KBGR	0		1
+WOA8545	EDDP	KBWI	0		1
+WOA8585	EDDP	KBWI	0		1
+WOA8595	EDDP	KNKT	0		1
+WOA8625	EDDP	KIND	0		1
+WOA8635	EDDP	KPOB	0		1
+WOA8813	KBGR	KWRI	0		1
+WOA9068	EBOS	EFHK	0		1
+WOA9300	KBWI	HKJK	0		1
+WOA9301	EGVN	KBWI	0		1
+WOA9609	EDDP	KBWI	0		1
+WOA9622	KIND	KBWI	0		1
+WOA9901	EDFH	KMIA	0		1

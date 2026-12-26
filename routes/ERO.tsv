@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+EDFH	HHN	49.9464	7.2617	DE	Hahn	Frankfurt-Hahn Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+UBBB	GYD	40.4728	50.0509	AZ	Baku	Heydar Aliyev International Airport
+
+flight	from	to	days	last	listed
+ERO192	EDFH	UBBB	0		1
+ERO5064	LEBL	LLBG	0		1
+ERO623	LIMC	EGSS	0		1
+ERO682	EDFH	UBBB	0		1

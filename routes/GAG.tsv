@@ -1,0 +1,27 @@
+airport	iata	latitude	longitude	country	city	name
+EKAH	AAR	56.3033	10.6183	DK	Aarhus	Aarhus Airport
+EKKA	KRP	56.2971	9.1043	DK	Karup	Midtjyllands Airport / Air Base Karup
+EKRK	RKE	55.5856	12.1314	DK	Copenhagen	Copenhagen Roskilde Airport
+EKSB	SGD	54.9644	9.7917	DK	Sønderborg	Sønderborg Airport
+EKSN	CNL	57.5035	10.2294	DK	Sindal	Sindal Airport
+EKTS	TED	57.0688	8.7052	DK	Thisted	Thisted Airport
+EKVD		55.4363	9.3309	DK	Kolding / Vamdrup	Kolding Vamdrup Airfield
+EKVJ	STA	55.9901	8.3539	DK	Skjern / Ringkøbing	Stauning Vestjylland Airport
+EKYT	AAL	57.0948	9.8499	DK	Aalborg	Aalborg Airport
+WADD	DPS	-8.7484	115.1671	ID	Denpasar-Bali Island	Denpasar I Gusti Ngurah Rai International Airport
+YMML	MEL	-37.6707	144.8379	AU	Melbourne	Melbourne Airport
+
+flight	from	to	days	last	listed
+GAG124I	EKAH	EKSN	1	2026-11-04	0
+GAG124I	EKSN	EKTS	1	2026-11-04	0
+GAG125C	EKAH	EKSB	1	2026-10-28	0
+GAG126G	EKTS	EKYT	1	2026-10-28	0
+GAG127C	EKSB	EKVJ	1	2026-10-28	0
+GAG127F	EKAH	EKSB	1	2026-10-29	0
+GAG127F	EKSB	EKVJ	1	2026-10-29	0
+GAG129B	EKVD	EKKA	1	2026-12-17	0
+GAG136G	EKAH	EKRK	1	2026-12-03	0
+GAG136O	EKAH	EKSN	1	2026-11-13	0
+GAG137O	EKAH	EKRK	1	2026-12-10	0
+GAG139O	EKRK	EKAH	1	2026-12-10	0
+GAG718	WADD	YMML	0		1

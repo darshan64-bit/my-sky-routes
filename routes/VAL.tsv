@@ -1,0 +1,65 @@
+airport	iata	latitude	longitude	country	city	name
+BIKF	KEF	63.9850	-22.6056	IS	Reykjavík	Keflavik International Airport
+CYCH	YCH	47.0078	-65.4492	CA	Miramichi	Miramichi Airport
+CYCL	YCL	47.9908	-66.3303	CA	Charlo	Charlo Airport
+CYFC	YFC	45.8687	-66.5299	CA	Fredericton	Fredericton International Airport
+CYFO	YFO	54.6781	-101.6820	CA	Flin Flon	Flin Flon Airport
+CYHM	YHM	43.1713	-79.9294	CA	Hamilton	John C. Munro Hamilton International Airport
+CYHZ	YHZ	44.8808	-63.5086	CA	Halifax	Halifax / Stanfield International Airport
+CYMX	YMX	45.6795	-74.0387	CA	Montréal	Montreal Mirabel International Airport
+CYQB	YQB	46.7911	-71.3933	CA	Quebec	Quebec Jean Lesage International Airport
+CYQM	YQM	46.1132	-64.6772	CA	Moncton	Greater Moncton Roméo LeBlanc International Airport
+CYQT	YQT	48.3719	-89.3239	CA	Thunder Bay	Thunder Bay International Airport
+CYSB	YSB	46.6250	-80.7989	CA	Sudbury	Sudbury Airport
+CYSJ	YSJ	45.3161	-65.8903	CA	Saint John	Saint John Airport
+CYSU	YSU	46.4406	-63.8336	CA	Summerside	Summerside Airport
+CYVR	YVR	49.1939	-123.1840	CA	Vancouver	Vancouver International Airport
+CYWG	YWG	49.9100	-97.2399	CA	Winnipeg	Winnipeg / James Armstrong Richardson International Airport
+CYYB	YYB	46.3636	-79.4228	CA	North Bay	North Bay Jack Garland Airport
+CYYG	YYG	46.2889	-63.1252	CA	Charlottetown	Charlottetown Airport
+CYYR	YYR	53.3192	-60.4258	CA	Goose Bay	Goose Bay Airport
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+CZBF	ZBF	47.6297	-65.7389	CA	Bathurst	Bathurst Airport
+KIND	IND	39.7173	-86.2944	US	Indianapolis	Indianapolis International Airport
+LIPY	AOI	43.6163	13.3623	IT	Ancona	Marche Airport
+
+flight	from	to	days	last	listed
+VAL101	KIND	CYHM	0		1
+VAL102	CYHM	CYYB	0		1
+VAL102	CYYB	KIND	0		1
+VAL102	KIND	CYHM	0		1
+VAL103	CYHM	CYMX	0		1
+VAL110	CYHM	KIND	0		1
+VAL112	CYMX	CYHM	0		1
+VAL200	BIKF	LIPY	0		1
+VAL200	CYYB	CYYR	0		1
+VAL200	CYYR	BIKF	0		1
+VAL206	CYQB	CYHM	0		1
+VAL211	CYWG	CYVR	1	2026-11-27	0
+VAL211	CYYB	CYWG	1	2026-11-27	0
+VAL211	CYYZ	CYSB	1	2026-10-21	0
+VAL300	CYQT	CYFO	0		1
+VAL300	CYSB	CYQT	0		1
+VAL300	CYYB	CYSB	0		1
+VAL791	CYCH	CYSJ	6	2026-12-15	0
+VAL791	CYCL	CYQB	2	2026-12-22	0
+VAL791	CYCL	CYSJ	3	2026-12-23	0
+VAL791	CYFC	CYHZ	1	2026-11-14	0
+VAL791	CYFC	CYQM	2	2026-12-20	0
+VAL791	CYHZ	CYQM	9	2026-12-19	0
+VAL791	CYHZ	CYSJ	1	2026-10-26	0
+VAL791	CYQB	CYCH	1	2026-12-22	0
+VAL791	CYQB	CYQM	4	2026-12-20	0
+VAL791	CYQB	CYSJ	1	2026-11-03	0
+VAL791	CYQM	CYCL	8	2026-12-23	0
+VAL791	CYQM	CYSJ	0		1
+VAL791	CYQM	CZBF	18	2026-12-20	0
+VAL791	CYSJ	CYQM	8	2026-12-23	0
+VAL791	CYSU	CYSJ	2	2026-12-10	0
+VAL791	CYYG	CYSJ	1	2026-11-17	0
+VAL791	CZBF	CYSJ	12	2026-12-20	0
+VAL791	CZBF	CYSU	1	2026-12-10	0
+VAL792	CYQM	CYSJ	1	2026-12-21	0
+VAL792	CYSJ	CYQM	1	2026-12-21	0
+VAL804	CYHM	CYMX	0		1
+VAL814	CYMX	CYHM	0		1

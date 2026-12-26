@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+LECH	CDT	40.2139	0.0733	ES	Castellón de la Plana	Castellón-Costa Azahar Airport
+LEVC	VLC	39.4892	-0.4810	ES	Valencia	Valencia Airport
+
+flight	from	to	days	last	listed
+PEI1OP	LEVC	LECH	0		1
+PEI2PS	LECH	LEVC	0		1

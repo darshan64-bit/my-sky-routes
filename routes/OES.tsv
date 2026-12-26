@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LFSB	BSL	47.6007	7.5211	FR	Saint-Louis	EuroAirport Basel–Mulhouse–Freiburg
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+
+flight	from	to	days	last	listed
+OES897G	UUWW	LFSB	0		1

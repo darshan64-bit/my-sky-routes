@@ -1,0 +1,29 @@
+airport	iata	latitude	longitude	country	city	name
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+TBPB	BGI	13.0747	-59.4910	BB	Bridgetown	Grantley Adams International Airport
+TFFF	FDF	14.5910	-61.0032	MQ	Fort-de-France	Martinique Aimé Césaire International Airport
+TLPL	UVF	13.7332	-60.9526	LC	Vieux Fort	Hewanorra International Airport
+TVSA	SVD	13.1597	-61.1488	VC	Kingstown	Argyle International Airport
+TVSM	MQS	12.8879	-61.1802	VC	Mustique Island	Mustique Airport
+
+flight	from	to	days	last	listed
+MUS21A	EGSS	EDDM	1	2026-11-02	0
+MUS21A	LGAV	EGSS	1	2026-10-28	0
+MUS21A	LLBG	LGAV	1	2026-10-27	0
+MUS22A	LLBG	OMDB	1	2026-11-09	0
+MUS23A	LCLK	LLBG	2	2026-11-24	0
+MUS23A	LLBG	LCLK	2	2026-11-24	0
+MUS316	TVSM	TVSA	0		1
+MUS381	TVSM	TBPB	0		1
+MUS382	TVSM	TBPB	0		1
+MUS393	TVSM	TLPL	0		1
+MUS471	TFFF	TVSM	0		1
+MUS801	TVSM	TBPB	0		1
+MUS831	TBPB	TVSM	0		1
+MUS832	TBPB	TVSM	0		1
+MUS833	TBPB	TVSA	0		1

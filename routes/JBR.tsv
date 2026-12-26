@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+EFKT	KTT	67.7010	24.8468	FI	Kittila	Kittilä International Airport
+EFPO	POR	61.4617	21.8000	FI	Pori	Pori Airport
+EFSI	SJY	62.6921	22.8323	FI	Seinäjoki / Ilmajoki	Seinäjoki Airport
+
+flight	from	to	days	last	listed
+JBR404	EFHK	EFPO	0		1
+JBR446	EFSI	EFKT	0		1
+JBR447	EFKT	EFSI	0		1

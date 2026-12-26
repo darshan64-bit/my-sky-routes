@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+RPLL	MNL	14.5086	121.0200	PH	Manila	Ninoy Aquino International Airport
+RPMD	DVO	7.1255	125.6460	PH	Davao City	Francisco Bangoy International Airport
+UHBB	BQS	50.4267	127.4155	RU	Blagoveschensk	Ignatyevo Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+
+flight	from	to	days	last	listed
+SBS177	RPLL	RPMD	0		1
+SBS177	RPMD	RPLL	0		1
+SBS9601	UUWW	UHBB	0		1

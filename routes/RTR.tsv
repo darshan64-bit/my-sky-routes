@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGGP	LPL	53.3349	-2.8496	GB	Liverpool	Liverpool John Lennon Airport
+EGNM	LBA	53.8659	-1.6606	GB	Leeds	Leeds Bradford Airport
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LEZL	SVQ	37.4180	-5.8931	ES	Sevilla	Seville Airport
+
+flight	from	to	days	last	listed
+RTR71WG	EGNM	EIDW	1	2026-10-31	0
+RTR798X	EGBB	LEZL	1	2026-10-30	0
+RTR7XM	EGCC	EIDW	1	2026-12-22	0
+RTR9593	LEPA	EGGP	0		1

@@ -1,0 +1,75 @@
+airport	iata	latitude	longitude	country	city	name
+BIAR	AEY	65.6566	-18.0720	IS	Akureyri	Akureyri International Airport
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+EDFH	HHN	49.9464	7.2617	DE	Hahn	Frankfurt-Hahn Airport
+EDLP	PAD	51.6125	8.6175	DE	Paderborn	Paderborn Lippstadt Airport
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+FYWH	WDH	-22.4799	17.4709	NA	Windhoek	Hosea Kutako International Airport
+KCVG	CVG	39.0488	-84.6678	US	Cincinnati	Cincinnati Northern Kentucky International Airport
+KGSP	GSP	34.8957	-82.2189	US	Greenville	Greenville-Spartanburg International Airport
+KLCK	LCK	39.8138	-82.9278	US	Columbus	Rickenbacker International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LFBO	TLS	43.6291	1.3638	FR	Toulouse	Toulouse-Blagnac Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LPPR	OPO	41.2481	-8.6814	PT	Porto	Francisco de Sá Carneiro Airport
+LPPT	LIS	38.7813	-9.1359	PT	Lisbon	Lisbon Humberto Delgado Airport
+LSZH	ZRH	47.4581	8.5481	CH	Zürich	Zürich Airport
+OJAI	AMM	31.7226	35.9932	JO	Amman	Queen Alia International Airport
+OPIS	ISB	33.5490	72.8257	PK	Islamabad	Islamabad International Airport
+TAPA	ANU	17.1367	-61.7927	AG	St. George	V. C. Bird International Airport
+VABB	BOM	19.0887	72.8679	IN	Mumbai	Chhatrapati Shivaji Maharaj International Airport
+VECC	CCU	22.6540	88.4476	IN	Kolkata	Netaji Subhash Chandra Bose International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+VIDP	DEL	28.5556	77.0952	IN	New Delhi	Indira Gandhi International Airport
+VVTS	SGN	10.8188	106.6520	VN	Ho Chi Minh City	Tan Son Nhat International Airport
+VYYY	RGN	16.9073	96.1332	MM	Yangon	Yangon International Airport
+ZGGG	CAN	23.3924	113.2990	CN	Guangzhou	Guangzhou Baiyun International Airport
+
+flight	from	to	days	last	listed
+HFM123	BIAR	EKCH	0		1
+HFM124	EKCH	BIAR	0		1
+HFM155	EDDP	KCVG	0		1
+HFM156	KCVG	EBBR	0		1
+HFM1921	EBBR	LPPR	0		1
+HFM2	LFBO	LPPT	0		1
+HFM320P	OJAI	EGCC	1	2026-12-21	0
+HFM321	EGCC	TAPA	1	2026-12-22	0
+HFM322	TAPA	EGCC	1	2026-12-23	0
+HFM520P	EGSS	OPIS	0		1
+HFM541T	EBBR	EKCH	0		1
+HFM610P	KGSP	EDFH	0		1
+HFM641	OPIS	EGSS	0		1
+HFM661	OPIS	EGSS	0		1
+HFM701	OPIS	EGBB	0		1
+HFM702	EGCC	OPIS	0		1
+HFM703	VECC	LEMD	0		1
+HFM703	VHHH	VECC	0		1
+HFM704	VECC	LEMD	0		1
+HFM704	VHHH	VECC	0		1
+HFM705	LEMD	VIDP	0		1
+HFM708	VVTS	VIDP	0		1
+HFM709	VIDP	VVTS	0		1
+HFM750	LFPG	OPIS	0		1
+HFM751	VIDP	ZGGG	0		1
+HFM752	ZGGG	VIDP	0		1
+HFM752P	FYWH	EDLP	0		1
+HFM761	VIDP	VYYY	0		1
+HFM773	VIDP	VHHH	0		1
+HFM785	OPIS	EGLL	0		1
+HFM7859	KMIA	VIDP	0		1
+HFM786	EGLL	OPIS	0		1
+HFM7862	VECC	EBLG	0		1
+HFM7862	VHHH	VECC	0		1
+HFM7863	EBLG	VIDP	0		1
+HFM7883	KLCK	VIDP	0		1
+HFM7886	KLCK	VIDP	0		1
+HFM7895	VECC	LSZH	0		1
+HFM7925	VABB	EBBR	0		1
+HFM7926	EBBR	VABB	0		1

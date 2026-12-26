@@ -1,0 +1,35 @@
+airport	iata	latitude	longitude	country	city	name
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+MGGT	GUA	14.5829	-90.5275	GT	Guatemala City	La Aurora International Airport
+MGMM	FRS	16.9137	-89.8661	GT	Melchor de Mencos	Mundo Maya International Airport
+MHLM	SAP	15.4526	-87.9236	HN	La Mesa	Ramón Villeda Morales International Airport
+MHPR	XPL	14.3824	-87.6212	HN	Palmerola	Palmerola International Airport
+MHTG	TGU	14.0609	-87.2172	HN	Tegucigalpa	Toncontín Airport
+MSLP	SAL	13.4445	-89.0558	SV	Santa Clara	El Salvador International Airport Saint Óscar Arnulfo Romero y Galdámez
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+
+flight	from	to	days	last	listed
+GUG524	MGGT	KLAX	0		1
+GUG525	KLAX	MGGT	0		1
+GUG700	MGGT	MGMM	0		1
+GUG701	MGMM	MGGT	0		1
+GUG702	MGGT	MGMM	0		1
+GUG704	MGGT	MGMM	0		1
+GUG705	MGMM	MGGT	0		1
+GUG732	MGGT	KLAX	0		1
+GUG733	KLAX	MGGT	0		1
+GUG739	MGGT	MSLP	0		1
+GUG740	MSLP	MGGT	0		1
+GUG741	MGGT	MSLP	0		1
+GUG742	SKBO	MGGT	0		1
+GUG743	MGGT	SKBO	0		1
+GUG744	MSLP	MGGT	0		1
+GUG745	MGGT	MSLP	0		1
+GUG746	MSLP	MGGT	0		1
+GUG747	MGGT	MSLP	0		1
+GUG749	MGGT	MHTG	0		1
+GUG750	MSLP	MGGT	0		1
+GUG751	MGGT	MSLP	0		1
+GUG752	MGGT	MHLM	0		1
+GUG753	MHLM	MGGT	0		1
+GUG754	MGGT	MHPR	0		1

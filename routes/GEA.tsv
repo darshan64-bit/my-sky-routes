@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+OEMA	MED	24.5534	39.7051	SA	Medina	Prince Mohammad Bin Abdulaziz Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+ORBI	BGW	33.2625	44.2346	IQ	Baghdad	Baghdad International Airport / New Al Muthana Air Base
+
+flight	from	to	days	last	listed
+GEA101	ORBI	OEMA	0		1
+GEA102	OEMA	ORBI	0		1
+GEA111	ORBI	OLBA	0		1
+GEA112	OLBA	ORBI	0		1
+GEA206	ORBI	OEMA	0		1
+GEA207	OEMA	ORBI	0		1
+GEA441	ORBI	OEMA	0		1
+GEA442	OEMA	ORBI	0		1

@@ -1,0 +1,27 @@
+airport	iata	latitude	longitude	country	city	name
+EGNX	EMA	52.8311	-1.3281	GB	Nottingham	East Midlands Airport
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+RKSI	ICN	37.4691	126.4510	KR	Seoul	Incheon International Airport
+UNNT	OVB	55.0198	82.6187	RU	Novosibirsk	Novosibirsk Tolmachevo Airport
+USCC	CEK	55.3031	61.5049	RU	Chelyabinsk	Kurchatov Chelyabinsk International Airport
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+VVPQ	PQC	10.1698	103.9935	VN	Duong Dong	Phú Quốc International Airport
+ZMCK	UBN	47.6469	106.8198	MN	Ulaanbaatar	Ulaanbaatar Chinggis Khaan International Airport
+ZMUB	ULN	47.8431	106.7670	MN	Ulan Bator	Buyant-Ukhaa International Airport
+
+flight	from	to	days	last	listed
+MNG5051	USCC	LTAI	0		1
+MNG5051	ZMUB	USCC	0		1
+MNG5052	LTAI	USCC	0		1
+MNG5052	USCC	UNNT	0		1
+MNG535	ZMCK	VVNB	0		1
+MNG536	VVNB	ZMCK	0		1
+MNG601	ZMCK	RKSI	0		1
+MNG602	RKSI	ZMCK	0		1
+MNG8027	ZMCK	VVPQ	0		1
+MNG901	ZMCK	RJAA	0		1
+MNG902	RJAA	ZMCK	0		1
+MNG9094	VVNB	ZMCK	0		1
+MNG9394	EGNX	EHAM	1	2026-12-24	0

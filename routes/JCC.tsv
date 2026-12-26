@@ -1,0 +1,25 @@
+airport	iata	latitude	longitude	country	city	name
+RCTP	TPE	25.0777	121.2330	TW	Taipei	Taiwan Taoyuan International Airport
+VDPP	PNH	11.5472	104.8447	KH	Phnom Penh	Phnom Penh International Airport
+VDSR	REP	13.4107	103.8130	KH	Siem Reap	Angkor International Airport
+VDSV	KOS	10.5706	103.6321	KH	Sihanukville	Sihanouk International Airport
+VMMC	MFM	22.1496	113.5920	MO	Taipa	Macau International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+ZGGG	CAN	23.3924	113.2990	CN	Guangzhou	Guangzhou Baiyun International Airport
+ZGSZ	SZX	22.6395	113.8033	CN	Shenzhen	Shenzhen Bao'an International Airport
+ZPPP	KMG	25.1103	102.9367	CN	Kunming	Kunming Changshui International Airport
+ZUUU	CTU	30.5583	103.9460	CN	Chengdu	Chengdu Shuangliu International Airport
+
+flight	from	to	days	last	listed
+JCC325	VMMC	VDSV	0		1
+JCC381	VTBS	VDSV	0		1
+JCC6728	VDPP	ZGSZ	0		1
+JCC690	VDPP	VTBS	0		1
+JCC696	VDPP	ZPPP	0		1
+JCC702	VDSV	ZGGG	0		1
+JCC729	ZGSZ	VDSV	0		1
+JCC738	VDPP	ZUUU	0		1
+JCC8647	WIII	VDPP	0		1
+JCC8926	VDSR	VMMC	0		1
+JCC8969	RCTP	VDSR	0		1

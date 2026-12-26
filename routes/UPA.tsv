@@ -1,0 +1,246 @@
+airport	iata	latitude	longitude	country	city	name
+CYVR	YVR	49.1939	-123.1840	CA	Vancouver	Vancouver International Airport
+EBAW	ANR	51.1907	4.4632	BE	Antwerp	Antwerp International Airport (Deurne)
+EDDW	BRE	53.0468	8.7893	DE	Bremen	Bremen Airport
+EDLW	DTM	51.5183	7.6122	DE	Dortmund	Dortmund Airport
+EDMO	OBF	48.0814	11.2831	DE	Oberpfaffenhofen	Oberpfaffenhofen Airport
+EDNY	FDH	47.6713	9.5115	DE	Friedrichshafen	Bodensee Airport Friedrichshafen
+EDSB	FKB	48.7794	8.0805	DE	Baden-Baden	Karlsruhe Baden-Baden Airport
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+EFMA	MHQ	60.1222	19.8982	FI	Mariehamn	Mariehamn Airport
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+EGLC	LCY	51.5053	0.0553	GB	London	London City Airport
+EGLF	FAB	51.2758	-0.7763	GB	Farnborough	Farnborough Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+ENGM	OSL	60.1939	11.1004	NO	Oslo	Oslo-Gardermoen International Airport
+ENZV	SVG	58.8767	5.6378	NO	Stavanger	Stavanger Airport, Sola
+ESGP	GSE	57.7747	11.8704	SE	Gothenburg	Säve Airport
+ESMS	MMX	55.5356	13.3763	SE	Malmö	Malmö Sturup Airport
+ESNN	SDL	62.5281	17.4439	SE	Sundsvall/ Härnösand	Sundsvall-Härnösand Airport
+ESNO	OER	63.4083	18.9900	SE	Örnsköldsvik	Örnsköldsvik Airport
+ESSA	ARN	59.6485	17.9288	SE	Stockholm	Stockholm-Arlanda Airport
+ESSB	BMA	59.3544	17.9417	SE	Stockholm	Stockholm-Bromma Airport
+KAPA	APA	39.5701	-104.8490	US	Denver	Centennial Airport
+KATL	ATL	33.6367	-84.4281	US	Atlanta	Hartsfield Jackson Atlanta International Airport
+KAUS	AUS	30.1975	-97.6620	US	Austin	Austin Bergstrom International Airport
+KBCT	BCT	26.3785	-80.1077	US	Boca Raton	Boca Raton Airport
+KBDR	BDR	41.1635	-73.1262	US	Bridgeport	Igor I Sikorsky Memorial Airport
+KBED	BED	42.4700	-71.2890	US	Bedford	Laurence G Hanscom Field
+KBFI	BFI	47.5270	-122.2999	US	Seattle	King County International Airport - Boeing Field
+KBOS	BOS	42.3620	-71.0079	US	Boston	Boston Logan International Airport
+KBTV	BTV	44.4719	-73.1533	US	Burlington	Patrick Leahy Burlington International Airport
+KCAE	CAE	33.9382	-81.1230	US	Columbia	Columbia Metropolitan Airport
+KCHO	CHO	38.1386	-78.4529	US	Charlottesville	Charlottesville Albemarle Airport
+KCLT	CLT	35.2140	-80.9431	US	Charlotte	Charlotte Douglas International Airport
+KCMH	CMH	39.9980	-82.8919	US	Columbus	John Glenn Columbus International Airport
+KDAL	DAL	32.8448	-96.8477	US	Dallas	Dallas Love Field
+KDJT	DJT	26.6832	-80.0956	US	West Palm Beach	President Donald J. Trump International Airport
+KEGE	EGE	39.6426	-106.9180	US	Eagle	Eagle County Regional Airport
+KEVV	EVV	38.0370	-87.5324	US	Evansville	Evansville Regional Airport
+KEYW	EYW	24.5561	-81.7596	US	Key West	Key West International Airport
+KHOU	HOU	29.6453	-95.2768	US	Houston	William P. Hobby Airport
+KHPN	HPN	41.0670	-73.7076	US	White Plains	Westchester County Airport
+KICT	ICT	37.6503	-97.4286	US	Wichita	Wichita Dwight D. Eisenhower National Airport
+KILG	ILG	39.6787	-75.6065	US	Wilmington	Wilmington Airport
+KIND	IND	39.7173	-86.2944	US	Indianapolis	Indianapolis International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+KLGA	LGA	40.7772	-73.8726	US	New York	LaGuardia Airport
+KMDW	MDW	41.7860	-87.7524	US	Chicago	Chicago Midway International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+KMMU	MMU	40.7991	-74.4149	US	Morristown	Morristown Municipal Airport
+KMSP	MSP	44.8801	-93.2217	US	Minneapolis	Minneapolis–Saint Paul International Airport / Wold–Chamberlain Field
+KMSY	MSY	29.9934	-90.2647	US	New Orleans	Louis Armstrong New Orleans International Airport
+KOAK	OAK	37.7201	-122.2212	US	Oakland	Oakland San Francisco Bay Airport
+KORD	ORD	41.9786	-87.9048	US	Chicago	Chicago O'Hare International Airport
+KOWD	OWD	42.1905	-71.1729	US	Norwood	Norwood Memorial Airport
+KPDX	PDX	45.5887	-122.5980	US	Portland	Portland International Airport
+KPHL	PHL	39.8719	-75.2411	US	Philadelphia	Philadelphia International Airport
+KPHX	PHX	33.4353	-112.0059	US	Phoenix	Phoenix Sky Harbor International Airport
+KPIE	PIE	27.9102	-82.6874	US	St Petersburg-Clearwater	St. Petersburg Clearwater International Airport
+KPIT	PIT	40.4915	-80.2329	US	Pittsburgh	Pittsburgh International Airport
+KPNE	PNE	40.0824	-75.0106	US	Philadelphia	Northeast Philadelphia Airport
+KPVD	PVD	41.7250	-71.4257	US	Providence	Rhode Island T. F. Green International Airport
+KRIC	RIC	37.5052	-77.3197	US	Richmond	Richmond International Airport
+KROC	ROC	43.1189	-77.6724	US	Rochester	Frederick Douglass Greater Rochester International Airport
+KSAV	SAV	32.1266	-81.2000	US	Savannah	Savannah Hilton Head International Airport
+KSFO	SFO	37.6198	-122.3748	US	San Francisco	San Francisco International Airport
+KSNA	SNA	33.6751	-117.8693	US	Santa Ana	John Wayne Orange County International Airport
+KSRQ	SRQ	27.3946	-82.5544	US	Sarasota/Bradenton	Sarasota Bradenton International Airport
+KSUN	SUN	43.5044	-114.2960	US	Hailey	Friedman Memorial Airport
+KTEB	TEB	40.8501	-74.0608	US	Teterboro	Teterboro Airport
+KTOL	TOL	41.5868	-83.8078	US	Toledo	Eugene F. Kranz Toledo Express Airport
+KVNY	VNY	34.2098	-118.4900	US	Van Nuys	Van Nuys Airport
+LBWN	VAR	43.2321	27.8251	BG	Varna	Varna Airport
+LCPH	PFO	34.7180	32.4857	CY	Paphos	Paphos International Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LETO	TOJ	40.4879	-3.4568	ES	Madrid	Madrid–Torrejón Airport / Torrejón Air Base
+LEVC	VLC	39.4892	-0.4810	ES	Valencia	Valencia Airport
+LFBD	BOD	44.8287	-0.7154	FR	Bordeaux	Bordeaux–Mérignac Airport
+LFBZ	BIQ	43.4684	-1.5232	FR	Biarritz/Anglet/Bayonne	Biarritz Pays Basque airport
+LFMD	CEQ	43.5480	6.9552	FR	Cannes/Mandelieu	Cannes Mandelieu Airport
+LFML	MRS	43.4381	5.2125	FR	Marseille	Marseille Provence Airport
+LFMN	NCE	43.6584	7.2159	FR	Nice	Nice-Côte d'Azur Airport
+LFOE	EVX	49.0287	1.2199	FR	Évreux/Fauville	Évreux-Fauville (BA 105) Air Base
+LFOK	XCR	48.7733	4.2061	FR	Châlons/Vatry	Chalons Vatry airport
+LFOT	TUF	47.4322	0.7276	FR	Tours/Val de Loire (Loire Valley)	Tours Val de Loire Airport
+LFPB	LBG	48.9623	2.4365	FR	Paris	Paris-Le Bourget International Airport
+LFPV	VIY	48.7744	2.2031	FR	Villacoublay/Vélizy	Vélizy-Villacoublay Air Base
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+LIML	LIN	45.4451	9.2767	IT	Milan	Milano Linate Airport
+LKKV	KLV	50.2030	12.9150	CZ	Karlovy Vary	Karlovy Vary Airport
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+LOWG	GRZ	46.9911	15.4396	AT	Graz	Graz Airport
+LOWW	VIE	48.1103	16.5697	AT	Vienna	Vienna International Airport
+LPPD	PDL	37.7412	-25.6979	PT	Ponta Delgada	João Paulo II Airport
+LSGG	GVA	46.2381	6.1090	CH	Geneva	Geneva International Airport
+LSZH	ZRH	47.4581	8.5481	CH	Zürich	Zürich Airport
+LTBS	DLM	36.7131	28.7925	TR	Dalaman	Dalaman International Airport
+MBPV	PLS	21.7737	-72.2683	TC	Providenciales Island	Providenciales International Airport
+MMSD	SJD	23.1519	-109.7207	MX	San José del Cabo	Los Cabos International Airport
+MWCR	GCM	19.2928	-81.3577	KY	Georgetown	Owen Roberts International Airport
+OJAM	ADJ	31.9727	35.9916	JO	Amman	Marka International (Amman Civil) Airport
+SBBR	BSB	-15.8692	-47.9208	BR	Brasília	Presidente Juscelino Kubitschek International Airport
+SBCO		-29.9459	-51.1444	BR	Porto Alegre	Canoas Air Force Base
+TIST	STT	18.3371	-64.9773	VI	Charlotte Amalie, Harry S. Truman Airport	Cyril E. King Airport
+TISX	STX	17.7014	-64.8026	VI	Christiansted	Henry E. Rohlsen Airport
+TKPN	NEV	17.2057	-62.5899	KN	Charlestown	Vance W. Amory International Airport
+TNCM	SXM	18.0410	-63.1089	SX	Saint Martin	Princess Juliana International Airport
+TQPF	AXA	18.2048	-63.0538	AI	The Valley	Clayton J. Lloyd International Airport
+TUPJ	EIS	18.4455	-64.5417	VG	Road Town	Terrance B. Lettsome International Airport
+TXKF	BDA	32.3638	-64.6782	BM	Hamilton	L.F. Wade International Airport
+UKBB	KBP	50.3450	30.8947	UA	Kiev	Boryspil International Airport
+UKCC	DOK	48.0736	37.7397	UA	Donetsk	Donetsk International Airport
+UKKK	IEV	50.4019	30.4519	UA	Kiev	Igor Sikorsky Kyiv International Airport (Zhuliany)
+UKOO	ODS	46.4272	30.6726	UA	Odessa	Odesa International Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+YPPH	PER	-31.9403	115.9670	AU	Perth	Perth International Airport
+YSSY	SYD	-33.9461	151.1770	AU	Sydney	Sydney Kingsford Smith International Airport
+ZLXY	XIY	34.4422	108.7624	CN	Xi'an	Xi'an Xianyang International Airport
+
+flight	from	to	days	last	listed
+UPA0	ULLI	LHBP	0		1
+UPA1	LSGG	LOWW	0		1
+UPA1048	ESSB	ESNO	0		1
+UPA105	UUWW	LFOT	0		1
+UPA1059	ESSB	ESNN	0		1
+UPA106	UKCC	UUWW	0		1
+UPA1062	KTEB	KPDX	0		1
+UPA11	LFPB	LFOE	0		1
+UPA111	ESSB	LSGG	0		1
+UPA171G	LIML	LETO	0		1
+UPA1811	ESSB	ESGP	0		1
+UPA185	LFMN	UUWW	0		1
+UPA186	EGGW	EFHK	0		1
+UPA19	KTEB	KHOU	0		1
+UPA1921	ESSB	ENZV	0		1
+UPA2086	ESSB	ESGP	0		1
+UPA2089	ESSB	ESGP	0		1
+UPA2090	ESSB	ESGP	0		1
+UPA2091	ESSB	ESGP	0		1
+UPA2094	ESSB	ESGP	0		1
+UPA2095	ESSB	ESGP	0		1
+UPA2097	ESSB	ESSA	0		1
+UPA20A	LFBZ	UUWW	0		1
+UPA2103	ESSB	ESMS	0		1
+UPA2105	ESSB	ESGP	0		1
+UPA2106	ESSB	ESGP	0		1
+UPA2109	ESSB	ESGP	0		1
+UPA217	LFMN	LKKV	0		1
+UPA2320	EGLF	ESGP	0		1
+UPA250	KOAK	KPHX	0		1
+UPA274	LFPB	LSGG	0		1
+UPA282	UUEE	LCPH	0		1
+UPA2822	LKKV	UKKK	0		1
+UPA2823	LFPB	LFMD	0		1
+UPA29VM	LFPB	LFML	0		1
+UPA300	KSRQ	KTEB	0		1
+UPA3014	LSZH	ESSB	0		1
+UPA305	KMMU	KEYW	0		1
+UPA306	KLGA	KBTV	0		1
+UPA306Q	TUPJ	TXKF	0		1
+UPA307	KCLT	KJFK	0		1
+UPA311	KOAK	KBED	0		1
+UPA313	KBCT	KBOS	0		1
+UPA315	KBFI	KOAK	0		1
+UPA317	KTEB	KCHO	0		1
+UPA320	KRIC	KDAL	0		1
+UPA320P	KMMU	KCHO	0		1
+UPA323	TQPF	KMIA	0		1
+UPA323Q	KLAX	KSUN	0		1
+UPA324	KEGE	KTEB	0		1
+UPA334	KEGE	KHPN	0		1
+UPA338	KIND	KEGE	0		1
+UPA338P	KTEB	KCMH	0		1
+UPA339Q	TUPJ	KSAV	0		1
+UPA341	KSFO	MMSD	0		1
+UPA341Q	KMDW	KEGE	0		1
+UPA342	KICT	KAUS	0		1
+UPA350	KPVD	KDJT	0		1
+UPA350Q	KPIT	MWCR	0		1
+UPA353	UUEE	EDDW	0		1
+UPA361	KTEB	KMDW	0		1
+UPA361Q	KTEB	KMIA	0		1
+UPA362	KPNE	TUPJ	0		1
+UPA363A	KORD	KTEB	0		1
+UPA364	TUPJ	KATL	0		1
+UPA364Q	KVNY	KSNA	0		1
+UPA365	KROC	TIST	0		1
+UPA370	KTEB	TQPF	0		1
+UPA372	KHPN	TISX	0		1
+UPA375	KHPN	KMIA	0		1
+UPA375Q	KMDW	KILG	0		1
+UPA376	KMSY	CYVR	0		1
+UPA376P	KPIE	KTEB	0		1
+UPA382	KPHL	KMDW	0		1
+UPA3916	KTEB	KPHX	0		1
+UPA396	KPNE	KTEB	0		1
+UPA475	LSGG	EGSS	0		1
+UPA47EG	KBDR	KTEB	0		1
+UPA490	UUWW	ULLI	0		1
+UPA539	EDLW	EGLF	0		1
+UPA5480	EDNY	UUWW	0		1
+UPA6	LFPV	LFOK	0		1
+UPA60	TNCM	KMMU	0		1
+UPA602	KAPA	KEVV	0		1
+UPA613	LFPB	LFBD	0		1
+UPA61KT	LFPB	LFMD	0		1
+UPA662C	YSSY	YPPH	0		1
+UPA680C	KTEB	KCAE	0		1
+UPA680S	LFPB	EBAW	0		1
+UPA6836	LSZH	LBWN	0		1
+UPA6837	LBWN	LSZH	0		1
+UPA710M	LIML	EDMO	0		1
+UPA76B	LSGG	LKPR	0		1
+UPA777U	KSFO	KMSP	0		1
+UPA7987	ZLXY	EGLL	0		1
+UPA7W	LSGG	LKPR	0		1
+UPA802	LKPR	OJAM	0		1
+UPA803	EDSB	UUWW	0		1
+UPA852	LIML	UUWW	0		1
+UPA86LF	LEVC	LPPD	0		1
+UPA885	UUWW	LIMC	0		1
+UPA888S	LSZH	LOWG	0		1
+UPA895	UUWW	LFMN	0		1
+UPA900E	KTEB	MBPV	0		1
+UPA901G	KTOL	KLGA	0		1
+UPA9177	LEPA	EFHK	0		1
+UPA92	KOWD	TKPN	0		1
+UPA9346	SBBR	SBCO	0		1
+UPA9428	ESSB	EFMA	0		1
+UPA9438	ESSB	ESGP	0		1
+UPA957	LFMN	UUWW	0		1
+UPA9642	UUDD	UUWW	0		1
+UPA9700	EGLC	ENGM	0		1
+UPA974J	KHOU	KPDX	0		1
+UPA977	LFMN	UUWW	0		1
+UPA980	UKBB	EHAM	0		1
+UPA98C	LTBS	UKOO	0		1
+UPA9917	UUEE	LOWW	0		1
+UPA9J	ULLI	LKPR	0		1

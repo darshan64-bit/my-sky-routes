@@ -1,0 +1,30 @@
+airport	iata	latitude	longitude	country	city	name
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+KATL	ATL	33.6367	-84.4281	US	Atlanta	Hartsfield Jackson Atlanta International Airport
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+ZHHH	WUH	30.7748	114.2137	CN	Wuhan	Wuhan Tianhe International Airport
+
+flight	from	to	days	last	listed
+FRH281	EBLG	ZHHH	0		1
+FRH282	ZHHH	EBLG	0		1
+FRH501	LLBG	EBLG	0		1
+FRH504	EBLG	LLBG	0		1
+FRH505	LLBG	EBLG	0		1
+FRH506	EBLG	LLBG	0		1
+FRH509	LLBG	EBLG	0		1
+FRH510	EBLG	LCLK	0		1
+FRH510	LCLK	LLBG	0		1
+FRH513	LLBG	EBLG	0		1
+FRH514	EBLG	LCLK	0		1
+FRH514	LCLK	LLBG	0		1
+FRH532	KJFK	EBLG	0		1
+FRH541	EBLG	KJFK	0		1
+FRH551	EBLG	KJFK	0		1
+FRH561	EBLG	KATL	0		1
+FRH562	KATL	EBLG	0		1
+FRH571	EBLG	KIAH	0		1
+FRH571	LLBG	EBLG	0		1
+FRH572	KIAH	EBLG	0		1

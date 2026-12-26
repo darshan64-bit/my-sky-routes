@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+KFLL	FLL	26.0726	-80.1527	US	Fort Lauderdale	Fort Lauderdale Hollywood International Airport
+KFXE	FXE	26.1973	-80.1707	US	Fort Lauderdale	Fort Lauderdale Executive Airport
+KHPN	HPN	41.0670	-73.7076	US	White Plains	Westchester County Airport
+KOPF	OPF	25.9070	-80.2784	US	Miami	Miami-Opa Locka Executive Airport
+
+flight	from	to	days	last	listed
+FAS159A	KOPF	KHPN	0		1
+FAS400	KFLL	KFXE	1	2026-12-14	0

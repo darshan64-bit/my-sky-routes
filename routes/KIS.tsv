@@ -1,0 +1,42 @@
+airport	iata	latitude	longitude	country	city	name
+LTFG	GZP	36.2988	32.2970	TR	Alanya	Gazipaşa-Alanya Airport
+OIAW	AWZ	31.3364	48.7638	IR	Ahwaz	Qasem Soleimani International Airport
+OIBK	KIH	26.5254	53.9805	IR	Kish Island	Kish International Airport
+OIBP	PGU	27.3796	52.7377	IR	Assaluyeh	Persian Gulf International Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OIII	THR	35.6892	51.3144	IR	Tehran	Mehrabad International Airport
+OIKB	BND	27.2183	56.3778	IR	Bandar Abbas	Bandar Abbas International Airport
+OIMM	MHD	36.2348	59.6429	IR	Mashhad	Mashhad International Airport
+OISS	SYZ	29.5392	52.5898	IR	Shiraz	Shiraz Shahid Dastghaib International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+ORNI	NJF	31.9911	44.4050	IQ	Najaf	Al Najaf International Airport
+UAAA	ALA	43.3543	77.0428	KZ	Almaty	Almaty International Airport
+
+flight	from	to	days	last	listed
+KIS6001	OMDB	OIBK	0		1
+KIS6023	OMDB	OIKB	0		1
+KIS6050	ORNI	OIIE	0		1
+KIS6069	OMDB	OIBK	0		1
+KIS6078	UAAA	OIII	0		1
+KIS6079	OIII	UAAA	0		1
+KIS6082	LTFG	OIIE	0		1
+KIS7014	OIBK	OIII	0		1
+KIS7015	OIII	OIBK	0		1
+KIS7052	OIBK	OIII	0		1
+KIS7053	OIII	OIBK	0		1
+KIS7054	OIBK	OIII	0		1
+KIS7062	OIBK	OIKB	0		1
+KIS7063	OIKB	OIBK	0		1
+KIS7072	OIBK	OIMM	0		1
+KIS7073	OIMM	OIBK	0		1
+KIS7081	OIII	OIBK	0		1
+KIS7089	OIII	OIKB	0		1
+KIS7125	OIII	OIBK	0		1
+KIS7129	OIII	OIBK	0		1
+KIS7130	OIBK	OIAW	0		1
+KIS7131	OIAW	OIBK	0		1
+KIS7134	OIBK	OIMM	0		1
+KIS7160	OIBK	OISS	0		1
+KIS7161	OISS	OIBK	0		1
+KIS7192	OIBP	OIII	0		1
+KIS7193	OIII	OIBP	0		1

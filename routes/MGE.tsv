@@ -1,0 +1,26 @@
+airport	iata	latitude	longitude	country	city	name
+KGSO	GSO	36.0994	-79.9373	US	Greensboro	Piedmont Triad International Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+KONT	ONT	34.0560	-117.6010	US	Ontario	Ontario International Airport
+KSEA	SEA	47.4479	-122.3103	US	Seattle	Seattle–Tacoma International Airport
+NSTU	PPG	-14.3310	-170.7100	AS	Pago Pago	Pago Pago International Airport
+PGSN	SPN	15.1194	145.7288	MP	Saipan Island	Saipan International Airport
+PGUM	GUM	13.4850	144.7973	GU	Hagåtña, Guam International Airport	Antonio B. Won Pat International Airport
+PHNL	HNL	21.3184	-157.9257	US	Honolulu	Daniel K. Inouye International Airport
+PKMJ	MAJ	7.0651	171.2717	MH	Majuro Atoll	Marshall Islands International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+VTBD	DMK	13.9126	100.6070	TH	Bangkok	Don Mueang International Airport
+
+flight	from	to	days	last	listed
+MGE300	PHNL	PGUM	0		1
+MGE301	PGUM	PKMJ	0		1
+MGE301	PKMJ	PHNL	0		1
+MGE305	PGUM	PHNL	0		1
+MGE600	PHNL	NSTU	0		1
+MGE710	KONT	KGSO	0		1
+MGE7200	KSEA	KLAX	0		1
+MGE7202	PHNL	KSEA	0		1
+MGE801	VTBD	PGSN	0		1
+MGE8202	PHNL	KLAX	0		1
+MGE880	PGUM	VHHH	0		1
+MGE881	VHHH	PGUM	0		1

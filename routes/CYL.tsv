@@ -1,0 +1,23 @@
+airport	iata	latitude	longitude	country	city	name
+LIBD	BRI	41.1389	16.7606	IT	Bari	Bari Karol Wojtyła International Airport
+LIBR	BDS	40.6576	17.9470	IT	Brindisi	Brindisi Airport
+LICA	SUF	38.9062	16.2460	IT	Lamezia Terme	Lamezia Terme Sant'Eufemia International Airport
+LICC	CTA	37.4668	15.0664	IT	Catania	Catania-Fontanarossa Airport
+LICJ	PMO	38.1760	13.0910	IT	Palermo	Falcone–Borsellino Airport
+LIML	LIN	45.4451	9.2767	IT	Milan	Milano Linate Airport
+LIRN	NAP	40.8860	14.2908	IT	Napoli	Naples International Airport
+
+flight	from	to	days	last	listed
+CYL500	LIML	LIRN	0		1
+CYL5000	LIML	LIRN	0		1
+CYL5004	LIML	LIRN	0		1
+CYL5005	LIRN	LIML	0		1
+CYL5006	LIML	LICJ	0		1
+CYL5007	LICJ	LIML	0		1
+CYL5009	LIBR	LIML	0		1
+CYL5010	LIML	LIBD	0		1
+CYL5011	LIBD	LIML	0		1
+CYL5013	LICC	LIML	0		1
+CYL5014	LIRN	LIML	0		1
+CYL5015	LIML	LIRN	0		1
+CYL5023	LIML	LICA	0		1

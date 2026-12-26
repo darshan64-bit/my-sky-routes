@@ -1,0 +1,33 @@
+airport	iata	latitude	longitude	country	city	name
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+ULMM	MMK	68.7817	32.7508	RU	Murmansk	Emperor Nicholas II Murmansk Airport
+URWW	VOG	48.7813	44.3392	RU	Volgograd	Volgograd International Airport
+USCC	CEK	55.3031	61.5049	RU	Chelyabinsk	Kurchatov Chelyabinsk International Airport
+USPP	PEE	57.9145	56.0212	RU	Perm	Perm International Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+UWPP	PEZ	53.1106	45.0211	RU	Penza	Penza Airport
+UWWW	KUF	53.5049	50.1643	RU	Samara	Kurumoch International Airport
+
+flight	from	to	days	last	listed
+CTU1011	UUDD	ULLI	0		1
+CTU1012	ULLI	UUDD	0		1
+CTU1015	UUDD	ULLI	0		1
+CTU1020	ULLI	UUDD	0		1
+CTU1025	UUDD	ULLI	0		1
+CTU1026	ULLI	UUDD	0		1
+CTU1027	UUDD	ULLI	0		1
+CTU1028	ULLI	UUDD	0		1
+CTU1073	UUDD	UWWW	0		1
+CTU1074	UWWW	UUDD	0		1
+CTU1075	UUDD	UWWW	0		1
+CTU1076	UWWW	UUDD	0		1
+CTU1141	UUDD	USCC	0		1
+CTU1142	USCC	UUDD	0		1
+CTU1159	UUDD	USPP	0		1
+CTU1160	USPP	UUDD	0		1
+CTU1195	UUDD	UWPP	0		1
+CTU1196	UWPP	UUDD	0		1
+CTU1227	UUDD	ULMM	0		1
+CTU1228	ULMM	UUDD	0		1
+CTU2141	UUDD	URWW	0		1
+CTU2143	UUDD	URWW	0		1

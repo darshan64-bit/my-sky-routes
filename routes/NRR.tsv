@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+MRAN	FON	10.4693	-84.5791	CR	La Fortuna/San Carlos	La Fortuna Arenal Airport
+MRDK	DRK	8.7189	-83.6417	CR	Puntarenas	Drake Bay Airport
+MROC	SJO	9.9939	-84.2088	CR	San Jose	Juan Santamaría International Airport
+MRQP	XQP	9.4432	-84.1298	CR	Quepos	Quepos Managua Airport
+
+flight	from	to	days	last	listed
+NRR126	MROC	MRDK	0		1
+NRR420	MRAN	MRQP	0		1
+NRR420	MROC	MRAN	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+YBBN	BNE	-27.3842	153.1170	AU	Brisbane	Brisbane International Airport
+
+flight	from	to	days	last	listed
+EFL484	OMAA	YBBN	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LFML	MRS	43.4381	5.2125	FR	Marseille	Marseille Provence Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+
+flight	from	to	days	last	listed
+NDC671	LFML	LFPG	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EGTE	EXT	50.7343	-3.4140	GB	Exeter	Exeter International Airport
+
+flight	from	to	days	last	listed
+KST203	EGTE	EDDM	0		1

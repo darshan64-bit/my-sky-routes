@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+GCTS	TFS	28.0445	-16.5725	ES	Tenerife Island	Tenerife Sur Airport
+LIPR	RMI	44.0200	12.6122	IT	Rimini	Federico Fellini International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+
+flight	from	to	days	last	listed
+ICT9706	GCTS	UUWW	0		1
+ICT9715	UUWW	LIPR	0		1

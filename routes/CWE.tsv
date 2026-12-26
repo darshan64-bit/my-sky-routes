@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+DTTA	TUN	36.8510	10.2272	TN	Tunis	Tunis Carthage International Airport
+LPPR	OPO	41.2481	-8.6814	PT	Porto	Francisco de Sá Carneiro Airport
+
+flight	from	to	days	last	listed
+CWE8353	DTTA	LPPR	0		1

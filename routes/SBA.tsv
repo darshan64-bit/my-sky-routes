@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+SBCT	CWB	-25.5285	-49.1758	BR	Curitiba	Curitiba-Afonso Pena International Airport
+SBTD	TOW	-24.6863	-53.6975	BR	Toledo	Toledo - Luiz Dalcanale Filho Municipal Airport
+SSUM	UMU	-23.7987	-53.3138	BR	Umuarama	Orlando de Carvalho Airport
+
+flight	from	to	days	last	listed
+SBA4570	SBTD	SBCT	0		1
+SBA4570	SSUM	SBTD	0		1
+SBA4571	SBCT	SBTD	0		1
+SBA4571	SBTD	SSUM	0		1
+SBA4572	SBCT	SBTD	0		1
+SBA4572	SBTD	SSUM	0		1
+SBA4573	SBTD	SBCT	0		1
+SBA4573	SSUM	SBTD	0		1

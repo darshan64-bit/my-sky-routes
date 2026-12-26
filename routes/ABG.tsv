@@ -1,0 +1,78 @@
+airport	iata	latitude	longitude	country	city	name
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+HTZA	ZNZ	-6.2220	39.2249	TZ	Kiembi Samaki	Abeid Amani Karume International Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+LTFE	BJV	37.2493	27.6640	TR	Bodrum	Milas Bodrum International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+UIII	IKT	52.2667	104.3956	RU	Irkutsk	Irkutsk International Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+UNBB	BAX	53.3613	83.5397	RU	Barnaul	Barnaul Gherman Titov International Airport
+UNKL	KJA	56.1757	92.4858	RU	Krasnoyarsk	Krasnoyarsk International Airport
+UNNT	OVB	55.0198	82.6187	RU	Novosibirsk	Novosibirsk Tolmachevo Airport
+URKA	AAQ	45.0021	37.3473	RU	Anapa	Anapa Vityazevo Airport
+URMM	MRV	44.2251	43.0819	RU	Mineralnyye Vody	Mineralnye Vody Airport
+URRP	ROV	47.4939	39.9247	RU	Rostov-on-Don	Platov International Airport
+URSS	AER	43.4499	39.9566	RU	Sochi	Sochi International Airport
+USPP	PEE	57.9145	56.0212	RU	Perm	Perm International Airport
+USRR	SGC	61.3405	73.4058	RU	Surgut	Surgut International Airport
+USSS	SVX	56.7431	60.8027	RU	Yekaterinburg	Koltsovo Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+UWKD	KZN	55.6062	49.2787	RU	Kazan	Kazan International Airport
+UWOO	REN	51.7927	55.4572	RU	Orenburg	Orenburg Central Airport
+UWUU	UFA	54.5575	55.8744	RU	Ufa	Ufa International Airport
+UWWW	KUF	53.5049	50.1643	RU	Samara	Kurumoch International Airport
+UZNU	UGC	41.5827	60.6434	UZ	Urgench	Urgench International Airport
+VTBU	UTP	12.6799	101.0050	TH	Rayong	U-Tapao–Rayong–Pattaya International Airport
+VVCR	CXR	11.9982	109.2190	VN	Nha Trang	Cam Ranh International Airport / Cam Ranh Air Base
+
+flight	from	to	days	last	listed
+ABG201	UWWW	URSS	0		1
+ABG202	URSS	UWWW	0		1
+ABG2103	UUDD	UZNU	0		1
+ABG213	UWKD	URSS	0		1
+ABG214	URSS	UWKD	0		1
+ABG223	UWWW	HECA	0		1
+ABG225	USPP	URSS	0		1
+ABG250	URSS	UWUU	0		1
+ABG255	UWOO	HEGN	0		1
+ABG291	USSS	HECA	0		1
+ABG312	URKA	ULLI	0		1
+ABG325	USSS	URKA	0		1
+ABG326	URKA	USSS	0		1
+ABG703	UUDD	URMM	0		1
+ABG705	UUDD	URKA	0		1
+ABG708	URSS	UUDD	0		1
+ABG723	UUEE	HEGN	0		1
+ABG7502	VVCR	UUDD	0		1
+ABG7575	UUEE	LTAI	0		1
+ABG761	UUEE	OMDB	0		1
+ABG762	OMDB	UUEE	0		1
+ABG7706	LTAI	UUEE	0		1
+ABG7708	LTAI	UUEE	0		1
+ABG7712	LTAI	UUEE	0		1
+ABG7716	LTFE	UUEE	0		1
+ABG7724	HEGN	UUEE	0		1
+ABG7727	UUEE	HESH	0		1
+ABG7738	HESH	UUEE	0		1
+ABG7920	LTAI	UWWW	0		1
+ABG7966	LTAI	UNNT	0		1
+ABG8001	URRP	LTAI	0		1
+ABG8008	LTAI	UWUU	0		1
+ABG8020	LTAI	UWWW	0		1
+ABG8026	LTAI	UWKD	0		1
+ABG8027	USPP	LTAI	0		1
+ABG8028	LTAI	USPP	0		1
+ABG8068	LTAI	UNKL	0		1
+ABG8070	LTAI	UNBB	0		1
+ABG8071	USSS	LTAI	0		1
+ABG8072	LTAI	USSS	0		1
+ABG8080	LTAI	USRR	0		1
+ABG8246	HESH	UWKD	0		1
+ABG8276	HESH	ULLI	0		1
+ABG8591	UIII	VTBU	0		1
+ABG8908	OMSJ	UWUU	0		1
+ABG8965	UNNT	HTZA	0		1

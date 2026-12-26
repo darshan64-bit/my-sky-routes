@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+LOWG	GRZ	46.9911	15.4396	AT	Graz	Graz Airport
+
+flight	from	to	days	last	listed
+MAE213	EGBB	LOWG	0		1

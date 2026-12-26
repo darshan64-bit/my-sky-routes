@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+YPAD	ADL	-34.9475	138.5334	AU	Adelaide	Adelaide International Airport
+YSCB	CBR	-35.3069	149.1950	AU	Canberra	Canberra Airport
+YWLM	NTL	-32.7961	151.8350	AU	Williamtown	Newcastle Airport
+
+flight	from	to	days	last	listed
+PEL135	YWLM	YSCB	0		1
+PEL1995	YWLM	YPAD	0		1
+PEL9194	YPAD	YWLM	0		1

@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+CYFB	YFB	63.7564	-68.5558	CA	Iqaluit	Iqaluit Airport
+CYOW	YOW	45.3225	-75.6692	CA	Ottawa	Ottawa Macdonald-Cartier International Airport
+CYRT	YRT	62.8114	-92.1158	CA	Rankin Inlet	Rankin Inlet Airport
+CYUL	YUL	45.4678	-73.7423	CA	Montréal	Montreal / Pierre Elliott Trudeau International Airport
+CYVP	YVP	58.0961	-68.4269	CA	Kuujjuaq	Kuujjuaq Airport
+CYWG	YWG	49.9100	-97.2399	CA	Winnipeg	Winnipeg / James Armstrong Richardson International Airport
+
+flight	from	to	days	last	listed
+FAB101	CYOW	CYFB	0		1
+FAB150	CYWG	CYRT	0		1
+FAB164	CYUL	CYVP	0		1
+FAB165	CYVP	CYUL	0		1
+FAB5450	CYRT	CYWG	0		1
+FAB5450	CYWG	CYRT	0		1
+FAB860	CYOW	CYFB	0		1
+FAB861	CYFB	CYOW	0		1

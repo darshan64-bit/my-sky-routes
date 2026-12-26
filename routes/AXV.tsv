@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OIBK	KIH	26.5254	53.9805	IR	Kish Island	Kish International Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OIII	THR	35.6892	51.3144	IR	Tehran	Mehrabad International Airport
+OIMM	MHD	36.2348	59.6429	IR	Mashhad	Mashhad International Airport
+ORBI	BGW	33.2625	44.2346	IQ	Baghdad	Baghdad International Airport / New Al Muthana Air Base
+
+flight	from	to	days	last	listed
+AXV7722	OIII	OIBK	0		1
+AXV7750	OIMM	OIBK	0		1
+AXV9215	LTFM	OIIE	0		1
+AXV9222	OIIE	ORBI	0		1

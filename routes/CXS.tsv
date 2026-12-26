@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+ENGM	OSL	60.1939	11.1004	NO	Oslo	Oslo-Gardermoen International Airport
+ENVA	TRD	63.4578	10.9240	NO	Trondheim	Trondheim Airport, Værnes
+GCTS	TFS	28.0445	-16.5725	ES	Tenerife Island	Tenerife Sur Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+
+flight	from	to	days	last	listed
+CXS6203	GCTS	ENGM	0		1
+CXS6217	LEPA	ENVA	0		1
+CXS801	LEMD	MDPC	0		1
+CXS802	MDPC	LEMD	0		1
+CXS813	LEMD	MMUN	0		1

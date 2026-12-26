@@ -1,0 +1,111 @@
+airport	iata	latitude	longitude	country	city	name
+BIKF	KEF	63.9850	-22.6056	IS	Reykjavík	Keflavik International Airport
+CYVR	YVR	49.1939	-123.1840	CA	Vancouver	Vancouver International Airport
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EBCV		50.5758	3.8310	BE	Chièvres	Chièvres Air Base
+EDDS	STR	48.6899	9.2220	DE	Stuttgart	Stuttgart Airport
+EDFH	HHN	49.9464	7.2617	DE	Hahn	Frankfurt-Hahn Airport
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGGP	LPL	53.3349	-2.8496	GB	Liverpool	Liverpool John Lennon Airport
+ETAD	SPM	49.9765	6.6984	DE	Trier	Spangdahlem Air Base
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+KANB	ANB	33.5882	-85.8581	US	Anniston	Anniston Regional Airport
+KAPF	APF	26.1526	-81.7753	US	Naples	Naples Municipal Airport
+KBCT	BCT	26.3785	-80.1077	US	Boca Raton	Boca Raton Airport
+KBGR	BGR	44.8064	-68.8267	US	Bangor	Bangor International Airport
+KBNA	BNA	36.1245	-86.6782	US	Nashville	Nashville International Airport
+KBOS	BOS	42.3620	-71.0079	US	Boston	Boston Logan International Airport
+KBWI	BWI	39.1754	-76.6683	US	Baltimore	Baltimore/Washington International Thurgood Marshall Airport
+KCVG	CVG	39.0488	-84.6678	US	Cincinnati	Cincinnati Northern Kentucky International Airport
+KGRK	GRK	31.0672	-97.8289	US	Fort Hood/Killeen	Killeen Regional Airport / Robert Gray Army Airfield
+KHUF	HUF	39.4515	-87.3076	US	Terre Haute	Terre Haute Regional Airport, Hulman Field
+KIAD	IAD	38.9445	-77.4558	US	Washington	Washington Dulles International Airport
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+KILG	ILG	39.6787	-75.6065	US	Wilmington	Wilmington Airport
+KILM	ILM	34.2723	-77.9051	US	Wilmington	Wilmington International Airport
+KLEE	LEE	28.8231	-81.8087	US	Leesburg	Leesburg International Airport
+KLSV	LSV	36.2362	-115.0340	US	Las Vegas	Nellis Air Force Base
+KLWM	LWM	42.7172	-71.1234	US	Lawrence	Lawrence Municipal Airport
+KMDW	MDW	41.7860	-87.7524	US	Chicago	Chicago Midway International Airport
+KMLB	MLB	28.1020	-80.6411	US	Melbourne	Melbourne Orlando International Airport
+KOAK	OAK	37.7201	-122.2212	US	Oakland	Oakland San Francisco Bay Airport
+KORD	ORD	41.9786	-87.9048	US	Chicago	Chicago O'Hare International Airport
+KPDK	PDK	33.8763	-84.3021	US	Atlanta	DeKalb Peachtree Airport
+KPHL	PHL	39.8719	-75.2411	US	Philadelphia	Philadelphia International Airport
+KPOB	POB	35.1709	-79.0145	US	Fayetteville	Pope Field
+KRDU	RDU	35.8787	-78.7873	US	Raleigh/Durham	Raleigh-Durham International Airport
+KRIC	RIC	37.5052	-77.3197	US	Richmond	Richmond International Airport
+KSAN	SAN	32.7336	-117.1900	US	San Diego	San Diego International Airport
+KSDF	SDF	38.1706	-85.7351	US	Louisville	Louisville Muhammad Ali International Airport
+KSDM	SDM	32.5726	-116.9800	US	San Diego	Brown Field Municipal Airport
+KSGF	SGF	37.2450	-93.3886	US	Springfield	Springfield Branson National Airport
+KSKF	SKF	29.3842	-98.5811	US	San Antonio	Lackland Air Force Base
+KSRQ	SRQ	27.3946	-82.5544	US	Sarasota/Bradenton	Sarasota Bradenton International Airport
+KTEB	TEB	40.8501	-74.0608	US	Teterboro	Teterboro Airport
+KUNV	SCE	40.8494	-77.8485	US	State College	State College Regional Airport
+KVLD	VLD	30.7825	-83.2767	US	Valdosta	Valdosta Regional Airport
+LFPB	LBG	48.9623	2.4365	FR	Paris	Paris-Le Bourget International Airport
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+MNMG	MGA	12.1415	-86.1682	NI	Managua	Augusto C. Sandino (Managua) International Airport
+MROC	SJO	9.9939	-84.2088	CR	San Jose	Juan Santamaría International Airport
+NZAA	AKL	-37.0120	174.7863	NZ	Auckland	Auckland International Airport
+NZCH	CHC	-43.4890	172.5321	NZ	Christchurch	Christchurch International Airport
+PHLI	LIH	21.9744	-159.3371	US	Lihue	Lihue Airport
+PHNL	HNL	21.3184	-157.9257	US	Honolulu	Daniel K. Inouye International Airport
+YMML	MEL	-37.6707	144.8379	AU	Melbourne	Melbourne Airport
+YSSY	SYD	-33.9461	151.1770	AU	Sydney	Sydney Kingsford Smith International Airport
+
+flight	from	to	days	last	listed
+GRB131	KSGF	KLWM	1	2026-12-11	0
+GRB193	MNMG	MROC	0		1
+GRB196	KANB	KSGF	1	2026-10-29	0
+GRB196	KHUF	KLEE	1	2026-10-29	0
+GRB196	KLEE	KANB	1	2026-10-29	0
+GRB196	KSGF	KHUF	1	2026-10-29	0
+GRB253	KPHL	KMDW	1	2026-10-28	0
+GRB32	KTEB	LTBA	1	2026-10-25	0
+GRB32	LTBA	KTEB	1	2026-10-29	0
+GRB336	KLSV	KSAN	1	2026-10-21	0
+GRB336	KSAN	KSDM	1	2026-10-21	0
+GRB341	KRDU	KPDK	1	2026-11-02	0
+GRB342	KSRQ	KRIC	1	2026-11-05	0
+GRB343	KIAD	KSKF	1	2026-11-06	0
+GRB343	KSKF	KSAN	1	2026-11-07	0
+GRB357	KILM	KORD	1	2026-12-08	0
+GRB360	KMLB	KVLD	1	2026-12-13	0
+GRB360	KPOB	KMLB	1	2026-12-13	0
+GRB360	KVLD	KGRK	1	2026-12-13	0
+GRB365	KBNA	KRIC	1	2026-12-21	0
+GRB384	KUNV	KPDK	1	2026-11-06	0
+GRB388	EDFH	KBGR	1	2026-12-17	0
+GRB424	EGCC	KSDF	1	2026-11-25	0
+GRB424	EGGP	EGCC	1	2026-11-22	0
+GRB424	KSDF	EGGP	1	2026-11-22	0
+GRB464	KCVG	KIAH	1	2026-11-14	0
+GRB497	BIKF	KBGR	1	2026-11-10	0
+GRB5	CYVR	KBWI	1	2026-11-21	0
+GRB594	KBCT	KBOS	1	2026-11-12	0
+GRB686	EBBR	EDDS	1	2026-10-23	0
+GRB686	EBCV	EDDS	1	2026-10-21	0
+GRB686	EDDS	EBBR	1	2026-10-23	0
+GRB686	EDDS	EBCV	1	2026-10-21	0
+GRB687	EBCV	EDDS	1	2026-10-25	0
+GRB687	EBCV	LFPB	1	2026-10-25	0
+GRB687	EDDS	EBCV	1	2026-10-25	0
+GRB687	LFPB	EBCV	1	2026-10-25	0
+GRB688	EDDS	HKJK	1	2026-11-30	0
+GRB688	HKJK	EDDS	1	2026-12-04	0
+GRB690	EBCV	EDDS	1	2026-12-15	0
+GRB690	EBCV	ETAD	1	2026-12-15	0
+GRB690	EDDS	EBCV	1	2026-12-15	0
+GRB690	ETAD	EBCV	1	2026-12-15	0
+GRB71	YSSY	NZAA	0		1
+GRB72	NZCH	NZAA	0		1
+GRB73	NZAA	YMML	0		1
+GRB74	YMML	NZAA	0		1
+GRB75	NZAA	NZCH	0		1
+GRB750	KSDM	KSKF	1	2026-11-24	0
+GRB750	PHLI	KSDM	1	2026-11-24	0
+GRB750	PHNL	PHLI	1	2026-11-24	0
+GRB780	KTEB	KOAK	1	2026-11-30	0
+GRB885	KILG	KAPF	1	2026-10-26	0

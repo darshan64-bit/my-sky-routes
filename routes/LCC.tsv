@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+ENGM	OSL	60.1939	11.1004	NO	Oslo	Oslo-Gardermoen International Airport
+EYVI	VNO	54.6341	25.2858	LT	Vilnius	Vilnius International Airport
+LBWN	VAR	43.2321	27.8251	BG	Varna	Varna Airport
+
+flight	from	to	days	last	listed
+LCC3411	EYVI	LBWN	0		1
+LCC3412	LBWN	EYVI	0		1
+LCC5942	EBLG	ENGM	0		1

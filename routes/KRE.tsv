@@ -1,0 +1,59 @@
+airport	iata	latitude	longitude	country	city	name
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+SBKP	VCP	-23.0074	-47.1345	BR	Campinas	Viracopos International Airport
+SEQM	UIO	-0.1254	-78.3543	EC	Quito	Mariscal Sucre International Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SKBQ	BAQ	10.8896	-74.7808	CO	Barranquilla	Ernesto Cortissoz International Airport
+SKCL	CLO	3.5427	-76.3819	CO	Cali	Alfonso Bonilla Aragon International Airport
+SKLT	LET	-4.1911	-69.9420	CO	Leticia	Alfredo Vásquez Cobo International Airport
+SKMU	MVP	1.2537	-70.2339	CO	Mitú	Fabio Alberto Leon Bentley Airport
+SKPC	PCR	6.1847	-67.4932	CO	Puerto Carreño	German Olano Airport
+SKPD	PDA	3.8535	-67.9062	CO	Puerto Inírida	Obando Cesar Gaviria Trujillo Airport
+SKRG	MDE	6.1645	-75.4231	CO	Rionegro	Jose Maria Córdova International Airport
+SKSP	ADZ	12.5836	-81.7112	CO	San Andrés	Gustavo Rojas Pinilla International Airport
+SKYP	EYP	5.3191	-72.3840	CO	El Yopal	El Alcaravan - Yopal Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+SVVA	VLN	10.1497	-67.9284	VE	Valencia	Arturo Michelena International Airport
+TNCA	AUA	12.5011	-70.0143	AW	Oranjestad	Queen Beatrix International Airport
+TNCC	CUR	12.1889	-68.9598	CW	Willemstad	Hato International Airport
+TTPP	POS	10.5953	-61.3376	TT	Port of Spain	Piarco International Airport
+
+flight	from	to	days	last	listed
+KRE140	SKBO	SKBQ	0		1
+KRE141	SKBQ	SKBO	0		1
+KRE142	SKBO	SKLT	0		1
+KRE143	SKLT	SKBO	0		1
+KRE144	SKBO	SKRG	0		1
+KRE145	SKRG	SKBO	0		1
+KRE146	SKBO	SKCL	0		1
+KRE147	SKCL	SKBO	0		1
+KRE148	SKBO	SKYP	0		1
+KRE148	SKYP	SKMU	0		1
+KRE149	SKMU	SKBO	0		1
+KRE150	SKBO	SKPD	0		1
+KRE151	SKPD	SKBO	0		1
+KRE154	SKBO	SKSP	0		1
+KRE156	SKBO	SKPC	0		1
+KRE170	SKBO	MPTO	34	2026-12-22	1
+KRE171	MPTO	SKBO	0		1
+KRE172	SKBO	SVVA	0		1
+KRE174	SKBO	SEQM	17	2026-12-22	1
+KRE175	SEQM	SKBO	1	2026-11-03	0
+KRE184	SKBO	TNCA	0		1
+KRE185	TNCC	SKBO	0		1
+KRE190	SPJC	SBKP	1	2026-10-30	0
+KRE192	SKBO	TTPP	1	2026-10-18	0
+KRE2140	SKBO	SKBQ	0		1
+KRE2141	SKBQ	SKBO	0		1
+KRE2151	SKPD	SKBO	0		1
+KRE2170	SKBO	MPTO	13	2026-12-19	1
+KRE2171	MPTO	SKBO	0		1
+KRE2174	SKBO	SEQM	1	2026-11-28	0
+KRE273	SVMI	SKBO	0		1
+KRE274	SKBO	SEQM	1	2026-11-11	0
+KRE306	SKBO	MPTO	2	2026-11-05	1
+KRE3170	SKBO	MPTO	3	2026-12-12	1
+KRE373	SVVA	SKBO	0		1
+KRE4306	SKBO	MPTO	1	2026-11-03	0
+KRE8933	SKBO	MPTO	0		1

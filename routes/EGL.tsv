@@ -1,0 +1,22 @@
+airport	iata	latitude	longitude	country	city	name
+EGGP	LPL	53.3349	-2.8496	GB	Liverpool	Liverpool John Lennon Airport
+EGGW	LTN	51.8747	-0.3683	GB	London	London Luton Airport
+EGJJ	JER	49.2079	-2.1955	JE	Saint Helier	Jersey Airport
+EGNS	IOM	54.0831	-4.6239	IM	Castletown	Isle of Man Airport
+EGNX	EMA	52.8311	-1.3281	GB	Nottingham	East Midlands Airport
+EGPC	WIC	58.4589	-3.0931	GB	Wick	Wick John O'Groats Airport
+EGPF	GLA	55.8719	-4.4331	GB	Glasgow	Glasgow Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+EGTE	EXT	50.7343	-3.4140	GB	Exeter	Exeter International Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+
+flight	from	to	days	last	listed
+EGL517	EGPC	EGTE	0		1
+EGL63N	EGJJ	EGSS	0		1
+EGL64V	EGJJ	EGNX	0		1
+EGL69H	EGGW	EGTE	0		1
+EGL69X	LEPA	EGPF	0		1
+EGL99L	EGNS	EGGP	0		1
+EGL99M	EGGP	EGNS	0		1
+EGL99R	EGNS	EGGP	0		1
+EGL99S	EGGP	EGNS	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+
+flight	from	to	days	last	listed
+ORA88N	LGAV	EHAM	0		1

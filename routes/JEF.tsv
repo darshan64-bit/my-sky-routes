@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+EGLF	FAB	51.2758	-0.7763	GB	Farnborough	Farnborough Airport
+LSGG	GVA	46.2381	6.1090	CH	Geneva	Geneva International Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+
+flight	from	to	days	last	listed
+JEF11	EDDB	EFHK	1	2026-12-19	0
+JEF33	EDDV	EFHK	0		1
+JEF88	EGLF	LSGG	0		1
+JEF88	ULLI	EGLF	0		1
+JEF99	EDDB	EFHK	0		1

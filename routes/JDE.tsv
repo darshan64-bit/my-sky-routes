@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+WATT	KOE	-10.1716	123.6710	ID	Kupang-Timor Island	El Tari Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+
+flight	from	to	days	last	listed
+JDE702	WATT	WIII	0		1

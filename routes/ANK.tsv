@@ -1,0 +1,22 @@
+airport	iata	latitude	longitude	country	city	name
+OPLA	LHE	31.5216	74.4036	PK	Lahore	Allama Iqbal International Airport
+UCFM	BSZ	43.0613	74.4776	KG	Bishkek	Manas International Airport
+VECC	CCU	22.6540	88.4476	IN	Kolkata	Netaji Subhash Chandra Bose International Airport
+VIDP	DEL	28.5556	77.0952	IN	New Delhi	Indira Gandhi International Airport
+VVPQ	PQC	10.1698	103.9935	VN	Duong Dong	Phú Quốc International Airport
+ZWWW	URC	43.9136	87.4794	CN	Ürümqi	Ürümqi Tianshan International Airport
+
+flight	from	to	days	last	listed
+ANK4503	UCFM	VIDP	0		1
+ANK4504	VIDP	UCFM	0		1
+ANK4577	UCFM	VIDP	0		1
+ANK4578	VIDP	UCFM	0		1
+ANK572	OPLA	UCFM	0		1
+ANK577	UCFM	VIDP	0		1
+ANK578	VIDP	UCFM	0		1
+ANK7787	UCFM	VECC	0		1
+ANK7787	VECC	VVPQ	0		1
+ANK7788	VECC	UCFM	0		1
+ANK7788	VVPQ	VECC	0		1
+ANK887	UCFM	ZWWW	0		1
+ANK888	ZWWW	UCFM	0		1

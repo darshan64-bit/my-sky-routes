@@ -1,0 +1,37 @@
+airport	iata	latitude	longitude	country	city	name
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EDDP	LEJ	51.4207	12.2327	DE	Leipzig	Leipzig/Halle Airport
+EDDS	STR	48.6899	9.2220	DE	Stuttgart	Stuttgart Airport
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+EINN	SNN	52.7020	-8.9248	IE	Shannon	Shannon Airport
+LFLL	LYS	45.7260	5.0901	FR	Lyon	Lyon Saint-Exupéry Airport
+LFSB	BSL	47.6007	7.5211	FR	Saint-Louis	EuroAirport Basel–Mulhouse–Freiburg
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+LIME	BGY	45.6694	9.7089	IT	Bergamo	Il Caravaggio International Airport
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+LZIB	BTS	48.1702	17.2127	SK	Bratislava	M. R. Štefánik Airport
+
+flight	from	to	days	last	listed
+SOP1182	EDDP	LFLL	53	2026-12-24	1
+SOP1183	LFLL	EDDP	53	2026-12-24	1
+SOP132	EDDP	LIME	0		1
+SOP248	EDDK	EIDW	0		1
+SOP3611	EFHK	EDDP	0		1
+SOP3612	EDDP	EFHK	0		1
+SOP4299	EDDS	EDDP	0		1
+SOP4903	LFSB	EDDP	0		1
+SOP4904	LFSB	EDDP	0		1
+SOP4911	LFSB	EDDP	0		1
+SOP5004	EDDK	EIDW	0		1
+SOP5004	EIDW	EINN	0		1
+SOP5132	EDDP	LHBP	0		1
+SOP5133	LHBP	EDDP	0		1
+SOP5336	EDDP	LZIB	2	2026-12-17	1
+SOP5337	LZIB	EDDP	2	2026-12-17	1
+SOP6011	EDDP	LHBP	0		1
+SOP6529	EIDW	EDDK	0		1
+SOP859	LHBP	EDDP	0		1
+SOP9345	LTFM	EDDP	0		1
+SOP9346	EDDP	LTBA	0		1

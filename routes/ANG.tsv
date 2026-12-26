@@ -1,0 +1,46 @@
+airport	iata	latitude	longitude	country	city	name
+AGGH	HIR	-9.4280	160.0550	SB	Honiara	Honiara International Airport
+AYPY	POM	-9.4434	147.2200	PG	Port Moresby	Port Moresby Jacksons International Airport
+NFFN	NAN	-17.7618	177.4378	FJ	Nadi	Nadi International Airport
+NVVV	VLI	-17.6993	168.3200	VU	Port Vila	Bauerfield International Airport
+PTKK	TKK	7.4619	151.8430	FM	Weno Island	Chuuk International Airport
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+RPLL	MNL	14.5086	121.0200	PH	Manila	Ninoy Aquino International Airport
+RPMD	DVO	7.1255	125.6460	PH	Davao City	Francisco Bangoy International Airport
+RPVM	CEB	10.3093	123.9797	PH	Lapu-Lapu City	Mactan Cebu International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+WSSS	SIN	1.3502	103.9940	SG	Singapore	Singapore Changi Airport
+YBBN	BNE	-27.3842	153.1170	AU	Brisbane	Brisbane International Airport
+YMML	MEL	-37.6707	144.8379	AU	Melbourne	Melbourne Airport
+YSSY	SYD	-33.9461	151.1770	AU	Sydney	Sydney Kingsford Smith International Airport
+
+flight	from	to	days	last	listed
+ANG1	AYPY	YSSY	0		1
+ANG10	AYPY	RPLL	0		1
+ANG11	RPLL	AYPY	0		1
+ANG16	AYPY	RPVM	0		1
+ANG17	RPVM	AYPY	0		1
+ANG19	VHHH	AYPY	0		1
+ANG19	VHHH	RPMD	1	2026-11-20	0
+ANG2	YSSY	AYPY	0		1
+ANG2	YSSY	YBBN	1	2026-12-24	0
+ANG23	AYPY	YBBN	0		1
+ANG3	AYPY	YBBN	0		1
+ANG392	AYPY	WSSS	0		1
+ANG393	WSSS	AYPY	0		1
+ANG4	YBBN	AYPY	0		1
+ANG4002	YSSY	AYPY	0		1
+ANG5	AYPY	YBBN	0		1
+ANG5	YBBN	YSSY	0		1
+ANG54	AYPY	RJAA	0		1
+ANG55	RJAA	AYPY	0		1
+ANG56	PTKK	RJAA	0		1
+ANG57	RJAA	PTKK	0		1
+ANG6	YBBN	AYPY	0		1
+ANG6006	YMML	AYPY	0		1
+ANG8	AYPY	VHHH	0		1
+ANG81	NFFN	AYPY	0		1
+ANG82	AGGH	NVVV	0		1
+ANG83	NVVV	AGGH	0		1
+ANG84	AGGH	NFFN	0		1
+ANG9	AYPY	VHHH	0		1

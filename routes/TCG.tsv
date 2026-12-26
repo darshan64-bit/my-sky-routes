@@ -1,0 +1,18 @@
+airport	iata	latitude	longitude	country	city	name
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+EGVN	BZZ	51.7500	-1.5836	GB	Brize Norton	RAF Brize Norton
+ENGM	OSL	60.1939	11.1004	NO	Oslo	Oslo-Gardermoen International Airport
+FHAW	ASI	-7.9702	-14.3927	SH	Ascension Island	RAF Ascension Island
+LCRA	AKT	34.5904	32.9879	CY	Akrotiri	RAF Akrotiri
+
+flight	from	to	days	last	listed
+TCG2201	LCRA	EGVN	0		1
+TCG2202	EGVN	LCRA	0		1
+TCG2230	EGVN	FHAW	0		1
+TCG2231	FHAW	EGVN	0		1
+TCG2232	EGVN	FHAW	0		1
+TCG2403	LCRA	EGVN	0		1
+TCG2601	EDDV	EGVN	0		1
+TCG2603	EDDV	EGVN	0		1
+TCG2604	EGVN	ENGM	0		1
+TCG2605	ENGM	EGVN	0		1

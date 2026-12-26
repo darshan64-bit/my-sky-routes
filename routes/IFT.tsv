@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+EGGP	LPL	53.3349	-2.8496	GB	Liverpool	Liverpool John Lennon Airport
+EGHH	BOH	50.7805	-1.8396	GB	Bournemouth	Bournemouth Airport
+EGNR	CEG	53.1781	-2.9778	GB	Hawarden	Hawarden Airport
+LEVX	VGO	42.2318	-8.6268	ES	Vigo	Vigo Airport
+
+flight	from	to	days	last	listed
+IFT209	EGHH	EGGP	0		1
+IFT210	EGGP	LEVX	0		1
+IFT211	LEVX	EGNR	0		1

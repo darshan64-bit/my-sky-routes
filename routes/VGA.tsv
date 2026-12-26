@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+DGAA	ACC	5.6052	-0.1668	GH	Accra	Kotoka International Airport
+GOOY	DKR	14.7423	-17.4792	SN	Dakar	Léopold Sédar Senghor International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+URSS	AER	43.4499	39.9566	RU	Sochi	Sochi International Airport
+URWA	ASF	46.2828	48.0105	RU	Astrakhan	Astrakhan Narimanovo Boris M. Kustodiev International Airport
+UWSS	RTW	51.5650	46.0467	RU	Saratov	Saratov Central Airport
+
+flight	from	to	days	last	listed
+VGA1	LFPG	DGAA	0		1
+VGA501	UWSS	ULLI	0		1
+VGA5813	URWA	URSS	0		1
+VGA6	GOOY	LFPG	0		1

@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+HKMO	MBA	-4.0348	39.5942	KE	Mombasa	Moi International Airport
+HTDA	DAR	-6.8735	39.2073	TZ	Dar es Salaam	Julius Nyerere International Airport
+
+flight	from	to	days	last	listed
+SEW361	HKMO	HKJK	0		1
+SEW364	HKJK	HKMO	0		1
+SEW365	HKMO	HKJK	0		1
+SEW366	HKJK	HKMO	0		1
+SEW367	HKMO	HKJK	0		1
+SEW402	HKJK	HKMO	0		1
+SEW402	HKMO	HTDA	0		1
+SEW404	HKJK	HKMO	0		1
+SEW404	HKMO	HTDA	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+PGUM	GUM	13.4850	144.7973	GU	Hagåtña, Guam International Airport	Antonio B. Won Pat International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+
+flight	from	to	days	last	listed
+AAQ7502	PGUM	VTBS	0		1

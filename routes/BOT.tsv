@@ -1,0 +1,36 @@
+airport	iata	latitude	longitude	country	city	name
+FACT	CPT	-33.9740	18.6043	ZA	Cape Town	Cape Town International Airport
+FALE	DUR	-29.6144	31.1197	ZA	Durban	King Shaka International Airport
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+FBKE	BBK	-17.8317	25.1662	BW	Kasane	Kasane International Airport
+FBMN	MUB	-19.9705	23.4314	BW	Maun	Maun International Airport
+FBPM	FRW	-21.1592	27.4688	BW	Francistown	Phillip Gaonwe Matante International Airport
+FBSK	GBE	-24.5552	25.9182	BW	Gaborone	Sir Seretse Khama International Airport
+
+flight	from	to	days	last	listed
+BOT201	FBSK	FAOR	0		1
+BOT202	FAOR	FBSK	0		1
+BOT203	FBSK	FAOR	0		1
+BOT204	FAOR	FBSK	0		1
+BOT205	FBSK	FAOR	0		1
+BOT206	FAOR	FBSK	0		1
+BOT207	FBSK	FAOR	0		1
+BOT208	FAOR	FBSK	0		1
+BOT211	FBMN	FAOR	0		1
+BOT212	FAOR	FBMN	0		1
+BOT217	FBSK	FAOR	0		1
+BOT222	FAOR	FBSK	0		1
+BOT223	FBSK	FAOR	0		1
+BOT232	FACT	FBSK	0		1
+BOT233	FBSK	FACT	0		1
+BOT240	FALE	FBSK	0		1
+BOT241	FBSK	FALE	0		1
+BOT291	FBPM	FBSK	0		1
+BOT291	FBSK	FAOR	0		1
+BOT292	FAOR	FBSK	0		1
+BOT292	FBSK	FBPM	0		1
+BOT32	FBMN	FBKE	0		1
+BOT32	FBSK	FBMN	0		1
+BOT330	FACT	FBSK	0		1
+BOT331	FBSK	FACT	0		1
+BOT333	FBSK	FACT	0		1

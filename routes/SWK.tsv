@@ -1,0 +1,29 @@
+airport	iata	latitude	longitude	country	city	name
+KAUS	AUS	30.1975	-97.6620	US	Austin	Austin Bergstrom International Airport
+KDEN	DEN	39.8600	-104.6738	US	Denver	Denver International Airport
+KEUG	EUG	44.1246	-123.2120	US	Eugene	Eugene Airport
+KIAH	IAH	29.9844	-95.3414	US	Houston	George Bush Intercontinental Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+KLFT	LFT	30.2053	-91.9876	US	Lafayette	Lafayette Regional Airport
+KLGA	LGA	40.7772	-73.8726	US	New York	LaGuardia Airport
+KMFE	MFE	26.1761	-98.2380	US	Mc Allen	McAllen Miller International Airport
+KMKE	MKE	42.9472	-87.8966	US	Milwaukee	General Mitchell International Airport
+KORD	ORD	41.9786	-87.9048	US	Chicago	Chicago O'Hare International Airport
+KRNO	RNO	39.4991	-119.7680	US	Reno	Reno Tahoe International Airport
+KSEA	SEA	47.4479	-122.3103	US	Seattle	Seattle–Tacoma International Airport
+KSFO	SFO	37.6198	-122.3748	US	San Francisco	San Francisco International Airport
+KSLC	SLC	40.7889	-111.9799	US	Salt Lake City	Salt Lake City International Airport
+KTUS	TUS	32.1150	-110.9381	US	Tucson	Tucson International Airport
+
+flight	from	to	days	last	listed
+SWK262H	KSFO	KLAX	1	2026-12-12	0
+SWK3019	KEUG	KLAX	1	2026-11-15	0
+SWK3801	KSLC	KTUS	0		1
+SWK3801	KTUS	KSLC	0		1
+SWK4053	KMFE	KAUS	1	2026-11-09	0
+SWK4078	KRNO	KSLC	1	2026-12-02	0
+SWK4078	KSLC	KRNO	1	2026-12-02	0
+SWK4997	KSEA	KLAX	1	2026-11-10	0
+SWK506Y	KORD	KLGA	1	2026-12-04	0
+SWK5574	KLFT	KIAH	1	2026-11-15	0
+SWK560P	KDEN	KMKE	1	2026-10-19	0

@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+VOBL	BLR	13.1979	77.7063	IN	Bengaluru	Kempegowda International Airport Bengaluru
+VRMD	DRV	5.1561	73.1302	MV	Dharavandhoo	Dharavandhoo Airport
+VRMM	MLE	4.1918	73.5291	MV	Malé	Velana International Airport
+VRMU	DDD	2.6661	72.8871	MV	Kudahuvadhoo	Dhaalu Atoll Airport
+
+flight	from	to	days	last	listed
+MAV401	VRMU	VRMM	0		1
+MAV4410	VRMU	VOBL	0		1
+MAV4411	VOBL	VRMU	0		1
+MAV505	VRMD	VRMM	0		1

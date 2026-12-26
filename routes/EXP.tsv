@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+PAJN	JNU	58.3549	-134.5744	US	Juneau	Juneau International Airport
+PAKW	KLW	55.5792	-133.0760	US	Klawock	Klawock Airport
+
+flight	from	to	days	last	listed
+EXP807	PAJN	PAKW	0		1

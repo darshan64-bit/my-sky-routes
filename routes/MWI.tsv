@@ -1,0 +1,24 @@
+airport	iata	latitude	longitude	country	city	name
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+FLKK	LUN	-15.3308	28.4527	ZM	Lusaka	Kenneth Kaunda International Airport
+FVRG	HRE	-17.9318	31.0928	ZW	Harare	Robert Gabriel Mugabe International Airport
+FWCL	BLZ	-15.6772	34.9723	MW	Blantyre	Chileka International Airport
+FWKI	LLW	-13.7894	33.7810	MW	Lilongwe	Kamuzu International Airport
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+HTDA	DAR	-6.8735	39.2073	TZ	Dar es Salaam	Julius Nyerere International Airport
+
+flight	from	to	days	last	listed
+MWI20	FWCL	FAOR	0		1
+MWI20	FWKI	FWCL	0		1
+MWI21	FAOR	FWCL	0		1
+MWI21	FWCL	FWKI	0		1
+MWI25	FAOR	FWKI	0		1
+MWI34	FLKK	FVRG	0		1
+MWI34	FVRG	FWKI	0		1
+MWI34	FWKI	FLKK	0		1
+MWI42	FWCL	HTDA	0		1
+MWI42	FWKI	FWCL	0		1
+MWI43	FWCL	FWKI	0		1
+MWI43	HTDA	FWCL	0		1
+MWI50	FWKI	HKJK	0		1
+MWI51	HKJK	FWKI	0		1

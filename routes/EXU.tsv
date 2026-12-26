@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LEAS	OVD	43.5636	-6.0346	ES	Ranón	Asturias Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+
+flight	from	to	days	last	listed
+EXU161	LEMD	LEAS	0		1

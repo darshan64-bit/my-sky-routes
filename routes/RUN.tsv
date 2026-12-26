@@ -1,0 +1,77 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+KRFD	RFD	42.1954	-89.0972	US	Chicago/Rockford	Chicago Rockford International Airport
+KSDF	SDF	38.1706	-85.7351	US	Louisville	Louisville Muhammad Ali International Airport
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+LTAC	ESB	40.1281	32.9951	TR	Ankara	Esenboğa International Airport
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+LTBU	TEQ	41.1382	27.9191	TR	Çorlu	Tekirdağ Çorlu Airport
+LTFJ	SAW	40.8986	29.3092	TR	Istanbul	Istanbul Sabiha Gökçen International Airport
+OEDF	DMM	26.4691	49.7982	SA	Ad Dammam	King Fahd International Airport
+OMFJ	FJR	25.1084	56.3281	AE	Fujeirah	Fujairah International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+ORBI	BGW	33.2625	44.2346	IQ	Baghdad	Baghdad International Airport / New Al Muthana Air Base
+UAAA	ALA	43.3543	77.0428	KZ	Almaty	Almaty International Airport
+UACC	NQZ	51.0270	71.4671	KZ	Astana	Nursultan Nazarbayev International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+ZHCC	CGO	34.5265	113.8492	CN	Zhengzhou	Zhengzhou Xinzheng International Airport
+ZSPD	PVG	31.1434	121.8050	CN	Shanghai	Shanghai Pudong International Airport
+
+flight	from	to	days	last	listed
+RUN112	LLBG	LTAC	0		1
+RUN112	LTAC	VHHH	0		1
+RUN113	OMSJ	EBLG	0		1
+RUN113	VHHH	OMSJ	0		1
+RUN114	EBLG	UAAA	0		1
+RUN114	UAAA	VHHH	0		1
+RUN115	UACC	EBLG	0		1
+RUN115	VHHH	UACC	0		1
+RUN116	EBBR	UAAA	0		1
+RUN116	EBLG	EBBR	0		1
+RUN117	UACC	EBLG	0		1
+RUN117	VHHH	UACC	0		1
+RUN118	EBLG	UACC	0		1
+RUN118	UACC	VHHH	0		1
+RUN119	UACC	EBLG	0		1
+RUN119	VHHH	UACC	0		1
+RUN121	EBLG	LLBG	0		1
+RUN123	EBLG	LLBG	0		1
+RUN132	UAAA	VHHH	0		1
+RUN1902	LBSF	LTFJ	0		1
+RUN1902	LTBU	LBSF	0		1
+RUN1906	LROP	LTFJ	0		1
+RUN336	HKJK	EGSS	0		1
+RUN402	EBLG	LTBA	0		1
+RUN402	LTBA	UACC	0		1
+RUN402	UACC	ZHCC	0		1
+RUN403	EBLG	KRFD	0		1
+RUN403	LTBA	EBLG	0		1
+RUN403	UAAA	LTBA	0		1
+RUN403	ZHCC	UAAA	0		1
+RUN406	EBLG	LTBA	0		1
+RUN406	LTBA	UAAA	0		1
+RUN406	UAAA	ZSPD	0		1
+RUN407	EBLG	KRFD	0		1
+RUN407	LTBA	EBLG	0		1
+RUN407	UAAA	LTBA	0		1
+RUN409	UAAA	EBLG	0		1
+RUN409	VHHH	UAAA	0		1
+RUN410	KRFD	EBLG	0		1
+RUN430	OMFJ	VHHH	1	2026-11-13	0
+RUN512	EDDK	UAAA	0		1
+RUN512	UAAA	VHHH	0		1
+RUN514	EDDK	UAAA	0		1
+RUN514	UAAA	VHHH	0		1
+RUN528	KSDF	EDDK	0		1
+RUN530	OEDF	VHHH	1	2026-11-24	0
+RUN530	OMFJ	VHHH	1	2026-11-15	0
+RUN531	VHHH	OMFJ	2	2026-11-25	0
+RUN627	EBLG	EDDK	0		1
+RUN627	EDDK	KSDF	0		1
+RUN628	EBBR	ORBI	0		1

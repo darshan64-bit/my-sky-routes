@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+LEMG	AGP	36.6749	-4.4991	ES	Málaga	Málaga-Costa del Sol Airport
+LQSA	SJJ	43.8246	18.3315	BA	Sarajevo	Sarajevo International Airport
+OKKK	KWI	29.2245	47.9698	KW	Kuwait City	Kuwait International Airport
+
+flight	from	to	days	last	listed
+WAN714	LEMG	OKKK	0		1
+WAN805	OKKK	LQSA	0		1
+WAN806	LQSA	OKKK	0		1
+WAN835	OKKK	LQSA	0		1
+WAN836	LQSA	OKKK	0		1
+WAN884	LQSA	OKKK	0		1
+WAN885	OKKK	LQSA	0		1

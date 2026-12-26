@@ -1,0 +1,59 @@
+airport	iata	latitude	longitude	country	city	name
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EDDH	HAM	53.6304	9.9882	DE	Hamburg	Hamburg Helmut Schmidt Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+LTAC	ESB	40.1281	32.9951	TR	Ankara	Esenboğa International Airport
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+LTCT	IGD	39.9766	43.8766	TR	Iğdır	Iğdır Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OAHR	HEA	34.2100	62.2283	AF	Herat	Herat - Khwaja Abdullah Ansari International Airport
+OAKB	KBL	34.5659	69.2123	AF	Kabul	Kabul International Airport
+OAKN	KDH	31.5058	65.8480	AF	Kandahar	Ahmad Shah Baba International Airport
+OAMS	MZR	36.7041	67.2105	AF	Mazar-i-Sharif Airport	Mazar-i-Sharif International Airport
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+OERK	RUH	24.9576	46.6988	SA	Riyadh	King Khalid International Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OJAI	AMM	31.7226	35.9932	JO	Amman	Queen Alia International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+VIDP	DEL	28.5556	77.0952	IN	New Delhi	Indira Gandhi International Airport
+ZWWW	URC	43.9136	87.4794	CN	Ürümqi	Ürümqi Tianshan International Airport
+
+flight	from	to	days	last	listed
+AFG1003	HEGN	EDDH	0		1
+AFG1415	OAKB	OERK	0		1
+AFG1417	OAKB	OEJN	0		1
+AFG2130	UUEE	LTBA	0		1
+AFG251	OAKB	OAHR	0		1
+AFG252	OAHR	OAKB	0		1
+AFG253	OAKB	OAHR	0		1
+AFG254	OAHR	OAKB	0		1
+AFG261	OAKB	OAMS	0		1
+AFG262	OAMS	OAKB	0		1
+AFG267	OAKB	OAKN	0		1
+AFG268	OAKN	OAKB	0		1
+AFG270	OAKN	OAKB	0		1
+AFG311	OAKB	VIDP	0		1
+AFG312	VIDP	OAKB	0		1
+AFG331	OAKB	ZWWW	0		1
+AFG332	ZWWW	OAKB	0		1
+AFG401	OAKB	OMDB	0		1
+AFG402	OMDB	OAKB	0		1
+AFG403	OMSJ	OMDB	1	2026-12-01	0
+AFG415	OAKB	OEJN	0		1
+AFG417	OAKN	OEJN	0		1
+AFG418	OEJN	OAKN	0		1
+AFG703	OAKB	OIIE	0		1
+AFG704	OIIE	OAKB	0		1
+AFG705	OAKB	LTBA	0		1
+AFG706	EDDF	OAKB	0		1
+AFG707	OAKB	UUEE	0		1
+AFG708	UUEE	OAKB	0		1
+AFG713	OAKB	LTAC	0		1
+AFG714	LTAC	OAKB	0		1
+AFG715	LTFM	OJAI	1	2026-11-18	0
+AFG715	OAKB	LTCT	0		1
+AFG716	LTFM	OAKB	0		1
+AFG719	OAKB	LTFM	0		1
+AFG720	LTFM	OAKB	0		1

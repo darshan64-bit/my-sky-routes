@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+DAAG	ALG	36.6939	3.2145	DZ	Algiers	Houari Boumediene Airport
+DABT	BLJ	35.7521	6.3086	DZ	Batna	Batna Mostefa Ben Boulaid Airport
+DAOO	ORN	35.6206	-0.6225	DZ	Oran	Oran Es-Sénia (Ahmed Ben Bella) International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LFPO	ORY	48.7295	2.3590	FR	Paris	Paris-Orly Airport
+
+flight	from	to	days	last	listed
+NOH100	DAAG	LFPG	0		1
+NOH106	LFPO	DAOO	0		1
+NOH112	LFPO	DABT	0		1

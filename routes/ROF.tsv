@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+LRBV	GHV	45.7056	25.5229	RO	Brașov	Brașov-Ghimbav International Airport
+LRCT		46.5023	23.8859	RO	Câmpia Turzii	Câmpia Turzii Air Base
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+LRTR	TSR	45.8099	21.3379	RO	Timişoara	Timișoara Traian Vuia International Airport
+
+flight	from	to	days	last	listed
+ROF2702	LROP	LRTR	0		1
+ROF9224	LRBV	LROP	1	2026-12-17	0
+ROF9224	LRCT	LROP	1	2026-12-15	0
+ROF9224	LROP	LRCT	2	2026-12-17	0
+ROF9224	LRTR	LROP	1	2026-12-23	0

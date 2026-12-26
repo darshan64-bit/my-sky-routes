@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+MKJP	KIN	17.9357	-76.7875	JM	Kingston	Norman Manley International Airport
+
+flight	from	to	days	last	listed
+JMM14	KJFK	MKJP	0		1

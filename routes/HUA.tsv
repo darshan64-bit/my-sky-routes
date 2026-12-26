@@ -1,0 +1,30 @@
+airport	iata	latitude	longitude	country	city	name
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+LHSM	SOB	46.6864	17.1591	HU	Sármellék	Hévíz–Balaton Airport
+UAAA	ALA	43.3543	77.0428	KZ	Almaty	Almaty International Airport
+UACC	NQZ	51.0270	71.4671	KZ	Astana	Nursultan Nazarbayev International Airport
+UAIT	HSA	43.3111	68.5504	KZ	Turkistan	Hazrat Sultan International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+ZHCC	CGO	34.5265	113.8492	CN	Zhengzhou	Zhengzhou Xinzheng International Airport
+ZSJX	JNH	30.6981	120.6631	CN	Jiaxing, Zhejiang	Jiaxing Nanhu Airport
+
+flight	from	to	days	last	listed
+HUA101	LHBP	VHHH	0		1
+HUA102	VHHH	UACC	0		1
+HUA102A	UACC	LHBP	0		1
+HUA103	LHBP	VHHH	0		1
+HUA111	LHBP	ZHCC	0		1
+HUA112	ZHCC	UAIT	0		1
+HUA112A	ZHCC	LHBP	0		1
+HUA113	LHBP	ZHCC	0		1
+HUA114	ZHCC	UAIT	0		1
+HUA114A	UAAA	LHBP	0		1
+HUA115	LHBP	ZHCC	0		1
+HUA116	ZHCC	UAAA	0		1
+HUA116A	UAAA	LHBP	0		1
+HUA191	LHBP	ZSJX	0		1
+HUA192	ZSJX	UAIT	0		1
+HUA194A	UAAA	LHBP	0		1
+HUA802	VHHH	UAAA	0		1
+HUA802A	UAAA	LHBP	0		1
+HUA961	LHSM	LHBP	1	2026-10-29	0

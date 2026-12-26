@@ -1,0 +1,63 @@
+airport	iata	latitude	longitude	country	city	name
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+KBOI	BOI	43.5644	-116.2230	US	Boise	Boise Air Terminal/Gowen Field
+KEUG	EUG	44.1246	-123.2120	US	Eugene	Eugene Airport
+KGEG	GEG	47.6199	-117.5340	US	Spokane	Spokane International Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+KRNO	RNO	39.4991	-119.7680	US	Reno	Reno Tahoe International Airport
+KSJC	SJC	37.3625	-121.9292	US	San Jose	Mineta San Jose International Airport
+KSLC	SLC	40.7889	-111.9799	US	Salt Lake City	Salt Lake City International Airport
+KSUN	SUN	43.5044	-114.2960	US	Hailey	Friedman Memorial Airport
+LBBG	BOJ	42.5699	27.5152	BG	Burgas	Burgas Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LGIR	HER	35.3397	25.1803	GR	Heraklion	Heraklion International Nikos Kazantzakis Airport
+LGRP	RHO	36.4054	28.0862	GR	Rodes Island	Rhodes International Airport "Diagoras"
+LICA	SUF	38.9062	16.2460	IT	Lamezia Terme	Lamezia Terme Sant'Eufemia International Airport
+LIEE	CAG	39.2515	9.0543	IT	Cagliari	Cagliari Elmas Airport
+LIEO	OLB	40.8990	9.5185	IT	Olbia	Olbia Costa Smeralda Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+LTBJ	ADB	38.2924	27.1570	TR	İzmir	Adnan Menderes International Airport
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+MUHA	HAV	22.9892	-82.4091	CU	Havana	José Martí International Airport
+OAIX	OAI	34.9461	69.2650	AF	Bagram	Bagram Airfield
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+UMKK	KGD	54.8916	20.5986	RU	Kaliningrad	Khrabrovo Airport
+URRR	RVI	47.2582	39.8181	RU	Rostov-on-Don	Rostov-na-Donu Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+UWKD	KZN	55.6062	49.2787	RU	Kazan	Kazan International Airport
+UWOO	REN	51.7927	55.4572	RU	Orenburg	Orenburg Central Airport
+VTBU	UTP	12.6799	101.0050	TH	Rayong	U-Tapao–Rayong–Pattaya International Airport
+
+flight	from	to	days	last	listed
+MTC13QX	KBOI	KGEG	0		1
+MTC1606	LGIR	ULLI	0		1
+MTC1608	LGIR	UUEE	0		1
+MTC1624	LGRP	UUEE	0		1
+MTC1644	LCLK	UUDD	0		1
+MTC1673	UUEE	LBBG	0		1
+MTC1674	UUEE	LBBG	0		1
+MTC1700	LGIR	UMKK	0		1
+MTC1831	UUEE	LTBJ	0		1
+MTC1832	UUEE	LTBJ	0		1
+MTC1902	HEGN	UUEE	0		1
+MTC1906	HEGN	UUDD	0		1
+MTC1947	UWKD	HESH	0		1
+MTC1949	UWKD	HEGN	0		1
+MTC1950	HEGN	UWKD	0		1
+MTC29QX	KEUG	KSJC	0		1
+MTC3516	MMUN	UUDD	0		1
+MTC3518	MDPC	UUDD	0		1
+MTC3524	MUHA	UUDD	0		1
+MTC3QX	KSUN	KLAX	0		1
+MTC41QX	KBOI	KSLC	0		1
+MTC44QX	KBOI	KRNO	0		1
+MTC5804	LTAI	URRR	0		1
+MTC7452	LIEE	UUDD	0		1
+MTC7509	UWOO	LEBL	0		1
+MTC7536	LICA	UUDD	0		1
+MTC7542	LIEO	UUDD	0		1
+MTC88CR	VTBU	OAIX	0		1

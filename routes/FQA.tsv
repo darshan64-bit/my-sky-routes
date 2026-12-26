@@ -1,0 +1,31 @@
+airport	iata	latitude	longitude	country	city	name
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+VABB	BOM	19.0887	72.8679	IN	Mumbai	Chhatrapati Shivaji Maharaj International Airport
+VASU	STV	21.1155	72.7433	IN	Surat	Surat International Airport
+VECC	CCU	22.6540	88.4476	IN	Kolkata	Netaji Subhash Chandra Bose International Airport
+VIDP	DEL	28.5556	77.0952	IN	New Delhi	Indira Gandhi International Airport
+VOBL	BLR	13.1979	77.7063	IN	Bengaluru	Kempegowda International Airport Bengaluru
+VOCI	COK	10.1510	76.4008	IN	Kochi	Cochin International Airport
+VOHS	HYD	17.2313	78.4299	IN	Hyderabad	Rajiv Gandhi International Airport
+VOMM	MAA	12.9900	80.1693	IN	Chennai	Chennai International Airport
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+ZUGY	KWE	26.5418	106.8040	CN	Guiyang	Guiyang Longdongbao International Airport
+
+flight	from	to	days	last	listed
+FQA126	OMDW	VOBL	0		1
+FQA152	VIDP	VECC	0		1
+FQA154	VECC	ZUGY	0		1
+FQA155	ZUGY	VIDP	0		1
+FQA189	VOBL	VOCI	1	2026-11-06	0
+FQA311	VOHS	VIDP	0		1
+FQA313	VOHS	VASU	0		1
+FQA318	VOHS	VOMM	0		1
+FQA321	VIDP	VABB	1	2026-11-02	1
+FQA322	VIDP	VOBL	0		1
+FQA324	VABB	VOBL	54	2026-12-25	1
+FQA334	VOBL	VOHS	0		1
+FQA342	VABB	VIDP	0		1
+FQA353	VVNB	VIDP	0		1
+FQA378	VOBL	VIDP	0		1
+FQA380	VOBL	VIDP	0		1
+FQA386	VOBL	VIDP	0		1

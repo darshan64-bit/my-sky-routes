@@ -1,0 +1,18 @@
+airport	iata	latitude	longitude	country	city	name
+EGFF	CWL	51.3967	-3.3433	GB	Cardiff	Cardiff International Airport
+EGGP	LPL	53.3349	-2.8496	GB	Liverpool	Liverpool John Lennon Airport
+EGJJ	JER	49.2079	-2.1955	JE	Saint Helier	Jersey Airport
+EGNR	CEG	53.1781	-2.9778	GB	Hawarden	Hawarden Airport
+EGNT	NCL	55.0380	-1.6896	GB	Newcastle	Newcastle International Airport
+EGNV	MME	54.5092	-1.4294	GB	Darlington	Teesside International Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+
+flight	from	to	days	last	listed
+AVB4SB	EGNR	EGJJ	0		1
+AVB531	EGJJ	EGGP	0		1
+AVB532	EGGP	EGJJ	0		1
+AVB831	EGJJ	EGNV	0		1
+AVB832	EGNV	EGJJ	0		1
+AVB892	EGFF	LEPA	0		1
+AVB8EL	EGJJ	EGNT	0		1
+AVB8EL	EGNT	EGJJ	0		1

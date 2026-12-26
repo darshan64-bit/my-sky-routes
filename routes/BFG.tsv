@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+EDDS	STR	48.6899	9.2220	DE	Stuttgart	Stuttgart Airport
+EDDT	TXL	52.5597	13.2877	DE	Berlin	Berlin-Tegel International Airport
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+LRTR	TSR	45.8099	21.3379	RO	Timişoara	Timișoara Traian Vuia International Airport
+
+flight	from	to	days	last	listed
+BFG335	EDDT	EDDS	0		1
+BFG542	LBSF	LRTR	0		1

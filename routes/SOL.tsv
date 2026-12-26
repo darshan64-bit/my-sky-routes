@@ -1,0 +1,43 @@
+airport	iata	latitude	longitude	country	city	name
+AGGH	HIR	-9.4280	160.0550	SB	Honiara	Honiara International Airport
+AGGM	MUA	-8.3280	157.2630	SB	Munda	Munda Airport
+AYPY	POM	-9.4434	147.2200	PG	Port Moresby	Port Moresby Jacksons International Airport
+NFFN	NAN	-17.7618	177.4378	FJ	Nadi	Nadi International Airport
+NVSS	SON	-15.5050	167.2200	VU	Luganville	Santo Pekoa International Airport
+NVVV	VLI	-17.6993	168.3200	VU	Port Vila	Bauerfield International Airport
+NZAA	AKL	-37.0120	174.7863	NZ	Auckland	Auckland International Airport
+NZHN	HLZ	-37.8670	175.3320	NZ	Hamilton	Hamilton International Airport
+RPLL	MNL	14.5086	121.0200	PH	Manila	Ninoy Aquino International Airport
+WABB	BIK	-1.1900	136.1080	ID	Biak-Supiori Island	Frans Kaisiepo Airport
+YBBN	BNE	-27.3842	153.1170	AU	Brisbane	Brisbane International Airport
+YPDN	DRW	-12.4150	130.8818	AU	Darwin	Darwin International Airport / RAAF Darwin
+ZGGG	CAN	23.3924	113.2990	CN	Guangzhou	Guangzhou Baiyun International Airport
+
+flight	from	to	days	last	listed
+SOL600	YBBN	AGGH	0		1
+SOL606	YPDN	YBBN	1	2026-10-19	0
+SOL613	YBBN	RPLL	0		1
+SOL614	NZHN	YBBN	1	2026-12-11	0
+SOL646	WABB	ZGGG	0		1
+SOL646	YBBN	WABB	0		1
+SOL692	NZAA	NZHN	2	2026-11-25	0
+SOL693	NZHN	NZAA	1	2026-11-17	0
+SOL700	AGGH	YBBN	0		1
+SOL701	YBBN	AGGH	0		1
+SOL702	AGGH	NFFN	0		1
+SOL703	NFFN	AGGH	0		1
+SOL704	AGGH	NFFN	0		1
+SOL705	NFFN	AGGH	0		1
+SOL706	AGGH	YBBN	0		1
+SOL710	NVVV	NZAA	0		1
+SOL711	NZAA	NVVV	0		1
+SOL712	AYPY	AGGH	0		1
+SOL713	AGGH	AYPY	0		1
+SOL715	YBBN	AGGM	0		1
+SOL718	NVVV	YBBN	0		1
+SOL722	AGGH	NVSS	0		1
+SOL722	NVSS	NVVV	0		1
+SOL723	NVVV	AGGH	0		1
+SOL725	NZAA	YBBN	0		1
+SOL726	YBBN	NVSS	0		1
+SOL727	NVSS	YBBN	0		1

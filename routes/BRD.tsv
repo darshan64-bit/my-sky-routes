@@ -1,0 +1,40 @@
+airport	iata	latitude	longitude	country	city	name
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EDFH	HHN	49.9464	7.2617	DE	Hahn	Frankfurt-Hahn Airport
+EHBK	MST	50.9111	5.7694	NL	Maastricht	Maastricht Aachen Airport
+ESMS	MMX	55.5356	13.3763	SE	Malmö	Malmö Sturup Airport
+HLLM	MJI	32.8918	13.2879	LY	Tripoli	Mitiga International Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LFML	MRS	43.4381	5.2125	FR	Marseille	Marseille Provence Airport
+LFOK	XCR	48.7733	4.2061	FR	Châlons/Vatry	Chalons Vatry airport
+LFRN	RNS	48.0695	-1.7348	FR	Rennes	Rennes-Saint-Jacques Airport
+LHBP	BUD	47.4302	19.2624	HU	Budapest	Budapest Liszt Ferenc International Airport
+LIME	BGY	45.6694	9.7089	IT	Bergamo	Il Caravaggio International Airport
+LIPO	VBS	45.4289	10.3306	IT	Brescia	Brescia Gabriele d'Annunzio Airport
+LIPX	VRN	45.3950	10.8873	IT	Verona	Verona Villafranca Valerio Catullo Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+LMML	MLA	35.8459	14.4915	MT	Luqa	Malta International Airport
+LPPT	LIS	38.7813	-9.1359	PT	Lisbon	Lisbon Humberto Delgado Airport
+
+flight	from	to	days	last	listed
+BRD1335	LFML	LFRN	0		1
+BRD142	LCLK	EDDK	0		1
+BRD3513	LFRN	LFML	0		1
+BRD700	EDDK	LEMD	1	2026-11-12	0
+BRD700	EDFH	ESMS	1	2026-12-12	0
+BRD700	LIME	LPPT	1	2026-11-19	0
+BRD700	LPPT	LHBP	1	2026-12-13	0
+BRD7141	LIRF	LMML	53	2026-12-24	1
+BRD7142	LMML	LIRF	54	2026-12-24	1
+BRD714A	LIRF	LMML	1	2026-11-25	0
+BRD7275	LMML	LFML	0		1
+BRD7438	LMML	HLLM	2	2026-11-10	1
+BRD7439	HLLM	LMML	2	2026-10-21	1
+BRD7440	LMML	LFML	0		1
+BRD997P	EDDK	EHBK	1	2026-11-19	0
+BRD998P	ESMS	LPPT	1	2026-12-13	0
+BRD998P	LFOK	LIRF	1	2026-11-08	0
+BRD999P	LHBP	LIRF	1	2026-12-13	0
+BRD999P	LIPX	LIPO	1	2026-12-16	0
+BRD999P	LIRF	EDFH	1	2026-12-11	0

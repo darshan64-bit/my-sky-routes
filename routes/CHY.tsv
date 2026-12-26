@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+ZGGG	CAN	23.3924	113.2990	CN	Guangzhou	Guangzhou Baiyun International Airport
+ZSNJ	NKG	31.7350	118.8659	CN	Nanjing	Nanjing Lukou International Airport
+
+flight	from	to	days	last	listed
+CHY3583	ZGGG	ZSNJ	0		1
+CHY3584	ZSNJ	ZGGG	0		1

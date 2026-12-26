@@ -1,0 +1,129 @@
+airport	iata	latitude	longitude	country	city	name
+CYMX	YMX	45.6795	-74.0387	CA	Montréal	Montreal Mirabel International Airport
+DIAP	ABJ	5.2614	-3.9263	CI	Abidjan	Félix-Houphouët-Boigny International Airport
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+EINN	SNN	52.7020	-8.9248	IE	Shannon	Shannon Airport
+FACT	CPT	-33.9740	18.6043	ZA	Cape Town	Cape Town International Airport
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+FCBB	BZV	-4.2517	15.2530	CG	Brazzaville	Maya-Maya International Airport
+FEFF	BGF	4.3985	18.5188	CF	Bangui	Bangui M'Poko International Airport
+FHAW	ASI	-7.9702	-14.3927	SH	Ascension Island	RAF Ascension Island
+FNBJ	NBJ	-9.0507	13.4991	AO	Luanda	Dr. Antonio Agostinho Neto International Airport
+FNCA	CAB	-5.5984	12.1881	AO	Cabinda	Cabinda Airport
+FNCT	CBT	-12.4792	13.4869	AO	Catumbela, Benguela Province	Catumbela Airport
+FNDU	DUE	-7.4009	20.8185	AO	Chitato	Dundo Airport
+FNGI	VPE	-17.0435	15.6838	AO	Ngiva	Ngjiva Pereira Airport
+FNHU	NOV	-12.8089	15.7605	AO	Huambo	Albano Machado Airport
+FNKU	SVP	-12.4046	16.9474	AO	Kuito	Kuito Airport
+FNLU	LAD	-8.8584	13.2312	AO	Luanda	Quatro de Fevereiro International Airport
+FNME	SPP	-14.6576	17.7198	AO	Menongue	Menongue Airport
+FNMO	MSZ	-15.2612	12.1468	AO	Namibe	Welwitschia Mirabilis International Airport
+FNSA	VHC	-9.6891	20.4319	AO	Saurimo	Saurimo Airport
+FNSO	SZA	-6.1411	12.3718	AO	Soyo	Soyo Airport
+FNUB	SDD	-14.9248	13.5767	AO	Lubango	Lubango Mukanka International Airport
+FNUE	LUO	-11.7681	19.8977	AO	Luena	Luena Airport
+FPST	TMS	0.3782	6.7122	ST	São Tomé	São Tomé International Airport
+FQMA	MPM	-25.9208	32.5726	MZ	Maputo	Maputo Airport
+FYWH	WDH	-22.4799	17.4709	NA	Windhoek	Hosea Kutako International Airport
+FZAA	FIH	-4.3857	15.4446	CD	Kinshasa	Ndjili International Airport
+GVAC	SID	16.7414	-22.9494	CV	Espargos	Amílcar Cabral International Airport
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+KPAE	PAE	47.9063	-122.2820	US	Everett	Seattle Paine Field International Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LPFR	FAO	37.0159	-7.9709	PT	Faro	Faro - Gago Coutinho International Airport
+LPPR	OPO	41.2481	-8.6814	PT	Porto	Francisco de Sá Carneiro Airport
+LPPT	LIS	38.7813	-9.1359	PT	Lisbon	Lisbon Humberto Delgado Airport
+MUHA	HAV	22.9892	-82.4091	CU	Havana	José Martí International Airport
+SBGL	GIG	-22.8100	-43.2506	BR	Rio De Janeiro	Rio de Janeiro Galeão – Tom Jobim International Airport
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+ZGGG	CAN	23.3924	113.2990	CN	Guangzhou	Guangzhou Baiyun International Airport
+
+flight	from	to	days	last	listed
+DTA11	CYMX	LPFR	1	2026-12-09	0
+DTA120	FNBJ	FNCA	0		1
+DTA121	FNCA	FNBJ	0		1
+DTA122	FNBJ	FNCA	0		1
+DTA122	FNCA	FNBJ	0		1
+DTA123	FNCA	FNBJ	0		1
+DTA124	FNBJ	FNCA	0		1
+DTA125	FNCA	FNBJ	0		1
+DTA126	FNBJ	FNCA	0		1
+DTA127	FNCA	FNBJ	0		1
+DTA130	FNBJ	FNSO	0		1
+DTA131	FNSO	FNBJ	0		1
+DTA14	KPAE	FNLU	0		1
+DTA17	FNLU	EINN	0		1
+DTA220	FNBJ	FNDU	0		1
+DTA221	FNDU	FNBJ	0		1
+DTA230	FNBJ	FNSA	0		1
+DTA231	FNSA	FNBJ	0		1
+DTA240	FNBJ	FNUE	0		1
+DTA311	FNBJ	FNHU	0		1
+DTA3115	FNBJ	FNHU	0		1
+DTA312	FNHU	FNBJ	0		1
+DTA335	FNKU	FNLU	0		1
+DTA335	FNLU	FNME	0		1
+DTA335	FNME	FNKU	0		1
+DTA339	FNBJ	FNKU	0		1
+DTA339	FNKU	FNME	0		1
+DTA339	FNME	FNBJ	0		1
+DTA443	FNBJ	FNCT	0		1
+DTA453	FNBJ	FNMO	0		1
+DTA454	FNMO	FNBJ	0		1
+DTA461	FNBJ	FNUB	0		1
+DTA462	FNUB	FNLU	0		1
+DTA463	FNLU	FNUB	0		1
+DTA464	FNUB	FNLU	0		1
+DTA470	FNBJ	FNGI	0		1
+DTA471	FNGI	FNLU	0		1
+DTA502	FNLU	FPST	0		1
+DTA502	FPST	GVAC	0		1
+DTA510	FNBJ	FPST	0		1
+DTA511	FPST	FNBJ	0		1
+DTA516	FNBJ	DIAP	0		1
+DTA526	FCBB	FEFF	0		1
+DTA54	FNLU	HKJK	0		1
+DTA541	FZAA	FNLU	0		1
+DTA544	FCBB	FNBJ	0		1
+DTA544	FNBJ	FZAA	0		1
+DTA55	HKJK	FNLU	0		1
+DTA564	FNBJ	DNMM	0		1
+DTA5640	FNBJ	DNMM	0		1
+DTA565	DNMM	FNBJ	0		1
+DTA566	FNLU	DNMM	0		1
+DTA57	FNBJ	FAOR	0		1
+DTA573	FNBJ	FYWH	0		1
+DTA574	FYWH	FNBJ	0		1
+DTA575	FNLU	FAOR	0		1
+DTA576	FAOR	FNBJ	0		1
+DTA577	FNBJ	FAOR	0		1
+DTA578	FAOR	FNBJ	0		1
+DTA579	FNBJ	FACT	0		1
+DTA58	FAOR	FNBJ	0		1
+DTA580	FACT	FNBJ	0		1
+DTA581	FNBJ	FQMA	0		1
+DTA582	FQMA	FNBJ	0		1
+DTA583	FNLU	FACT	0		1
+DTA584	FACT	FNBJ	0		1
+DTA585	FNBJ	FQMA	0		1
+DTA590	FNBJ	HKJK	0		1
+DTA592	FNBJ	HKJK	0		1
+DTA593	HKJK	FNBJ	0		1
+DTA650	FNLU	LPPT	0		1
+DTA651	LPPT	FNBJ	0		1
+DTA652	FNBJ	LPPT	0		1
+DTA653	LPPT	FNLU	0		1
+DTA654	FNLU	LPPR	0		1
+DTA655	LPPR	FNLU	0		1
+DTA670	FNLU	LPPR	0		1
+DTA671	LPPR	FNLU	0		1
+DTA681	LEMD	FNLU	0		1
+DTA692	FNBJ	ZGGG	0		1
+DTA693	ZGGG	FNBJ	0		1
+DTA702	FNLU	MUHA	0		1
+DTA741	FNLU	SBGL	0		1
+DTA742	SBGR	FNLU	0		1
+DTA745	FNLU	SBGR	0		1
+DTA746	FHAW	SBGL	0		1
+DTA747	FNBJ	SBGR	0		1
+DTA748	SBGR	FNLU	0		1

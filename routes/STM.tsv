@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+EETN	TLL	59.4132	24.8326	EE	Tallinn	Lennart Meri Tallinn Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+
+flight	from	to	days	last	listed
+STM3461	EETN	LTAI	3	2026-10-31	1
+STM3462	LTAI	EETN	4	2026-10-31	1

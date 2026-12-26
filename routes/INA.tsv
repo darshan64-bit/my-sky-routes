@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+OIBK	KIH	26.5254	53.9805	IR	Kish Island	Kish International Airport
+OIII	THR	35.6892	51.3144	IR	Tehran	Mehrabad International Airport
+OIKB	BND	27.2183	56.3778	IR	Bandar Abbas	Bandar Abbas International Airport
+RPLL	MNL	14.5086	121.0200	PH	Manila	Ninoy Aquino International Airport
+ZGSZ	SZX	22.6395	113.8033	CN	Shenzhen	Shenzhen Bao'an International Airport
+
+flight	from	to	days	last	listed
+INA1	RPLL	ZGSZ	1	2026-11-18	0
+INA6725	OIBK	OIII	0		1
+INA6730	OIII	OIKB	0		1

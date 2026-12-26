@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+HSNN	UYL	12.0535	24.9562	SD	Nyala	Nyala Airport
+HSPN	PZU	19.4346	37.2341	SD	Port Sudan	Port Sudan New International Airport
+HSSK	KRT	15.5895	32.5532	SD	Khartoum	Khartoum International Airport
+
+flight	from	to	days	last	listed
+TRQ200	HSSK	HSPN	0		1
+TRQ431	HSNN	HSSK	0		1

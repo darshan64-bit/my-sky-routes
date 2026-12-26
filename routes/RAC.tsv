@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+LBSF	SOF	42.6964	23.4177	BG	Sofia	Sofia Airport
+LDZA	ZAG	45.7429	16.0688	HR	Zagreb	Zagreb Franjo Tuđman International Airport
+LQSA	SJJ	43.8246	18.3315	BA	Sarajevo	Sarajevo International Airport
+
+flight	from	to	days	last	listed
+RAC700P	LDZA	LBSF	1	2026-11-20	0
+RAC800P	LBSF	LDZA	1	2026-11-22	0
+RAC9002	LDZA	LQSA	0		1

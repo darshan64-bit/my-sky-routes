@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+DNAA	ABV	9.0068	7.2632	NG	Abuja	Nnamdi Azikiwe International Airport
+DNAK	AKR	7.2467	5.3010	NG	Akure	Akure Airport
+DNIL	ILR	8.4402	4.4939	NG	Ilorin	General Tunde Idiagbon International Airport
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+DNMN	MXJ	9.6522	6.4623	NG	Minna	Minna Airport
+
+flight	from	to	days	last	listed
+OLA1181	DNIL	DNAA	0		1
+OLA1187	DNMM	DNIL	0		1
+OLA1191	DNMM	DNAA	0		1
+OLA1198	DNAA	DNAK	0		1
+OLA1199	DNAK	DNAA	0		1
+OLA1203	DNMN	DNAA	0		1

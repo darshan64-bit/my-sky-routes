@@ -1,0 +1,22 @@
+airport	iata	latitude	longitude	country	city	name
+KFLG	FLG	35.1398	-111.6698	US	Flagstaff	Flagstaff Pulliam Airport
+KIWA	AZA	33.3078	-111.6550	US	Phoenix	Mesa Gateway Airport
+KPHX	PHX	33.4353	-112.0059	US	Phoenix	Phoenix Sky Harbor International Airport
+KPRC	PRC	34.6535	-112.4199	US	Prescott	Prescott Regional Airport - Ernest A. Love Field
+KSAN	SAN	32.7336	-117.1900	US	San Diego	San Diego International Airport
+KSBP	SBP	35.2368	-120.6420	US	San Luis Obispo	San Luis County Regional Airport
+LBWN	VAR	43.2321	27.8251	BG	Varna	Varna Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+
+flight	from	to	days	last	listed
+FWA1	KFLG	KPHX	1	2026-11-23	0
+FWA1	KFLG	KSAN	2	2026-10-18	0
+FWA1	KFLG	KSBP	1	2026-11-07	0
+FWA1	KPHX	KFLG	1	2026-11-23	0
+FWA1	KSAN	KFLG	1	2026-10-18	0
+FWA1	KSBP	KFLG	1	2026-11-08	0
+FWA5	KFLG	KIWA	2	2026-12-15	0
+FWA5	KFLG	KPRC	2	2026-11-12	0
+FWA5	KIWA	KFLG	2	2026-12-16	0
+FWA5	KPRC	KFLG	2	2026-11-12	0
+FWA9504	LBWN	UUWW	0		1

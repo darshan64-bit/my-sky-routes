@@ -1,0 +1,38 @@
+airport	iata	latitude	longitude	country	city	name
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+LFSB	BSL	47.6007	7.5211	FR	Saint-Louis	EuroAirport Basel–Mulhouse–Freiburg
+MMMX	MEX	19.4358	-99.0703	MX	Mexico City	Mexico City Benito Juárez International Airport
+SBEG	MAO	-3.0386	-60.0497	BR	Manaus	Eduardo Gomes International Airport
+SBFZ	FOR	-3.7758	-38.5322	BR	Fortaleza	Pinto Martins International Airport
+SBKP	VCP	-23.0074	-47.1345	BR	Campinas	Viracopos International Airport
+SCDA	IQQ	-20.5363	-70.1814	CL	Iquique	Diego Aracena International Airport
+SCEL	SCL	-33.3930	-70.7858	CL	Santiago	Comodoro Arturo Merino Benítez International Airport
+SELT	LTX	-0.9068	-78.6158	EC	Latacunga	Cotopaxi International Airport
+SEQM	UIO	-0.1254	-78.3543	EC	Quito	Mariscal Sucre International Airport
+SGES	AGT	-25.4572	-54.8395	PY	Ciudad del Este	Guaraní International Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SUMU	MVD	-34.8356	-56.0265	UY	Montevideo	Carrasco General Cesáreo L. Berisso International Airport
+SVMG	PMV	10.9126	-63.9666	VE	Isla Margarita	Del Caribe Santiago Mariño International Airport
+
+flight	from	to	days	last	listed
+CWC403	KMIA	SBEG	0		1
+CWC405	SBKP	SPJC	0		1
+CWC406	SEQM	KMIA	0		1
+CWC410	SKBO	KMIA	0		1
+CWC422	SBKP	SCEL	0		1
+CWC425	SBKP	SUMU	0		1
+CWC426	SBKP	SCDA	0		1
+CWC428	SCEL	KMIA	0		1
+CWC430	SPJC	KMIA	0		1
+CWC432	SCEL	KMIA	0		1
+CWC452	SPJC	KMIA	0		1
+CWC4851	MMMX	KMIA	0		1
+CWC4852	KMIA	EHAM	0		1
+CWC4852	SELT	KMIA	0		1
+CWC4853	EHAM	SBFZ	0		1
+CWC4854	KMIA	EHAM	0		1
+CWC4855	EHAM	LFSB	0		1
+CWC4856	SVMG	EHAM	0		1
+CWC541	KMIA	SGES	0		1

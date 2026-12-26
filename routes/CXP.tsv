@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+KBWI	BWI	39.1754	-76.6683	US	Baltimore	Baltimore/Washington International Thurgood Marshall Airport
+KHPN	HPN	41.0670	-73.7076	US	White Plains	Westchester County Airport
+KMOB	MOB	30.6912	-88.2428	US	Mobile	Mobile Regional Airport
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+
+flight	from	to	days	last	listed
+CXP254	KBWI	MDPC	0		1
+CXP602	KMOB	KHPN	0		1

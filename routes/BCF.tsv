@@ -1,0 +1,66 @@
+airport	iata	latitude	longitude	country	city	name
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGHL		51.1874	-1.0317	GB	Lasham	Lasham Airfield
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EGMC	SEN	51.5706	0.6936	GB	Southend	London Southend Airport
+EGPD	ABZ	57.2019	-2.1978	GB	Aberdeen	Aberdeen International Airport
+EGPF	GLA	55.8719	-4.4331	GB	Glasgow	Glasgow Airport
+EGPH	EDI	55.9501	-3.3723	GB	Edinburgh	Edinburgh Airport
+EGVN	BZZ	51.7500	-1.5836	GB	Brize Norton	RAF Brize Norton
+FHAW	ASI	-7.9702	-14.3927	SH	Ascension Island	RAF Ascension Island
+GCLP	LPA	27.9319	-15.3866	ES	Gran Canaria Island	Gran Canaria Airport
+GCRR	ACE	28.9455	-13.6052	ES	Lanzarote Island	César Manrique-Lanzarote Airport
+GCTS	TFS	28.0445	-16.5725	ES	Tenerife Island	Tenerife Sur Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+LCPH	PFO	34.7180	32.4857	CY	Paphos	Paphos International Airport
+LEAL	ALC	38.2822	-0.5582	ES	Alicante	Alicante-Elche Miguel Hernández Airport
+LEMG	AGP	36.6749	-4.4991	ES	Málaga	Málaga-Costa del Sol Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LPFR	FAO	37.0159	-7.9709	PT	Faro	Faro - Gago Coutinho International Airport
+LPMA	FNC	32.6978	-16.7746	PT	Funchal	Cristiano Ronaldo International Airport
+
+flight	from	to	days	last	listed
+BCF111	EGPF	LEMG	0		1
+BCF112	LEMG	EGPF	0		1
+BCF125	EGPF	LEAL	0		1
+BCF126	LEAL	EGPF	0		1
+BCF214P	EGPF	EGKK	0		1
+BCF216P	EGKK	EGCC	0		1
+BCF237	EGPF	LCPH	0		1
+BCF238	LCPH	EGPF	0		1
+BCF323	EGPH	LEAL	0		1
+BCF324	LEAL	EGPH	0		1
+BCF427	EGPF	LEPA	0		1
+BCF428	LEPA	EGPF	0		1
+BCF471	EGPH	LEMG	0		1
+BCF472	LEMG	EGPH	0		1
+BCF505	EGPH	LPFR	0		1
+BCF506	LPFR	EGPH	0		1
+BCF509	EGPH	LPMA	0		1
+BCF510	LPMA	EGPH	0		1
+BCF541	EGPH	GCTS	0		1
+BCF552	GCRR	EGPH	0		1
+BCF561	EGPH	GCLP	0		1
+BCF562	GCLP	EGPH	0		1
+BCF571	EGPH	HESH	0		1
+BCF572	HESH	EGPH	0		1
+BCF662	GCTS	EGPF	0		1
+BCF705	EGPF	HEGN	0		1
+BCF706	HEGN	EGPF	0		1
+BCF7212	EGKK	HESH	0		1
+BCF7213	HESH	EGKK	0		1
+BCF7214	EGKK	HEGN	0		1
+BCF7215	HEGN	EGKK	0		1
+BCF7216	EGCC	HESH	0		1
+BCF7217	HESH	EGCC	0		1
+BCF7218	EGCC	HEGN	0		1
+BCF7219	HEGN	EGCC	0		1
+BCF737P	EGPH	EGMC	0		1
+BCF738P	EGPH	EGHL	0		1
+BCF761	EGPH	LCPH	0		1
+BCF762	LCPH	EGPH	0		1
+BCF8510	EGVN	FHAW	0		1
+BCF8511	FHAW	EGVN	0		1
+BCF91	EGPD	GCTS	0		1
+BCF92	GCTS	EGPD	0		1

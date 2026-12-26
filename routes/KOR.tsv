@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+UHWW	VVO	43.3963	132.1482	RU	Vladivostok	Vladivostok International Airport
+ZBAA	PEK	40.0773	116.5967	CN	Beijing	Beijing Capital International Airport
+ZKPY	FNJ	39.2241	125.6700	KP	Pyongyang	Pyongyang Sunan International Airport
+
+flight	from	to	days	last	listed
+KOR151	ZKPY	ZBAA	0		1
+KOR152	ZBAA	ZKPY	0		1
+KOR251	ZKPY	ZBAA	0		1
+KOR252	ZBAA	ZKPY	0		1
+KOR272	UHWW	ZKPY	0		1

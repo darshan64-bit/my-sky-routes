@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+ZMCK	UBN	47.6469	106.8198	MN	Ulaanbaatar	Ulaanbaatar Chinggis Khaan International Airport
+
+flight	from	to	days	last	listed
+EZA714	ZMCK	LKPR	0		1
+EZA715	LKPR	ZMCK	0		1

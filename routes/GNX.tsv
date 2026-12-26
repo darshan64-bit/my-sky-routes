@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+EPWA	WAW	52.1657	20.9671	PL	Warsaw	Warsaw Chopin Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+UMMS	MSQ	53.8881	28.0400	BY	Minsk	Minsk National Airport
+
+flight	from	to	days	last	listed
+GNX5359	UMMS	EPWA	0		1
+GNX5360	EPWA	UMMS	0		1
+GNX9559	ULLI	EFHK	0		1

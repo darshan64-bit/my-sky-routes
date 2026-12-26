@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+SBBV	BVB	2.8462	-60.6906	BR	Boa Vista	Atlas Brasil Cantanhede International Airport
+SBEG	MAO	-3.0386	-60.0497	BR	Manaus	Eduardo Gomes International Airport
+
+flight	from	to	days	last	listed
+MEL6846	SBEG	SBBV	0		1
+MEL6847	SBBV	SBEG	0		1

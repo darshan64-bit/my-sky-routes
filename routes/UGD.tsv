@@ -1,0 +1,73 @@
+airport	iata	latitude	longitude	country	city	name
+DNAA	ABV	9.0068	7.2632	NG	Abuja	Nnamdi Azikiwe International Airport
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+FLKK	LUN	-15.3308	28.4527	ZM	Lusaka	Kenneth Kaunda International Airport
+FVRG	HRE	-17.9318	31.0928	ZW	Harare	Robert Gabriel Mugabe International Airport
+FZAA	FIH	-4.3857	15.4446	CD	Kinshasa	Ndjili International Airport
+HBBA	BJM	-3.3240	29.3185	BI	Bujumbura	Bujumbura Melchior Ndadaye International Airport
+HCMM	MGQ	2.0144	45.3047	SO	Mogadishu	Aden Adde International Airport
+HJJJ	JUB	4.8720	31.6011	SS	Juba	Juba International Airport
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+HKMO	MBA	-4.0348	39.5942	KE	Mombasa	Moi International Airport
+HTDA	DAR	-6.8735	39.2073	TZ	Dar es Salaam	Julius Nyerere International Airport
+HTKJ	JRO	-3.4270	37.0735	TZ	Arusha	Kilimanjaro International Airport
+HTZA	ZNZ	-6.2220	39.2249	TZ	Kiembi Samaki	Abeid Amani Karume International Airport
+HUEN	EBB	0.0424	32.4435	UG	Kampala	Entebbe International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+VABB	BOM	19.0887	72.8679	IN	Mumbai	Chhatrapati Shivaji Maharaj International Airport
+
+flight	from	to	days	last	listed
+UGD110	HUEN	EGKK	0		1
+UGD111	EGKK	HUEN	0		1
+UGD120	HUEN	HJJJ	0		1
+UGD121	HJJJ	HUEN	0		1
+UGD122	HUEN	HJJJ	0		1
+UGD123	HJJJ	HUEN	0		1
+UGD200	HUEN	HKJK	0		1
+UGD201	HKJK	HUEN	0		1
+UGD202	HUEN	HKJK	0		1
+UGD203	HKJK	HUEN	0		1
+UGD204	HUEN	HKJK	0		1
+UGD205	HKJK	HUEN	0		1
+UGD206	HUEN	HKJK	0		1
+UGD207	HKJK	HUEN	0		1
+UGD208	HUEN	HKJK	0		1
+UGD209	HKJK	HUEN	0		1
+UGD320	HUEN	HTDA	0		1
+UGD321	HTDA	HUEN	0		1
+UGD322	HUEN	HTDA	0		1
+UGD323	HTDA	HUEN	0		1
+UGD334	HTKJ	HUEN	0		1
+UGD334	HTZA	HTKJ	0		1
+UGD334	HUEN	HTZA	0		1
+UGD335	HTDA	HTKJ	0		1
+UGD335	HTKJ	HUEN	0		1
+UGD342	HUEN	HKMO	0		1
+UGD343	HKMO	HUEN	0		1
+UGD360	HUEN	HBBA	0		1
+UGD361	HBBA	HUEN	0		1
+UGD430	HUEN	VABB	0		1
+UGD431	VABB	HUEN	0		1
+UGD444	HUEN	OMDB	0		1
+UGD445	OMDB	HUEN	0		1
+UGD446	HUEN	OMDB	0		1
+UGD520	HUEN	HCMM	0		1
+UGD521	HCMM	HUEN	0		1
+UGD710	HUEN	FAOR	0		1
+UGD711	FAOR	HUEN	0		1
+UGD712	HUEN	FAOR	0		1
+UGD713	FAOR	HUEN	0		1
+UGD720	FLKK	FVRG	0		1
+UGD720	FVRG	HUEN	0		1
+UGD720	HUEN	FLKK	0		1
+UGD722	FLKK	HUEN	0		1
+UGD722	FVRG	FLKK	0		1
+UGD722	HUEN	FVRG	0		1
+UGD880	HUEN	FZAA	0		1
+UGD881	FZAA	HUEN	0		1
+UGD900	DNAA	HUEN	0		1
+UGD900	DNMM	DNAA	0		1
+UGD900	HUEN	DNMM	0		1
+UGD901	DNMM	HUEN	0		1

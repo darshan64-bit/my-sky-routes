@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+EGKB	BQH	51.3308	0.0325	GB	London	London Biggin Hill Airport
+ENGM	OSL	60.1939	11.1004	NO	Oslo	Oslo-Gardermoen International Airport
+KTEB	TEB	40.8501	-74.0608	US	Teterboro	Teterboro Airport
+
+flight	from	to	days	last	listed
+KGZ12JT	KTEB	CYYZ	0		1
+KGZ62GX	ENGM	EGKB	0		1

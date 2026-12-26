@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+UATE	SCO	43.8601	51.0909	KZ	Aktau	Aktau International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+
+flight	from	to	days	last	listed
+HYY133	UDYZ	UUWW	0		1
+HYY134	UUWW	UDYZ	0		1
+HYY135	UDYZ	UUWW	0		1
+HYY136	UGTB	UDYZ	1	2026-11-25	0
+HYY136	UUWW	UDYZ	0		1
+HYY137	UDYZ	UUWW	0		1
+HYY138	UGTB	UDYZ	1	2026-11-25	0
+HYY138	UUWW	UDYZ	0		1
+HYY141	UDYZ	UATE	1	2026-11-20	0
+HYY142	UATE	UDYZ	2	2026-11-13	0

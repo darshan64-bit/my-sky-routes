@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+
+flight	from	to	days	last	listed
+TMA137	HECA	LFPG	0		1
+TMA138	LFPG	OLBA	0		1
+TMA167	OLBA	EHAM	0		1
+TMA177	OLBA	LFPG	0		1
+TMA178	LFPG	OLBA	0		1

@@ -1,0 +1,39 @@
+airport	iata	latitude	longitude	country	city	name
+RKJB	MWX	34.9914	126.3828	KR	Muan	Muan International Airport
+RKPK	PUS	35.1795	128.9380	KR	Busan	Gimhae International Airport
+RKSI	ICN	37.4691	126.4510	KR	Seoul	Incheon International Airport
+RPLC	CRK	15.1860	120.5600	PH	Angeles City	Clark International Airport / Clark Air Base
+RPLL	MNL	14.5086	121.0200	PH	Manila	Ninoy Aquino International Airport
+RPMD	DVO	7.1255	125.6460	PH	Davao City	Francisco Bangoy International Airport
+RPMR	GES	6.0572	125.0962	PH	General Santos	General Santos International Airport
+RPSP	TAG	9.5730	123.7701	PH	Panglao	Bohol-Panglao International Airport
+RPVB	BCD	10.7762	123.0189	PH	Bacolod City	Bacolod-Silay International Airport
+RPVK	KLO	11.6794	122.3760	PH	Kalibo	Kalibo International Airport
+RPVM	CEB	10.3093	123.9797	PH	Lapu-Lapu City	Mactan Cebu International Airport
+ZHCC	CGO	34.5265	113.8492	CN	Zhengzhou	Zhengzhou Xinzheng International Airport
+ZUUU	CTU	30.5583	103.9460	CN	Chengdu	Chengdu Shuangliu International Airport
+
+flight	from	to	days	last	listed
+AAV312	RPMD	RPLL	0		1
+AAV313	RPLL	RPMD	0		1
+AAV3302	RPSP	RPVM	0		1
+AAV351	RPLL	RPMR	0		1
+AAV503	RPVM	RPVB	0		1
+AAV504	RPVB	RPVM	0		1
+AAV600	RPVM	RKSI	0		1
+AAV601	RKSI	RPVM	0		1
+AAV700	RPVK	RKSI	0		1
+AAV701	RKSI	RPVK	0		1
+AAV704	RPVK	RKSI	0		1
+AAV705	RKSI	RPVK	0		1
+AAV706	RPVK	RKPK	0		1
+AAV707	RKPK	RPVK	0		1
+AAV708	RPVK	RKJB	0		1
+AAV709	RKJB	RPVK	0		1
+AAV770	RPLC	RKSI	0		1
+AAV771	RKSI	RPLC	0		1
+AAV779	RKJB	RPLC	0		1
+AAV824	RPVM	ZUUU	0		1
+AAV825	ZUUU	RPSP	0		1
+AAV830	RPVK	ZHCC	0		1
+AAV831	ZHCC	RPVK	0		1

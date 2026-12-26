@@ -1,0 +1,31 @@
+airport	iata	latitude	longitude	country	city	name
+SABE	AEP	-34.5594	-58.4155	AR	Buenos Aires	Aeroparque Jorge Newbery
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SBPA	POA	-29.9940	-51.1675	BR	Porto Alegre	Porto Alegre-Salgado Filho International Airport
+SCDA	IQQ	-20.5363	-70.1814	CL	Iquique	Diego Aracena International Airport
+SGAS	ASU	-25.2402	-57.5192	PY	Asunción	Silvio Pettirossi International Airport
+SGES	AGT	-25.4572	-54.8395	PY	Ciudad del Este	Guaraní International Airport
+SULS	PDP	-34.8551	-55.0943	UY	Punta del Este	Capitan Corbeta CA Curbelo International Airport
+SUMU	MVD	-34.8356	-56.0265	UY	Montevideo	Carrasco General Cesáreo L. Berisso International Airport
+
+flight	from	to	days	last	listed
+AZP2847	SUMU	SGAS	0		1
+AZP800	SGAS	SGES	0		1
+AZP801	SGES	SGAS	0		1
+AZP811	SABE	SGAS	0		1
+AZP812	SGAS	SABE	0		1
+AZP818	SGAS	SAEZ	0		1
+AZP819	SABE	SGAS	0		1
+AZP821	SABE	SGAS	0		1
+AZP836	SGAS	SBGR	0		1
+AZP840	SGAS	SUMU	0		1
+AZP841	SGAS	SUMU	0		1
+AZP842	SGAS	SUMU	0		1
+AZP845	SUMU	SGAS	0		1
+AZP848	SUMU	SGAS	0		1
+AZP850	SGAS	SCDA	0		1
+AZP851	SCDA	SGAS	0		1
+AZP888	SGAS	SBPA	0		1
+AZP892	SGAS	SULS	0		1
+AZP893	SULS	SGAS	0		1

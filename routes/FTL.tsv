@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+EFTP	TMP	61.4141	23.6044	FI	Tampere / Pirkkala	Tampere-Pirkkala Airport
+ESMS	MMX	55.5356	13.3763	SE	Malmö	Malmö Sturup Airport
+ESSA	ARN	59.6485	17.9288	SE	Stockholm	Stockholm-Arlanda Airport
+
+flight	from	to	days	last	listed
+FTL322	ESSA	EFTP	0		1
+FTL323	EFTP	ESMS	0		1

@@ -1,0 +1,22 @@
+airport	iata	latitude	longitude	country	city	name
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OIII	THR	35.6892	51.3144	IR	Tehran	Mehrabad International Airport
+OIKQ	GSM	26.7546	55.9024	IR	Dayrestan	Qeshm International Airport
+OIMM	MHD	36.2348	59.6429	IR	Mashhad	Mashhad International Airport
+OISS	SYZ	29.5392	52.5898	IR	Shiraz	Shiraz Shahid Dastghaib International Airport
+OOMS	MCT	23.6002	58.2853	OM	Muscat	Muscat International Airport
+OPLA	LHE	31.5216	74.4036	PK	Lahore	Allama Iqbal International Airport
+
+flight	from	to	days	last	listed
+TBN6228	OIKQ	OIII	0		1
+TBN6251	OIMM	OIII	0		1
+TBN6281	OIII	OISS	0		1
+TBN6282	OISS	OIII	0		1
+TBN7207	OIMM	OPLA	0		1
+TBN7208	OPLA	OIMM	0		1
+TBN7217	OISS	OOMS	0		1
+TBN7219	OISS	OOMS	0		1
+TBN7271	OIIE	LTFM	0		1
+TBN7272	LTFM	OIIE	0		1
+TBN7282	LTFM	OIIE	0		1

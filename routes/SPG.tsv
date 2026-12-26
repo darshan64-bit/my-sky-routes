@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+LFPB	LBG	48.9623	2.4365	FR	Paris	Paris-Le Bourget International Airport
+LFRK	CFR	49.1768	-0.4549	FR	Caen/Carpiquet	Caen Carpiquet airport
+LIEO	OLB	40.8990	9.5185	IT	Olbia	Olbia Costa Smeralda Airport
+LSGG	GVA	46.2381	6.1090	CH	Geneva	Geneva International Airport
+
+flight	from	to	days	last	listed
+SPG474	EDDF	LFRK	0		1
+SPG474	LFPB	EDDF	0		1
+SPG629	LSGG	LIEO	0		1

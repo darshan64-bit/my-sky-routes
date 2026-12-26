@@ -1,0 +1,23 @@
+airport	iata	latitude	longitude	country	city	name
+MDSD	SDQ	18.4297	-69.6689	DO	Santo Domingo	Las Américas International Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SVBC	BLA	10.1111	-64.6922	VE	Barcelona	General José Antonio Anzoategui International Airport
+SVMG	PMV	10.9126	-63.9666	VE	Isla Margarita	Del Caribe Santiago Mariño International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+SVPR	PZO	8.2885	-62.7604	VE	Puerto Ordaz-Ciudad Guayana	General Manuel Carlos Piar International Airport
+SVVA	VLN	10.1497	-67.9284	VE	Valencia	Arturo Michelena International Airport
+
+flight	from	to	days	last	listed
+VTU611	SVMG	SVVA	0		1
+VTU6310	SVVA	SVPR	0		1
+VTU6311	SVPR	SVVA	0		1
+VTU6780	SVBC	SVPR	0		1
+VTU6781	SVPR	SVBC	0		1
+VTU866	SVVA	MDSD	0		1
+VTU867	MDSD	SVVA	0		1
+VTU880	SVVA	SKBO	0		1
+VTU8800	SVVA	SKBO	0		1
+VTU8801	SKBO	SVVA	0		1
+VTU881	SKBO	SVVA	0		1
+VTU8820	SVMI	SKBO	0		1
+VTU8821	SKBO	SVMI	0		1

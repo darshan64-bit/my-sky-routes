@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EGLC	LCY	51.5053	0.0553	GB	London	London City Airport
+EGNS	IOM	54.0831	-4.6239	IM	Castletown	Isle of Man Airport
+
+flight	from	to	days	last	listed
+CFF93V	EGNS	EGLC	0		1

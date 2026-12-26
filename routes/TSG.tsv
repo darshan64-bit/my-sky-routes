@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+DBBB	COO	6.3572	2.3843	BJ	Cotonou	Cotonou Cadjehoun International Airport
+FCPP	PNR	-4.8160	11.8866	CG	Pointe Noire	Antonio Agostinho-Neto International Airport
+
+flight	from	to	days	last	listed
+TSG556	FCPP	DBBB	0		1

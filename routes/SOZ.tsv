@@ -1,0 +1,18 @@
+airport	iata	latitude	longitude	country	city	name
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+OERK	RUH	24.9576	46.6988	SA	Riyadh	King Khalid International Airport
+UACC	NQZ	51.0270	71.4671	KZ	Astana	Nursultan Nazarbayev International Airport
+UHHH	KHV	48.5283	135.1886	RU	Khabarovsk	Khabarovsk Novy Airport
+UHSS	UUS	46.8855	142.7175	RU	Yuzhno-Sakhalinsk	Yuzhno-Sakhalinsk International Airport
+UHWW	VVO	43.3963	132.1482	RU	Vladivostok	Vladivostok International Airport
+UIII	IKT	52.2667	104.3956	RU	Irkutsk	Irkutsk International Airport
+UNNT	OVB	55.0198	82.6187	RU	Novosibirsk	Novosibirsk Tolmachevo Airport
+
+flight	from	to	days	last	listed
+SOZ2420	LTAI	UACC	0		1
+SOZ5610	UHHH	UHSS	0		1
+SOZ5642	UHWW	UHHH	0		1
+SOZ5643	UNNT	UHHH	0		1
+SOZ5652	UHHH	UIII	0		1
+SOZ7	OERK	EGLL	0		1

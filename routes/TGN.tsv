@@ -1,0 +1,51 @@
+airport	iata	latitude	longitude	country	city	name
+WAAA	UPG	-5.0755	119.5537	ID	Ujung Pandang-Celebes Island	Sultan Hasanuddin International Airport
+WAGG	PKY	-2.2271	113.9434	ID	Palangkaraya	Tjilik Riwut Airport
+WAGI	PKN	-2.7052	111.6730	ID	Pangkalanbun-Borneo Island	Iskandar Airport
+WALL	BPN	-1.2683	116.8945	ID	Kotamadya Balikpapan	Sultan Aji Muhammad Sulaiman Sepinggan International Airport
+WAMM	MDC	1.5486	124.9262	ID	Manado-Celebes Island	Sam Ratulangi International Airport
+WAOO	BDJ	-3.4401	114.7612	ID	Banjarmasin-Borneo Island	Syamsudin Noor International Airport
+WARR	SUB	-7.3798	112.7870	ID	Surabaya	Juanda International Airport
+WAWW	KDI	-4.0816	122.4180	ID	Kendari-Celebes Island	Haluoleo Airport
+WICA	KJT	-6.6474	108.1656	ID	Majalengka Regency	Kertajati International Airport
+WIDD	BTH	1.1210	104.1190	ID	Batam Island	Hang Nadim International Airport
+WIDN	TNJ	0.9240	104.5334	ID	Tanjung Pinang-Bintan Island	Raja Haji Fisabilillah International Airport
+WIHH	HLP	-6.2670	106.8903	ID	Jakarta	Halim Perdanakusuma International Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+WIKK	PGK	-2.1622	106.1390	ID	Pangkal Pinang	Depati Amir Airport
+WIKT	TJQ	-2.7441	107.7545	ID	Tanjung Pandan-Belitung Island	H A S Hanandjoeddin International Airport
+WIMM	KNO	3.6378	98.8706	ID	Kuala Namu	Kualanamu International Airport
+WIOO	PNK	-0.1523	109.4045	ID	Pontianak-Borneo Island	Supadio International Airport
+
+flight	from	to	days	last	listed
+TGN543	WICA	WIOO	0		1
+TGN701	WIHH	WIMM	0		1
+TGN702	WIMM	WIHH	0		1
+TGN711	WAGI	WARR	0		1
+TGN712	WARR	WAGI	0		1
+TGN713	WIHH	WAGG	0		1
+TGN714	WAGG	WIHH	0		1
+TGN715	WIHH	WIKK	0		1
+TGN715	WIKK	WIDN	0		1
+TGN717	WIHH	WIDN	0		1
+TGN718	WIDN	WIHH	0		1
+TGN720	WIDD	WIHH	0		1
+TGN721	WIHH	WAAA	0		1
+TGN7211	WAAA	WAMM	0		1
+TGN7211	WIHH	WAAA	0		1
+TGN7213	WIHH	WAWW	0		1
+TGN722	WAAA	WIHH	0		1
+TGN725	WIHH	WAOO	0		1
+TGN730	WAMM	WIHH	0		1
+TGN741	WIHH	WIOO	0		1
+TGN742	WIOO	WIHH	0		1
+TGN743	WIHH	WIOO	0		1
+TGN744	WIOO	WIHH	0		1
+TGN901	WIII	WIMM	0		1
+TGN903	WIII	WIMM	0		1
+TGN9172	WIDD	WIII	0		1
+TGN921	WIII	WAAA	0		1
+TGN923	WIII	WAAA	0		1
+TGN936	WIKT	WIII	0		1
+TGN959	WIII	WAMM	0		1
+TGN965	WIII	WALL	0		1

@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EFHK	HEL	60.3184	24.9633	FI	Helsinki	Helsinki Vantaa Airport
+ELLX	LUX	49.6268	6.2121	LU	Luxembourg	Luxembourg-Findel International Airport
+
+flight	from	to	days	last	listed
+GOT203	ELLX	EFHK	0		1

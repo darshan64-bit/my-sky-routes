@@ -1,0 +1,54 @@
+airport	iata	latitude	longitude	country	city	name
+RPLL	MNL	14.5086	121.0200	PH	Manila	Ninoy Aquino International Airport
+VOMM	MAA	12.9900	80.1693	IN	Chennai	Chennai International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+VVTS	SGN	10.8188	106.6520	VN	Ho Chi Minh City	Tan Son Nhat International Airport
+WAHS	SRG	-6.9707	110.3732	ID	Semarang-Java Island	Jenderal Ahmad Yani Airport
+WAJJ	DJJ	-2.5796	140.5199	ID	Jayapura-Papua Island	Dortheys Hiyo Eluay International Airport
+WALL	BPN	-1.2683	116.8945	ID	Kotamadya Balikpapan	Sultan Aji Muhammad Sulaiman Sepinggan International Airport
+WAOO	BDJ	-3.4401	114.7612	ID	Banjarmasin-Borneo Island	Syamsudin Noor International Airport
+WAPP	AMQ	-3.7103	128.0890	ID	Ambon	Pattimura International Airport
+WIDD	BTH	1.1210	104.1190	ID	Batam Island	Hang Nadim International Airport
+WIDN	TNJ	0.9240	104.5334	ID	Tanjung Pinang-Bintan Island	Raja Haji Fisabilillah International Airport
+WIHH	HLP	-6.2670	106.8903	ID	Jakarta	Halim Perdanakusuma International Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+WIMM	KNO	3.6378	98.8706	ID	Kuala Namu	Kualanamu International Airport
+WIOO	PNK	-0.1523	109.4045	ID	Pontianak-Borneo Island	Supadio International Airport
+WMKJ	JHB	1.6413	103.6700	MY	Senai	Senai International Airport
+WSSS	SIN	1.3502	103.9940	SG	Singapore	Singapore Changi Airport
+
+flight	from	to	days	last	listed
+TMG111	WAJJ	WIII	0		1
+TMG152	WIMM	WIII	0		1
+TMG19	WSSS	WIHH	0		1
+TMG207	WIII	WAPP	0		1
+TMG21	WSSS	WIII	0		1
+TMG30	WALL	WIHH	0		1
+TMG300	WIII	WSSS	0		1
+TMG306	WIII	WSSS	0		1
+TMG31	WIII	WIDD	0		1
+TMG32	WIDD	WIII	0		1
+TMG500	WALL	WIDD	0		1
+TMG501	WSSS	VVTS	0		1
+TMG504	VVTS	WIII	0		1
+TMG505	VTBS	WIII	0		1
+TMG51	WIII	WIMM	0		1
+TMG53	WIII	WIDN	0		1
+TMG536	WIDD	WAHS	0		1
+TMG561	WSSS	WAHS	0		1
+TMG62	WALL	WIII	0		1
+TMG65	WIHH	WALL	0		1
+TMG69	WIHH	WALL	0		1
+TMG701	WIHH	WIMM	0		1
+TMG702	WIMM	WIDD	0		1
+TMG703	WIDD	WIHH	0		1
+TMG718	VTBS	WIII	0		1
+TMG72	WALL	WIII	0		1
+TMG726	WAOO	WIOO	0		1
+TMG832	VTBS	WIII	0		1
+TMG901	VOMM	WSSS	0		1
+TMG906	WIII	RPLL	0		1
+TMG908	WIII	RPLL	0		1
+TMG911	WMKJ	VTBS	0		1
+TMG912	VTBS	WIII	0		1
+TMG913	VTBS	WIII	0		1

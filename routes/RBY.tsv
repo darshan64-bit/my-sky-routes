@@ -1,0 +1,16 @@
+airport	iata	latitude	longitude	country	city	name
+KBOS	BOS	42.3620	-71.0079	US	Boston	Boston Logan International Airport
+KDJT	DJT	26.6832	-80.0956	US	West Palm Beach	President Donald J. Trump International Airport
+KEWR	EWR	40.6894	-74.1705	US	Newark	Newark Liberty International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KPHF	PHF	37.1319	-76.4930	US	Newport News	Newport News Williamsburg International Airport
+SYCJ	GEO	6.4985	-58.2541	GY	Georgetown	Cheddi Jagan International Airport
+
+flight	from	to	days	last	listed
+RBY103	KPHF	KEWR	0		1
+RBY104	KEWR	KPHF	0		1
+RBY250	KPHF	KEWR	0		1
+RBY251	KEWR	KPHF	0		1
+RBY302	KDJT	KPHF	0		1
+RBY351	KBOS	KPHF	0		1
+RBY505	KJFK	SYCJ	0		1

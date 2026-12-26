@@ -1,0 +1,28 @@
+airport	iata	latitude	longitude	country	city	name
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+ESGG	GOT	57.6628	12.2798	SE	Gothenburg	Göteborg Landvetter Airport
+ESMS	MMX	55.5356	13.3763	SE	Malmö	Malmö Sturup Airport
+ESNU	UME	63.7918	20.2828	SE	Umeå	Umeå Airport
+ESSA	ARN	59.6485	17.9288	SE	Stockholm	Stockholm-Arlanda Airport
+LFBP	PUF	43.3800	-0.4186	FR	Pau/Pyrénées (Uzein)	Pau Pyrénées Airport
+LFLA	AUF	47.8502	3.4971	FR	Auxerre/Branches	Auxerre Branches airport
+LFLY	LYN	45.7279	4.9440	FR	Lyon	Lyon Bron Airport
+LFMN	NCE	43.6584	7.2159	FR	Nice	Nice-Côte d'Azur Airport
+LFST	SXB	48.5383	7.6282	FR	Strasbourg	Strasbourg Airport
+LIME	BGY	45.6694	9.7089	IT	Bergamo	Il Caravaggio International Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+
+flight	from	to	days	last	listed
+JUP111	EDDF	EGBB	5	2026-11-20	1
+JUP112	EGBB	EDDF	6	2026-11-12	1
+JUP20	ESMS	ESSA	0		1
+JUP40	ESGG	ESSA	0		1
+JUP401	LFLA	LFMN	1	2026-11-20	0
+JUP401	LFLA	LFST	1	2026-10-31	0
+JUP401	LFLY	LFBP	1	2026-10-23	0
+JUP401	LIRF	LIME	1	2026-10-24	0
+JUP402	LFBP	LFLY	1	2026-10-23	0
+JUP402	LIME	LIRF	1	2026-10-25	0
+JUP91	ESNU	ESSA	0		1
+JUP92	ESSA	ESNU	0		1

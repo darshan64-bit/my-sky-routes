@@ -1,0 +1,44 @@
+airport	iata	latitude	longitude	country	city	name
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OIBK	KIH	26.5254	53.9805	IR	Kish Island	Kish International Airport
+OIBP	PGU	27.3796	52.7377	IR	Assaluyeh	Persian Gulf International Airport
+OIFM	IFN	32.7551	51.8839	IR	Isfahan	Isfahan Shahid Beheshti International Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OIII	THR	35.6892	51.3144	IR	Tehran	Mehrabad International Airport
+OIKB	BND	27.2183	56.3778	IR	Bandar Abbas	Bandar Abbas International Airport
+OIKQ	GSM	26.7546	55.9024	IR	Dayrestan	Qeshm International Airport
+OIMM	MHD	36.2348	59.6429	IR	Mashhad	Mashhad International Airport
+OING	GBT	36.9094	54.4013	IR	Gorgan	Gorgan Airport
+OITT	TBZ	38.1339	46.2350	IR	Tabriz	Tabriz International Airport
+OIZC	ZBR	25.4432	60.3822	IR	Chabahar	Chabahar Konarak International Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+ORNI	NJF	31.9911	44.4050	IQ	Najaf	Al Najaf International Airport
+
+flight	from	to	days	last	listed
+MRJ2814	OIII	OIZC	0		1
+MRJ2815	OIZC	OIII	0		1
+MRJ2816	OIII	OIBP	0		1
+MRJ2817	OIBP	OIII	0		1
+MRJ2818	OIII	OIBK	0		1
+MRJ2819	OIBK	OIII	0		1
+MRJ2820	OIII	OIBK	0		1
+MRJ2821	OIBK	OIII	0		1
+MRJ2835	OIKB	OIII	0		1
+MRJ2844	OIII	OIKQ	0		1
+MRJ2845	OIKQ	OIII	0		1
+MRJ2852	OIBK	OIMM	0		1
+MRJ4800	ORNI	OIMM	0		1
+MRJ4802	ORNI	OIIE	0		1
+MRJ4804	LTFM	OIII	0		1
+MRJ4805	OIIE	LTFM	0		1
+MRJ4806	LTFM	OIIE	0		1
+MRJ4807	OIIE	LTFM	0		1
+MRJ4816	LTFM	OITT	0		1
+MRJ4817	OITT	LTFM	0		1
+MRJ4821	OIIE	LTFM	0		1
+MRJ4836	ORNI	OIFM	0		1
+MRJ4837	OIFM	ORNI	0		1
+MRJ4850	OLBA	OIIE	0		1
+MRJ4853	OIMM	OLBA	0		1
+MRJ4869	OIFM	LTFM	0		1
+MRJ4872	LTFM	OING	0		1

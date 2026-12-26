@@ -1,0 +1,14 @@
+airport	iata	latitude	longitude	country	city	name
+EBOS	OST	51.1998	2.8747	BE	Ostend	Ostend-Bruges International Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+OMRK	RKT	25.6135	55.9388	AE	Ras Al Khaimah	Ras Al Khaimah International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+
+flight	from	to	days	last	listed
+RMX2903	OMDW	OMRK	3	2026-11-22	0
+RMX5301	LFPG	EBOS	1	2026-10-21	0
+RMX7701	HECA	OMSJ	0		1
+RMX8005	EBOS	LTFM	1	2026-12-05	0

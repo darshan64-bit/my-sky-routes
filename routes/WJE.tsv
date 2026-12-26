@@ -1,0 +1,24 @@
+airport	iata	latitude	longitude	country	city	name
+CYDF	YDF	49.2082	-57.3961	CA	Deer Lake	Deer Lake Airport
+CYFC	YFC	45.8687	-66.5299	CA	Fredericton	Fredericton International Airport
+CYHZ	YHZ	44.8808	-63.5086	CA	Halifax	Halifax / Stanfield International Airport
+CYQB	YQB	46.7911	-71.3933	CA	Quebec	Quebec Jean Lesage International Airport
+CYQM	YQM	46.1132	-64.6772	CA	Moncton	Greater Moncton Roméo LeBlanc International Airport
+CYUL	YUL	45.4678	-73.7423	CA	Montréal	Montreal / Pierre Elliott Trudeau International Airport
+CYXU	YXU	43.0328	-81.1490	CA	London	London International Airport
+CYYT	YYT	47.6186	-52.7519	CA	St. John's	St. John's International Airport
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+
+flight	from	to	days	last	listed
+WJE3402	CYYZ	CYQB	0		1
+WJE3404	CYYZ	CYFC	0		1
+WJE3409	CYFC	CYYZ	0		1
+WJE3419	CYQM	CYYZ	0		1
+WJE3421	CYYT	CYHZ	0		1
+WJE3456	CYYZ	CYQM	0		1
+WJE3473	CYUL	CYYZ	0		1
+WJE3474	CYYZ	CYUL	0		1
+WJE3477	CYUL	CYYZ	0		1
+WJE3480	CYYZ	CYUL	0		1
+WJE3496	CYHZ	CYDF	0		1
+WJE3504	CYXU	CYYZ	0		1

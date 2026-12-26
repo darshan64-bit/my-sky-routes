@@ -1,0 +1,78 @@
+airport	iata	latitude	longitude	country	city	name
+EGPD	ABZ	57.2019	-2.1978	GB	Aberdeen	Aberdeen International Airport
+ENBR	BGO	60.2934	5.2181	NO	Bergen	Bergen Airport, Flesland
+KACK	ACK	41.2531	-70.0602	US	Nantucket	Nantucket Memorial Airport
+KALB	ALB	42.7483	-73.8017	US	Albany	Albany International Airport
+KBDL	BDL	41.9386	-72.6880	US	Hartford	Bradley International Airport
+KBDR	BDR	41.1635	-73.1262	US	Bridgeport	Igor I Sikorsky Memorial Airport
+KBGR	BGR	44.8064	-68.8267	US	Bangor	Bangor International Airport
+KBOS	BOS	42.3620	-71.0079	US	Boston	Boston Logan International Airport
+KBTV	BTV	44.4719	-73.1533	US	Burlington	Patrick Leahy Burlington International Airport
+KBUF	BUF	42.9405	-78.7322	US	Buffalo	Buffalo Niagara International Airport
+KELM	ELM	42.1599	-76.8916	US	Elmira/Corning	Elmira Corning Regional Airport
+KEWR	EWR	40.6894	-74.1705	US	Newark	Newark Liberty International Airport
+KMDT	MDT	40.1928	-76.7623	US	Harrisburg	Harrisburg International Airport
+KMHT	MHT	42.9326	-71.4357	US	Manchester	Manchester-Boston Regional Airport
+KPBG	PBG	44.6509	-73.4681	US	Plattsburgh	Plattsburgh International Airport
+KPIT	PIT	40.4915	-80.2329	US	Pittsburgh	Pittsburgh International Airport
+KPQI	PQI	46.6890	-68.0448	US	Presque Isle	Presque Isle International Airport
+KPTD		44.6767	-74.9484	US	Potsdam	Potsdam Municipal-Damon field
+KPVD	PVD	41.7250	-71.4257	US	Providence	Rhode Island T. F. Green International Airport
+KPWM	PWM	43.6462	-70.3093	US	Portland	Portland International Jetport
+KROC	ROC	43.1189	-77.6724	US	Rochester	Frederick Douglass Greater Rochester International Airport
+KSYR	SYR	43.1112	-76.1063	US	Syracuse	Syracuse Hancock International Airport
+KUNV	SCE	40.8494	-77.8485	US	State College	State College Regional Airport
+
+flight	from	to	days	last	listed
+WIG1041	KBTV	KMHT	0		1
+WIG1042	KMHT	KBTV	0		1
+WIG1043	KBGR	KMHT	0		1
+WIG1045	KPQI	KMHT	0		1
+WIG1046	KMHT	KPQI	0		1
+WIG1048	KMHT	KPWM	0		1
+WIG1063	KBTV	KMHT	0		1
+WIG1346	KPBG	KSYR	0		1
+WIG1347	KPTD	KPBG	0		1
+WIG1347	KSYR	KPTD	0		1
+WIG1361	KBUF	KPBG	0		1
+WIG1364	KPBG	KBUF	0		1
+WIG3361	KBUF	KPBG	0		1
+WIG3361	KPBG	KBUF	0		1
+WIG3364	KPBG	KBUF	0		1
+WIG372	KPBG	KALB	0		1
+WIG398	ENBR	EGPD	0		1
+WIG448	KBUF	KPBG	0		1
+WIG448	KPBG	KBUF	0		1
+WIG536	KBDR	KEWR	0		1
+WIG556	KEWR	KMHT	0		1
+WIG556	KMHT	KEWR	0		1
+WIG587	KBUF	KPBG	0		1
+WIG6133	KPBG	KBUF	0		1
+WIG7107	KPBG	KALB	0		1
+WIG7302	KPBG	KEWR	0		1
+WIG7310	KMHT	KEWR	0		1
+WIG7404	KELM	KROC	0		1
+WIG7407	KPBG	KALB	0		1
+WIG7408	KPQI	KPWM	0		1
+WIG7413	KALB	KEWR	0		1
+WIG7417	KPBG	KEWR	0		1
+WIG8110	KPVD	KEWR	0		1
+WIG8300	KEWR	KPVD	0		1
+WIG8301	KEWR	KPVD	0		1
+WIG8302	KEWR	KALB	0		1
+WIG8303	KEWR	KBDL	0		1
+WIG8306	KEWR	KALB	0		1
+WIG8307	KEWR	KMDT	0		1
+WIG8309	KEWR	KBDL	0		1
+WIG8310	KBOS	KMHT	0		1
+WIG8310	KEWR	KBOS	0		1
+WIG8406	KPWM	KBGR	0		1
+WIG8407	KALB	KPBG	0		1
+WIG8409	KPVD	KACK	0		1
+WIG8413	KEWR	KALB	0		1
+WIG8416	KPWM	KPQI	0		1
+WIG8417	KALB	KPBG	0		1
+WIG8420	KALB	KPBG	0		1
+WIG8463	KPIT	KUNV	0		1
+WIG8464	KPIT	KUNV	0		1
+WIG8465	KPIT	KUNV	0		1

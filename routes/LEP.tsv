@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+
+flight	from	to	days	last	listed
+LEP2766	SBGR	SPJC	0		1

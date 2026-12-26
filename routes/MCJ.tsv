@@ -1,0 +1,24 @@
+airport	iata	latitude	longitude	country	city	name
+SAAR	ROS	-32.9036	-60.7850	AR	Rosario	Rosario Islas Malvinas International Airport
+SAAV	SFN	-31.7117	-60.8117	AR	Santa Fe	Sauce Viejo Airport
+SABE	AEP	-34.5594	-58.4155	AR	Buenos Aires	Aeroparque Jorge Newbery
+SAZM	MDQ	-37.9342	-57.5733	AR	Mar del Plata	Ástor Piazzola International Airport
+SULS	PDP	-34.8551	-55.0943	UY	Punta del Este	Capitan Corbeta CA Curbelo International Airport
+
+flight	from	to	days	last	listed
+MCJ7052	SABE	SULS	0		1
+MCJ7055	SULS	SABE	0		1
+MCJ7108	SABE	SAAR	0		1
+MCJ7109	SAAR	SABE	0		1
+MCJ7126	SABE	SAAV	0		1
+MCJ7152	SABE	SULS	0		1
+MCJ7180	SAAV	SABE	0		1
+MCJ7180	SABE	SAZM	0		1
+MCJ7183	SAZM	SABE	0		1
+MCJ7184	SABE	SAZM	0		1
+MCJ7185	SAZM	SABE	0		1
+MCJ7187	SAZM	SABE	0		1
+MCJ7188	SAAV	SABE	0		1
+MCJ7188	SABE	SAZM	0		1
+MCJ7189	SABE	SAAV	0		1
+MCJ7189	SAZM	SABE	0		1

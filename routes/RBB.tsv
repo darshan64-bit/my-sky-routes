@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+LFSB	BSL	47.6007	7.5211	FR	Saint-Louis	EuroAirport Basel–Mulhouse–Freiburg
+
+flight	from	to	days	last	listed
+RBB111	LFSB	EIDW	0		1

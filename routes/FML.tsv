@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+GABS	BKO	12.5335	-7.9499	ML	Senou	Modibo Keita International Airport
+GUCY	CKY	9.5769	-13.6120	GN	Conakry	Ahmed Sékou Touré International Airport
+
+flight	from	to	days	last	listed
+FML220	GABS	GUCY	0		1

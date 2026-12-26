@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+YSSY	SYD	-33.9461	151.1770	AU	Sydney	Sydney Kingsford Smith International Airport
+
+flight	from	to	days	last	listed
+MFS122	YSSY	WMKK	0		1
+MFS617	YSSY	WMKK	0		1

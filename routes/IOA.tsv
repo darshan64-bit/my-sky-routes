@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+VEBS	BBI	20.2510	85.8147	IN	Bhubaneswar	Biju Patnaik International Airport
+VEJP	PYB	18.8795	82.5525	IN	Jeypore	Jeypore Airport
+
+flight	from	to	days	last	listed
+IOA106	VEBS	VEJP	0		1

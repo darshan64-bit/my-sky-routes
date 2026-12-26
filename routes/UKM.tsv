@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OJAI	AMM	31.7226	35.9932	JO	Amman	Queen Alia International Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+OSLK	LTK	35.4011	35.9487	SY	Latakia	Latakia International Airport
+UKBB	KBP	50.3450	30.8947	UA	Kiev	Boryspil International Airport
+UKKK	IEV	50.4019	30.4519	UA	Kiev	Igor Sikorsky Kyiv International Airport (Zhuliany)
+
+flight	from	to	days	last	listed
+UKM201	UKKK	OLBA	0		1
+UKM202	OLBA	UKBB	0		1
+UKM207	UKKK	OIIE	0		1
+UKM4881	UKBB	OSLK	0		1
+UKM781	UKBB	OJAI	0		1
+UKM782	OJAI	UKBB	0		1

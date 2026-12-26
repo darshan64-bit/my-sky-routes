@@ -1,0 +1,55 @@
+airport	iata	latitude	longitude	country	city	name
+OPLA	LHE	31.5216	74.4036	PK	Lahore	Allama Iqbal International Airport
+PTRO	ROR	7.3670	134.5441	PW	Babelthuap Island	Roman Tmetuchl International Airport
+VDPP	PNH	11.5472	104.8447	KH	Phnom Penh	Phnom Penh International Airport
+VDSR	REP	13.4107	103.8130	KH	Siem Reap	Angkor International Airport
+VDSV	KOS	10.5706	103.6321	KH	Sihanukville	Sihanouk International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+VMMC	MFM	22.1496	113.5920	MO	Taipa	Macau International Airport
+VNKT	KTM	27.6966	85.3591	NP	Kathmandu	Tribhuvan International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+VYYY	RGN	16.9073	96.1332	MM	Yangon	Yangon International Airport
+WARR	SUB	-7.3798	112.7870	ID	Surabaya	Juanda International Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+ZGGG	CAN	23.3924	113.2990	CN	Guangzhou	Guangzhou Baiyun International Airport
+ZGSZ	SZX	22.6395	113.8033	CN	Shenzhen	Shenzhen Bao'an International Airport
+ZLXY	XIY	34.4422	108.7624	CN	Xi'an	Xi'an Xianyang International Airport
+ZSAM	XMN	24.5439	118.1275	CN	Xiamen	Xiamen Gaoqi International Airport
+ZSWZ	WNZ	27.9106	120.8535	CN	Wenzhou	Wenzhou Longwan International Airport
+
+flight	from	to	days	last	listed
+MKR502	VDSV	VMMC	0		1
+MKR507	VMMC	VDSR	0		1
+MKR670	VDPP	VTBS	0		1
+MKR671	VTBS	VDPP	0		1
+MKR676	VDPP	VTBS	0		1
+MKR677	VTBS	VDPP	0		1
+MKR770	VDPP	WMKK	0		1
+MKR771	WMKK	VDPP	0		1
+MKR830	VDPP	ZSWZ	0		1
+MKR831	ZSWZ	VDPP	0		1
+MKR855	ZSAM	VDSV	0		1
+MKR870	VDSR	VDSV	0		1
+MKR870	VDSV	ZGSZ	0		1
+MKR884	VDPP	ZLXY	0		1
+MKR885	ZLXY	VDPP	0		1
+MKR9009	WIII	VDPP	0		1
+MKR9017	VDPP	VNKT	0		1
+MKR9018	VNKT	VDPP	0		1
+MKR908	VDPP	ZGGG	0		1
+MKR909	ZGGG	VDPP	0		1
+MKR9103	OPLA	VDPP	0		1
+MKR9508	PTRO	VMMC	0		1
+MKR9509	VMMC	PTRO	0		1
+MKR9691	VYYY	VDPP	0		1
+MKR970	VDPP	VHHH	0		1
+MKR970	VDSV	VDPP	0		1
+MKR971	VDPP	VDSV	0		1
+MKR971	VHHH	VDPP	0		1
+MKR977	VDPP	VHHH	0		1
+MKR977	VDSV	VDPP	0		1
+MKR9790	VDPP	WIII	0		1
+MKR9791	WARR	VDPP	0		1
+MKR982	VDPP	ZGGG	0		1
+MKR983	ZGGG	VDPP	0		1

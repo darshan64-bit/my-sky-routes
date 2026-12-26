@@ -1,0 +1,25 @@
+airport	iata	latitude	longitude	country	city	name
+DTTA	TUN	36.8510	10.2272	TN	Tunis	Tunis Carthage International Airport
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+GMTT	TNG	35.7317	-5.9215	MA	Tangier	Tangier Ibn Battuta Airport
+HLLB	BEN	32.0968	20.2695	LY	Benghazi	Benina International Airport
+HLLM	MJI	32.8918	13.2879	LY	Tripoli	Mitiga International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LROP	OTP	44.5718	26.1033	RO	Bucharest	Bucharest Henri Coandă International Airport
+
+flight	from	to	days	last	listed
+XRC1013	LFPG	HLLM	0		1
+XRC1026	DTTA	GMTT	0		1
+XRC1028	GMTT	EGBB	0		1
+XRC110	DTTA	LFPG	0		1
+XRC111	LFPG	DTTA	0		1
+XRC2306	GMTT	LROP	0		1
+XRC2307	LROP	GMTT	0		1
+XRC9001	EGBB	DTTA	0		1
+XRC9004	DTTA	EBBR	0		1
+XRC9012	HLLM	DTTA	0		1
+XRC9026	GMTT	DTTA	0		1
+XRC9041	DTTA	EBLG	0		1
+XRC9041	HLLB	DTTA	0		1

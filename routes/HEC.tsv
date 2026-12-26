@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+NZAA	AKL	-37.0120	174.7863	NZ	Auckland	Auckland International Airport
+NZCH	CHC	-43.4890	172.5321	NZ	Christchurch	Christchurch International Airport
+
+flight	from	to	days	last	listed
+HEC0	NZCH	NZAA	0		1

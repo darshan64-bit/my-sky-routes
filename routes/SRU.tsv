@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+SPHI	CIX	-6.7892	-79.8283	PE	Chiclayo	Capitán FAP José A. Quiñones González International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SPJR	CJA	-7.1392	-78.4894	PE	Cajamarca	Mayor General FAP Armando Revoredo Iglesias Airport
+SPQT	IQT	-3.7847	-73.3088	PE	Iquitos	Coronel FAP Francisco Secada Vignetta International Airport
+SPST	TPP	-6.5087	-76.3732	PE	Tarapoto	Cadete FAP Guillermo Del Castillo Paredes Airport
+
+flight	from	to	days	last	listed
+SRU2225	SPJC	SPHI	0		1
+SRU2233	SPJC	SPJR	0		1
+SRU2234	SPJR	SPJC	0		1
+SRU3121	SPHI	SPST	0		1
+SRU3121	SPJC	SPHI	0		1
+SRU3121	SPST	SPQT	0		1
+SRU3144	SPST	SPJC	0		1
+SRU3243	SPJC	SPST	0		1
+SRU3244	SPST	SPJC	0		1

@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+RPLC	CRK	15.1860	120.5600	PH	Angeles City	Clark International Airport / Clark Air Base
+RPVM	CEB	10.3093	123.9797	PH	Lapu-Lapu City	Mactan Cebu International Airport
+
+flight	from	to	days	last	listed
+SGD100	RPVM	RPLC	11	2026-11-13	1
+SGD100D	RPVM	RPLC	1	2026-10-27	0
+SGD101	RPLC	RPVM	6	2026-11-12	0

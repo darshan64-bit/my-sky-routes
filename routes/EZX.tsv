@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+EGAA	BFS	54.6575	-6.2158	GB	Belfast	Belfast International Airport
+EGGD	BRS	51.3823	-2.7165	GB	Bristol	Bristol Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EGPH	EDI	55.9501	-3.3723	GB	Edinburgh	Edinburgh Airport
+
+flight	from	to	days	last	listed
+EZX897J	EGGD	EGPH	1	2026-10-29	0
+EZX93PE	EGAA	EGKK	0		1

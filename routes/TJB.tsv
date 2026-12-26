@@ -1,0 +1,8 @@
+airport	iata	latitude	longitude	country	city	name
+LICT	TPS	37.9114	12.4880	IT	Trapani	Vincenzo Florio Airport Trapani-Birgi
+LIPQ	TRS	45.8279	13.4667	IT	Trieste	Trieste Airport
+LIRZ	PEG	43.0959	12.5132	IT	Perugia	Perugia San Francesco d'Assisi – Umbria International Airport
+
+flight	from	to	days	last	listed
+TJB5172	LIPQ	LICT	0		1
+TJB5332	LIRZ	LICT	0		1

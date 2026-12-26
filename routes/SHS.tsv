@@ -1,0 +1,39 @@
+airport	iata	latitude	longitude	country	city	name
+FEFF	BGF	4.3985	18.5188	CF	Bangui	Bangui M'Poko International Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+ULLI	LED	59.8003	30.2625	RU	St. Petersburg	Pulkovo Airport
+USPP	PEE	57.9145	56.0212	RU	Perm	Perm International Airport
+USSS	SVX	56.7431	60.8027	RU	Yekaterinburg	Koltsovo Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+UWGG	GOJ	56.2274	43.7852	RU	Nizhny Novgorod	Nizhny Novgorod / Strigino International Airport
+UWSG	GSV	51.7128	46.1711	RU	Saratov	Gagarin International Airport
+
+flight	from	to	days	last	listed
+SHS120	UDYZ	UWGG	0		1
+SHS121	UWGG	UDYZ	0		1
+SHS150	UDYZ	USSS	0		1
+SHS170	UDYZ	UWSG	0		1
+SHS171	UWSG	UDYZ	0		1
+SHS209	UDYZ	UUDD	0		1
+SHS210	UUDD	UDYZ	0		1
+SHS333	UDYZ	UUEE	0		1
+SHS509	UDYZ	UUWW	15	2026-12-11	1
+SHS510	UUWW	UDYZ	14	2026-12-08	1
+SHS709	UDYZ	UUEE	3	2026-12-24	1
+SHS710	UUEE	UDYZ	5	2026-12-25	1
+SHS710	UUEE	UUWW	1	2026-11-09	0
+SHS710	UUWW	UDYZ	1	2026-11-09	0
+SHS776	UDYZ	USPP	0		1
+SHS777	USPP	UDYZ	0		1
+SHS809	UDYZ	UUWW	0		1
+SHS810	UUWW	UDYZ	0		1
+SHS9202	FEFF	HECA	0		1
+SHS9202	HECA	UUWW	0		1
+SHS9321	UDYZ	UUWW	0		1
+SHS9322	UUWW	UDYZ	0		1
+SHS9325	UDYZ	UUWW	0		1
+SHS9333	UDYZ	ULLI	0		1
+SHS9334	ULLI	UDYZ	0		1

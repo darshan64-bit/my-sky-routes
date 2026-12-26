@@ -1,0 +1,24 @@
+airport	iata	latitude	longitude	country	city	name
+VLFL	PCQ	21.6475	101.9000	LA	Phongsaly	Boun Neau Airport
+VLLB	LPQ	19.9043	102.1672	LA	Luang Phabang	Luang Phabang International Airport
+VLLN	LXG	20.9670	101.4000	LA	Luang Namtha	Luang Namtha Airport
+VLOS	ODY	20.6827	101.9940	LA	Oudomsay	Oudomsay Airport
+VLPS	PKZ	15.1340	105.7799	LA	Pakse	Pakse International Airport
+VLVT	VTE	17.9851	102.5667	LA	Vientiane	Wattay International Airport
+VLXK	XKH	19.4500	103.1580	LA	Xieng Khouang	Xieng Khouang Airport
+
+flight	from	to	days	last	listed
+LLL203	VLFL	VLVT	0		1
+LLL206	VLVT	VLOS	0		1
+LLL207	VLOS	VLVT	0		1
+LLL208	VLVT	VLLN	0		1
+LLL209	VLLN	VLVT	0		1
+LLL212	VLVT	VLXK	0		1
+LLL213	VLXK	VLVT	0		1
+LLL216	VLVT	VLPS	0		1
+LLL220	VLVT	VLLN	0		1
+LLL221	VLLN	VLVT	0		1
+LLL262	VLVT	VLLB	0		1
+LLL263	VLLB	VLVT	0		1
+LLL264	VLVT	VLLB	0		1
+LLL265	VLLB	VLVT	0		1

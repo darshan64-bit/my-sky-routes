@@ -1,0 +1,30 @@
+airport	iata	latitude	longitude	country	city	name
+SBBE	BEL	-1.3793	-48.4762	BR	Belém	Val de Cans/Júlio Cezar Ribeiro International Airport
+SBBR	BSB	-15.8692	-47.9208	BR	Brasília	Presidente Juscelino Kubitschek International Airport
+SBCG	CGR	-20.4700	-54.6740	BR	Campo Grande	Campo Grande Airport
+SBEG	MAO	-3.0386	-60.0497	BR	Manaus	Eduardo Gomes International Airport
+SBGL	GIG	-22.8100	-43.2506	BR	Rio De Janeiro	Rio de Janeiro Galeão – Tom Jobim International Airport
+SBGO	GYN	-16.6320	-49.2207	BR	Goiânia	Santa Genoveva International Airport
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SBRF	REC	-8.1275	-34.9230	BR	Recife	Recife/Guararapes - Gilberto Freyre International Airport
+SBSV	SSA	-12.9086	-38.3225	BR	Salvador	Deputado Luiz Eduardo Magalhães International Airport
+
+flight	from	to	days	last	listed
+RIO5972	SBGL	SBGR	0		1
+RIO5972	SBRF	SBSV	0		1
+RIO5972	SBSV	SBGL	0		1
+RIO5973	SBGR	SBSV	0		1
+RIO5973	SBSV	SBRF	0		1
+RIO5974	SBBR	SBGR	0		1
+RIO5974	SBEG	SBBR	0		1
+RIO5975	SBBR	SBEG	0		1
+RIO5975	SBGR	SBBR	0		1
+RIO5976	SBCG	SBGO	0		1
+RIO5976	SBGO	SBGR	0		1
+RIO5977	SBGO	SBCG	0		1
+RIO5977	SBGR	SBGO	0		1
+RIO5980	SBBE	SBBR	0		1
+RIO5980	SBBR	SBGL	0		1
+RIO5980	SBGL	SBGR	0		1
+RIO5981	SBBR	SBBE	0		1
+RIO5981	SBGR	SBBR	0		1

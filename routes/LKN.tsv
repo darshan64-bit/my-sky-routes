@@ -1,0 +1,103 @@
+airport	iata	latitude	longitude	country	city	name
+FACT	CPT	-33.9740	18.6043	ZA	Cape Town	Cape Town International Airport
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+WAAA	UPG	-5.0755	119.5537	ID	Ujung Pandang-Celebes Island	Sultan Hasanuddin International Airport
+WADD	DPS	-8.7484	115.1671	ID	Denpasar-Bali Island	Denpasar I Gusti Ngurah Rai International Airport
+WADY	BWX	-8.3102	114.3401	ID	Banyuwangi	Banyuwangi Airport
+WAGI	PKN	-2.7052	111.6730	ID	Pangkalanbun-Borneo Island	Iskandar Airport
+WAGS	SMQ	-2.4992	112.9750	ID	Sampit-Borneo Island	Sampit (H.Asan) Airport
+WAHH	JOG	-7.7882	110.4320	ID	Yogyakarta	Adisutjipto International Airport
+WAHI	YIA	-7.9053	110.0573	ID	Temon district	Yogyakarta International Airport
+WAHQ	SOC	-7.5160	110.7575	ID	Sukarata(Solo)-Java Island	Adisoemarmo International Airport
+WAHS	SRG	-6.9707	110.3732	ID	Semarang-Java Island	Jenderal Ahmad Yani Airport
+WALS	AAP	-0.3745	117.2501	ID	Samarinda	Aji Pangeran Tumenggung Pranoto International Airport
+WAOC	BTW	-3.4124	115.9950	ID	Batu Licin-Borneo Island	Bersujud Airport
+WAOO	BDJ	-3.4401	114.7612	ID	Banjarmasin-Borneo Island	Syamsudin Noor International Airport
+WARR	SUB	-7.3798	112.7870	ID	Surabaya	Juanda International Airport
+WATC	MOF	-8.6395	122.2381	ID	Maumere-Flores Island	Frans Xavier Seda Airport
+WATK	TMC	-9.4092	119.2426	ID	Waikabubak-Sumba Island	Tambolaka Airport
+WATT	KOE	-10.1716	123.6710	ID	Kupang-Timor Island	El Tari Airport
+WICC	BDO	-6.9006	107.5760	ID	Bandung-Java Island	Husein Sastranegara International Airport
+WIDD	BTH	1.1210	104.1190	ID	Batam Island	Hang Nadim International Airport
+WIDO	NTX	3.9087	108.3880	ID	Ranai-Natuna Besar Island	Ranai Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+WIJB	BUU	-1.5416	102.1816	ID	Muara Bungo	Muara Bungo Airport
+WIKK	PGK	-2.1622	106.1390	ID	Pangkal Pinang	Depati Amir Airport
+WIKT	TJQ	-2.7441	107.7545	ID	Tanjung Pandan-Belitung Island	H A S Hanandjoeddin International Airport
+WILL	TKG	-5.2468	105.1825	ID	Bandar Lampung-Sumatra Island	Radin Inten II International Airport
+WIOO	PNK	-0.1523	109.4045	ID	Pontianak-Borneo Island	Supadio International Airport
+WIPP	PLM	-2.8977	104.6981	ID	Palembang-Sumatra Island	Sultan Mahmud Badaruddin II Airport
+
+flight	from	to	days	last	listed
+LKN116	WARR	WAOC	0		1
+LKN170	WIII	WAGS	0		1
+LKN171	WAGS	WIII	0		1
+LKN172	WIII	WAGS	0		1
+LKN173	WAGS	WIII	0		1
+LKN180	WIII	WIOO	0		1
+LKN181	WIOO	WIII	0		1
+LKN190	WIII	WAGI	0		1
+LKN191	WAGI	WIII	0		1
+LKN192	WARR	WAGI	0		1
+LKN1920	WARR	WAGI	0		1
+LKN193	WAGI	WARR	0		1
+LKN1930	WAGI	WARR	0		1
+LKN195	WAGI	WAHS	0		1
+LKN196	WAHS	WAGI	0		1
+LKN197	WAGI	WAHS	0		1
+LKN220	WIII	WAHI	0		1
+LKN221	WAHI	WIII	0		1
+LKN225	WARR	WAHS	0		1
+LKN227	WARR	WAHS	0		1
+LKN240	WAHS	WAGS	0		1
+LKN241	WAGS	WAHS	0		1
+LKN242	WARR	WAGS	0		1
+LKN243	WAGS	WARR	0		1
+LKN246	WARR	WALS	0		1
+LKN257	WADY	WIII	0		1
+LKN260	WARR	WADD	0		1
+LKN275	WADD	WAHH	0		1
+LKN280	WADD	WATK	0		1
+LKN280	WATK	WATT	0		1
+LKN280	WIII	WADD	0		1
+LKN281	WADD	WIII	0		1
+LKN281	WATK	WADD	0		1
+LKN281	WATT	WATK	0		1
+LKN282	WIII	WADD	0		1
+LKN283	WADD	WIII	0		1
+LKN32	WIII	WIDD	3	2026-12-19	1
+LKN33	WIDD	WIII	2	2026-12-19	1
+LKN36	WIDD	WIDO	0		1
+LKN361	WARR	WAOO	0		1
+LKN37	WIDO	WIDD	0		1
+LKN376	WARR	WICC	0		1
+LKN378	WARR	WICC	0		1
+LKN386	WARR	WICC	0		1
+LKN435	WAHQ	WIOO	0		1
+LKN436	WIOO	WAHQ	0		1
+LKN481	WIPP	WAHQ	0		1
+LKN551	WIKK	WAHH	0		1
+LKN551	WIKT	WIKK	0		1
+LKN56	WIII	WIKT	0		1
+LKN57	WIKT	WIII	0		1
+LKN582	WIII	WAAA	0		1
+LKN583	WAAA	WIII	0		1
+LKN640	WADD	WATK	0		1
+LKN6400	WADD	WATK	0		1
+LKN641	WATK	WADD	0		1
+LKN661	WADD	WARR	0		1
+LKN661	WATC	WADD	0		1
+LKN670	WARR	WATK	0		1
+LKN671	WATK	WARR	0		1
+LKN7185	WIOO	WIII	0		1
+LKN7272	WIII	WADD	0		1
+LKN7273	WADD	WIII	0		1
+LKN7567	WAAA	WARR	0		1
+LKN78	WIII	WIKK	0		1
+LKN79	WIKK	WIII	0		1
+LKN90	WIII	WIJB	0		1
+LKN91	WIJB	WIII	0		1
+LKN923N	FAOR	FACT	1	2026-11-22	0
+LKN926Q	FACT	FAOR	1	2026-11-23	0
+LKN927R	FAOR	FACT	1	2026-11-23	0
+LKN98	WIII	WILL	0		1

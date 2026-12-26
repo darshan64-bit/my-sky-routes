@@ -1,0 +1,66 @@
+airport	iata	latitude	longitude	country	city	name
+CAL4	JHL	57.2239	-111.4190	CA	Albian Village	Fort MacKay/Albian Aerodrome
+CYDF	YDF	49.2082	-57.3961	CA	Deer Lake	Deer Lake Airport
+CYEG	YEG	53.3097	-113.5800	CA	Edmonton	Edmonton International Airport
+CYEV	YEV	68.3042	-133.4830	CA	Inuvik	Inuvik Mike Zubko Airport
+CYFB	YFB	63.7564	-68.5558	CA	Iqaluit	Iqaluit Airport
+CYFI	YFI	57.2758	-110.9767	CA	Suncor Energy Site	Fort Mackay / Firebag
+CYHM	YHM	43.1713	-79.9294	CA	Hamilton	John C. Munro Hamilton International Airport
+CYHZ	YHZ	44.8808	-63.5086	CA	Halifax	Halifax / Stanfield International Airport
+CYLW	YLW	49.9561	-119.3780	CA	Kelowna	Kelowna International Airport
+CYNR	HZP	57.3817	-111.7010	CA	Fort Mackay	Fort Mackay / Horizon Airport
+CYOW	YOW	45.3225	-75.6692	CA	Ottawa	Ottawa Macdonald-Cartier International Airport
+CYQM	YQM	46.1132	-64.6772	CA	Moncton	Greater Moncton Roméo LeBlanc International Airport
+CYQY	YQY	46.1611	-60.0498	CA	Sydney	Sydney / J.A. Douglas McCurdy Airport
+CYRT	YRT	62.8114	-92.1158	CA	Rankin Inlet	Rankin Inlet Airport
+CYVQ	YVQ	65.2816	-126.7980	CA	Norman Wells	Norman Wells Airport
+CYXE	YXE	52.1707	-106.7008	CA	Saskatoon	Saskatoon John G. Diefenbaker International Airport
+CYXJ	YXJ	56.2381	-120.7400	CA	Fort St.John	Fort St John / North Peace Regional Airport
+CYYC	YYC	51.1188	-114.0099	CA	Calgary	Calgary International Airport
+CYYT	YYT	47.6186	-52.7519	CA	St. John's	St. John's International Airport
+CYZF	YZF	62.4628	-114.4400	CA	Yellowknife	Yellowknife International Airport
+
+flight	from	to	days	last	listed
+MPE1400	CYYC	CAL4	0		1
+MPE1401	CAL4	CYYC	0		1
+MPE1403	CAL4	CYEG	0		1
+MPE1411	CAL4	CYEG	0		1
+MPE1411	CYEG	CYYC	0		1
+MPE1490	CYEG	CYVQ	0		1
+MPE1545	CYYT	CYQM	0		1
+MPE1547	CYHM	CYXE	0		1
+MPE1547	CYHZ	CYQY	0		1
+MPE1547	CYQY	CYHM	0		1
+MPE1547	CYXE	CAL4	0		1
+MPE1548	CAL4	CYXE	0		1
+MPE1548	CYHM	CYHZ	0		1
+MPE1548	CYHZ	CYQY	0		1
+MPE1548	CYXE	CYHM	0		1
+MPE1602	CYYC	CYFI	0		1
+MPE1603	CYFI	CYYC	0		1
+MPE1604	CYEG	CYFI	0		1
+MPE1701	CAL4	CYNR	0		1
+MPE1701	CYNR	CYYC	0		1
+MPE1704	CYYC	CYNR	0		1
+MPE1705	CYNR	CYYC	0		1
+MPE1707	CAL4	CYNR	0		1
+MPE1707	CYNR	CYEG	0		1
+MPE1711	CYNR	CYEG	0		1
+MPE1720	CYEG	CYNR	0		1
+MPE1720	CYYC	CYEG	0		1
+MPE1721	CYEG	CYYC	0		1
+MPE1721	CYNR	CYEG	0		1
+MPE1754	CYYC	CAL4	0		1
+MPE1755	CAL4	CYEG	0		1
+MPE1755	CYEG	CYYC	0		1
+MPE1758	CAL4	CYNR	0		1
+MPE1758	CYEG	CAL4	0		1
+MPE238	CYEG	CYZF	0		1
+MPE238	CYRT	CYFB	0		1
+MPE238	CYZF	CYRT	0		1
+MPE244	CYEG	CYZF	0		1
+MPE244	CYZF	CYEV	0		1
+MPE8760	CYOW	CYFB	0		1
+MPE9136	CYDF	CYYT	0		1
+MPE9202	CYLW	CYXJ	0		1
+MPE9202	CYYC	CYLW	0		1

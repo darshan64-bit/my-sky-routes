@@ -1,0 +1,38 @@
+airport	iata	latitude	longitude	country	city	name
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+MNMG	MGA	12.1415	-86.1682	NI	Managua	Augusto C. Sandino (Managua) International Airport
+MTCH	CAP	19.7255	-72.2007	HT	Cap Haitien	Cap Haitien International Airport
+MUCM	CMW	21.4199	-77.8480	CU	Camaguey	Ignacio Agramonte International Airport
+MUCU	SCU	19.9747	-75.8355	CU	Santiago	Antonio Maceo International Airport
+MUHA	HAV	22.9892	-82.4091	CU	Havana	José Martí International Airport
+SBFL	FLN	-27.6703	-48.5525	BR	Florianópolis	Hercílio Luz International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SVMC	MAR	10.5575	-71.7293	VE	Maracaibo	La Chinita International Airport
+SVVA	VLN	10.1497	-67.9284	VE	Valencia	Arturo Michelena International Airport
+SYCJ	GEO	6.4985	-58.2541	GY	Georgetown	Cheddi Jagan International Airport
+TNCA	AUA	12.5011	-70.0143	AW	Oranjestad	Queen Beatrix International Airport
+TNCB	BON	12.1310	-68.2685	BQ	Kralendijk	Flamingo International Airport
+TNCC	CUR	12.1889	-68.9598	CW	Willemstad	Hato International Airport
+
+flight	from	to	days	last	listed
+ARU102	TNCA	SVMC	0		1
+ARU112	SVVA	TNCA	0		1
+ARU500	KMIA	MUHA	0		1
+ARU501	TNCA	TNCC	0		1
+ARU507	TNCA	TNCB	0		1
+ARU507	TNCB	TNCC	0		1
+ARU821	TNCA	TNCC	0		1
+ARU821	TNCC	KMIA	0		1
+ARU900	MUHA	TNCA	0		1
+ARU900	TNCA	SYCJ	0		1
+ARU901	SYCJ	MUHA	0		1
+ARU902	TNCA	SYCJ	0		1
+ARU903	SYCJ	TNCA	0		1
+ARU906	MUCU	TNCA	0		1
+ARU906	TNCA	SYCJ	0		1
+ARU908	MUCM	TNCA	0		1
+ARU908	TNCA	SYCJ	0		1
+ARU924	MUHA	TNCA	0		1
+ARU924	TNCA	MNMG	0		1
+ARU970	MTCH	SPJC	0		1
+ARU970	SPJC	SBFL	0		1

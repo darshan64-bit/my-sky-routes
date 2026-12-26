@@ -1,0 +1,22 @@
+airport	iata	latitude	longitude	country	city	name
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+LEMD	MAD	40.4934	-3.5722	ES	Madrid	Adolfo Suárez Madrid–Barajas Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LIMC	MXP	45.6306	8.7281	IT	Milan	Milan Malpensa International Airport
+OMDB	DXB	25.2498	55.3710	AE	Dubai	Dubai International Airport
+OTHH	DOH	25.2731	51.6081	QA	Doha	Hamad International Airport
+
+flight	from	to	days	last	listed
+SIT704	LIMC	HECA	0		1
+SIT732	EDDB	HECA	0		1
+SIT748	LGAV	HECA	0		1
+SIT753	HECA	LEMD	0		1
+SIT754	LEMD	HECA	0		1
+SIT759	HECA	EKCH	0		1
+SIT760	EKCH	HECA	0		1
+SIT767	OTHH	HECA	0		1
+SIT788	EDDM	HECA	0		1
+SIT910	HECA	OMDB	0		1

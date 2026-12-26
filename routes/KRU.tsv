@@ -1,0 +1,45 @@
+airport	iata	latitude	longitude	country	city	name
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OIAM	MRX	30.5562	49.1519	IR	Mahshahr	Mahshahr Airport
+OIAW	AWZ	31.3364	48.7638	IR	Ahwaz	Qasem Soleimani International Airport
+OIBP	PGU	27.3796	52.7377	IR	Assaluyeh	Persian Gulf International Airport
+OIBQ	KHK	29.2605	50.3222	IR	Kharg, Bushehr Province	Khark Airport
+OIBS	SXI	25.9089	54.5394	IR	Sirri, Hormozgan Province	Siri Airport
+OIFM	IFN	32.7551	51.8839	IR	Isfahan	Isfahan Shahid Beheshti International Airport
+OIGG	RAS	37.3233	49.6178	IR	Rasht	Sardar-e-Jangal Airport
+OIII	THR	35.6892	51.3144	IR	Tehran	Mehrabad International Airport
+OIKB	BND	27.2183	56.3778	IR	Bandar Abbas	Bandar Abbas International Airport
+OIMM	MHD	36.2348	59.6429	IR	Mashhad	Mashhad International Airport
+OISS	SYZ	29.5392	52.5898	IR	Shiraz	Shiraz Shahid Dastghaib International Airport
+OITR	OMH	37.6681	45.0687	IR	Urmia	Urmia Airport
+OIYY	AZD	31.9049	54.2765	IR	Yazd	Shahid Sadooghi Airport
+
+flight	from	to	days	last	listed
+KRU2504	OIII	OIBQ	0		1
+KRU2505	OIBQ	OIII	0		1
+KRU2506	OIII	OIAM	0		1
+KRU2507	OIAM	OIII	0		1
+KRU2508	OIII	OIAM	0		1
+KRU2509	OIAM	OIII	0		1
+KRU2530	OIBS	OIAW	0		1
+KRU2531	OIAW	OIBS	0		1
+KRU2544	OIAM	OIFM	0		1
+KRU2547	OIAW	OIBQ	0		1
+KRU2554	OIAM	OIMM	0		1
+KRU2555	OIMM	OIAM	0		1
+KRU2561	OIKB	OIBS	0		1
+KRU2565	OIBS	OISS	0		1
+KRU2576	OIBS	OIFM	0		1
+KRU2576	OIII	OIBS	0		1
+KRU2585	OIBP	OIII	0		1
+KRU2608	OIII	OIYY	0		1
+KRU2618	OIII	OIAW	0		1
+KRU2624	OIFM	OIAW	0		1
+KRU2629	OISS	OIII	0		1
+KRU2630	OIKB	OIAW	0		1
+KRU2631	OIAW	OIKB	0		1
+KRU2633	OIAW	OIGG	0		1
+KRU2636	OIKB	OIAW	1	2026-10-16	0
+KRU2642	OIII	OIAW	0		1
+KRU2644	OIII	OIAW	0		1
+KRU5535	OITR	LTFM	0		1

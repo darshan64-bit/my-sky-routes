@@ -1,0 +1,36 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGMC	SEN	51.5706	0.6936	GB	Southend	London Southend Airport
+EHAM	AMS	52.3086	4.7639	NL	Amsterdam	Amsterdam Airport Schiphol
+KPAE	PAE	47.9063	-122.2820	US	Everett	Seattle Paine Field International Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LCPH	PFO	34.7180	32.4857	CY	Paphos	Paphos International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LGTS	SKG	40.5193	22.9700	GR	Thessaloniki	Thessaloniki Macedonia International Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+LOWW	VIE	48.1103	16.5697	AT	Vienna	Vienna International Airport
+LSZH	ZRH	47.4581	8.5481	CH	Zürich	Zürich Airport
+RJGG	NGO	34.8584	136.8050	JP	Tokoname	Chubu Centrair International Airport
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SLCB	CBB	-17.4211	-66.1771	BO	Cochabamba	Jorge Wilsterman International Airport
+SLVR	VVI	-17.6448	-63.1354	BO	Santa Cruz	Viru Viru International Airport
+
+flight	from	to	days	last	listed
+BOU303	LCLK	LOWW	0		1
+BOU335	EBBR	LCLK	0		1
+BOU352	LCLK	LSZH	0		1
+BOU359	EGCC	LCLK	0		1
+BOU377	EDDF	LCLK	0		1
+BOU418	LGTS	LFPG	0		1
+BOU419	LGTS	LCLK	0		1
+BOU427	LCLK	LCPH	0		1
+BOU432	LCLK	LIRF	0		1
+BOU4512	KPAE	RJGG	0		1
+BOU499	EHAM	LCLK	0		1
+BOU5	EGMC	LCLK	0		1
+BOU507	EGCC	LCPH	0		1
+BOU708	SLVR	SAEZ	0		1
+BOU737	SBGR	SLCB	0		1

@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+ENGM	OSL	60.1939	11.1004	NO	Oslo	Oslo-Gardermoen International Airport
+KHEF	MNZ	38.7230	-77.5154	US	Manassas	Washington Manassas Harry P. Davis Field
+KMRB	MRB	39.4019	-77.9846	US	Martinsburg	Eastern WV Regional Airport/Shepherd Field
+KRDG	RDG	40.3785	-75.9652	US	Reading	Reading Regional Airport (Carl A Spaatz Field)
+LOWW	VIE	48.1103	16.5697	AT	Vienna	Vienna International Airport
+
+flight	from	to	days	last	listed
+AUU14	KHEF	KRDG	1	2026-10-29	0
+AUU23	KRDG	KHEF	1	2026-10-29	0
+AUU335G	LOWW	ENGM	0		1
+AUU79	KHEF	KMRB	1	2026-10-16	0
+AUU79	KMRB	KHEF	1	2026-10-16	0

@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+EBLG	LGG	50.6386	5.4439	BE	Liège	Liège Airport
+EGPF	GLA	55.8719	-4.4331	GB	Glasgow	Glasgow Airport
+EGPH	EDI	55.9501	-3.3723	GB	Edinburgh	Edinburgh Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+
+flight	from	to	days	last	listed
+AWB28S	EGSS	EBLG	0		1
+AWB852P	EGPH	EGPF	1	2026-12-04	0

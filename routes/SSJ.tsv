@@ -1,0 +1,41 @@
+airport	iata	latitude	longitude	country	city	name
+UECT	TLK	59.8764	111.0444	RU	Yakutia	Talakan Airport
+UERR	MJZ	62.5347	114.0390	RU	Mirny	Mirny Airport
+UNEE	KEJ	55.2701	86.1072	RU	Kemerovo	Alexei Leonov Kemerovo International Airport
+UNKL	KJA	56.1757	92.4858	RU	Krasnoyarsk	Krasnoyarsk International Airport
+UNKY	KYZ	51.6694	94.4006	RU	Kyzyl	Kyzyl Airport
+UNNT	OVB	55.0198	82.6187	RU	Novosibirsk	Novosibirsk Tolmachevo Airport
+UNOO	OMS	54.9631	73.3124	RU	Omsk	Omsk Central Airport
+UNTT	TOF	56.3803	85.2083	RU	Tomsk	Tomsk Kamov Airport
+UOHH	HTG	71.9781	102.4910	RU	Khatanga	Khatanga Airport
+USMU	NUX	66.0694	76.5203	RU	Novy Urengoy	Novy Urengoy Airport
+USNN	NJC	60.9493	76.4836	RU	Nizhnevartovsk	Nizhnevartovsk Airport
+USRO	NOJ	63.1833	75.2700	RU	Noyabrsk	Noyabrsk Airport
+USRR	SGC	61.3405	73.4058	RU	Surgut	Surgut International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+UUYH	UCT	63.5669	53.8047	RU	Ukhta	Ukhta Airport
+UWUU	UFA	54.5575	55.8744	RU	Ufa	Ufa International Airport
+
+flight	from	to	days	last	listed
+SSJ193	UNKL	UNEE	0		1
+SSJ194	UNEE	UNKL	0		1
+SSJ31	UNKL	UNTT	0		1
+SSJ31	UNTT	USRR	0		1
+SSJ32	UNTT	UNKL	0		1
+SSJ32	USRR	UNTT	0		1
+SSJ35	UNTT	USMU	0		1
+SSJ607	UNOO	USRO	0		1
+SSJ608	USRO	UNOO	0		1
+SSJ79	UNKY	UNNT	0		1
+SSJ80	UNNT	UNKY	0		1
+SSJ9361	UNKL	UOHH	0		1
+SSJ9362	UOHH	UNKL	0		1
+SSJ9406	UUYH	UUWW	0		1
+SSJ9487	UNKL	UECT	0		1
+SSJ9487	UNOO	UNKL	0		1
+SSJ9487	UWUU	UNOO	0		1
+SSJ9488	UECT	UNKL	0		1
+SSJ9488	UNKL	UNOO	0		1
+SSJ9488	UNOO	UWUU	0		1
+SSJ9551	USNN	UERR	0		1
+SSJ9551	UWUU	USNN	0		1

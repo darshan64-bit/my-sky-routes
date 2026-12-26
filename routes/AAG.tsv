@@ -1,0 +1,24 @@
+airport	iata	latitude	longitude	country	city	name
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+UDYZ	EVN	40.1489	44.3979	AM	Yerevan	Zvartnots International Airport
+UGSB	BUS	41.6094	41.6003	GE	Batumi	Alexander Kartveli Batumi International Airport
+URMM	MRV	44.2251	43.0819	RU	Mineralnyye Vody	Mineralnye Vody Airport
+URSS	AER	43.4499	39.9566	RU	Sochi	Sochi International Airport
+URWW	VOG	48.7813	44.3392	RU	Volgograd	Volgograd International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+
+flight	from	to	days	last	listed
+AAG100	UDYZ	UUEE	0		1
+AAG101	UUEE	UDYZ	0		1
+AAG102	UDYZ	UUEE	0		1
+AAG103	UUEE	UDYZ	0		1
+AAG104	UDYZ	UUEE	0		1
+AAG105	UUEE	UDYZ	0		1
+AAG122	UDYZ	URSS	0		1
+AAG126	UDYZ	URMM	0		1
+AAG127	URMM	UDYZ	0		1
+AAG138	UDYZ	URWW	0		1
+AAG300	UDYZ	UGSB	0		1
+AAG301	UGSB	UDYZ	0		1
+AAG400	UDYZ	LTFM	0		1
+AAG401	LTFM	UDYZ	0		1

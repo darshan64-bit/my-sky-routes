@@ -1,0 +1,35 @@
+airport	iata	latitude	longitude	country	city	name
+EDDC	DRS	51.1341	13.7678	DE	Dresden	Dresden Airport
+EDDL	DUS	51.2895	6.7668	DE	Düsseldorf	Düsseldorf Airport
+EDDM	MUC	48.3538	11.7861	DE	Munich	Munich Airport
+EDDV	HAJ	52.4611	9.6851	DE	Hannover	Hannover Airport
+EDNY	FDH	47.6713	9.5115	DE	Friedrichshafen	Bodensee Airport Friedrichshafen
+EGBB	BHX	52.4539	-1.7480	GB	Birmingham	Birmingham Airport
+EPWA	WAW	52.1657	20.9671	PL	Warsaw	Warsaw Chopin Airport
+GCFV	FUE	28.4527	-13.8638	ES	Fuerteventura Island	Fuerteventura Airport
+GCLP	LPA	27.9319	-15.3866	ES	Gran Canaria Island	Gran Canaria Airport
+GCTS	TFS	28.0445	-16.5725	ES	Tenerife Island	Tenerife Sur Airport
+KBMI	BMI	40.4771	-88.9159	US	Bloomington-Normal	Central Illinois Regional Airport at Bloomington-Normal
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LEPA	PMI	39.5517	2.7388	ES	Palma De Mallorca	Palma de Mallorca Airport
+LFBO	TLS	43.6291	1.3638	FR	Toulouse	Toulouse-Blagnac Airport
+LPPT	LIS	38.7813	-9.1359	PT	Lisbon	Lisbon Humberto Delgado Airport
+
+flight	from	to	days	last	listed
+HAY2388	EDDL	KBMI	0		1
+HAY2403	LEPA	EDNY	0		1
+HAY2439	LEPA	EDNY	0		1
+HAY2468	EDNY	LEPA	0		1
+HAY2478	EDNY	LEPA	0		1
+HAY2479	LEPA	EDNY	0		1
+HAY2957	EPWA	LEBL	0		1
+HAY3078	EDNY	GCLP	0		1
+HAY3216	EDDC	GCFV	0		1
+HAY3262	EDDM	LFBO	0		1
+HAY3274	EDDC	GCTS	0		1
+HAY3368	EDNY	GCFV	0		1
+HAY3369	GCFV	EDNY	0		1
+HAY3397	GCLP	EDDL	0		1
+HAY8031	LPPT	EDDL	0		1
+HAY9100	EDDV	EGBB	0		1
+HAY9101	EGBB	EDDV	0		1

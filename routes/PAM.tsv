@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+SBEG	MAO	-3.0386	-60.0497	BR	Manaus	Eduardo Gomes International Airport
+SBFN	FEN	-3.8545	-32.4230	BR	Fernando De Noronha	Fernando de Noronha Airport
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SBRF	REC	-8.1275	-34.9230	BR	Recife	Recife/Guararapes - Gilberto Freyre International Airport
+SBRP	RAO	-21.1343	-47.7741	BR	Ribeirão Preto	Leite Lopes Airport
+SBUA	SJL	-0.1484	-66.9855	BR	São Gabriel Da Cachoeira	São Gabriel da Cachoeira Airport
+
+flight	from	to	days	last	listed
+PAM2247	SBFN	SBRF	0		1
+PAM5914	SBEG	SBUA	0		1
+PAM9801	SBGR	SBRP	0		1
+PAM9801	SBRP	SBGR	0		1

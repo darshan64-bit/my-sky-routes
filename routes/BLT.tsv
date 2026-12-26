@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LFPN	TNF	48.7519	2.1062	FR	Toussus-le-Noble	Toussus-le-Noble Airport
+LFRK	CFR	49.1768	-0.4549	FR	Caen/Carpiquet	Caen Carpiquet airport
+
+flight	from	to	days	last	listed
+BLT721L	LFPN	LFRK	0		1

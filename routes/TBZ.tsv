@@ -1,0 +1,18 @@
+airport	iata	latitude	longitude	country	city	name
+LTAC	ESB	40.1281	32.9951	TR	Ankara	Esenboğa International Airport
+LTBA	ISL	40.9719	28.8237	TR	Istanbul	İstanbul Atatürk Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OIIE	IKA	35.4161	51.1522	IR	Tehran	Imam Khomeini International Airport
+OITR	OMH	37.6681	45.0687	IR	Urmia	Urmia Airport
+OITT	TBZ	38.1339	46.2350	IR	Tabriz	Tabriz International Airport
+
+flight	from	to	days	last	listed
+TBZ5403	OIIE	LTBA	0		1
+TBZ6601	OITT	LTFM	0		1
+TBZ6602	LTFM	OITT	0		1
+TBZ6603	OIIE	LTBA	0		1
+TBZ6610	LTFM	OITR	0		1
+TBZ6617	OIIE	LTFM	0		1
+TBZ6618	LTFM	LTAC	0		1
+TBZ6619	OIIE	LTFM	0		1
+TBZ6620	LTBA	OIIE	0		1

@@ -1,0 +1,17 @@
+airport	iata	latitude	longitude	country	city	name
+DNMM	LOS	6.5774	3.3212	NG	Lagos	Murtala Muhammed International Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LIML	LIN	45.4451	9.2767	IT	Milan	Milano Linate Airport
+OBBI	BAH	26.2673	50.6376	BH	Manama	Bahrain International Airport
+OTHH	DOH	25.2731	51.6081	QA	Doha	Hamad International Airport
+
+flight	from	to	days	last	listed
+BAX124	OTHH	OBBI	0		1
+BAX269	EGLL	KLAX	0		1
+BAX474	EGLL	LEBL	0		1
+BAX62X	LIML	EGLL	0		1
+BAX75	EGLL	DNMM	0		1
+BAX839	EIDW	EGLL	1	2026-11-14	0

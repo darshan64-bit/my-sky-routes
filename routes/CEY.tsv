@@ -1,0 +1,69 @@
+airport	iata	latitude	longitude	country	city	name
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KMCO	MCO	28.4294	-81.3090	US	Orlando	Orlando International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+KOPF	OPF	25.9070	-80.2784	US	Miami	Miami-Opa Locka Executive Airport
+MDJB	JBQ	18.5725	-69.9856	DO	La Isabela	La Isabela International Airport
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+MDSD	SDQ	18.4297	-69.6689	DO	Santo Domingo	Las Américas International Airport
+MDST	STI	19.4041	-70.6044	DO	Santiago	Cibao International Airport
+MKJP	KIN	17.9357	-76.7875	JM	Kingston	Norman Manley International Airport
+MKJS	MBJ	18.5034	-77.9132	JM	Montego Bay	Sangster International Airport
+MNMG	MGA	12.1415	-86.1682	NI	Managua	Augusto C. Sandino (Managua) International Airport
+MTPP	PAP	18.5800	-72.2926	HT	Port-au-Prince	Toussaint Louverture International Airport
+MUHA	HAV	22.9892	-82.4091	CU	Havana	José Martí International Airport
+MUSC	SNU	22.4922	-79.9431	CU	Santa Clara	Abel Santamaria International Airport
+SKCG	CTG	10.4424	-75.5130	CO	Cartagena	Rafael Nuñez International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+TBPB	BGI	13.0747	-59.4910	BB	Bridgetown	Grantley Adams International Airport
+TFFF	FDF	14.5910	-61.0032	MQ	Fort-de-France	Martinique Aimé Césaire International Airport
+TLPL	UVF	13.7332	-60.9526	LC	Vieux Fort	Hewanorra International Airport
+TNCA	AUA	12.5011	-70.0143	AW	Oranjestad	Queen Beatrix International Airport
+TNCB	BON	12.1310	-68.2685	BQ	Kralendijk	Flamingo International Airport
+TNCC	CUR	12.1889	-68.9598	CW	Willemstad	Hato International Airport
+TNCM	SXM	18.0410	-63.1089	SX	Saint Martin	Princess Juliana International Airport
+TXKF	BDA	32.3638	-64.6782	BM	Hamilton	L.F. Wade International Airport
+
+flight	from	to	days	last	listed
+CEY123	MDJB	SKCG	0		1
+CEY131	MDJB	MTPP	0		1
+CEY132	MTPP	MDJB	0		1
+CEY133	MDJB	MTPP	0		1
+CEY151	MDJB	TNCC	0		1
+CEY152	TNCC	MDJB	0		1
+CEY153	MDJB	TNCC	0		1
+CEY154	TNCC	MDJB	0		1
+CEY161	MDJB	TNCM	0		1
+CEY162	TNCM	MDJB	0		1
+CEY171	MDJB	TNCA	0		1
+CEY172	TNCA	MDJB	0		1
+CEY181	MDJB	MUHA	0		1
+CEY182	MUHA	MDJB	0		1
+CEY184	MUHA	MDJB	0		1
+CEY191	MDJB	TNCB	0		1
+CEY284	MUHA	MDPC	0		1
+CEY350	MDPC	KMIA	0		1
+CEY381	MDSD	MUHA	0		1
+CEY393	KMIA	KMCO	1	2026-11-26	0
+CEY394	KMCO	KOPF	1	2026-11-26	0
+CEY4182	MUHA	MDSD	0		1
+CEY431	KMIA	MDSD	0		1
+CEY435	KMIA	MDSD	0		1
+CEY451	KJFK	MDST	0		1
+CEY508	MDSD	MNMG	0		1
+CEY522	SPJC	KOPF	1	2026-12-15	0
+CEY608	MDSD	MKJP	0		1
+CEY621	MNMG	MDSD	0		1
+CEY6307	KMIA	MDSD	0		1
+CEY650	MDJB	TBPB	0		1
+CEY651	TBPB	MKJS	0		1
+CEY653	TBPB	MDSD	0		1
+CEY656	TXKF	KOPF	1	2026-12-03	0
+CEY712	TBPB	TFFF	0		1
+CEY723	TLPL	TBPB	0		1
+CEY724	TBPB	MDJB	0		1
+CEY902	MUSC	MDSD	0		1
+CEY980	MDJB	TBPB	0		1
+CEY982	TBPB	MDJB	0		1
+CEY983	MKJS	TBPB	0		1
+CEY985	MDJB	TBPB	0		1

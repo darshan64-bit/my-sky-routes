@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LFMT	MPL	43.5762	3.9630	FR	Montpellier	Montpellier-Méditerranée Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+
+flight	from	to	days	last	listed
+LPV685	LFMT	LFPG	0		1

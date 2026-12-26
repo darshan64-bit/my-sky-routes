@@ -1,0 +1,37 @@
+airport	iata	latitude	longitude	country	city	name
+ESPA	LLA	65.5438	22.1220	SE	Luleå	Luleå Airport
+ESSA	ARN	59.6485	17.9288	SE	Stockholm	Stockholm-Arlanda Airport
+KAEX	AEX	31.3258	-92.5467	US	Alexandria	Alexandria International Airport
+KDEN	DEN	39.8600	-104.6738	US	Denver	Denver International Airport
+KELP	ELP	31.8099	-106.3756	US	El Paso	El Paso International Airport
+KEWR	EWR	40.6894	-74.1705	US	Newark	Newark Liberty International Airport
+KHRL	HRL	26.2285	-97.6544	US	Harlingen	Valley International Airport
+KIAD	IAD	38.9445	-77.4558	US	Washington	Washington Dulles International Airport
+KIND	IND	39.7173	-86.2944	US	Indianapolis	Indianapolis International Airport
+KMCI	MCI	39.3017	-94.7139	US	Kansas City	Kansas City International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+KPGD	PGD	26.9202	-81.9905	US	Punta Gorda	Punta Gorda Airport
+KSGF	SGF	37.2450	-93.3886	US	Springfield	Springfield Branson National Airport
+KYIP	YIP	42.2379	-83.5304	US	Detroit	Willow Run Airport
+KYNG	YNG	41.2607	-80.6791	US	Youngstown/Warren	Youngstown Warren Regional Airport
+
+flight	from	to	days	last	listed
+NAS4CD	ESPA	ESSA	0		1
+NAS53	KYNG	KPGD	1	2026-12-12	0
+NAS55	KAEX	KIND	1	2026-12-11	0
+NAS55	KAEX	KYNG	6	2026-12-16	0
+NAS55	KELP	KMCI	1	2026-12-19	0
+NAS55	KELP	KYNG	4	2026-12-01	0
+NAS55	KEWR	KAEX	5	2026-12-15	0
+NAS55	KIAD	KIND	1	2026-12-16	0
+NAS55	KIND	KAEX	1	2026-12-02	0
+NAS55	KIND	KDEN	1	2026-12-11	0
+NAS55	KIND	KELP	2	2026-12-07	0
+NAS55	KMCI	KSGF	2	2026-12-19	0
+NAS55	KSGF	KAEX	1	2026-12-05	0
+NAS55	KSGF	KHRL	1	2026-12-20	0
+NAS55	KYNG	KEWR	5	2026-12-18	0
+NAS55	KYNG	KIAD	1	2026-12-16	0
+NAS55	KYNG	KIND	7	2026-12-14	0
+NAS56	KYNG	KYIP	1	2026-11-22	0
+NAS68	KMIA	KYNG	1	2026-11-21	0

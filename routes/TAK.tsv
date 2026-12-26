@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+LKPR	PRG	50.1009	14.2599	CZ	Prague	Václav Havel Airport Prague
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+UWKD	KZN	55.6062	49.2787	RU	Kazan	Kazan International Airport
+
+flight	from	to	days	last	listed
+TAK367	UUDD	UWKD	0		1
+TAK369	UUDD	UWKD	0		1
+TAK556	LKPR	UWKD	0		1

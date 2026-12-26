@@ -1,0 +1,60 @@
+airport	iata	latitude	longitude	country	city	name
+DBBB	COO	6.3572	2.3843	BJ	Cotonou	Cotonou Cadjehoun International Airport
+DNPO	PHC	5.0155	6.9496	NG	Port Harcourt	Port Harcourt International Airport
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+FCBB	BZV	-4.2517	15.2530	CG	Brazzaville	Maya-Maya International Airport
+FCPP	PNR	-4.8160	11.8866	CG	Pointe Noire	Antonio Agostinho-Neto International Airport
+FEFF	BGF	4.3985	18.5188	CF	Bangui	Bangui M'Poko International Airport
+FGBT	BSG	1.9055	9.8057	GQ	Bata	Bata International Airport
+FGSL	SSG	3.7553	8.7087	GQ	Malabo	Malabo International Airport
+FKKD	DLA	4.0061	9.7195	CM	Douala	Douala International Airport
+FKYS	NSI	3.7226	11.5533	CM	Yaoundé	Yaoundé Nsimalen International Airport
+FOGO	OYE	1.5431	11.5814	GA	Oyem	Oyem Airport
+FOGX	GAX	-2.7853	10.0472	GA	Gamba	Gamba Airport
+FOOG	POG	-0.7117	8.7544	GA	Port Gentil	Port Gentil International Airport
+FOOL	LBV	0.4590	9.4121	GA	Libreville	Libreville Leon M'ba International Airport
+FPPR	PCP	1.6612	7.4111	ST	Príncipe Island	Principe Airport
+FPST	TMS	0.3782	6.7122	ST	São Tomé	São Tomé International Airport
+FZAA	FIH	-4.3857	15.4446	CD	Kinshasa	Ndjili International Airport
+
+flight	from	to	days	last	listed
+ABS113	FOOG	FOOL	0		1
+ABS116	FOOL	FOOG	0		1
+ABS117	FOOG	FOOL	0		1
+ABS170	FOOL	FOGO	0		1
+ABS171	FOGO	FOOL	0		1
+ABS180	FOOG	FOGX	0		1
+ABS180	FOOL	FOOG	0		1
+ABS232	FKKD	FGSL	0		1
+ABS232	FOOL	FKKD	0		1
+ABS236	FOOL	FKKD	0		1
+ABS237	FKKD	FOOL	0		1
+ABS244	FEFF	FKYS	0		1
+ABS244	FOOL	FEFF	0		1
+ABS245	FKYS	FEFF	0		1
+ABS247	FGBT	FOOL	0		1
+ABS247	FKYS	FGBT	0		1
+ABS248	FOOL	FKYS	0		1
+ABS250	FOOL	DBBB	0		1
+ABS251	DBBB	FOOL	0		1
+ABS252	FGSL	DBBB	0		1
+ABS252	FOOL	FGSL	0		1
+ABS253	DBBB	FGSL	0		1
+ABS253	FGSL	FOOL	0		1
+ABS280	FOOL	DNPO	0		1
+ABS281	DNPO	FOOL	0		1
+ABS283	FGSL	FKKD	0		1
+ABS283	FKKD	FOOL	0		1
+ABS348	FOOL	FPST	0		1
+ABS348	FPST	FPPR	0		1
+ABS351	FCBB	FOOL	0		1
+ABS351	FCPP	FCBB	0		1
+ABS356	FOOL	FCPP	0		1
+ABS359	FCPP	FOOL	0		1
+ABS363	FCBB	FOOL	0		1
+ABS364	FCPP	FCBB	0		1
+ABS364	FOOL	FCPP	0		1
+ABS376	FOOL	FZAA	0		1
+ABS630	FOOL	FAOR	0		1
+ABS631	FAOR	FOOL	0		1
+ABS643	FEFF	FOOL	0		1

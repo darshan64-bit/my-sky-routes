@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+ORBI	BGW	33.2625	44.2346	IQ	Baghdad	Baghdad International Airport / New Al Muthana Air Base
+
+flight	from	to	days	last	listed
+AIW238	EGKK	ORBI	0		1

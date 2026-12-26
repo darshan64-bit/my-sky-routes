@@ -1,0 +1,88 @@
+airport	iata	latitude	longitude	country	city	name
+KMCO	MCO	28.4294	-81.3090	US	Orlando	Orlando International Airport
+KMIA	MIA	25.7960	-80.2898	US	Miami	Miami International Airport
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+MMMX	MEX	19.4358	-99.0703	MX	Mexico City	Mexico City Benito Juárez International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+MPTO	PTY	9.0714	-79.3835	PA	Tocumen	Tocumen International Airport
+MSLP	SAL	13.4445	-89.0558	SV	Santa Clara	El Salvador International Airport Saint Óscar Arnulfo Romero y Galdámez
+MUHA	HAV	22.9892	-82.4091	CU	Havana	José Martí International Airport
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SBBR	BSB	-15.8692	-47.9208	BR	Brasília	Presidente Juscelino Kubitschek International Airport
+SBGL	GIG	-22.8100	-43.2506	BR	Rio De Janeiro	Rio de Janeiro Galeão – Tom Jobim International Airport
+SBGR	GRU	-23.4313	-46.4700	BR	São Paulo	São Paulo/Guarulhos–Governor André Franco Montoro International Airport
+SBPA	POA	-29.9940	-51.1675	BR	Porto Alegre	Porto Alegre-Salgado Filho International Airport
+SCEL	SCL	-33.3930	-70.7858	CL	Santiago	Comodoro Arturo Merino Benítez International Airport
+SGAS	ASU	-25.2402	-57.5192	PY	Asunción	Silvio Pettirossi International Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+SKCL	CLO	3.5427	-76.3819	CO	Cali	Alfonso Bonilla Aragon International Airport
+SKRG	MDE	6.1645	-75.4231	CO	Rionegro	Jose Maria Córdova International Airport
+SPJC	LIM	-12.0219	-77.1143	PE	Lima	Jorge Chávez International Airport
+SPZO	CUZ	-13.5357	-71.9388	PE	Cusco	Alejandro Velasco Astete International Airport
+SUMU	MVD	-34.8356	-56.0265	UY	Montevideo	Carrasco General Cesáreo L. Berisso International Airport
+SVMI	CCS	10.6022	-66.9912	VE	Caracas	Maiquetía Simón Bolívar International Airport
+
+flight	from	to	days	last	listed
+TPU130	SPJC	SKBO	0		1
+TPU131	SKBO	SPJC	0		1
+TPU132	SPJC	SKBO	0		1
+TPU133	SKBO	SPJC	0		1
+TPU136	SPJC	SBGR	0		1
+TPU137	SBGR	SPJC	0		1
+TPU140	SPJC	SKBO	0		1
+TPU141	SKBO	SPJC	0		1
+TPU142	SPJC	SKBO	0		1
+TPU143	SKBO	SPJC	0		1
+TPU146	SPJC	SKRG	0		1
+TPU147	SKRG	SPJC	0		1
+TPU148	SPJC	SKCL	0		1
+TPU149	SKCL	SPJC	0		1
+TPU28	SPJC	SBGR	0		1
+TPU29	SBGR	SPJC	0		1
+TPU4150	SPJC	KMIA	0		1
+TPU4156	SCEL	SPJC	0		1
+TPU4157	KMIA	SCEL	0		1
+TPU4185	SPJC	SCEL	0		1
+TPU80	SPJC	SBBR	0		1
+TPU81	SBBR	SPJC	0		1
+TPU853	SPJC	SPZO	0		1
+TPU854	SPZO	SPJC	0		1
+TPU857	SPJC	SPZO	0		1
+TPU858	SPZO	SPJC	0		1
+TPU859	SPJC	SPZO	0		1
+TPU861	SPJC	SPZO	0		1
+TPU862	SPZO	SPJC	0		1
+TPU88	SPJC	SBPA	0		1
+TPU8834	SUMU	MPTO	0		1
+TPU89	SBPA	SPJC	0		1
+TPU904	SUMU	SPJC	0		1
+TPU905	SPJC	SUMU	0		1
+TPU906	SGAS	SPJC	0		1
+TPU907	SPJC	SGAS	0		1
+TPU916	SBGR	SPJC	0		1
+TPU917	SPJC	SBGR	0		1
+TPU918	SBPA	SPJC	0		1
+TPU919	SPJC	SBPA	0		1
+TPU920	SBGL	SPJC	0		1
+TPU921	SPJC	SBGL	0		1
+TPU924	SPJC	SVMI	0		1
+TPU925	SVMI	SPJC	0		1
+TPU928	SPJC	MSLP	0		1
+TPU929	MSLP	SPJC	0		1
+TPU958	SPJC	MUHA	0		1
+TPU959	MUHA	SPJC	0		1
+TPU960	SPJC	MMMX	0		1
+TPU961	MMMX	SPJC	0		1
+TPU962	SPJC	KMIA	0		1
+TPU963	KMIA	SPJC	0		1
+TPU964	SAEZ	SPJC	0		1
+TPU965	SPJC	SAEZ	0		1
+TPU966	SAEZ	SPJC	0		1
+TPU967	SPJC	SAEZ	0		1
+TPU968	SPJC	MMUN	0		1
+TPU969	MMUN	SPJC	0		1
+TPU970	SPJC	MDPC	0		1
+TPU971	MDPC	SPJC	0		1
+TPU976	SPJC	KMCO	0		1
+TPU977	KMCO	SPJC	0		1
+TPU9965	SKBO	SPJC	0		1

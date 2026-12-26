@@ -1,0 +1,44 @@
+airport	iata	latitude	longitude	country	city	name
+RJFF	FUK	33.5859	130.4510	JP	Fukuoka	Fukuoka Airport
+RJFK	KOJ	31.8034	130.7190	JP	Kagoshima	Kagoshima Airport
+VAAH	AMD	23.0772	72.6347	IN	Ahmedabad	Sardar Vallabh Patel International Airport
+VABB	BOM	19.0887	72.8679	IN	Mumbai	Chhatrapati Shivaji Maharaj International Airport
+VABJ	BHJ	23.2878	69.6702	IN	Bhuj	Bhuj Airport
+VABO	BDQ	22.3362	73.2263	IN	Vadodara	Vadodara International Airport
+VANP	NAG	21.0922	79.0472	IN	Nagpur	Dr. Babasaheb Ambedkar International Airport
+VECC	CCU	22.6540	88.4476	IN	Kolkata	Netaji Subhash Chandra Bose International Airport
+VEGT	GAU	26.1067	91.5852	IN	Guwahati	Lokpriya Gopinath Bordoloi International Airport
+VICG	IXC	30.6735	76.7885	IN	Chandigarh	Shaheed Bhagat Singh International Airport
+VIDP	DEL	28.5556	77.0952	IN	New Delhi	Indira Gandhi International Airport
+VIJU	IXJ	32.6888	74.8382	IN	Jammu	Jammu Airport
+VOBL	BLR	13.1979	77.7063	IN	Bengaluru	Kempegowda International Airport Bengaluru
+VOML	IXE	12.9547	74.8868	IN	Mangaluru	Mangaluru International Airport
+VOMM	MAA	12.9900	80.1693	IN	Chennai	Chennai International Airport
+VOVI	VTZ	17.9715	83.5036	IN	Visakhapatnam	Alluri Sitarama Raju International Airport (Vizag)
+
+flight	from	to	days	last	listed
+JLL349	VABB	VABO	0		1
+JLL3653	RJFF	RJFK	1	2026-10-17	0
+JLL4165	VABB	VANP	0		1
+JLL4165	VOBL	VABB	0		1
+JLL4234	VOBL	VIDP	0		1
+JLL4235	VIDP	VOBL	0		1
+JLL4237	VIDP	VOBL	0		1
+JLL4238	VIDP	VICG	0		1
+JLL4238	VOBL	VIDP	0		1
+JLL4254	VOMM	VIDP	0		1
+JLL4309	VABB	VIDP	0		1
+JLL4309	VABJ	VABB	0		1
+JLL4315	VECC	VIDP	0		1
+JLL4366	VOBL	VABB	0		1
+JLL4391	VAAH	VIDP	0		1
+JLL4391	VIDP	VEGT	0		1
+JLL4419	VABB	VOBL	0		1
+JLL4607	VOMM	VOBL	0		1
+JLL4608	VIDP	VOBL	0		1
+JLL4608	VIJU	VIDP	0		1
+JLL4608	VOBL	VOMM	0		1
+JLL4609	VOMM	VOBL	0		1
+JLL4845	VOBL	VABB	0		1
+JLL4845	VOVI	VOBL	0		1
+JLL763	VOML	VIDP	0		1

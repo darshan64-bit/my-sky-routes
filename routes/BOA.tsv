@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+SAEZ	EZE	-34.8222	-58.5358	AR	Buenos Aires	Ezeiza International Airport - Ministro Pistarini
+SLCB	CBB	-17.4211	-66.1771	BO	Cochabamba	Jorge Wilsterman International Airport
+
+flight	from	to	days	last	listed
+BOA704	SLCB	SAEZ	0		1

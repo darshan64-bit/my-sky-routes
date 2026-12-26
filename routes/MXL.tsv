@@ -1,0 +1,13 @@
+airport	iata	latitude	longitude	country	city	name
+RKSI	ICN	37.4691	126.4510	KR	Seoul	Incheon International Airport
+VGHS	DAC	23.8433	90.3978	BD	Dhaka	Hazrat Shahjalal International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+VYYY	RGN	16.9073	96.1332	MM	Yangon	Yangon International Airport
+WSSS	SIN	1.3502	103.9940	SG	Singapore	Singapore Changi Airport
+
+flight	from	to	days	last	listed
+MXL232	WSSS	VYYY	0		1
+MXL332	VTBS	VYYY	0		1
+MXL336	VTBS	VYYY	0		1
+MXL651	VGHS	VYYY	0		1
+MXL802	RKSI	VYYY	0		1

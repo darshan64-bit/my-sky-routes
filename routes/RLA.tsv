@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+OMAA	AUH	24.4410	54.6492	AE	Abu Dhabi	Zayed International Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+
+flight	from	to	days	last	listed
+RLA1119	OMAA	OMDW	1	2026-10-30	0
+RLA1119	OMDW	OMAA	1	2026-10-24	0
+RLA1119	UUWW	OMDW	1	2026-11-05	0

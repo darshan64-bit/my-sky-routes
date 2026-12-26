@@ -1,0 +1,12 @@
+airport	iata	latitude	longitude	country	city	name
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+FACT	CPT	-33.9740	18.6043	ZA	Cape Town	Cape Town International Airport
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+KBOI	BOI	43.5644	-116.2230	US	Boise	Boise Air Terminal/Gowen Field
+KSLC	SLC	40.7889	-111.9799	US	Salt Lake City	Salt Lake City International Airport
+LSZB	BRN	46.9127	7.4988	CH	Bern	Bern Airport
+
+flight	from	to	days	last	listed
+SKR115	FAOR	FACT	1	2026-12-12	0
+SKR4446	KSLC	KBOI	1	2026-11-09	0
+SKR4CE	LSZB	EDDK	0		1

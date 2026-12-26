@@ -1,0 +1,79 @@
+airport	iata	latitude	longitude	country	city	name
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EDDF	FRA	50.0267	8.5584	DE	Frankfurt	Frankfurt Main Airport
+EGCC	MAN	53.3494	-2.2795	GB	Manchester	Manchester Airport
+EGHH	BOH	50.7805	-1.8396	GB	Bournemouth	Bournemouth Airport
+EGKK	LGW	51.1487	-0.1857	GB	London	London Gatwick Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+EHEH	EIN	51.4501	5.3745	NL	Eindhoven	Eindhoven Airport
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+EINN	SNN	52.7020	-8.9248	IE	Shannon	Shannon Airport
+EKCH	CPH	55.6179	12.6560	DK	Copenhagen	Copenhagen Kastrup Airport
+EPLB	LUZ	51.2402	22.7135	PL	Lublin	Lublin Airport
+EPWA	WAW	52.1657	20.9671	PL	Warsaw	Warsaw Chopin Airport
+GGOV	OXB	11.8943	-15.6536	GW	Bissau	Osvaldo Vieira International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+KOPF	OPF	25.9070	-80.2784	US	Miami	Miami-Opa Locka Executive Airport
+LCLK	LCA	34.8751	33.6249	CY	Larnarca	Larnaca International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LFPO	ORY	48.7295	2.3590	FR	Paris	Paris-Orly Airport
+LIRF	FCO	41.8045	12.2520	IT	Rome	Rome–Fiumicino Leonardo da Vinci International Airport
+LPPR	OPO	41.2481	-8.6814	PT	Porto	Francisco de Sá Carneiro Airport
+LPPT	LIS	38.7813	-9.1359	PT	Lisbon	Lisbon Humberto Delgado Airport
+MUCC	CCC	22.4610	-78.3284	CU	Cayo Coco	Jardines Del Rey Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+SKBO	BOG	4.7016	-74.1469	CO	Bogota	El Dorado International Airport
+TAPA	ANU	17.1367	-61.7927	AG	St. George	V. C. Bird International Airport
+UGTB	TBS	41.6692	44.9547	GE	Tbilisi	Tbilisi International Airport
+UKBB	KBP	50.3450	30.8947	UA	Kiev	Boryspil International Airport
+VABB	BOM	19.0887	72.8679	IN	Mumbai	Chhatrapati Shivaji Maharaj International Airport
+VIAR	ATQ	31.7096	74.7973	IN	Amritsar	Sri Guru Ram Das Ji International Airport
+VIDP	DEL	28.5556	77.0952	IN	New Delhi	Indira Gandhi International Airport
+WSSS	SIN	1.3502	103.9940	SG	Singapore	Singapore Changi Airport
+
+flight	from	to	days	last	listed
+MMZ201P	LPPR	LPPT	1	2026-12-03	0
+MMZ201P	LPPT	LPPR	1	2026-11-28	0
+MMZ211P	LPPT	EKCH	1	2026-11-02	0
+MMZ231P	LPPR	EGKK	1	2026-11-25	0
+MMZ240P	EKCH	LPPT	1	2026-11-05	0
+MMZ251P	LPPT	EGCC	1	2026-11-28	0
+MMZ256P	EHEH	LFPO	1	2026-10-17	0
+MMZ261P	LPPT	OMDW	1	2026-12-05	0
+MMZ261P	OMDW	WSSS	1	2026-12-06	0
+MMZ265	TAPA	EGCC	1	2026-11-29	0
+MMZ296P	EGCC	LPPT	1	2026-11-30	0
+MMZ351	LPPT	GGOV	0		1
+MMZ352	GGOV	LPPT	0		1
+MMZ612	MUCC	LPPT	0		1
+MMZ620P	LPPT	EDDF	1	2026-11-10	0
+MMZ625	OLBA	EIDW	1	2026-11-17	0
+MMZ626P	EIDW	LPPT	1	2026-11-18	0
+MMZ632	EPLB	LPPT	0		1
+MMZ637P	LPPT	EGSS	1	2026-11-23	0
+MMZ639P	LPPT	EGHH	1	2026-12-17	0
+MMZ641	VIAR	LIRF	0		1
+MMZ654P	EGKK	EINN	1	2026-11-25	0
+MMZ654P	EGKK	LPPT	1	2026-12-18	0
+MMZ654P	EINN	EIDW	1	2026-11-26	0
+MMZ655	OLBA	EIDW	1	2026-11-27	0
+MMZ656P	EIDW	LPPT	1	2026-11-27	0
+MMZ657	UGTB	LCLK	1	2026-11-13	0
+MMZ659	LCLK	EDDF	1	2026-11-13	0
+MMZ660P	EDDF	LPPT	1	2026-11-13	0
+MMZ671P	LPPT	EIDW	1	2026-11-16	0
+MMZ7007	UKBB	KJFK	0		1
+MMZ709	LFPG	WSSS	0		1
+MMZ7192	CYYZ	SKBO	0		1
+MMZ777P	KOPF	EPWA	1	2026-12-05	0
+MMZ7821	VIDP	EDDF	0		1
+MMZ7941	VABB	EBBR	0		1
+MMZ7942	EBBR	VIDP	0		1
+MMZ7951	EDDF	VABB	0		1
+MMZ7951	VABB	VIDP	0		1
+MMZ7983	VIDP	EDDF	0		1
+MMZ7985	VIDP	EGLL	0		1
+MMZ7986	EGLL	VIDP	0		1

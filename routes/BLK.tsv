@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+KOPF	OPF	25.9070	-80.2784	US	Miami	Miami-Opa Locka Executive Airport
+KTEB	TEB	40.8501	-74.0608	US	Teterboro	Teterboro Airport
+KVNY	VNY	34.2098	-118.4900	US	Van Nuys	Van Nuys Airport
+
+flight	from	to	days	last	listed
+BLK170	KVNY	KTEB	0		1
+BLK172	KVNY	KTEB	0		1
+BLK173	KTEB	KVNY	0		1
+BLK5571	KTEB	KOPF	0		1
+BLK5572	KOPF	KTEB	0		1

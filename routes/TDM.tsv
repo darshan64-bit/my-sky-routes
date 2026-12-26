@@ -1,0 +1,10 @@
+airport	iata	latitude	longitude	country	city	name
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LUKK	RMO	46.9277	28.9317	MD	Chişinău	Chişinău International Airport
+URKK	KRR	45.0345	39.1742	RU	Krasnodar	Krasnodar Pashkovsky International Airport
+UUWW	VKO	55.5915	37.2615	RU	Moscow	Vnukovo International Airport
+
+flight	from	to	days	last	listed
+TDM4335	LUKK	LLBG	0		1
+TDM4336	LLBG	LUKK	0		1
+TDM6060	UUWW	URKK	0		1

@@ -1,0 +1,49 @@
+airport	iata	latitude	longitude	country	city	name
+CYUL	YUL	45.4678	-73.7423	CA	Montréal	Montreal / Pierre Elliott Trudeau International Airport
+CYVR	YVR	49.1939	-123.1840	CA	Vancouver	Vancouver International Airport
+CYYC	YYC	51.1188	-114.0099	CA	Calgary	Calgary International Airport
+CYYZ	YYZ	43.6759	-79.6294	CA	Toronto	Toronto Pearson International Airport
+KDJT	DJT	26.6832	-80.0956	US	West Palm Beach	President Donald J. Trump International Airport
+KLAS	LAS	36.0834	-115.1518	US	Las Vegas	Harry Reid International Airport
+KLAX	LAX	33.9425	-118.4080	US	Los Angeles	Los Angeles International Airport
+KMCO	MCO	28.4294	-81.3090	US	Orlando	Orlando International Airport
+KSAN	SAN	32.7336	-117.1900	US	San Diego	San Diego International Airport
+KSFO	SFO	37.6198	-122.3748	US	San Francisco	San Francisco International Airport
+LEBL	BCN	41.2971	2.0785	ES	Barcelona	Josep Tarradellas Barcelona-El Prat Airport
+LGAV	ATH	37.9364	23.9445	GR	Athens	Athens Eleftherios Venizelos International Airport
+LIPZ	VCE	45.5053	12.3519	IT	Venezia	Venice Marco Polo Airport
+MBPV	PLS	21.7737	-72.2683	TC	Providenciales Island	Providenciales International Airport
+MDPC	PUJ	18.5671	-68.3646	DO	Punta Cana	Punta Cana International Airport
+MMUN	CUN	21.0408	-86.8735	MX	Cancún	Cancún International Airport
+MYNN	NAS	25.0390	-77.4662	BS	Nassau	Lynden Pindling International Airport
+
+flight	from	to	days	last	listed
+AFI1615	KDJT	CYUL	0		1
+AFI1747	MBPV	CYUL	0		1
+AFI1771	MDPC	CYYZ	0		1
+AFI1781	MDPC	CYUL	0		1
+AFI1783	MBPV	CYUL	0		1
+AFI1821	MMUN	CYUL	0		1
+AFI1833	MYNN	CYYZ	0		1
+AFI1847	KSFO	CYVR	0		1
+AFI1848	CYVR	KSFO	0		1
+AFI1856	KLAS	CYUL	0		1
+AFI1860	CYYZ	KMCO	0		1
+AFI1864	CYYZ	KMCO	0		1
+AFI1866	CYYZ	KMCO	0		1
+AFI1868	CYYZ	KMCO	0		1
+AFI1869	KMCO	CYYZ	0		1
+AFI1870	CYUL	KMCO	0		1
+AFI1871	KMCO	CYUL	0		1
+AFI1875	KLAX	CYYC	0		1
+AFI1877	KLAX	CYYC	0		1
+AFI1883	KLAX	CYVR	0		1
+AFI1884	CYVR	KLAX	0		1
+AFI1885	KLAX	CYVR	0		1
+AFI1887	CYYZ	KSAN	0		1
+AFI1900	CYYZ	LGAV	0		1
+AFI1901	LGAV	CYYZ	0		1
+AFI1902	CYUL	LGAV	0		1
+AFI1906	CYYZ	LIPZ	0		1
+AFI1907	LIPZ	CYYZ	0		1
+AFI1914	CYYZ	LEBL	0		1

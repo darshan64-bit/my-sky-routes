@@ -1,0 +1,22 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+FAOR	JNB	-26.1401	28.2468	ZA	Johannesburg	O.R. Tambo International Airport
+FZAA	FIH	-4.3857	15.4446	CD	Kinshasa	Ndjili International Airport
+FZEA	MDK	0.0226	18.2887	CD	Mbandaka	Mbandaka Airport
+FZFK	GMA	3.2354	19.7713	CD	Gemena	Gemena Airport
+FZOA	KND	-2.9192	25.9154	CD	Kindu	Kindu Airport
+FZQA	FBM	-11.5915	27.5308	CD	Lubumbashi	Lubumbashi International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+
+flight	from	to	days	last	listed
+DRC60	FZAA	FZQA	0		1
+DRC62	FZAA	FZQA	0		1
+DRC63	FZQA	FZAA	0		1
+DRC72	FZAA	FZFK	0		1
+DRC72	FZEA	FZAA	0		1
+DRC72	FZFK	FZEA	0		1
+DRC80	FZAA	FZEA	0		1
+DRC80	FZEA	FZOA	0		1
+DRC80	FZOA	FZAA	0		1
+DRC82	FZQA	FAOR	0		1
+DRC98	EBBR	LFPG	47	2026-12-25	0

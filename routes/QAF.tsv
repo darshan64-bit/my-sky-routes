@@ -1,0 +1,55 @@
+airport	iata	latitude	longitude	country	city	name
+EBBR	BRU	50.9014	4.4844	BE	Brussels	Brussels Airport
+EDDB	BER	52.3617	13.5023	DE	Berlin	Berlin Brandenburg Airport
+EDDK	CGN	50.8659	7.1427	DE	Cologne	Cologne Bonn Airport
+EGLF	FAB	51.2758	-0.7763	GB	Farnborough	Farnborough Airport
+EGLL	LHR	51.4707	-0.4599	GB	London	London Heathrow Airport
+EGSS	STN	51.8850	0.2350	GB	London	London Stansted Airport
+GOBD	DSS	14.6709	-17.0728	SN	Diass	Blaise Diagne International Airport
+KIAD	IAD	38.9445	-77.4558	US	Washington	Washington Dulles International Airport
+KJFK	JFK	40.6394	-73.7793	US	New York	John F. Kennedy International Airport
+LFPG	CDG	49.0090	2.5541	FR	Paris	Charles de Gaulle International Airport
+LFPO	ORY	48.7295	2.3590	FR	Paris	Paris-Orly Airport
+LTAI	AYT	36.8987	30.8005	TR	Antalya	Antalya International Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+OBBI	BAH	26.2673	50.6376	BH	Manama	Bahrain International Airport
+OJAI	AMM	31.7226	35.9932	JO	Amman	Queen Alia International Airport
+OTBD	DIA	25.2594	51.5655	QA	Doha	Doha International Airport
+OTHH	DOH	25.2731	51.6081	QA	Doha	Hamad International Airport
+RJTT	HND	35.5497	139.7870	JP	Tokyo	Tokyo Haneda International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+VOMM	MAA	12.9900	80.1693	IN	Chennai	Chennai International Airport
+ZBAA	PEK	40.0773	116.5967	CN	Beijing	Beijing Capital International Airport
+
+flight	from	to	days	last	listed
+QAF10	EGLL	EGSS	1	2026-11-08	0
+QAF10	EGLL	OTBD	1	2026-12-05	0
+QAF10	EGSS	KIAD	1	2026-11-09	0
+QAF10	LFPG	LTFM	1	2026-11-12	0
+QAF10	LFPO	GOBD	1	2026-10-30	0
+QAF10	LFPO	OTBD	2	2026-11-28	0
+QAF10	OBBI	OTBD	1	2026-11-18	0
+QAF10	OTBD	EGLL	2	2026-12-01	0
+QAF10	OTBD	LFPO	1	2026-10-29	0
+QAF10	OTBD	OBBI	1	2026-11-18	0
+QAF10	OTBD	RJTT	1	2026-10-22	0
+QAF10	OTBD	VHHH	1	2026-12-18	0
+QAF10	VHHH	OTBD	1	2026-12-19	0
+QAF10	ZBAA	VHHH	1	2026-12-21	0
+QAF15	EGLF	LFPG	0		1
+QAF3	OTHH	EGLL	0		1
+QAF5	EDDB	EDDK	1	2026-11-21	0
+QAF5	EDDK	OTBD	1	2026-11-21	0
+QAF5	LFPO	EDDB	1	2026-11-19	0
+QAF5	LTFM	OTBD	1	2026-11-13	0
+QAF5	OTBD	LFPO	1	2026-11-17	0
+QAF5	OTBD	LTAI	1	2026-11-11	0
+QAF5	OTHH	EGLL	0		1
+QAF8	EBBR	KJFK	1	2026-12-24	0
+QAF8	OBBI	OTBD	2	2026-12-20	0
+QAF8	OJAI	OTBD	1	2026-11-05	0
+QAF8	OTBD	EBBR	1	2026-12-24	0
+QAF8	OTBD	EGLL	1	2026-10-22	0
+QAF8	OTBD	OBBI	2	2026-12-20	0
+QAF8	OTBD	OJAI	1	2026-11-05	0
+QAF8	VOMM	OTBD	1	2026-12-04	0

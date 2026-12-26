@@ -1,0 +1,20 @@
+airport	iata	latitude	longitude	country	city	name
+OMRK	RKT	25.6135	55.9388	AE	Ras Al Khaimah	Ras Al Khaimah International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+VAOZ	ISK	20.1191	73.9129	IN	Nashik	Nashik International Airport
+VIDP	DEL	28.5556	77.0952	IN	New Delhi	Indira Gandhi International Airport
+VOMM	MAA	12.9900	80.1693	IN	Chennai	Chennai International Airport
+VTBS	BKK	13.6811	100.7470	TH	Bangkok	Suvarnabhumi Airport
+VVNB	HAN	21.2212	105.8070	VN	Hanoi	Noi Bai International Airport
+
+flight	from	to	days	last	listed
+PRX701	VIDP	VVNB	0		1
+PRX702	VVNB	VIDP	0		1
+PRX720	VAOZ	OMRK	0		1
+PRX720A	VAOZ	OMRK	0		1
+PRX728	VAOZ	OMSJ	0		1
+PRX729	VTBS	VOMM	0		1
+PRX735	OMSJ	VAOZ	0		1
+PRX752	OMRK	VAOZ	0		1
+PRX752A	OMRK	VAOZ	0		1
+PRX815	VVNB	VTBS	0		1

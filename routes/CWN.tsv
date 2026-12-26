@@ -1,0 +1,23 @@
+airport	iata	latitude	longitude	country	city	name
+HEAX	HBE	30.9325	29.6964	EG	Alexandria	Alexandria International Airport
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+HLLB	BEN	32.0968	20.2695	LY	Benghazi	Benina International Airport
+HLLM	MJI	32.8918	13.2879	LY	Tripoli	Mitiga International Airport
+LTFM	IST	41.2749	28.7321	TR	Istanbul	İstanbul Airport
+
+flight	from	to	days	last	listed
+CWN750	HLLM	LTFM	0		1
+CWN751	LTFM	HLLM	0		1
+CWN752	HLLM	LTFM	0		1
+CWN753	LTFM	HLLM	0		1
+CWN760	HLLM	HEAX	0		1
+CWN761	HEAX	HLLM	0		1
+CWN762	HLLM	HEAX	0		1
+CWN763	HEAX	HLLB	0		1
+CWN765	HEAX	HLLB	0		1
+CWN780	HLLM	HLLB	0		1
+CWN781	HLLB	HLLM	0		1
+CWN783	HLLB	HLLM	0		1
+CWN790	HLLM	HECA	0		1
+CWN791	HECA	HLLM	0		1
+CWN793	HECA	HLLM	0		1

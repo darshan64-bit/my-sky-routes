@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+ENBO	BOO	67.2692	14.3653	NO	Bodø	Bodø Airport
+ENBR	BGO	60.2934	5.2181	NO	Bergen	Bergen Airport, Flesland
+ENGM	OSL	60.1939	11.1004	NO	Oslo	Oslo-Gardermoen International Airport
+ENTC	TOS	69.6833	18.9189	NO	Tromsø	Tromsø Airport
+
+flight	from	to	days	last	listed
+BNO41S	ENTC	ENBO	0		1
+BNO93J	ENBR	ENGM	0		1

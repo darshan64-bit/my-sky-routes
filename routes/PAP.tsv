@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+EIDW	DUB	53.4287	-6.2621	IE	Dublin	Dublin Airport
+LUKK	RMO	46.9277	28.9317	MD	Chişinău	Chişinău International Airport
+
+flight	from	to	days	last	listed
+PAP781	LUKK	EIDW	0		1
+PAP782	EIDW	LUKK	0		1

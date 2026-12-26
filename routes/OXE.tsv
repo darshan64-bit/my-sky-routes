@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+EGHH	BOH	50.7805	-1.8396	GB	Bournemouth	Bournemouth Airport
+EGTK	OXF	51.8369	-1.3200	GB	Kidlington	London Oxford Airport
+
+flight	from	to	days	last	listed
+OXE94	EGTK	EGHH	0		1

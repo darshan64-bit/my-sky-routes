@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+HCMM	MGQ	2.0144	45.3047	SO	Mogadishu	Aden Adde International Airport
+HKJK	NBO	-1.3189	36.9282	KE	Nairobi	Jomo Kenyatta International Airport
+
+flight	from	to	days	last	listed
+IFY711	HCMM	HKJK	0		1
+IFY711A	HCMM	HKJK	0		1

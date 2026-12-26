@@ -1,0 +1,9 @@
+airport	iata	latitude	longitude	country	city	name
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+
+flight	from	to	days	last	listed
+ASD155	LLBG	HECA	0		1
+ASD242	HECA	LLBG	0		1
+ASD54	HECA	LLBG	0		1
+ASD55	LLBG	HECA	0		1

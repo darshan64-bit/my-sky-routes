@@ -1,0 +1,15 @@
+airport	iata	latitude	longitude	country	city	name
+OSLK	LTK	35.4011	35.9487	SY	Latakia	Latakia International Airport
+URRR	RVI	47.2582	39.8181	RU	Rostov-on-Don	Rostov-na-Donu Airport
+UUBB	BKA	55.6172	38.0600	RU	Moscow	Bykovo Airport
+UUBM		55.5608	37.9839	RU	Moscow	Myachkovo Airfield
+UUBW	ZIA	55.5533	38.1500	RU	Zhukovsky	Zhukovsky International Airport
+UUDD	DME	55.4088	37.9063	RU	Moscow	Domodedovo International Airport
+UUEE	SVO	55.9775	37.3867	RU	Moscow	Sheremetyevo International Airport
+
+flight	from	to	days	last	listed
+SUM9621	UUBW	UUEE	1	2026-12-06	0
+SUM9622	UUEE	UUBM	1	2026-12-13	0
+SUM9701	UUDD	OSLK	0		1
+SUM9702	URRR	UUBB	0		1
+SUM9719	UUDD	URRR	0		1

@@ -1,0 +1,37 @@
+airport	iata	latitude	longitude	country	city	name
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+RJAA	NRT	35.7686	140.3887	JP	Tokyo	Narita International Airport
+VTBD	DMK	13.9126	100.6070	TH	Bangkok	Don Mueang International Airport
+WADD	DPS	-8.7484	115.1671	ID	Denpasar-Bali Island	Denpasar I Gusti Ngurah Rai International Airport
+WARR	SUB	-7.3798	112.7870	ID	Surabaya	Juanda International Airport
+WIII	CGK	-6.1256	106.6560	ID	Jakarta	Soekarno-Hatta International Airport
+WMKK	KUL	2.7456	101.7100	MY	Kuala Lumpur	Kuala Lumpur International Airport
+WMKP	PEN	5.2963	100.2762	MY	Penang	Penang International Airport
+YMML	MEL	-37.6707	144.8379	AU	Melbourne	Melbourne Airport
+YSSY	SYD	-33.9461	151.1770	AU	Sydney	Sydney Kingsford Smith International Airport
+
+flight	from	to	days	last	listed
+IDX222	WIII	WMKP	0		1
+IDX250	WIII	VTBD	0		1
+IDX325	WMKK	WARR	0		1
+IDX326	WARR	WMKK	0		1
+IDX327	WMKK	WARR	0		1
+IDX385	WMKP	WARR	0		1
+IDX401	WADD	RJAA	0		1
+IDX402	RJAA	WADD	0		1
+IDX403	WADD	RJAA	0		1
+IDX404	RJAA	WADD	0		1
+IDX407	WIII	RJAA	0		1
+IDX408	RJAA	WIII	0		1
+IDX554	WADD	WMKK	0		1
+IDX555	WMKK	WADD	0		1
+IDX7693	WARR	WIII	0		1
+IDX800	WADD	YMML	0		1
+IDX801	YMML	WADD	0		1
+IDX802	WADD	YMML	0		1
+IDX803	YMML	WADD	0		1
+IDX822	WADD	YSSY	0		1
+IDX823	YSSY	WADD	0		1
+IDX8297	WARR	WMKK	0		1
+IDX8298	WMKK	WARR	0		1
+IDX971	OEJN	WIII	0		1

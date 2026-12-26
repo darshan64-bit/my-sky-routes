@@ -1,0 +1,19 @@
+airport	iata	latitude	longitude	country	city	name
+HECA	CAI	30.1115	31.3967	EG	Cairo	Cairo International Airport
+HEGN	HRG	27.1768	33.7967	EG	Hurghada	Hurghada International Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+OEJN	JED	21.6802	39.1574	SA	Jeddah	King Abdulaziz International Airport
+OJAQ	AQJ	29.6116	35.0181	JO	Aqaba	King Hussein International Airport
+OLBA	BEY	33.8198	35.4874	LB	Beirut	Beirut Rafic Hariri International Airport
+
+flight	from	to	days	last	listed
+PER100	HECA	OJAQ	0		1
+PER101	OJAQ	HECA	0		1
+PER2	OLBA	HESH	0		1
+PER3	HESH	OLBA	0		1
+PER4	OLBA	HESH	0		1
+PER811	HECA	OEJN	0		1
+PER991	HECA	HEGN	0		1
+PER992	HEGN	HECA	0		1
+PER993	HECA	HEGN	0		1
+PER994	HEGN	HECA	0		1

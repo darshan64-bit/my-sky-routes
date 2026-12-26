@@ -1,0 +1,18 @@
+airport	iata	latitude	longitude	country	city	name
+CYBL	YBL	49.9508	-125.2710	CA	Campbell River	Campbell River Airport
+CYLL	YLL	53.3092	-110.0730	CA	Lloydminster	Lloydminster Airport
+CYPW	YPW	49.8342	-124.5000	CA	Powell River	Powell River Airport
+CYQQ	YQQ	49.7108	-124.8870	CA	Comox	Comox Valley International Airport / CFB Comox
+CYVR	YVR	49.1939	-123.1840	CA	Vancouver	Vancouver International Airport
+CYXC	YXC	49.6108	-115.7820	CA	Cranbrook	Cranbrook/Canadian Rockies International Airport
+CYXH	YXH	50.0189	-110.7210	CA	Medicine Hat	Medicine Hat Regional Airport
+CYYC	YYC	51.1188	-114.0099	CA	Calgary	Calgary International Airport
+
+flight	from	to	days	last	listed
+PCO210	CYPW	CYVR	0		1
+PCO3015	CYXH	CYYC	0		1
+PCO3023	CYYC	CYXC	0		1
+PCO3064	CYYC	CYLL	0		1
+PCO600	CYXC	CYVR	0		1
+PCO700	CYBL	CYQQ	0		1
+PCO700	CYQQ	CYVR	0		1

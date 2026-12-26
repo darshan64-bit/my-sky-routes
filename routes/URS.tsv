@@ -1,0 +1,6 @@
+airport	iata	latitude	longitude	country	city	name
+LTFJ	SAW	40.8986	29.3092	TR	Istanbul	Istanbul Sabiha Gökçen International Airport
+UZTT	TAS	41.2579	69.2812	UZ	Tashkent	Tashkent International Airport
+
+flight	from	to	days	last	listed
+URS1971	UZTT	LTFJ	0		1

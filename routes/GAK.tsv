@@ -1,0 +1,7 @@
+airport	iata	latitude	longitude	country	city	name
+HLMS	MRA	32.3250	15.0610	LY	Misratah	Misrata International Airport
+LTFJ	SAW	40.8986	29.3092	TR	Istanbul	Istanbul Sabiha Gökçen International Airport
+
+flight	from	to	days	last	listed
+GAK3011	LTFJ	HLMS	0		1
+GAK3012	HLMS	LTFJ	0		1

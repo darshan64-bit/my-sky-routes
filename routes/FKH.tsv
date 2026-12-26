@@ -1,0 +1,35 @@
+airport	iata	latitude	longitude	country	city	name
+EVRA	RIX	56.9208	23.9707	LV	Riga	Riga International Airport
+HESH	SSH	27.9773	34.3947	EG	Sharm el-Sheikh	Sharm El Sheikh International Airport
+LLBG	TLV	32.0114	34.8867	IL	Tel Aviv	Ben Gurion International Airport
+LYBE	BEG	44.8184	20.3091	RS	Belgrad	Belgrade Nikola Tesla Airport
+LYPG	TGD	42.3594	19.2519	ME	Podgorica	Podgorica Airport / Podgorica Golubovci Airbase
+OBBI	BAH	26.2673	50.6376	BH	Manama	Bahrain International Airport
+OEMA	MED	24.5534	39.7051	SA	Medina	Prince Mohammad Bin Abdulaziz Airport
+OKKK	KWI	29.2245	47.9698	KW	Kuwait City	Kuwait International Airport
+OMDW	DWC	24.8962	55.1624	AE	Dubai	Al Maktoum International Airport
+OMSJ	SHJ	25.3286	55.5172	AE	Sharjah	Sharjah International Airport
+UGSB	BUS	41.6094	41.6003	GE	Batumi	Alexander Kartveli Batumi International Airport
+UZTT	TAS	41.2579	69.2812	UZ	Tashkent	Tashkent International Airport
+VECC	CCU	22.6540	88.4476	IN	Kolkata	Netaji Subhash Chandra Bose International Airport
+VHHH	HKG	22.3118	113.9149	HK	Hong Kong	Hong Kong International Airport
+
+flight	from	to	days	last	listed
+FKH3908	LYPG	UZTT	0		1
+FKH4101	UZTT	UGSB	0		1
+FKH4102	UGSB	UZTT	0		1
+FKH5501	UZTT	HESH	0		1
+FKH5502	HESH	UZTT	0		1
+FKH7101	UZTT	OEMA	0		1
+FKH7926	UZTT	OEMA	0		1
+FKH8021	VHHH	EVRA	1	2026-10-16	0
+FKH8503	LYBE	EVRA	1	2026-11-26	0
+FKH8772	VHHH	VECC	1	2026-12-07	0
+FKH8893	LLBG	OMDW	1	2026-11-19	0
+FKH8893	OMDW	VHHH	1	2026-11-19	0
+FKH8973	OBBI	VHHH	1	2026-11-01	0
+FKH8983	OKKK	VHHH	9	2026-12-12	0
+FKH8986	VECC	OKKK	5	2026-12-06	0
+FKH8993	OMDW	VHHH	1	2026-12-11	0
+FKH8993	OMSJ	VHHH	2	2026-11-05	0
+FKH8996	VECC	OMSJ	2	2026-11-05	0

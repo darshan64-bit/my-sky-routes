@@ -1,0 +1,11 @@
+airport	iata	latitude	longitude	country	city	name
+EGJJ	JER	49.2079	-2.1955	JE	Saint Helier	Jersey Airport
+EGNS	IOM	54.0831	-4.6239	IM	Castletown	Isle of Man Airport
+EGNX	EMA	52.8311	-1.3281	GB	Nottingham	East Midlands Airport
+
+flight	from	to	days	last	listed
+REV2140	EGNX	EGNS	0		1
+REV2142	EGNS	EGNX	0		1
+REV2143	EGNX	EGNS	0		1
+REV2145	EGNS	EGNX	0		1
+REV922	EGNX	EGJJ	0		1
